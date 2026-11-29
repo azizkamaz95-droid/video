@@ -1,0 +1,1747 @@
+[
+ {
+  "i": 0,
+  "word": "Tu",
+  "t": 0.18,
+  "dur": 0.16,
+  "heard": "Tu grignotes des",
+  "ratio": 0.88
+ },
+ {
+  "i": 1,
+  "word": "grignotes",
+  "t": 0.34,
+  "dur": 0.48,
+  "heard": "Tu grignotes des",
+  "ratio": 0.92
+ },
+ {
+  "i": 2,
+  "word": "dès",
+  "t": 0.82,
+  "dur": 0.16,
+  "heard": "dictée",
+  "ratio": 0.5,
+  "flag": "COURT"
+ },
+ {
+  "i": 3,
+  "word": "que",
+  "t": 0.98,
+  "dur": 0.05,
+  "heard": "C'est",
+  "ratio": 0.44,
+  "flag": "COURT"
+ },
+ {
+  "i": 4,
+  "word": "tu",
+  "t": 1.03,
+  "dur": 0.04,
+  "heard": "C'était",
+  "ratio": 0.2,
+  "flag": "COURT"
+ },
+ {
+  "i": 5,
+  "word": "es",
+  "t": 1.06,
+  "dur": 0.04,
+  "heard": "stressé.",
+  "ratio": 0.88
+ },
+ {
+  "i": 6,
+  "word": "stressé ?",
+  "t": 1.14,
+  "dur": 0.37,
+  "heard": "Tu viens",
+  "ratio": 0.25,
+  "flag": null,
+  "heard_wide": "T'es stressé Tu viens"
+ },
+ {
+  "i": 7,
+  "word": "Tu",
+  "t": 2.02,
+  "dur": 0.16,
+  "heard": "Tu viens",
+  "ratio": 1.0
+ },
+ {
+  "i": 8,
+  "word": "viens",
+  "t": 2.18,
+  "dur": 0.11,
+  "heard": "Tu viens de",
+  "ratio": 0.88
+ },
+ {
+  "i": 9,
+  "word": "de",
+  "t": 2.3,
+  "dur": 0.05,
+  "heard": "de manger.",
+  "ratio": 1.0
+ },
+ {
+  "i": 10,
+  "word": "manger,",
+  "t": 2.34,
+  "dur": 0.37,
+  "heard": "Mais t'as",
+  "ratio": 0.47,
+  "flag": null,
+  "heard_wide": "de manger, mais t'as"
+ },
+ {
+  "i": 11,
+  "word": "mais",
+  "t": 3.07,
+  "dur": 0.15,
+  "heard": "Mais ta",
+  "ratio": 0.83
+ },
+ {
+  "i": 12,
+  "word": "tu",
+  "t": 3.21,
+  "dur": 0.06,
+  "heard": "attaquer.",
+  "ratio": 0.33,
+  "flag": "COURT"
+ },
+ {
+  "i": 13,
+  "word": "as",
+  "t": 3.27,
+  "dur": 0.06,
+  "heard": "D'accord.",
+  "ratio": 0.29,
+  "flag": "COURT"
+ },
+ {
+  "i": 14,
+  "word": "quand",
+  "t": 3.39,
+  "dur": 0.08,
+  "heard": "Comme aimant,",
+  "ratio": 0.2,
+  "flag": "COURT"
+ },
+ {
+  "i": 15,
+  "word": "même",
+  "t": 3.47,
+  "dur": 0.14,
+  "heard": "même en vidéo.",
+  "ratio": 0.9
+ },
+ {
+  "i": 16,
+  "word": "envie",
+  "t": 3.65,
+  "dur": 0.23,
+  "heard": "J'ai envie de changer",
+  "ratio": 0.58
+ },
+ {
+  "i": 17,
+  "word": "de",
+  "t": 3.87,
+  "dur": 0.08,
+  "heard": "de chocolat.",
+  "ratio": 1.0
+ },
+ {
+  "i": 18,
+  "word": "chocolat",
+  "t": 3.95,
+  "dur": 0.4,
+  "heard": "chocolat ou de",
+  "ratio": 0.91
+ },
+ {
+  "i": 19,
+  "word": "ou",
+  "t": 4.51,
+  "dur": 0.03,
+  "heard": "Ou de bien",
+  "ratio": 0.67
+ },
+ {
+  "i": 20,
+  "word": "de",
+  "t": 4.54,
+  "dur": 0.13,
+  "heard": "de biscuits.",
+  "ratio": 1.0
+ },
+ {
+  "i": 21,
+  "word": "biscuits ?",
+  "t": 4.67,
+  "dur": 0.35,
+  "heard": "biscuits et à",
+  "ratio": 0.95
+ },
+ {
+  "i": 22,
+  "word": "Et",
+  "t": 5.56,
+  "dur": 0.02,
+  "heard": "Et après tout,",
+  "ratio": 0.78
+ },
+ {
+  "i": 23,
+  "word": "après,",
+  "t": 5.57,
+  "dur": 0.3,
+  "heard": "Et après, tu",
+  "ratio": 0.88
+ },
+ {
+  "i": 24,
+  "word": "tu",
+  "t": 5.96,
+  "dur": 0.08,
+  "heard": "Tu culpabilises",
+  "ratio": 1.0
+ },
+ {
+  "i": 25,
+  "word": "culpabilises",
+  "t": 6.04,
+  "dur": 0.59,
+  "heard": "Tu culpabilises en",
+  "ratio": 0.93
+ },
+ {
+  "i": 26,
+  "word": "en",
+  "t": 6.7,
+  "dur": 0.06,
+  "heard": "En te disant",
+  "ratio": 0.57
+ },
+ {
+  "i": 27,
+  "word": "te",
+  "t": 6.76,
+  "dur": 0.16,
+  "heard": "En te disant que",
+  "ratio": 0.76
+ },
+ {
+  "i": 28,
+  "word": "disant",
+  "t": 6.92,
+  "dur": 0.24,
+  "heard": "Disons que tu",
+  "ratio": 0.7
+ },
+ {
+  "i": 29,
+  "word": "que",
+  "t": 7.24,
+  "dur": 0.1,
+  "heard": "Que tu m'as",
+  "ratio": 0.77
+ },
+ {
+  "i": 30,
+  "word": "tu",
+  "t": 7.34,
+  "dur": 0.14,
+  "heard": "Tu manques de",
+  "ratio": 0.9
+ },
+ {
+  "i": 31,
+  "word": "manques",
+  "t": 7.48,
+  "dur": 0.19,
+  "heard": "manque de volonté.",
+  "ratio": 0.67
+ },
+ {
+  "i": 32,
+  "word": "de",
+  "t": 7.72,
+  "dur": 0.08,
+  "heard": "de volonté.",
+  "ratio": 1.0
+ },
+ {
+  "i": 33,
+  "word": "volonté ?",
+  "t": 7.8,
+  "dur": 0.37,
+  "heard": "volonté Attends.",
+  "ratio": 1.0
+ },
+ {
+  "i": 34,
+  "word": "Attends,",
+  "t": 9.03,
+  "dur": 0.19,
+  "heard": "Attends, parce que",
+  "ratio": 0.89
+ },
+ {
+  "i": 35,
+  "word": "parce",
+  "t": 9.73,
+  "dur": 0.24,
+  "heard": "Parce que le",
+  "ratio": 0.89
+ },
+ {
+  "i": 36,
+  "word": "que",
+  "t": 9.97,
+  "dur": 0.08,
+  "heard": "que le problème",
+  "ratio": 0.56
+ },
+ {
+  "i": 37,
+  "word": "le",
+  "t": 10.05,
+  "dur": 0.08,
+  "heard": "Le problème n'est",
+  "ratio": 0.83
+ },
+ {
+  "i": 38,
+  "word": "problème",
+  "t": 10.13,
+  "dur": 0.34,
+  "heard": "Le problème n'est pas",
+  "ratio": 0.83
+ },
+ {
+  "i": 39,
+  "word": "n'est",
+  "t": 10.47,
+  "dur": 0.14,
+  "heard": "n'est peut-être pas",
+  "ratio": 0.89
+ },
+ {
+  "i": 40,
+  "word": "peut-être",
+  "t": 10.62,
+  "dur": 0.4,
+  "heard": "Peut-être pas celui",
+  "ratio": 0.81
+ },
+ {
+  "i": 41,
+  "word": "pas",
+  "t": 11.02,
+  "dur": 0.16,
+  "heard": "pas celui que",
+  "ratio": 0.84
+ },
+ {
+  "i": 42,
+  "word": "celui",
+  "t": 11.18,
+  "dur": 0.21,
+  "heard": "Celui que tu",
+  "ratio": 0.89
+ },
+ {
+  "i": 43,
+  "word": "que",
+  "t": 11.42,
+  "dur": 0.08,
+  "heard": "Tu",
+  "ratio": 0.57,
+  "flag": "COURT"
+ },
+ {
+  "i": 44,
+  "word": "tu",
+  "t": 11.5,
+  "dur": 0.05,
+  "heard": "tu crois?",
+  "ratio": 1.0
+ },
+ {
+  "i": 45,
+  "word": "crois.",
+  "t": 11.58,
+  "dur": 0.21,
+  "heard": "Parfois tu",
+  "ratio": 0.67
+ },
+ {
+  "i": 46,
+  "word": "Parfois,",
+  "t": 12.62,
+  "dur": 0.37,
+  "heard": "Parfois tu n'as",
+  "ratio": 0.86
+ },
+ {
+  "i": 47,
+  "word": "tu",
+  "t": 13.03,
+  "dur": 0.1,
+  "heard": "Tu n'as pas",
+  "ratio": 0.77
+ },
+ {
+  "i": 48,
+  "word": "n'as",
+  "t": 13.12,
+  "dur": 0.14,
+  "heard": "Tu n'as pas vraiment",
+  "ratio": 0.55
+ },
+ {
+  "i": 49,
+  "word": "pas",
+  "t": 13.27,
+  "dur": 0.16,
+  "heard": "pas vraiment fait.",
+  "ratio": 0.85
+ },
+ {
+  "i": 50,
+  "word": "vraiment",
+  "t": 13.43,
+  "dur": 0.32,
+  "heard": "vraiment faim.",
+  "ratio": 1.0
+ },
+ {
+  "i": 51,
+  "word": "faim.",
+  "t": 13.75,
+  "dur": 0.13,
+  "heard": "Enfin, tu cherches",
+  "ratio": 0.38,
+  "flag": null,
+  "heard_wide": "vraiment faim, tu cherches"
+ },
+ {
+  "i": 52,
+  "word": "Tu",
+  "t": 14.47,
+  "dur": 0.11,
+  "heard": "Tu cherches juste",
+  "ratio": 0.8
+ },
+ {
+  "i": 53,
+  "word": "cherches",
+  "t": 14.58,
+  "dur": 0.32,
+  "heard": "Tu cherches juste à faire",
+  "ratio": 0.76
+ },
+ {
+  "i": 54,
+  "word": "juste",
+  "t": 14.9,
+  "dur": 0.31,
+  "heard": "Juste à faire.",
+  "ratio": 0.71
+ },
+ {
+  "i": 55,
+  "word": "à",
+  "t": 15.21,
+  "dur": 0.06,
+  "heard": "La ferrure",
+  "ratio": 0.53
+ },
+ {
+  "i": 56,
+  "word": "faire",
+  "t": 15.27,
+  "dur": 0.16,
+  "heard": "faire redescendre la",
+  "ratio": 0.94
+ },
+ {
+  "i": 57,
+  "word": "redescendre",
+  "t": 15.44,
+  "dur": 0.51,
+  "heard": "Redescendre la pression.",
+  "ratio": 0.76
+ },
+ {
+  "i": 58,
+  "word": "la",
+  "t": 15.95,
+  "dur": 0.13,
+  "heard": "la pression.",
+  "ratio": 1.0
+ },
+ {
+  "i": 59,
+  "word": "pression,",
+  "t": 16.08,
+  "dur": 0.37,
+  "heard": "pression et même",
+  "ratio": 0.83
+ },
+ {
+  "i": 60,
+  "word": "et",
+  "t": 16.9,
+  "dur": 0.02,
+  "heard": "Et manger de",
+  "ratio": 0.89
+ },
+ {
+  "i": 61,
+  "word": "manger",
+  "t": 16.91,
+  "dur": 0.37,
+  "heard": "Et manger devient un plaisir.",
+  "ratio": 0.7
+ },
+ {
+  "i": 62,
+  "word": "devient",
+  "t": 17.28,
+  "dur": 0.35,
+  "heard": "Ça devient un peu",
+  "ratio": 0.78
+ },
+ {
+  "i": 63,
+  "word": "un",
+  "t": 17.64,
+  "dur": 0.13,
+  "heard": "Un petit moment.",
+  "ratio": 0.7
+ },
+ {
+  "i": 64,
+  "word": "petit",
+  "t": 17.76,
+  "dur": 0.24,
+  "heard": "Petit moment de",
+  "ratio": 0.92
+ },
+ {
+  "i": 65,
+  "word": "moment",
+  "t": 18.0,
+  "dur": 0.24,
+  "heard": "moment de récupération.",
+  "ratio": 0.57
+ },
+ {
+  "i": 66,
+  "word": "de",
+  "t": 18.25,
+  "dur": 0.11,
+  "heard": "réconfort.",
+  "ratio": 0.9
+ },
+ {
+  "i": 67,
+  "word": "réconfort.",
+  "t": 18.36,
+  "dur": 0.58,
+  "heard": "réconfort. Alors,",
+  "ratio": 1.0
+ },
+ {
+  "i": 68,
+  "word": "Alors,",
+  "t": 19.71,
+  "dur": 0.19,
+  "heard": "Alors, la prochaine fois que vous",
+  "ratio": 0.41
+ },
+ {
+  "i": 69,
+  "word": "la",
+  "t": 20.41,
+  "dur": 0.16,
+  "heard": "La prochaine fois que",
+  "ratio": 0.76
+ },
+ {
+  "i": 70,
+  "word": "prochaine",
+  "t": 20.57,
+  "dur": 0.31,
+  "heard": "Prochaine fois que ça",
+  "ratio": 0.84
+ },
+ {
+  "i": 71,
+  "word": "fois",
+  "t": 20.88,
+  "dur": 0.1,
+  "heard": "Faut accepter",
+  "ratio": 0.32,
+  "flag": "COURT"
+ },
+ {
+  "i": 72,
+  "word": "que",
+  "t": 20.98,
+  "dur": 0.08,
+  "heard": "Ça t'a",
+  "ratio": 0.44,
+  "flag": "COURT"
+ },
+ {
+  "i": 73,
+  "word": "ça",
+  "t": 21.06,
+  "dur": 0.16,
+  "heard": "Ça t'arrive?",
+  "ratio": 1.0
+ },
+ {
+  "i": 74,
+  "word": "t'arrive,",
+  "t": 21.22,
+  "dur": 0.34,
+  "heard": "arrive, essaye ça.",
+  "ratio": 0.81,
+  "flag": "ECART",
+  "eli": true,
+  "heard_wide": "t'arrive, essaye ça."
+ },
+ {
+  "i": 75,
+  "word": "essaie",
+  "t": 21.88,
+  "dur": 0.3,
+  "heard": "Et c'est ça.",
+  "ratio": 0.5,
+  "flag": "ECART",
+  "heard_wide": "arrive, essaye ça."
+ },
+ {
+  "i": 76,
+  "word": "ça.",
+  "t": 22.18,
+  "dur": 0.13,
+  "heard": "Avant d'ouvrir",
+  "ratio": 0.53,
+  "flag": "COURT"
+ },
+ {
+  "i": 77,
+  "word": "Avant",
+  "t": 23.08,
+  "dur": 0.23,
+  "heard": "Avant d'ouvrir le",
+  "ratio": 0.92
+ },
+ {
+  "i": 78,
+  "word": "d'ouvrir",
+  "t": 23.39,
+  "dur": 0.34,
+  "heard": "d'ouvrir le paquet.",
+  "ratio": 0.75
+ },
+ {
+  "i": 79,
+  "word": "le",
+  "t": 23.72,
+  "dur": 0.14,
+  "heard": "le paquet.",
+  "ratio": 1.0
+ },
+ {
+  "i": 80,
+  "word": "paquet,",
+  "t": 23.87,
+  "dur": 0.29,
+  "heard": "paquet, pose-toi une",
+  "ratio": 0.9
+ },
+ {
+  "i": 81,
+  "word": "pose-toi",
+  "t": 24.67,
+  "dur": 0.4,
+  "heard": "Pose-toi une seule",
+  "ratio": 0.8
+ },
+ {
+  "i": 82,
+  "word": "une",
+  "t": 25.17,
+  "dur": 0.14,
+  "heard": "celle qui est",
+  "ratio": 0.32,
+  "flag": "COURT"
+ },
+ {
+  "i": 83,
+  "word": "seule",
+  "t": 25.31,
+  "dur": 0.22,
+  "heard": "seule question.",
+  "ratio": 1.0
+ },
+ {
+  "i": 84,
+  "word": "question :",
+  "t": 25.55,
+  "dur": 0.35,
+  "heard": "Est-ce que",
+  "ratio": 0.48,
+  "flag": null,
+  "heard_wide": "Une seule question est-ce que"
+ },
+ {
+  "i": 85,
+  "word": "« Est-ce",
+  "t": 26.37,
+  "dur": 0.14,
+  "heard": "Est-ce que je",
+  "ratio": 0.89
+ },
+ {
+  "i": 86,
+  "word": "que",
+  "t": 26.52,
+  "dur": 0.11,
+  "heard": "Qu'est-ce que j'ai fait",
+  "ratio": 0.52
+ },
+ {
+  "i": 87,
+  "word": "j'ai",
+  "t": 26.63,
+  "dur": 0.13,
+  "heard": "que j'ai faim.",
+  "ratio": 0.82
+ },
+ {
+  "i": 88,
+  "word": "faim,",
+  "t": 26.76,
+  "dur": 0.24,
+  "heard": "faim ou",
+  "ratio": 1.0
+ },
+ {
+  "i": 89,
+  "word": "ou",
+  "t": 27.48,
+  "dur": 0.03,
+  "heard": "Whisky",
+  "ratio": 0.15,
+  "flag": "COURT"
+ },
+ {
+  "i": 90,
+  "word": "est-ce",
+  "t": 27.58,
+  "dur": 0.14,
+  "heard": "Oui, ce que j'ai",
+  "ratio": 0.53,
+  "flag": null,
+  "heard_wide": "Où est-ce que j'ai"
+ },
+ {
+  "i": 91,
+  "word": "que",
+  "t": 27.72,
+  "dur": 0.08,
+  "heard": "Ce que j'ai",
+  "ratio": 0.86
+ },
+ {
+  "i": 92,
+  "word": "j'ai",
+  "t": 27.8,
+  "dur": 0.08,
+  "heard": "J'ai besoin de",
+  "ratio": 0.9
+ },
+ {
+  "i": 93,
+  "word": "besoin",
+  "t": 27.88,
+  "dur": 0.27,
+  "heard": "J'ai besoin de",
+  "ratio": 0.84
+ },
+ {
+  "i": 94,
+  "word": "de",
+  "t": 28.15,
+  "dur": 0.05,
+  "heard": "soufflé.",
+  "ratio": 0.82
+ },
+ {
+  "i": 95,
+  "word": "souffler ? »",
+  "t": 28.2,
+  "dur": 0.37,
+  "heard": "souffler. Si tu",
+  "ratio": 0.91
+ },
+ {
+  "i": 96,
+  "word": "Si",
+  "t": 29.32,
+  "dur": 0.16,
+  "heard": "Si tu",
+  "ratio": 1.0
+ },
+ {
+  "i": 97,
+  "word": "tu",
+  "t": 29.49,
+  "dur": 0.13,
+  "heard": "situation.",
+  "ratio": 0.31
+ },
+ {
+  "i": 98,
+  "word": "es",
+  "t": 29.66,
+  "dur": 0.06,
+  "heard": "est stressé.",
+  "ratio": 0.95
+ },
+ {
+  "i": 99,
+  "word": "stressé,",
+  "t": 29.73,
+  "dur": 0.45,
+  "heard": "est stressé, prends ça.",
+  "ratio": 0.84
+ },
+ {
+  "i": 100,
+  "word": "prends",
+  "t": 30.45,
+  "dur": 0.24,
+  "heard": "Prends 5 minutes",
+  "ratio": 0.67
+ },
+ {
+  "i": 101,
+  "word": "cinq",
+  "t": 30.69,
+  "dur": 0.32,
+  "heard": "5 minutes pour",
+  "ratio": 0.61,
+  "flag": "ECART",
+  "heard_wide": "Prends 5 minutes pour"
+ },
+ {
+  "i": 102,
+  "word": "minutes",
+  "t": 31.01,
+  "dur": 0.32,
+  "heard": "minutes pour",
+  "ratio": 1.0
+ },
+ {
+  "i": 103,
+  "word": "pour",
+  "t": 31.33,
+  "dur": 0.13,
+  "heard": "pour toi.",
+  "ratio": 1.0
+ },
+ {
+  "i": 104,
+  "word": "toi.",
+  "t": 31.49,
+  "dur": 0.21,
+  "heard": "Bois un verre d'eau.",
+  "ratio": 0.36,
+  "flag": "COURT"
+ },
+ {
+  "i": 105,
+  "word": "Bois",
+  "t": 32.29,
+  "dur": 0.3,
+  "heard": "Boire vers",
+  "ratio": 0.53,
+  "flag": null,
+  "heard_wide": "Bois un verre d'eau."
+ },
+ {
+  "i": 106,
+  "word": "un",
+  "t": 32.6,
+  "dur": 0.02,
+  "heard": "vers d'autres",
+  "ratio": 0.56,
+  "flag": "COURT"
+ },
+ {
+  "i": 107,
+  "word": "verre",
+  "t": 32.62,
+  "dur": 0.14,
+  "heard": "verre d'eau.",
+  "ratio": 1.0
+ },
+ {
+  "i": 108,
+  "word": "d'eau,",
+  "t": 32.78,
+  "dur": 0.16,
+  "heard": "d'eau, marche un",
+  "ratio": 0.91
+ },
+ {
+  "i": 109,
+  "word": "marche",
+  "t": 33.34,
+  "dur": 0.26,
+  "heard": "Marche un peu",
+  "ratio": 0.84
+ },
+ {
+  "i": 110,
+  "word": "un",
+  "t": 33.59,
+  "dur": 0.06,
+  "heard": "un peu.",
+  "ratio": 1.0
+ },
+ {
+  "i": 111,
+  "word": "peu,",
+  "t": 33.66,
+  "dur": 0.16,
+  "heard": "Respire trop vite.",
+  "ratio": 0.56,
+  "flag": "COURT"
+ },
+ {
+  "i": 112,
+  "word": "respire",
+  "t": 34.46,
+  "dur": 0.4,
+  "heard": "Respire tranquillement ou",
+  "ratio": 0.95
+ },
+ {
+  "i": 113,
+  "word": "tranquillement",
+  "t": 34.86,
+  "dur": 0.56,
+  "heard": "tranquillement, oui.",
+  "ratio": 0.97
+ },
+ {
+  "i": 114,
+  "word": "ou",
+  "t": 35.52,
+  "dur": 0.03,
+  "heard": "Et le 20 août",
+  "ratio": 0.27
+ },
+ {
+  "i": 115,
+  "word": "éloigne-toi",
+  "t": 35.6,
+  "dur": 0.51,
+  "heard": "Éloigne-toi de ce",
+  "ratio": 0.92
+ },
+ {
+  "i": 116,
+  "word": "de",
+  "t": 36.15,
+  "dur": 0.11,
+  "heard": "De ce qui",
+  "ratio": 0.73
+ },
+ {
+  "i": 117,
+  "word": "ce",
+  "t": 36.26,
+  "dur": 0.13,
+  "heard": "ce qui te",
+  "ratio": 0.83
+ },
+ {
+  "i": 118,
+  "word": "qui",
+  "t": 36.39,
+  "dur": 0.08,
+  "heard": "qui te",
+  "ratio": 1.0
+ },
+ {
+  "i": 119,
+  "word": "te",
+  "t": 36.47,
+  "dur": 0.08,
+  "heard": "Ne te",
+  "ratio": 0.44
+ },
+ {
+  "i": 120,
+  "word": "met",
+  "t": 36.55,
+  "dur": 0.16,
+  "heard": "Je mets sous",
+  "ratio": 0.82
+ },
+ {
+  "i": 121,
+  "word": "sous",
+  "t": 36.71,
+  "dur": 0.11,
+  "heard": "sous pression.",
+  "ratio": 1.0
+ },
+ {
+  "i": 122,
+  "word": "pression.",
+  "t": 36.82,
+  "dur": 0.34,
+  "heard": "pression. Et c'est",
+  "ratio": 0.83
+ },
+ {
+  "i": 123,
+  "word": "Et",
+  "t": 38.01,
+  "dur": 0.02,
+  "heard": "Et si tu",
+  "ratio": 0.8
+ },
+ {
+  "i": 124,
+  "word": "si",
+  "t": 38.02,
+  "dur": 0.13,
+  "heard": "Et si tu as",
+  "ratio": 0.67
+ },
+ {
+  "i": 125,
+  "word": "tu",
+  "t": 38.23,
+  "dur": 0.1,
+  "heard": "Tu vas voir",
+  "ratio": 0.62
+ },
+ {
+  "i": 126,
+  "word": "as",
+  "t": 38.33,
+  "dur": 0.06,
+  "heard": "vraiment fait.",
+  "ratio": 0.73
+ },
+ {
+  "i": 127,
+  "word": "vraiment",
+  "t": 38.39,
+  "dur": 0.32,
+  "heard": "vraiment faim.",
+  "ratio": 1.0
+ },
+ {
+  "i": 128,
+  "word": "faim,",
+  "t": 38.71,
+  "dur": 0.21,
+  "heard": "Enfin, mange",
+  "ratio": 0.74
+ },
+ {
+  "i": 129,
+  "word": "mange",
+  "t": 39.27,
+  "dur": 0.19,
+  "heard": "Mange quelque chose.",
+  "ratio": 0.83
+ },
+ {
+  "i": 130,
+  "word": "quelque",
+  "t": 39.52,
+  "dur": 0.32,
+  "heard": "quelque chose.",
+  "ratio": 1.0
+ },
+ {
+  "i": 131,
+  "word": "chose.",
+  "t": 39.84,
+  "dur": 0.21,
+  "heard": "Tu n'as",
+  "ratio": 0.33,
+  "flag": null,
+  "heard_wide": "quelque chose, tu n'as"
+ },
+ {
+  "i": 132,
+  "word": "Tu",
+  "t": 40.64,
+  "dur": 0.11,
+  "heard": "Tu n'as pas",
+  "ratio": 0.77
+ },
+ {
+  "i": 133,
+  "word": "n'as",
+  "t": 40.75,
+  "dur": 0.13,
+  "heard": "Tu n'as pas besoin",
+  "ratio": 0.6
+ },
+ {
+  "i": 134,
+  "word": "pas",
+  "t": 40.88,
+  "dur": 0.16,
+  "heard": "Pas besoin de",
+  "ratio": 0.9
+ },
+ {
+  "i": 135,
+  "word": "besoin",
+  "t": 41.04,
+  "dur": 0.27,
+  "heard": "besoin de te",
+  "ratio": 0.89
+ },
+ {
+  "i": 136,
+  "word": "de",
+  "t": 41.31,
+  "dur": 0.13,
+  "heard": "te",
+  "ratio": 0.67
+ },
+ {
+  "i": 137,
+  "word": "te",
+  "t": 41.44,
+  "dur": 0.08,
+  "heard": "de punir.",
+  "ratio": 0.86
+ },
+ {
+  "i": 138,
+  "word": "punir",
+  "t": 41.52,
+  "dur": 0.35,
+  "heard": "Punir ni d'en",
+  "ratio": 0.82
+ },
+ {
+  "i": 139,
+  "word": "ni",
+  "t": 41.88,
+  "dur": 0.21,
+  "heard": "ni d'interdire.",
+  "ratio": 1.0
+ },
+ {
+  "i": 140,
+  "word": "d'interdire",
+  "t": 42.08,
+  "dur": 0.46,
+  "heard": "d'interdire tous les",
+  "ratio": 0.9
+ },
+ {
+  "i": 141,
+  "word": "tous",
+  "t": 42.65,
+  "dur": 0.13,
+  "heard": "Tous les aliments",
+  "ratio": 0.64
+ },
+ {
+  "i": 142,
+  "word": "les",
+  "t": 42.77,
+  "dur": 0.21,
+  "heard": "Les aliments que",
+  "ratio": 0.88
+ },
+ {
+  "i": 143,
+  "word": "aliments",
+  "t": 42.98,
+  "dur": 0.23,
+  "heard": "Alors,",
+  "ratio": 0.38,
+  "flag": null,
+  "heard_wide": "les aliments que tu"
+ },
+ {
+  "i": 144,
+  "word": "que",
+  "t": 43.24,
+  "dur": 0.05,
+  "heard": "actuelle.",
+  "ratio": 0.31,
+  "flag": "COURT"
+ },
+ {
+  "i": 145,
+  "word": "tu",
+  "t": 43.29,
+  "dur": 0.18,
+  "heard": "tu aimes.",
+  "ratio": 1.0
+ },
+ {
+  "i": 146,
+  "word": "aimes.",
+  "t": 43.46,
+  "dur": 0.11,
+  "heard": "Le but",
+  "ratio": 0.33,
+  "flag": "COURT"
+ },
+ {
+  "i": 147,
+  "word": "Le",
+  "t": 44.41,
+  "dur": 0.16,
+  "heard": "Le but?",
+  "ratio": 1.0
+ },
+ {
+  "i": 148,
+  "word": "but,",
+  "t": 44.57,
+  "dur": 0.27,
+  "heard": "Ce n'est",
+  "ratio": 0.36,
+  "flag": "COURT"
+ },
+ {
+  "i": 149,
+  "word": "ce",
+  "t": 45.13,
+  "dur": 0.1,
+  "heard": "Ce n'est pas",
+  "ratio": 0.8
+ },
+ {
+  "i": 150,
+  "word": "n'est",
+  "t": 45.23,
+  "dur": 0.14,
+  "heard": "Ce n'est pas de",
+  "ratio": 0.78
+ },
+ {
+  "i": 151,
+  "word": "pas",
+  "t": 45.37,
+  "dur": 0.16,
+  "heard": "pas de",
+  "ratio": 1.0
+ },
+ {
+  "i": 152,
+  "word": "de",
+  "t": 45.53,
+  "dur": 0.03,
+  "heard": "précédent.",
+  "ratio": 0.46
+ },
+ {
+  "i": 153,
+  "word": "ne",
+  "t": 45.57,
+  "dur": 0.13,
+  "heard": "plus jeune.",
+  "ratio": 0.53
+ },
+ {
+  "i": 154,
+  "word": "plus",
+  "t": 45.69,
+  "dur": 0.16,
+  "heard": "plus jamais gris.",
+  "ratio": 0.83
+ },
+ {
+  "i": 155,
+  "word": "jamais",
+  "t": 45.85,
+  "dur": 0.32,
+  "heard": "jamais grignoter.",
+  "ratio": 1.0
+ },
+ {
+  "i": 156,
+  "word": "grignoter.",
+  "t": 46.18,
+  "dur": 0.45,
+  "heard": "grignoter, c'est de",
+  "ratio": 0.93
+ },
+ {
+  "i": 157,
+  "word": "C'est",
+  "t": 47.22,
+  "dur": 0.08,
+  "heard": "C'est de comprendre",
+  "ratio": 0.55
+ },
+ {
+  "i": 158,
+  "word": "de",
+  "t": 47.3,
+  "dur": 0.16,
+  "heard": "de comprendre ce",
+  "ratio": 0.92
+ },
+ {
+  "i": 159,
+  "word": "comprendre",
+  "t": 47.46,
+  "dur": 0.46,
+  "heard": "Comprendre ce qui",
+  "ratio": 0.89
+ },
+ {
+  "i": 160,
+  "word": "ce",
+  "t": 47.94,
+  "dur": 0.16,
+  "heard": "Ce qui",
+  "ratio": 1.0
+ },
+ {
+  "i": 161,
+  "word": "qui",
+  "t": 48.1,
+  "dur": 0.08,
+  "heard": "qui déclenche tes",
+  "ratio": 0.89
+ },
+ {
+  "i": 162,
+  "word": "déclenche",
+  "t": 48.26,
+  "dur": 0.4,
+  "heard": "Déclenche tes anges.",
+  "ratio": 0.83
+ },
+ {
+  "i": 163,
+  "word": "tes",
+  "t": 48.66,
+  "dur": 0.18,
+  "heard": "Tes envies pour",
+  "ratio": 0.82
+ },
+ {
+  "i": 164,
+  "word": "envies",
+  "t": 48.84,
+  "dur": 0.3,
+  "heard": "Donc,",
+  "ratio": 0.14,
+  "flag": null,
+  "heard_wide": "tes envies pour pouvoir"
+ },
+ {
+  "i": 165,
+  "word": "pour",
+  "t": 49.15,
+  "dur": 0.14,
+  "heard": "Pour pouvoir mieux",
+  "ratio": 0.81
+ },
+ {
+  "i": 166,
+  "word": "pouvoir",
+  "t": 49.3,
+  "dur": 0.27,
+  "heard": "Pour pouvoir mieux les",
+  "ratio": 0.77
+ },
+ {
+  "i": 167,
+  "word": "mieux",
+  "t": 49.58,
+  "dur": 0.16,
+  "heard": "Mieux les gérer.",
+  "ratio": 0.76
+ },
+ {
+  "i": 168,
+  "word": "les",
+  "t": 49.74,
+  "dur": 0.13,
+  "heard": "les gérer.",
+  "ratio": 1.0
+ },
+ {
+  "i": 169,
+  "word": "gérer.",
+  "t": 49.87,
+  "dur": 0.21,
+  "heard": "Parce que",
+  "ratio": 0.56,
+  "flag": null,
+  "heard_wide": "les gérer parce que"
+ },
+ {
+  "i": 170,
+  "word": "Parce",
+  "t": 50.83,
+  "dur": 0.24,
+  "heard": "Parce que...",
+  "ratio": 1.0
+ },
+ {
+  "i": 171,
+  "word": "que",
+  "t": 51.07,
+  "dur": 0.16,
+  "heard": "Prendre soin",
+  "ratio": 0.67
+ },
+ {
+  "i": 172,
+  "word": "prendre",
+  "t": 51.55,
+  "dur": 0.3,
+  "heard": "Prendre soin de",
+  "ratio": 0.92
+ },
+ {
+  "i": 173,
+  "word": "soin",
+  "t": 51.95,
+  "dur": 0.16,
+  "heard": "Prends soin de toi.",
+  "ratio": 0.57
+ },
+ {
+  "i": 174,
+  "word": "de",
+  "t": 52.15,
+  "dur": 0.13,
+  "heard": "de toi.",
+  "ratio": 1.0
+ },
+ {
+  "i": 175,
+  "word": "toi,",
+  "t": 52.27,
+  "dur": 0.21,
+  "heard": "toi.",
+  "ratio": 0.75
+ },
+ {
+  "i": 176,
+  "word": "ce",
+  "t": 52.92,
+  "dur": 0.03,
+  "heard": "Ce n'est",
+  "ratio": 1.0
+ },
+ {
+  "i": 177,
+  "word": "n'est",
+  "t": 52.95,
+  "dur": 0.21,
+  "heard": "Ce n'est pas tout,",
+  "ratio": 0.7
+ },
+ {
+  "i": 178,
+  "word": "pas",
+  "t": 53.16,
+  "dur": 0.16,
+  "heard": "pas te",
+  "ratio": 1.0
+ },
+ {
+  "i": 179,
+  "word": "te",
+  "t": 53.32,
+  "dur": 0.08,
+  "heard": "te battre",
+  "ratio": 1.0
+ },
+ {
+  "i": 180,
+  "word": "battre",
+  "t": 53.48,
+  "dur": 0.19,
+  "heard": "battre contre",
+  "ratio": 1.0
+ },
+ {
+  "i": 181,
+  "word": "contre",
+  "t": 53.8,
+  "dur": 0.23,
+  "heard": "contre toi-même.",
+  "ratio": 1.0
+ },
+ {
+  "i": 182,
+  "word": "toi-même.",
+  "t": 54.05,
+  "dur": 0.29,
+  "heard": "toi-même. Si tu",
+  "ratio": 0.9
+ },
+ {
+  "i": 183,
+  "word": "Si",
+  "t": 55.26,
+  "dur": 0.08,
+  "heard": "Si tu veux",
+  "ratio": 0.67
+ },
+ {
+  "i": 184,
+  "word": "tu",
+  "t": 55.34,
+  "dur": 0.16,
+  "heard": "Si tu veux",
+  "ratio": 0.86
+ },
+ {
+  "i": 185,
+  "word": "veux",
+  "t": 55.5,
+  "dur": 0.08,
+  "heard": "Tu veux d'autres",
+  "ratio": 0.92
+ },
+ {
+  "i": 186,
+  "word": "d'autres",
+  "t": 55.66,
+  "dur": 0.31,
+  "heard": "d'autres astuces.",
+  "ratio": 1.0
+ },
+ {
+  "i": 187,
+  "word": "astuces",
+  "t": 56.08,
+  "dur": 0.23,
+  "heard": "astuces simples",
+  "ratio": 1.0
+ },
+ {
+  "i": 188,
+  "word": "simples",
+  "t": 56.31,
+  "dur": 0.37,
+  "heard": "simple pour",
+  "ratio": 0.95
+ },
+ {
+  "i": 189,
+  "word": "pour",
+  "t": 56.79,
+  "dur": 0.08,
+  "heard": "Pour prendre soin",
+  "ratio": 0.85
+ },
+ {
+  "i": 190,
+  "word": "prendre",
+  "t": 56.87,
+  "dur": 0.34,
+  "heard": "Prendre soin de",
+  "ratio": 0.92
+ },
+ {
+  "i": 191,
+  "word": "soin",
+  "t": 57.23,
+  "dur": 0.21,
+  "heard": "soin de toi.",
+  "ratio": 0.8
+ },
+ {
+  "i": 192,
+  "word": "de",
+  "t": 57.44,
+  "dur": 0.08,
+  "heard": "de ton corps.",
+  "ratio": 0.67
+ },
+ {
+  "i": 193,
+  "word": "ton",
+  "t": 57.52,
+  "dur": 0.16,
+  "heard": "de ton corps et",
+  "ratio": 0.8
+ },
+ {
+  "i": 194,
+  "word": "corps",
+  "t": 57.76,
+  "dur": 0.18,
+  "heard": "Et de",
+  "ratio": 0.36,
+  "flag": null,
+  "heard_wide": "Ton corps et de"
+ },
+ {
+  "i": 195,
+  "word": "et",
+  "t": 57.94,
+  "dur": 0.07,
+  "heard": "de ta",
+  "ratio": 0.5
+ },
+ {
+  "i": 196,
+  "word": "de",
+  "t": 58.0,
+  "dur": 0.08,
+  "heard": "de ta santé.",
+  "ratio": 0.62
+ },
+ {
+  "i": 197,
+  "word": "ta",
+  "t": 58.08,
+  "dur": 0.16,
+  "heard": "ta santé.",
+  "ratio": 1.0
+ },
+ {
+  "i": 198,
+  "word": "santé,",
+  "t": 58.24,
+  "dur": 0.29,
+  "heard": "santé, abonne-toi.",
+  "ratio": 1.0
+ },
+ {
+  "i": 199,
+  "word": "abonne-toi.",
+  "t": 59.15,
+  "dur": 0.44,
+  "heard": "Abonne-toi. En avant",
+  "ratio": 0.74
+ },
+ {
+  "i": 200,
+  "word": "On",
+  "t": 60.2,
+  "dur": 0.08,
+  "heard": "En avançant",
+  "ratio": 0.67
+ },
+ {
+  "i": 201,
+  "word": "avance",
+  "t": 60.28,
+  "dur": 0.32,
+  "heard": "On avance ensemble.",
+  "ratio": 0.93
+ },
+ {
+  "i": 202,
+  "word": "ensemble,",
+  "t": 60.6,
+  "dur": 0.34,
+  "heard": "Un peu",
+  "ratio": 0.4,
+  "flag": null,
+  "heard_wide": "On avance ensemble, un peu"
+ },
+ {
+  "i": 203,
+  "word": "un",
+  "t": 61.17,
+  "dur": 0.07,
+  "heard": "petit peu.",
+  "ratio": 0.67
+ },
+ {
+  "i": 204,
+  "word": "petit",
+  "t": 61.23,
+  "dur": 0.24,
+  "heard": "petit pas à la fois.",
+  "ratio": 0.7
+ },
+ {
+  "i": 205,
+  "word": "pas",
+  "t": 61.55,
+  "dur": 0.19,
+  "heard": "Par la",
+  "ratio": 0.67
+ },
+ {
+  "i": 206,
+  "word": "à",
+  "t": 61.75,
+  "dur": 0.03,
+  "heard": "La foule",
+  "ratio": 0.4
+ },
+ {
+  "i": 207,
+  "word": "la",
+  "t": 61.8,
+  "dur": 0.08,
+  "heard": "la foi.",
+  "ratio": 0.91
+ },
+ {
+  "i": 208,
+  "word": "fois.",
+  "t": 61.88,
+  "dur": 0.13,
+  "heard": "Retrouve-nous sur",
+  "ratio": 0.77
+ },
+ {
+  "i": 209,
+  "word": "Retrouve-nous",
+  "t": 62.68,
+  "dur": 0.48,
+  "heard": "Retrouve-nous sur",
+  "ratio": 1.0
+ },
+ {
+  "i": 210,
+  "word": "sur",
+  "t": 63.17,
+  "dur": 0.15,
+  "heard": "calibody.com.",
+  "ratio": 0.8
+ },
+ {
+  "i": 211,
+  "word": "calibodi.com !",
+  "t": 63.38,
+  "dur": 0.97,
+  "heard": "calibody.com.",
+  "ratio": 0.91
+ }
+]

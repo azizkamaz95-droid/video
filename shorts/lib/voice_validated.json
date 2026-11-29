@@ -283,6 +283,28 @@
    "value": "dautres",
    "auto": true,
    "tested": "collé 3/3"
+  },
+  "t'arrive": {
+   "mode": "ipa",
+   "value": "taʁiv",
+   "auto": true,
+   "tested": "ipa 1/3"
+  },
+  "d'ouvrir": {
+   "mode": "respell",
+   "value": "douvrir",
+   "auto": true,
+   "tested": "collé 2/3"
+  },
+  "d'interdire": {
+   "mode": "respell",
+   "value": "dinterdire",
+   "auto": true,
+   "tested": "collé 3/3"
+  },
+  "retrouve-nous": {
+   "mode": "raw",
+   "auto": true
   }
  }
 }

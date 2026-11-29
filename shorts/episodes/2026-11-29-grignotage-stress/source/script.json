@@ -1,0 +1,67 @@
+{
+ "voice": "fr-FR-Chirp3-HD-Iapetus",
+ "rate": 1.0,
+ "lead": 0.15,
+ "max_gap": 0.5,
+ "sentences": [
+  {
+   "id": "s01",
+   "text": "Tu grignotes dès que tu es stressé ? Tu viens de manger, mais tu as quand même envie de chocolat ou de biscuits ? Et après, tu culpabilises en te disant que tu manques de volonté ?",
+   "pause": 0.6
+  },
+  {
+   "id": "s02",
+   "text": "Attends, parce que le problème n'est peut-être pas celui que tu crois.",
+   "pause": 0.7
+  },
+  {
+   "id": "s03",
+   "text": "Parfois, tu n'as pas vraiment faim. Tu cherches juste à faire redescendre la pression, et manger devient un petit moment de réconfort.",
+   "pause": 0.6
+  },
+  {
+   "id": "s04",
+   "text": "Alors, la prochaine fois que ça t'arrive, essaie ça.",
+   "pause": 0.6,
+   "take": 2
+  },
+  {
+   "id": "s05",
+   "text": "Avant d'ouvrir le paquet, pose-toi une seule question : « Est-ce que j'ai faim, ou est-ce que j'ai besoin de souffler ? »",
+   "pause": 0.6
+  },
+  {
+   "id": "s06",
+   "text": "Si tu es stressé, prends cinq minutes pour toi. Bois un verre d'eau, marche un peu, respire tranquillement ou éloigne-toi de ce qui te met sous pression.",
+   "pause": 0.6
+  },
+  {
+   "id": "s07",
+   "text": "Et si tu as vraiment faim, mange quelque chose. Tu n'as pas besoin de te punir ni d'interdire tous les aliments que tu aimes.",
+   "pause": 0.6
+  },
+  {
+   "id": "s08",
+   "text": "Le but, ce n'est pas de ne plus jamais grignoter. C'est de comprendre ce qui déclenche tes envies pour pouvoir mieux les gérer.",
+   "pause": 0.6,
+   "take": 2
+  },
+  {
+   "id": "s09",
+   "text": "Parce que prendre soin de toi, ce n'est pas te battre contre toi-même.",
+   "pause": 0.6,
+   "take": 2
+  },
+  {
+   "id": "s10",
+   "text": "Si tu veux d'autres astuces simples pour prendre soin de ton corps et de ta santé, abonne-toi. On avance ensemble, un petit pas à la fois.",
+   "pause": 0.4
+  },
+  {
+   "id": "s11",
+   "text": "Retrouve-nous sur calibodi.com !",
+   "pause": 0.3,
+   "say": "Retrouve-nous sur CaliBodi point com !"
+  }
+ ]
+}

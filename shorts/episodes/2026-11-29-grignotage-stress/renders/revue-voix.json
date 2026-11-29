@@ -1,0 +1,2145 @@
+{
+ "mots": [
+  {
+   "i": 0,
+   "word": "Tu",
+   "t": 0.18,
+   "aai": "Tu grignotes des",
+   "google": "tu grignot",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 1,
+   "word": "grignotes",
+   "t": 0.34,
+   "aai": "Tu grignotes des",
+   "google": "du grignote",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 2,
+   "word": "dès",
+   "t": 0.82,
+   "aai": "dictée",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 3,
+   "word": "que",
+   "t": 0.98,
+   "aai": "C'est",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 4,
+   "word": "tu",
+   "t": 1.03,
+   "aai": "C'était",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 5,
+   "word": "es",
+   "t": 1.06,
+   "aai": "stressé.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 6,
+   "word": "stressé ?",
+   "t": 1.14,
+   "aai": "Tu viens",
+   "google": "était stressé",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 7,
+   "word": "Tu",
+   "t": 2.02,
+   "aai": "Tu viens",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 8,
+   "word": "viens",
+   "t": 2.18,
+   "aai": "Viennent",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 9,
+   "word": "de",
+   "t": 2.3,
+   "aai": "de manger.",
+   "google": "on vient de manger",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 10,
+   "word": "manger,",
+   "t": 2.34,
+   "aai": "Mais t'as",
+   "google": "je suis en train de manger",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 11,
+   "word": "mais",
+   "t": 3.07,
+   "aai": "Mais ta",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 12,
+   "word": "tu",
+   "t": 3.21,
+   "aai": "attaquer.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 13,
+   "word": "as",
+   "t": 3.27,
+   "aai": "D'accord.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 14,
+   "word": "quand",
+   "t": 3.39,
+   "aai": "Comme aimons-nous",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 15,
+   "word": "même",
+   "t": 3.47,
+   "aai": "même en vidéo.",
+   "google": "quand même",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 16,
+   "word": "envie",
+   "t": 3.65,
+   "aai": "J'ai envie de changer",
+   "google": "forcément",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 17,
+   "word": "de",
+   "t": 3.87,
+   "aai": "de chocolat.",
+   "google": "de chocolat",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 18,
+   "word": "chocolat",
+   "t": 3.95,
+   "aai": "chocolat ou de",
+   "google": "de chocolat",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 19,
+   "word": "ou",
+   "t": 4.51,
+   "aai": "Ou de bien",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 20,
+   "word": "de",
+   "t": 4.54,
+   "aai": "de biscuits.",
+   "google": "ou de biscuit",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 21,
+   "word": "biscuits ?",
+   "t": 4.67,
+   "aai": "biscuits et à",
+   "google": "de biscuits",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 22,
+   "word": "Et",
+   "t": 5.56,
+   "aai": "Et après tout,",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 23,
+   "word": "après,",
+   "t": 5.57,
+   "aai": "Et après, tu",
+   "google": "et après",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 24,
+   "word": "tu",
+   "t": 5.96,
+   "aai": "Tu culpabilises",
+   "google": "tu culpabilise",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 25,
+   "word": "culpabilises",
+   "t": 6.04,
+   "aai": "Tu culpabilises en",
+   "google": "tu culpabilise",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 26,
+   "word": "en",
+   "t": 6.7,
+   "aai": "En te disant",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 27,
+   "word": "te",
+   "t": 6.76,
+   "aai": "En te disant que",
+   "google": "en",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 28,
+   "word": "disant",
+   "t": 6.92,
+   "aai": "Disons que tu",
+   "google": "en me disant",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 29,
+   "word": "que",
+   "t": 7.24,
+   "aai": "Que tu m'as",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 30,
+   "word": "tu",
+   "t": 7.34,
+   "aai": "Tu manques de",
+   "google": "que",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 31,
+   "word": "manques",
+   "t": 7.48,
+   "aai": "manque de volonté.",
+   "google": "qui",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 32,
+   "word": "de",
+   "t": 7.72,
+   "aai": "de volonté.",
+   "google": "de",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 33,
+   "word": "volonté ?",
+   "t": 7.8,
+   "aai": "volonté Attends.",
+   "google": "de volonté",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 34,
+   "word": "Attends,",
+   "t": 9.03,
+   "aai": "Attends, parce que",
+   "google": "attends parce",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 35,
+   "word": "parce",
+   "t": 9.73,
+   "aai": "Parce que le",
+   "google": "parce",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 36,
+   "word": "que",
+   "t": 9.97,
+   "aai": "que le problème",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 37,
+   "word": "le",
+   "t": 10.05,
+   "aai": "Le problème n'est",
+   "google": "que le problème",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 38,
+   "word": "problème",
+   "t": 10.13,
+   "aai": "Le problème n'est pas",
+   "google": "le problème",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 39,
+   "word": "n'est",
+   "t": 10.47,
+   "aai": "n'est peut-être pas",
+   "google": "peut-être",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 40,
+   "word": "peut-être",
+   "t": 10.62,
+   "aai": "Peut-être pas celui",
+   "google": "peut-être",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 41,
+   "word": "pas",
+   "t": 11.02,
+   "aai": "pas celui que",
+   "google": "pas",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 42,
+   "word": "celui",
+   "t": 11.18,
+   "aai": "Celui que tu",
+   "google": "celui",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 43,
+   "word": "que",
+   "t": 11.42,
+   "aai": "Tu",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 44,
+   "word": "tu",
+   "t": 11.5,
+   "aai": "crois?",
+   "google": "que tu",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 45,
+   "word": "crois.",
+   "t": 11.58,
+   "aai": "Parfois tu",
+   "google": "je crois parfois",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 46,
+   "word": "Parfois,",
+   "t": 12.62,
+   "aai": "Parfois tu n'as",
+   "google": "parfois",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 47,
+   "word": "tu",
+   "t": 13.03,
+   "aai": "Tu n'as pas",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 48,
+   "word": "n'as",
+   "t": 13.12,
+   "aai": "Tu n'as pas vraiment",
+   "google": "tu",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 49,
+   "word": "pas",
+   "t": 13.27,
+   "aai": "pas vraiment fait.",
+   "google": "pas vraiment",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 50,
+   "word": "vraiment",
+   "t": 13.43,
+   "aai": "vraiment faim.",
+   "google": "pas vraiment",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 51,
+   "word": "faim.",
+   "t": 13.75,
+   "aai": "Enfin, tu cherches",
+   "google": "enfin",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 52,
+   "word": "Tu",
+   "t": 14.47,
+   "aai": "Tu cherches juste",
+   "google": "tu cherches",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 53,
+   "word": "cherches",
+   "t": 14.58,
+   "aai": "Tu cherches juste à faire",
+   "google": "tu cherches juste",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 54,
+   "word": "juste",
+   "t": 14.9,
+   "aai": "Juste à faire.",
+   "google": "juste",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 55,
+   "word": "à",
+   "t": 15.21,
+   "aai": "La ferrure",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 56,
+   "word": "faire",
+   "t": 15.27,
+   "aai": "faire redescendre la",
+   "google": "de faire redescendre",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 57,
+   "word": "redescendre",
+   "t": 15.44,
+   "aai": "Redescendre la pression.",
+   "google": "redescendre",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 58,
+   "word": "la",
+   "t": 15.95,
+   "aai": "la pression.",
+   "google": "de la pression",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 59,
+   "word": "pression,",
+   "t": 16.08,
+   "aai": "pression et même",
+   "google": "la pression",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 60,
+   "word": "et",
+   "t": 16.9,
+   "aai": "Et manger de",
+   "google": "et",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 61,
+   "word": "manger",
+   "t": 16.91,
+   "aai": "Et manger devient un plaisir.",
+   "google": "et manger devient",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 62,
+   "word": "devient",
+   "t": 17.28,
+   "aai": "Ça devient un petit peu",
+   "google": "devient",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 63,
+   "word": "un",
+   "t": 17.64,
+   "aai": "Un petit moment.",
+   "google": "un",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 64,
+   "word": "petit",
+   "t": 17.76,
+   "aai": "Petit moment de",
+   "google": "un petit moment",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 65,
+   "word": "moment",
+   "t": 18.0,
+   "aai": "moment de récupération.",
+   "google": "un petit moment de",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 66,
+   "word": "de",
+   "t": 18.25,
+   "aai": "réconfort.",
+   "google": "de réconfort",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 67,
+   "word": "réconfort.",
+   "t": 18.36,
+   "aai": "réconfort. Alors,",
+   "google": "de réconfort alors",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 68,
+   "word": "Alors,",
+   "t": 19.71,
+   "aai": "Alors, la prochaine fois que vous",
+   "google": "alors",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 69,
+   "word": "la",
+   "t": 20.41,
+   "aai": "La prochaine fois que",
+   "google": "la prochaine fois",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 70,
+   "word": "prochaine",
+   "t": 20.57,
+   "aai": "Prochaine fois que ça",
+   "google": "la prochaine fois",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 71,
+   "word": "fois",
+   "t": 20.88,
+   "aai": "Faut accepter",
+   "google": "une fois",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 72,
+   "word": "que",
+   "t": 20.98,
+   "aai": "Ça t'a",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 73,
+   "word": "ça",
+   "t": 21.06,
+   "aai": "Ça t'arrive?",
+   "google": "ça t'a",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 74,
+   "word": "t'arrive,",
+   "t": 21.22,
+   "aai": "arrive, essaye ça.",
+   "google": "tu arrives et",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 75,
+   "word": "essaie",
+   "t": 21.88,
+   "aai": "Et c'est ça.",
+   "google": "essaye",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 76,
+   "word": "ça.",
+   "t": 22.18,
+   "aai": "Avant d'ouvrir",
+   "google": "ça avant",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 77,
+   "word": "Avant",
+   "t": 23.08,
+   "aai": "Avant d'ouvrir le",
+   "google": "avant d'ouvrir",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 78,
+   "word": "d'ouvrir",
+   "t": 23.39,
+   "aai": "d'ouvrir le paquet.",
+   "google": "d'ouvrir le",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 79,
+   "word": "le",
+   "t": 23.72,
+   "aai": "le paquet.",
+   "google": "sur le",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 80,
+   "word": "paquet,",
+   "t": 23.87,
+   "aai": "paquet, pose-toi une",
+   "google": "le paquet pose-toi",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 81,
+   "word": "pose-toi",
+   "t": 24.67,
+   "aai": "Pose-toi une seule",
+   "google": "repose-toi",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 82,
+   "word": "une",
+   "t": 25.17,
+   "aai": "celle qui est",
+   "google": "une",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 83,
+   "word": "seule",
+   "t": 25.31,
+   "aai": "seule question.",
+   "google": "une seule question",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 84,
+   "word": "question :",
+   "t": 25.55,
+   "aai": "Est-ce que",
+   "google": "question",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 85,
+   "word": "« Est-ce",
+   "t": 26.37,
+   "aai": "Est-ce que je",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 86,
+   "word": "que",
+   "t": 26.52,
+   "aai": "Qu'est-ce que j'ai fait",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 87,
+   "word": "j'ai",
+   "t": 26.63,
+   "aai": "que j'ai faim.",
+   "google": "que j'ai faim",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 88,
+   "word": "faim,",
+   "t": 26.76,
+   "aai": "faim ou",
+   "google": "j'ai faim",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 89,
+   "word": "ou",
+   "t": 27.48,
+   "aai": "Whisky",
+   "google": "où",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 90,
+   "word": "est-ce",
+   "t": 27.58,
+   "aai": "Oui, ce que j'ai",
+   "google": "où",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 91,
+   "word": "que",
+   "t": 27.72,
+   "aai": "Ce que j'aime",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 92,
+   "word": "j'ai",
+   "t": 27.8,
+   "aai": "J'ai besoin de",
+   "google": "ce que j'ai besoin",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 93,
+   "word": "besoin",
+   "t": 27.88,
+   "aai": "J'ai besoin de",
+   "google": "j'ai besoin",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 94,
+   "word": "de",
+   "t": 28.15,
+   "aai": "soufflé.",
+   "google": "pas besoin de",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 95,
+   "word": "souffler ? »",
+   "t": 28.2,
+   "aai": "souffler. Si tu",
+   "google": "en train de souffler",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 96,
+   "word": "Si",
+   "t": 29.32,
+   "aai": "Si tu",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 97,
+   "word": "tu",
+   "t": 29.49,
+   "aai": "situation.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 98,
+   "word": "es",
+   "t": 29.66,
+   "aai": "est stressé.",
+   "google": "tu es",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 99,
+   "word": "stressé,",
+   "t": 29.73,
+   "aai": "est stressé, prends ça.",
+   "google": "stressé",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 100,
+   "word": "prends",
+   "t": 30.45,
+   "aai": "Prends 5 minutes",
+   "google": "prend",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 101,
+   "word": "cinq",
+   "t": 30.69,
+   "aai": "5 minutes pour",
+   "google": "5 minutes",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 102,
+   "word": "minutes",
+   "t": 31.01,
+   "aai": "minutes pour",
+   "google": "5 minutes",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 103,
+   "word": "pour",
+   "t": 31.33,
+   "aai": "pour toi.",
+   "google": "pour",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 104,
+   "word": "toi.",
+   "t": 31.49,
+   "aai": "Bois un verre d'eau.",
+   "google": "pour toi",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 105,
+   "word": "Bois",
+   "t": 32.29,
+   "aai": "Boire vers",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 106,
+   "word": "un",
+   "t": 32.6,
+   "aai": "vers d'autres",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 107,
+   "word": "verre",
+   "t": 32.62,
+   "aai": "verre d'eau.",
+   "google": "un",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 108,
+   "word": "d'eau,",
+   "t": 32.78,
+   "aai": "d'eau, marche un",
+   "google": "verre d'eau",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 109,
+   "word": "marche",
+   "t": 33.34,
+   "aai": "Marche un peu",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 110,
+   "word": "un",
+   "t": 33.59,
+   "aai": "un peu.",
+   "google": "marche",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 111,
+   "word": "peu,",
+   "t": 33.66,
+   "aai": "Respire trop vite.",
+   "google": "un peu resp",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 112,
+   "word": "respire",
+   "t": 34.46,
+   "aai": "Respire tranquillement ou",
+   "google": "respire tranquillement",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 113,
+   "word": "tranquillement",
+   "t": 34.86,
+   "aai": "tranquillement, oui.",
+   "google": "tranquillement",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 114,
+   "word": "ou",
+   "t": 35.52,
+   "aai": "Et le 20 août",
+   "google": "ou éloignent",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 115,
+   "word": "éloigne-toi",
+   "t": 35.6,
+   "aai": "Éloigne-toi de ce",
+   "google": "m'éloigne toi",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 116,
+   "word": "de",
+   "t": 36.15,
+   "aai": "De ce qui",
+   "google": "pas",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 117,
+   "word": "ce",
+   "t": 36.26,
+   "aai": "Ce qui te",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 118,
+   "word": "qui",
+   "t": 36.39,
+   "aai": "qui te",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 119,
+   "word": "te",
+   "t": 36.47,
+   "aai": "Ne te",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 120,
+   "word": "met",
+   "t": 36.55,
+   "aai": "Je mets sous",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 121,
+   "word": "sous",
+   "t": 36.71,
+   "aai": "sous pression.",
+   "google": "la soue",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 122,
+   "word": "pression.",
+   "t": 36.82,
+   "aai": "pression. Et c'est",
+   "google": "sous pression",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 123,
+   "word": "Et",
+   "t": 38.01,
+   "aai": "Et si tu",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 124,
+   "word": "si",
+   "t": 38.02,
+   "aai": "Et si tu as",
+   "google": "et",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 125,
+   "word": "tu",
+   "t": 38.23,
+   "aai": "Tu vas voir",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 126,
+   "word": "as",
+   "t": 38.33,
+   "aai": "vraiment fait.",
+   "google": "tu as",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 127,
+   "word": "vraiment",
+   "t": 38.39,
+   "aai": "vraiment faim.",
+   "google": "pas vraiment",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 128,
+   "word": "faim,",
+   "t": 38.71,
+   "aai": "Enfin, mange",
+   "google": "enfin",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 129,
+   "word": "mange",
+   "t": 39.27,
+   "aai": "Mange quelque chose.",
+   "google": "mange quelque",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 130,
+   "word": "quelque",
+   "t": 39.52,
+   "aai": "quelque chose.",
+   "google": "quelque chose",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 131,
+   "word": "chose.",
+   "t": 39.84,
+   "aai": "Tu n'as",
+   "google": "chose",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 132,
+   "word": "Tu",
+   "t": 40.64,
+   "aai": "Tu n'as pas",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 133,
+   "word": "n'as",
+   "t": 40.75,
+   "aai": "Tu n'as pas besoin",
+   "google": "tu",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 134,
+   "word": "pas",
+   "t": 40.88,
+   "aai": "Pas besoin de",
+   "google": "pas besoin",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 135,
+   "word": "besoin",
+   "t": 41.04,
+   "aai": "besoin de te",
+   "google": "pas besoin",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 136,
+   "word": "de",
+   "t": 41.31,
+   "aai": "te",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 137,
+   "word": "te",
+   "t": 41.44,
+   "aai": "de punir.",
+   "google": "juste",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 138,
+   "word": "punir",
+   "t": 41.52,
+   "aai": "puni en identifiant",
+   "google": "de punir",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 139,
+   "word": "ni",
+   "t": 41.88,
+   "aai": "ni d'interdire.",
+   "google": "ni d'Inter",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 140,
+   "word": "d'interdire",
+   "t": 42.08,
+   "aai": "d'interdire tous les",
+   "google": "d'interdire",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 141,
+   "word": "tous",
+   "t": 42.65,
+   "aai": "Tous les aliments",
+   "google": "tous",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 142,
+   "word": "les",
+   "t": 42.77,
+   "aai": "Les aliments que",
+   "google": "tous les",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 143,
+   "word": "aliments",
+   "t": 42.98,
+   "aai": "Alors,",
+   "google": "les",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "ERREUR"
+  },
+  {
+   "i": 144,
+   "word": "que",
+   "t": 43.24,
+   "aai": "actuelle.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 145,
+   "word": "tu",
+   "t": 43.29,
+   "aai": "tu aimes.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 146,
+   "word": "aimes.",
+   "t": 43.46,
+   "aai": "Le but",
+   "google": "que tu aimes le",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 147,
+   "word": "Le",
+   "t": 44.41,
+   "aai": "Le but?",
+   "google": "le but",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 148,
+   "word": "but,",
+   "t": 44.57,
+   "aai": "Ce n'est",
+   "google": "le but",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 149,
+   "word": "ce",
+   "t": 45.13,
+   "aai": "Ce n'est pas",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 150,
+   "word": "n'est",
+   "t": 45.23,
+   "aai": "Ce n'est pas de",
+   "google": "ce",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 151,
+   "word": "pas",
+   "t": 45.37,
+   "aai": "pas de",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 152,
+   "word": "de",
+   "t": 45.53,
+   "aai": "précédent.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 153,
+   "word": "ne",
+   "t": 45.57,
+   "aai": "plus jeune.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 154,
+   "word": "plus",
+   "t": 45.69,
+   "aai": "plus jamais gris.",
+   "google": "plus jamais",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 155,
+   "word": "jamais",
+   "t": 45.85,
+   "aai": "jamais grignoter.",
+   "google": "jamais grignoter",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 156,
+   "word": "grignoter.",
+   "t": 46.18,
+   "aai": "grignoter, c'est de",
+   "google": "grignoter",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 157,
+   "word": "C'est",
+   "t": 47.22,
+   "aai": "C'est de comprendre",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 158,
+   "word": "de",
+   "t": 47.3,
+   "aai": "de comprendre ce",
+   "google": "permet de comprendre",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 159,
+   "word": "comprendre",
+   "t": 47.46,
+   "aai": "Comprendre ce qui",
+   "google": "de comprendre",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 160,
+   "word": "ce",
+   "t": 47.94,
+   "aai": "Ce qui",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 161,
+   "word": "qui",
+   "t": 48.1,
+   "aai": "qui déclenche tes",
+   "google": "qui déc",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 162,
+   "word": "déclenche",
+   "t": 48.26,
+   "aai": "Déclenche tes anges.",
+   "google": "déclenche",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 163,
+   "word": "tes",
+   "t": 48.66,
+   "aai": "Tes envies pour",
+   "google": "tes envies",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 164,
+   "word": "envies",
+   "t": 48.84,
+   "aai": "Donc,",
+   "google": "envie",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 165,
+   "word": "pour",
+   "t": 49.15,
+   "aai": "Pour pouvoir mieux",
+   "google": "pour pouvoir",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 166,
+   "word": "pouvoir",
+   "t": 49.3,
+   "aai": "Pour pouvoir mieux les",
+   "google": "de pouvoir",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 167,
+   "word": "mieux",
+   "t": 49.58,
+   "aai": "Mieux les gérer.",
+   "google": "mieux",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 168,
+   "word": "les",
+   "t": 49.74,
+   "aai": "les gérer.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 169,
+   "word": "gérer.",
+   "t": 49.87,
+   "aai": "Parce que",
+   "google": "digérer parce",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 170,
+   "word": "Parce",
+   "t": 50.83,
+   "aai": "Parce que...",
+   "google": "parce que",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 171,
+   "word": "que",
+   "t": 51.07,
+   "aai": "Prendre soin",
+   "google": "que prendre",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 172,
+   "word": "prendre",
+   "t": 51.55,
+   "aai": "Prendre soin de",
+   "google": "prendre",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 173,
+   "word": "soin",
+   "t": 51.95,
+   "aai": "Prends soin de toi.",
+   "google": "prends soin",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 174,
+   "word": "de",
+   "t": 52.15,
+   "aai": "de toi.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 175,
+   "word": "toi,",
+   "t": 52.27,
+   "aai": "toi.",
+   "google": "de toi",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 176,
+   "word": "ce",
+   "t": 52.92,
+   "aai": "Ce n'est",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 177,
+   "word": "n'est",
+   "t": 52.95,
+   "aai": "Ce n'est pas tout,",
+   "google": "ce",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 178,
+   "word": "pas",
+   "t": 53.16,
+   "aai": "pas te",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 179,
+   "word": "te",
+   "t": 53.32,
+   "aai": "te battre",
+   "google": "va pas",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 180,
+   "word": "battre",
+   "t": 53.48,
+   "aai": "battre contre",
+   "google": "abattre",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 181,
+   "word": "contre",
+   "t": 53.8,
+   "aai": "contre toi-même.",
+   "google": "lutter contre toi",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 182,
+   "word": "toi-même.",
+   "t": 54.05,
+   "aai": "toi-même. Si tu",
+   "google": "contre toi-même",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 183,
+   "word": "Si",
+   "t": 55.26,
+   "aai": "Si tu veux",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 184,
+   "word": "tu",
+   "t": 55.34,
+   "aai": "Si tu veux",
+   "google": "si",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 185,
+   "word": "veux",
+   "t": 55.5,
+   "aai": "Tu veux d'autres",
+   "google": "si tu veux d'autres",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 186,
+   "word": "d'autres",
+   "t": 55.66,
+   "aai": "D'autres astuces.",
+   "google": "as",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 187,
+   "word": "astuces",
+   "t": 56.08,
+   "aai": "astuces simples",
+   "google": "petites astuces",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 188,
+   "word": "simples",
+   "t": 56.31,
+   "aai": "simple pour",
+   "google": "le plus simple",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 189,
+   "word": "pour",
+   "t": 56.79,
+   "aai": "Pour prendre soin",
+   "google": "pour prendre",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 190,
+   "word": "prendre",
+   "t": 56.87,
+   "aai": "Prendre soin de",
+   "google": "pour prendre soin",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 191,
+   "word": "soin",
+   "t": 57.23,
+   "aai": "soin de toi.",
+   "google": "prendre",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 192,
+   "word": "de",
+   "t": 57.44,
+   "aai": "de ton corps.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 193,
+   "word": "ton",
+   "t": 57.52,
+   "aai": "de ton corps et",
+   "google": "de ton",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 194,
+   "word": "corps",
+   "t": 57.76,
+   "aai": "Et de",
+   "google": "le",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 195,
+   "word": "et",
+   "t": 57.94,
+   "aai": "de ta",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 196,
+   "word": "de",
+   "t": 58.0,
+   "aai": "de ta santé.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 197,
+   "word": "ta",
+   "t": 58.08,
+   "aai": "ta santé.",
+   "google": "de ta",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 198,
+   "word": "santé,",
+   "t": 58.24,
+   "aai": "santé, abonne-toi.",
+   "google": "de la santé abonne-toi",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 199,
+   "word": "abonne-toi.",
+   "t": 59.15,
+   "aai": "Abonne-toi. En avant",
+   "google": "abonne-toi",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 200,
+   "word": "On",
+   "t": 60.2,
+   "aai": "En avançant",
+   "google": "on avance",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 201,
+   "word": "avance",
+   "t": 60.28,
+   "aai": "On avance ensemble.",
+   "google": "on avance ensemble",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 202,
+   "word": "ensemble,",
+   "t": 60.6,
+   "aai": "Un peu",
+   "google": "ensemble",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 203,
+   "word": "un",
+   "t": 61.17,
+   "aai": "petit peu.",
+   "google": "un",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 204,
+   "word": "petit",
+   "t": 61.23,
+   "aai": "petit pas à la fois.",
+   "google": "un petit pas",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 205,
+   "word": "pas",
+   "t": 61.55,
+   "aai": "Par la",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 206,
+   "word": "à",
+   "t": 61.75,
+   "aai": "La foule",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 207,
+   "word": "la",
+   "t": 61.8,
+   "aai": "la foi.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 208,
+   "word": "fois.",
+   "t": 61.88,
+   "aai": "Retrouve-nous sur",
+   "google": "une fois retrouve",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 209,
+   "word": "Retrouve-nous",
+   "t": 62.68,
+   "aai": "Retrouve-nous sur",
+   "google": "retrouve-nous",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 210,
+   "word": "sur",
+   "t": 63.17,
+   "aai": "calibody.com.",
+   "google": "sur Kali body.com",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 211,
+   "word": "calibodi.com !",
+   "t": 63.38,
+   "aai": "calibody.com.",
+   "google": "Kalib body.com",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  }
+ ],
+ "phrases": [
+  {
+   "phrase": 4,
+   "par": "Google",
+   "attendu": "ca",
+   "entendu": ""
+  },
+  {
+   "phrase": 6,
+   "par": "AssemblyAI",
+   "attendu": "cinq",
+   "entendu": "5"
+  },
+  {
+   "phrase": 6,
+   "par": "Google",
+   "attendu": "cinq",
+   "entendu": "5"
+  }
+ ],
+ "anomalies": []
+}
