@@ -1,0 +1,1640 @@
+[
+ {
+  "i": 0,
+  "word": "Tu",
+  "t": 0.18,
+  "dur": 0.18,
+  "heard": "Tu es",
+  "ratio": 1.0
+ },
+ {
+  "i": 1,
+  "word": "es",
+  "t": 0.35,
+  "dur": 0.06,
+  "heard": "Épuisé.",
+  "ratio": 0.86
+ },
+ {
+  "i": 2,
+  "word": "épuisé",
+  "t": 0.43,
+  "dur": 0.38,
+  "heard": "J'ai épuisé toute la",
+  "ratio": 0.81
+ },
+ {
+  "i": 3,
+  "word": "toute",
+  "t": 0.82,
+  "dur": 0.19,
+  "heard": "Toute la journée.",
+  "ratio": 0.67
+ },
+ {
+  "i": 4,
+  "word": "la",
+  "t": 1.01,
+  "dur": 0.13,
+  "heard": "la journée.",
+  "ratio": 1.0
+ },
+ {
+  "i": 5,
+  "word": "journée,",
+  "t": 1.14,
+  "dur": 0.29,
+  "heard": "journée, mais dès",
+  "ratio": 0.88
+ },
+ {
+  "i": 6,
+  "word": "mais",
+  "t": 1.78,
+  "dur": 0.24,
+  "heard": "Mais dès que",
+  "ratio": 0.82
+ },
+ {
+  "i": 7,
+  "word": "dès",
+  "t": 2.02,
+  "dur": 0.16,
+  "heard": "Dès que tu",
+  "ratio": 0.86
+ },
+ {
+  "i": 8,
+  "word": "que",
+  "t": 2.18,
+  "dur": 0.11,
+  "heard": "que tu te",
+  "ratio": 0.83
+ },
+ {
+  "i": 9,
+  "word": "tu",
+  "t": 2.3,
+  "dur": 0.13,
+  "heard": "tu te",
+  "ratio": 1.0
+ },
+ {
+  "i": 10,
+  "word": "te",
+  "t": 2.42,
+  "dur": 0.16,
+  "heard": "te couches.",
+  "ratio": 1.0
+ },
+ {
+  "i": 11,
+  "word": "couches,",
+  "t": 2.58,
+  "dur": 0.37,
+  "heard": "couches, impossible",
+  "ratio": 1.0
+ },
+ {
+  "i": 12,
+  "word": "impossible",
+  "t": 3.24,
+  "dur": 0.51,
+  "heard": "Impossible de trouver",
+  "ratio": 0.77
+ },
+ {
+  "i": 13,
+  "word": "de",
+  "t": 3.82,
+  "dur": 0.13,
+  "heard": "De trouver le",
+  "ratio": 0.9
+ },
+ {
+  "i": 14,
+  "word": "trouver",
+  "t": 3.95,
+  "dur": 0.24,
+  "heard": "Trouver le sens",
+  "ratio": 0.82
+ },
+ {
+  "i": 15,
+  "word": "le",
+  "t": 4.19,
+  "dur": 0.08,
+  "heard": "sommeil.",
+  "ratio": 0.88
+ },
+ {
+  "i": 16,
+  "word": "sommeil ?",
+  "t": 4.27,
+  "dur": 0.29,
+  "heard": "sommeil.",
+  "ratio": 0.88
+ },
+ {
+  "i": 17,
+  "word": "Et",
+  "t": 5.17,
+  "dur": 0.06,
+  "heard": "Et si tu",
+  "ratio": 0.8
+ },
+ {
+  "i": 18,
+  "word": "si",
+  "t": 5.23,
+  "dur": 0.16,
+  "heard": "Et si ton",
+  "ratio": 0.83
+ },
+ {
+  "i": 19,
+  "word": "ton",
+  "t": 5.39,
+  "dur": 0.16,
+  "heard": "Ton café.",
+  "ratio": 1.0
+ },
+ {
+  "i": 20,
+  "word": "café",
+  "t": 5.55,
+  "dur": 0.26,
+  "heard": "Café de la",
+  "ratio": 0.86
+ },
+ {
+  "i": 21,
+  "word": "de",
+  "t": 5.81,
+  "dur": 0.08,
+  "heard": "de l'après-midi.",
+  "ratio": 1.0
+ },
+ {
+  "i": 22,
+  "word": "l'après-midi",
+  "t": 5.89,
+  "dur": 0.55,
+  "heard": "de l'après-midi était en",
+  "ratio": 0.88
+ },
+ {
+  "i": 23,
+  "word": "était",
+  "t": 6.45,
+  "dur": 0.23,
+  "heard": "Il était en train",
+  "ratio": 0.67
+ },
+ {
+  "i": 24,
+  "word": "en",
+  "t": 6.7,
+  "dur": 0.14,
+  "heard": "En train de",
+  "ratio": 0.88
+ },
+ {
+  "i": 25,
+  "word": "train",
+  "t": 6.84,
+  "dur": 0.16,
+  "heard": "En train de te",
+  "ratio": 0.78
+ },
+ {
+  "i": 26,
+  "word": "de",
+  "t": 7.0,
+  "dur": 0.16,
+  "heard": "de te jouer",
+  "ratio": 0.62
+ },
+ {
+  "i": 27,
+  "word": "te",
+  "t": 7.16,
+  "dur": 0.08,
+  "heard": "te jouer.",
+  "ratio": 1.0
+ },
+ {
+  "i": 28,
+  "word": "jouer",
+  "t": 7.24,
+  "dur": 0.21,
+  "heard": "jouer un",
+  "ratio": 1.0
+ },
+ {
+  "i": 29,
+  "word": "un",
+  "t": 7.5,
+  "dur": 0.1,
+  "heard": "un mauvais tour.",
+  "ratio": 0.82
+ },
+ {
+  "i": 30,
+  "word": "mauvais",
+  "t": 7.59,
+  "dur": 0.29,
+  "heard": "mauvais tour.",
+  "ratio": 1.0
+ },
+ {
+  "i": 31,
+  "word": "tour ?",
+  "t": 7.88,
+  "dur": 0.21,
+  "heard": "Tu dois",
+  "ratio": 0.33,
+  "flag": null,
+  "heard_wide": "mauvais tour Tu te"
+ },
+ {
+  "i": 32,
+  "word": "Tu",
+  "t": 8.77,
+  "dur": 0.13,
+  "heard": "Tu te dis",
+  "ratio": 0.73
+ },
+ {
+  "i": 33,
+  "word": "te",
+  "t": 8.93,
+  "dur": 0.16,
+  "heard": "plutôt deep.",
+  "ratio": 0.27,
+  "flag": "COURT"
+ },
+ {
+  "i": 34,
+  "word": "dis",
+  "t": 9.09,
+  "dur": 0.08,
+  "heard": "dit peut-être.",
+  "ratio": 0.91
+ },
+ {
+  "i": 35,
+  "word": "peut-être :",
+  "t": 9.17,
+  "dur": 0.51,
+  "heard": "Peut-être moi.",
+  "ratio": 1.0
+ },
+ {
+  "i": 36,
+  "word": "« Moi,",
+  "t": 10.21,
+  "dur": 0.29,
+  "heard": "Moi, le",
+  "ratio": 1.0
+ },
+ {
+  "i": 37,
+  "word": "le",
+  "t": 10.85,
+  "dur": 0.08,
+  "heard": "Le café?",
+  "ratio": 1.0
+ },
+ {
+  "i": 38,
+  "word": "café,",
+  "t": 11.01,
+  "dur": 0.32,
+  "heard": "Café, ça ne",
+  "ratio": 0.86
+ },
+ {
+  "i": 39,
+  "word": "ça",
+  "t": 11.98,
+  "dur": 0.11,
+  "heard": "Ça n'augmente",
+  "ratio": 0.53
+ },
+ {
+  "i": 40,
+  "word": "ne",
+  "t": 12.09,
+  "dur": 0.03,
+  "heard": "Ça n'empêche pas",
+  "ratio": 0.7
+ },
+ {
+  "i": 41,
+  "word": "m'empêche",
+  "t": 12.12,
+  "dur": 0.29,
+  "heard": "Ça n'empêche pas de",
+  "ratio": 0.77,
+  "flag": "ECART",
+  "eli": true,
+  "heard_wide": "Ça n'empêche pas de"
+ },
+ {
+  "i": 42,
+  "word": "pas",
+  "t": 12.54,
+  "dur": 0.08,
+  "heard": "Pas de",
+  "ratio": 1.0
+ },
+ {
+  "i": 43,
+  "word": "de",
+  "t": 12.62,
+  "dur": 0.08,
+  "heard": "dormir.",
+  "ratio": 0.86
+ },
+ {
+  "i": 44,
+  "word": "dormir. »",
+  "t": 12.7,
+  "dur": 0.35,
+  "heard": "dormir. Mais attends,",
+  "ratio": 0.74
+ },
+ {
+  "i": 45,
+  "word": "Mais",
+  "t": 13.74,
+  "dur": 0.18,
+  "heard": "Mais attention!",
+  "ratio": 1.0
+ },
+ {
+  "i": 46,
+  "word": "attention,",
+  "t": 13.92,
+  "dur": 0.35,
+  "heard": "Attention, tu peux",
+  "ratio": 0.85
+ },
+ {
+  "i": 47,
+  "word": "tu",
+  "t": 14.79,
+  "dur": 0.16,
+  "heard": "Tu peux réfléchir",
+  "ratio": 0.57
+ },
+ {
+  "i": 48,
+  "word": "peux",
+  "t": 14.95,
+  "dur": 0.11,
+  "heard": "Il peut réussir à",
+  "ratio": 0.8
+ },
+ {
+  "i": 49,
+  "word": "réussir",
+  "t": 15.06,
+  "dur": 0.46,
+  "heard": "réussir à",
+  "ratio": 1.0
+ },
+ {
+  "i": 50,
+  "word": "à",
+  "t": 15.53,
+  "dur": 0.05,
+  "heard": "à t'endormir.",
+  "ratio": 1.0
+ },
+ {
+  "i": 51,
+  "word": "t'endormir",
+  "t": 15.67,
+  "dur": 0.53,
+  "heard": "T'endormir tout en",
+  "ratio": 0.93
+ },
+ {
+  "i": 52,
+  "word": "tout",
+  "t": 16.23,
+  "dur": 0.26,
+  "heard": "Tout en ayant",
+  "ratio": 0.71
+ },
+ {
+  "i": 53,
+  "word": "en",
+  "t": 16.49,
+  "dur": 0.16,
+  "heard": "son alliance.",
+  "ratio": 0.44,
+  "flag": "COURT"
+ },
+ {
+  "i": 54,
+  "word": "ayant",
+  "t": 16.65,
+  "dur": 0.24,
+  "heard": "ayant un",
+  "ratio": 1.0
+ },
+ {
+  "i": 55,
+  "word": "un",
+  "t": 16.89,
+  "dur": 0.06,
+  "heard": "un sommeil moins",
+  "ratio": 0.78
+ },
+ {
+  "i": 56,
+  "word": "sommeil",
+  "t": 16.95,
+  "dur": 0.4,
+  "heard": "Un sommeil moins réparateur.",
+  "ratio": 0.67
+ },
+ {
+  "i": 57,
+  "word": "moins",
+  "t": 17.36,
+  "dur": 0.24,
+  "heard": "moins réparateur.",
+  "ratio": 1.0
+ },
+ {
+  "i": 58,
+  "word": "réparateur.",
+  "t": 17.6,
+  "dur": 0.59,
+  "heard": "réparateur.",
+  "ratio": 0.91
+ },
+ {
+  "i": 59,
+  "word": "La",
+  "t": 18.96,
+  "dur": 0.05,
+  "heard": "La caféine.",
+  "ratio": 1.0
+ },
+ {
+  "i": 60,
+  "word": "caféine",
+  "t": 19.12,
+  "dur": 0.35,
+  "heard": "Caféine reste plus.",
+  "ratio": 0.86
+ },
+ {
+  "i": 61,
+  "word": "reste",
+  "t": 19.56,
+  "dur": 0.37,
+  "heard": "Il reste plusieurs heures",
+  "ratio": 0.78
+ },
+ {
+  "i": 62,
+  "word": "plusieurs",
+  "t": 19.93,
+  "dur": 0.37,
+  "heard": "Plusieurs heures dans",
+  "ratio": 0.88
+ },
+ {
+  "i": 63,
+  "word": "heures",
+  "t": 20.42,
+  "dur": 0.06,
+  "heard": "dans ton",
+  "ratio": 0.47,
+  "flag": "COURT"
+ },
+ {
+  "i": 64,
+  "word": "dans",
+  "t": 20.49,
+  "dur": 0.16,
+  "heard": "Dans ton corps.",
+  "ratio": 0.74
+ },
+ {
+  "i": 65,
+  "word": "ton",
+  "t": 20.65,
+  "dur": 0.16,
+  "heard": "ton corps.",
+  "ratio": 1.0
+ },
+ {
+  "i": 66,
+  "word": "corps.",
+  "t": 20.89,
+  "dur": 0.14,
+  "heard": "Même si",
+  "ratio": 0.53,
+  "flag": null,
+  "heard_wide": "ton corps, même si"
+ },
+ {
+  "i": 67,
+  "word": "Même",
+  "t": 21.61,
+  "dur": 0.06,
+  "heard": "Même si tu",
+  "ratio": 0.86
+ },
+ {
+  "i": 68,
+  "word": "si",
+  "t": 21.77,
+  "dur": 0.08,
+  "heard": "C'est une",
+  "ratio": 0.55,
+  "flag": "COURT"
+ },
+ {
+  "i": 69,
+  "word": "tu",
+  "t": 21.93,
+  "dur": 0.08,
+  "heard": "heureuse",
+  "ratio": 0.33,
+  "flag": "COURT"
+ },
+ {
+  "i": 70,
+  "word": "ne",
+  "t": 22.01,
+  "dur": 0.11,
+  "heard": "ne ressent plus",
+  "ratio": 0.82
+ },
+ {
+  "i": 71,
+  "word": "ressens",
+  "t": 22.13,
+  "dur": 0.29,
+  "heard": "On ressent plus son",
+  "ratio": 0.74
+ },
+ {
+  "i": 72,
+  "word": "plus",
+  "t": 22.41,
+  "dur": 0.14,
+  "heard": "En plus, en effet,",
+  "ratio": 0.5
+ },
+ {
+  "i": 73,
+  "word": "son",
+  "t": 22.57,
+  "dur": 0.24,
+  "heard": "son effet.",
+  "ratio": 1.0
+ },
+ {
+  "i": 74,
+  "word": "effet,",
+  "t": 22.83,
+  "dur": 0.22,
+  "heard": "En effet, elle peut",
+  "ratio": 0.75
+ },
+ {
+  "i": 75,
+  "word": "elle",
+  "t": 23.47,
+  "dur": 0.05,
+  "heard": "Il peut encore",
+  "ratio": 0.5,
+  "flag": "COURT"
+ },
+ {
+  "i": 76,
+  "word": "peut",
+  "t": 23.62,
+  "dur": 0.1,
+  "heard": "encore gérer.",
+  "ratio": 0.57,
+  "flag": "COURT"
+ },
+ {
+  "i": 77,
+  "word": "encore",
+  "t": 23.71,
+  "dur": 0.3,
+  "heard": "encore gêner ton",
+  "ratio": 0.88
+ },
+ {
+  "i": 78,
+  "word": "gêner",
+  "t": 24.02,
+  "dur": 0.24,
+  "heard": "gêner ton sommeil.",
+  "ratio": 0.7
+ },
+ {
+  "i": 79,
+  "word": "ton",
+  "t": 24.26,
+  "dur": 0.16,
+  "heard": "ton sommeil.",
+  "ratio": 1.0
+ },
+ {
+  "i": 80,
+  "word": "sommeil.",
+  "t": 24.42,
+  "dur": 0.45,
+  "heard": "Alors voici",
+  "ratio": 0.45,
+  "flag": null,
+  "heard_wide": "ton sommeil. Alors voici"
+ },
+ {
+  "i": 81,
+  "word": "Alors,",
+  "t": 25.55,
+  "dur": 0.22,
+  "heard": "Alors voici un",
+  "ratio": 0.91
+ },
+ {
+  "i": 82,
+  "word": "voici",
+  "t": 25.79,
+  "dur": 0.27,
+  "heard": "Voici un",
+  "ratio": 1.0
+ },
+ {
+  "i": 83,
+  "word": "un",
+  "t": 26.06,
+  "dur": 0.08,
+  "heard": "un petit peu.",
+  "ratio": 0.82
+ },
+ {
+  "i": 84,
+  "word": "petit",
+  "t": 26.19,
+  "dur": 0.24,
+  "heard": "Petit test que",
+  "ratio": 0.86
+ },
+ {
+  "i": 85,
+  "word": "test",
+  "t": 26.43,
+  "dur": 0.32,
+  "heard": "test que tu",
+  "ratio": 0.88
+ },
+ {
+  "i": 86,
+  "word": "que",
+  "t": 26.75,
+  "dur": 0.08,
+  "heard": "que tu peux",
+  "ratio": 0.71
+ },
+ {
+  "i": 87,
+  "word": "tu",
+  "t": 26.83,
+  "dur": 0.16,
+  "heard": "Tu peux faire",
+  "ratio": 0.71
+ },
+ {
+  "i": 88,
+  "word": "peux",
+  "t": 26.99,
+  "dur": 0.08,
+  "heard": "Tu peux faire des",
+  "ratio": 0.78
+ },
+ {
+  "i": 89,
+  "word": "faire",
+  "t": 27.07,
+  "dur": 0.22,
+  "heard": "faire des",
+  "ratio": 1.0
+ },
+ {
+  "i": 90,
+  "word": "dès",
+  "t": 27.31,
+  "dur": 0.11,
+  "heard": "dès aujourd'hui.",
+  "ratio": 1.0
+ },
+ {
+  "i": 91,
+  "word": "aujourd'hui.",
+  "t": 27.48,
+  "dur": 0.43,
+  "heard": "Dès aujourd'hui, pendant une",
+  "ratio": 0.85
+ },
+ {
+  "i": 92,
+  "word": "Pendant",
+  "t": 28.67,
+  "dur": 0.24,
+  "heard": "Pendant une",
+  "ratio": 1.0
+ },
+ {
+  "i": 93,
+  "word": "une",
+  "t": 28.93,
+  "dur": 0.1,
+  "heard": "une semaine.",
+  "ratio": 1.0
+ },
+ {
+  "i": 94,
+  "word": "semaine,",
+  "t": 29.07,
+  "dur": 0.34,
+  "heard": "semaine, avance",
+  "ratio": 1.0
+ },
+ {
+  "i": 95,
+  "word": "avance",
+  "t": 29.89,
+  "dur": 0.3,
+  "heard": "Avance progressivement",
+  "ratio": 1.0
+ },
+ {
+  "i": 96,
+  "word": "progressivement",
+  "t": 30.19,
+  "dur": 0.72,
+  "heard": "progressivement ton",
+  "ratio": 1.0
+ },
+ {
+  "i": 97,
+  "word": "ton",
+  "t": 30.92,
+  "dur": 0.16,
+  "heard": "Ton dernier",
+  "ratio": 1.0
+ },
+ {
+  "i": 98,
+  "word": "dernier",
+  "t": 31.08,
+  "dur": 0.24,
+  "heard": "dernier café.",
+  "ratio": 1.0
+ },
+ {
+  "i": 99,
+  "word": "café.",
+  "t": 31.32,
+  "dur": 0.29,
+  "heard": "Essaye de",
+  "ratio": 0.56,
+  "flag": null,
+  "heard_wide": "dernier café. Essaye de"
+ },
+ {
+  "i": 100,
+  "word": "Essaie",
+  "t": 32.13,
+  "dur": 0.27,
+  "heard": "Essaye de ne",
+  "ratio": 0.78
+ },
+ {
+  "i": 101,
+  "word": "de",
+  "t": 32.44,
+  "dur": 0.08,
+  "heard": "de ne",
+  "ratio": 1.0
+ },
+ {
+  "i": 102,
+  "word": "ne",
+  "t": 32.52,
+  "dur": 0.08,
+  "heard": "de ne plus en",
+  "ratio": 0.75
+ },
+ {
+  "i": 103,
+  "word": "plus",
+  "t": 32.68,
+  "dur": 0.24,
+  "heard": "Plus en bas,",
+  "ratio": 0.8
+ },
+ {
+  "i": 104,
+  "word": "en",
+  "t": 32.94,
+  "dur": 0.06,
+  "heard": "boire dans",
+  "ratio": 0.62
+ },
+ {
+  "i": 105,
+  "word": "boire",
+  "t": 33.08,
+  "dur": 0.22,
+  "heard": "boire dans les",
+  "ratio": 0.86
+ },
+ {
+  "i": 106,
+  "word": "dans",
+  "t": 33.32,
+  "dur": 0.08,
+  "heard": "dans les",
+  "ratio": 1.0
+ },
+ {
+  "i": 107,
+  "word": "les",
+  "t": 33.4,
+  "dur": 0.11,
+  "heard": "les 6 heures.",
+  "ratio": 0.5
+ },
+ {
+  "i": 108,
+  "word": "six",
+  "t": 33.51,
+  "dur": 0.3,
+  "heard": "6 heures avant",
+  "ratio": 0.57,
+  "flag": "COURT"
+ },
+ {
+  "i": 109,
+  "word": "heures",
+  "t": 33.82,
+  "dur": 0.16,
+  "heard": "Avant de",
+  "ratio": 0.56,
+  "flag": null,
+  "heard_wide": "6 heures avant de"
+ },
+ {
+  "i": 110,
+  "word": "avant",
+  "t": 33.98,
+  "dur": 0.14,
+  "heard": "Avant de te",
+  "ratio": 0.88
+ },
+ {
+  "i": 111,
+  "word": "de",
+  "t": 34.12,
+  "dur": 0.16,
+  "heard": "de te",
+  "ratio": 1.0
+ },
+ {
+  "i": 112,
+  "word": "te",
+  "t": 34.28,
+  "dur": 0.08,
+  "heard": "te coucher.",
+  "ratio": 1.0
+ },
+ {
+  "i": 113,
+  "word": "coucher,",
+  "t": 34.36,
+  "dur": 0.29,
+  "heard": "coucher, voire plus.",
+  "ratio": 0.86
+ },
+ {
+  "i": 114,
+  "word": "voire",
+  "t": 35.16,
+  "dur": 0.22,
+  "heard": "Voire plutôt",
+  "ratio": 0.8
+ },
+ {
+  "i": 115,
+  "word": "plus",
+  "t": 35.4,
+  "dur": 0.16,
+  "heard": "Plutôt",
+  "ratio": 0.92
+ },
+ {
+  "i": 116,
+  "word": "tôt",
+  "t": 35.56,
+  "dur": 0.13,
+  "heard": "Plutôt, si tu",
+  "ratio": 0.67
+ },
+ {
+  "i": 117,
+  "word": "si",
+  "t": 35.73,
+  "dur": 0.16,
+  "heard": "Si tu es",
+  "ratio": 0.8
+ },
+ {
+  "i": 118,
+  "word": "tu",
+  "t": 35.88,
+  "dur": 0.14,
+  "heard": "tu es",
+  "ratio": 1.0
+ },
+ {
+  "i": 119,
+  "word": "es",
+  "t": 36.03,
+  "dur": 0.02,
+  "heard": "sensible.",
+  "ratio": 0.89
+ },
+ {
+  "i": 120,
+  "word": "sensible.",
+  "t": 36.05,
+  "dur": 0.43,
+  "heard": "sensible. Et c'est",
+  "ratio": 0.83
+ },
+ {
+  "i": 121,
+  "word": "Et",
+  "t": 37.26,
+  "dur": 0.06,
+  "heard": "Et si tu",
+  "ratio": 0.8
+ },
+ {
+  "i": 122,
+  "word": "si",
+  "t": 37.33,
+  "dur": 0.16,
+  "heard": "Les situations",
+  "ratio": 0.47
+ },
+ {
+  "i": 123,
+  "word": "tu",
+  "t": 37.49,
+  "dur": 0.18,
+  "heard": "Si tu as besoin",
+  "ratio": 0.5
+ },
+ {
+  "i": 124,
+  "word": "as",
+  "t": 37.66,
+  "dur": 0.05,
+  "heard": "Tu as besoin de",
+  "ratio": 0.8
+ },
+ {
+  "i": 125,
+  "word": "besoin",
+  "t": 37.73,
+  "dur": 0.34,
+  "heard": "besoin d'une bouche",
+  "ratio": 0.77
+ },
+ {
+  "i": 126,
+  "word": "d'une",
+  "t": 38.06,
+  "dur": 0.23,
+  "heard": "d'une boisson chaude.",
+  "ratio": 0.79
+ },
+ {
+  "i": 127,
+  "word": "boisson",
+  "t": 38.29,
+  "dur": 0.32,
+  "heard": "Une boisson chaude le",
+  "ratio": 0.84
+ },
+ {
+  "i": 128,
+  "word": "chaude",
+  "t": 38.64,
+  "dur": 0.29,
+  "heard": "chaude le soir.",
+  "ratio": 0.8
+ },
+ {
+  "i": 129,
+  "word": "le",
+  "t": 38.93,
+  "dur": 0.08,
+  "heard": "le soir.",
+  "ratio": 1.0
+ },
+ {
+  "i": 130,
+  "word": "soir,",
+  "t": 39.01,
+  "dur": 0.42,
+  "heard": "Ce soir, remplace ton",
+  "ratio": 0.83
+ },
+ {
+  "i": 131,
+  "word": "remplace",
+  "t": 39.81,
+  "dur": 0.4,
+  "heard": "Remplace ton câble",
+  "ratio": 0.81
+ },
+ {
+  "i": 132,
+  "word": "ton",
+  "t": 40.21,
+  "dur": 0.16,
+  "heard": "ton café.",
+  "ratio": 1.0
+ },
+ {
+  "i": 133,
+  "word": "café",
+  "t": 40.37,
+  "dur": 0.32,
+  "heard": "café par une",
+  "ratio": 0.82
+ },
+ {
+  "i": 134,
+  "word": "par",
+  "t": 40.77,
+  "dur": 0.18,
+  "heard": "Par une",
+  "ratio": 1.0
+ },
+ {
+  "i": 135,
+  "word": "une",
+  "t": 40.95,
+  "dur": 0.05,
+  "heard": "infusion.",
+  "ratio": 0.84
+ },
+ {
+  "i": 136,
+  "word": "infusion",
+  "t": 41.03,
+  "dur": 0.47,
+  "heard": "Une infusion sans caféine.",
+  "ratio": 0.71
+ },
+ {
+  "i": 137,
+  "word": "sans",
+  "t": 41.5,
+  "dur": 0.24,
+  "heard": "sans caféine.",
+  "ratio": 1.0
+ },
+ {
+  "i": 138,
+  "word": "caféine.",
+  "t": 41.74,
+  "dur": 0.37,
+  "heard": "Le plus important,",
+  "ratio": 0.17,
+  "flag": null,
+  "heard_wide": "sans caféine. Le"
+ },
+ {
+  "i": 139,
+  "word": "Le",
+  "t": 43.02,
+  "dur": 0.08,
+  "heard": "Le plus important,",
+  "ratio": 0.57
+ },
+ {
+  "i": 140,
+  "word": "plus",
+  "t": 43.18,
+  "dur": 0.18,
+  "heard": "plus intéressant.",
+  "ratio": 1.0
+ },
+ {
+  "i": 141,
+  "word": "intéressant,",
+  "t": 43.35,
+  "dur": 0.51,
+  "heard": "Le plus intéressant, c'est de",
+  "ratio": 0.79
+ },
+ {
+  "i": 142,
+  "word": "c'est",
+  "t": 44.3,
+  "dur": 0.16,
+  "heard": "C'est de quoi",
+  "ratio": 0.75
+ },
+ {
+  "i": 143,
+  "word": "de",
+  "t": 44.46,
+  "dur": 0.08,
+  "heard": "de comparer.",
+  "ratio": 1.0
+ },
+ {
+  "i": 144,
+  "word": "comparer :",
+  "t": 44.54,
+  "dur": 0.45,
+  "heard": "comparer. Est-ce que",
+  "ratio": 0.9
+ },
+ {
+  "i": 145,
+  "word": "est-ce",
+  "t": 45.6,
+  "dur": 0.1,
+  "heard": "Est-ce que tu",
+  "ratio": 0.89
+ },
+ {
+  "i": 146,
+  "word": "que",
+  "t": 45.7,
+  "dur": 0.13,
+  "heard": "que tu te",
+  "ratio": 0.83
+ },
+ {
+  "i": 147,
+  "word": "tu",
+  "t": 45.82,
+  "dur": 0.08,
+  "heard": "Tu t'endors pas",
+  "ratio": 0.86
+ },
+ {
+  "i": 148,
+  "word": "t'endors",
+  "t": 45.9,
+  "dur": 0.3,
+  "heard": "Tu t'endors plus facilement.",
+  "ratio": 0.65
+ },
+ {
+  "i": 149,
+  "word": "plus",
+  "t": 46.23,
+  "dur": 0.13,
+  "heard": "plus facilement.",
+  "ratio": 1.0
+ },
+ {
+  "i": 150,
+  "word": "facilement ?",
+  "t": 46.38,
+  "dur": 0.45,
+  "heard": "facilement Est-ce que",
+  "ratio": 0.91
+ },
+ {
+  "i": 151,
+  "word": "Est-ce",
+  "t": 47.44,
+  "dur": 0.14,
+  "heard": "Est-ce que tu",
+  "ratio": 0.89
+ },
+ {
+  "i": 152,
+  "word": "que",
+  "t": 47.59,
+  "dur": 0.08,
+  "heard": "Que tu te",
+  "ratio": 0.83
+ },
+ {
+  "i": 153,
+  "word": "tu",
+  "t": 47.67,
+  "dur": 0.08,
+  "heard": "Tu traites",
+  "ratio": 0.62
+ },
+ {
+  "i": 154,
+  "word": "te",
+  "t": 47.75,
+  "dur": 0.08,
+  "heard": "réveil.",
+  "ratio": 0.71
+ },
+ {
+  "i": 155,
+  "word": "réveilles",
+  "t": 47.83,
+  "dur": 0.27,
+  "heard": "Je me suis",
+  "ratio": 0.45,
+  "flag": null,
+  "heard_wide": "Tu te réveilles moins facilement."
+ },
+ {
+  "i": 156,
+  "word": "moins",
+  "t": 48.1,
+  "dur": 0.21,
+  "heard": "moins fatigué.",
+  "ratio": 1.0
+ },
+ {
+  "i": 157,
+  "word": "fatigué ?",
+  "t": 48.31,
+  "dur": 0.37,
+  "heard": "fatigué Tu n'as",
+  "ratio": 0.86
+ },
+ {
+  "i": 158,
+  "word": "Tu",
+  "t": 49.43,
+  "dur": 0.11,
+  "heard": "Tu n'as pas",
+  "ratio": 0.77
+ },
+ {
+  "i": 159,
+  "word": "n'as",
+  "t": 49.54,
+  "dur": 0.13,
+  "heard": "Tu n'as pas forcément",
+  "ratio": 0.52
+ },
+ {
+  "i": 160,
+  "word": "pas",
+  "t": 49.67,
+  "dur": 0.16,
+  "heard": "pas forcément besoin",
+  "ratio": 0.8
+ },
+ {
+  "i": 161,
+  "word": "forcément",
+  "t": 49.83,
+  "dur": 0.48,
+  "heard": "Donc",
+  "ratio": 0.21,
+  "flag": null,
+  "heard_wide": "Pas forcément besoin de"
+ },
+ {
+  "i": 162,
+  "word": "besoin",
+  "t": 50.31,
+  "dur": 0.32,
+  "heard": "besoin de",
+  "ratio": 1.0
+ },
+ {
+  "i": 163,
+  "word": "de",
+  "t": 50.63,
+  "dur": 0.08,
+  "heard": "de supprimer le",
+  "ratio": 0.92
+ },
+ {
+  "i": 164,
+  "word": "supprimer",
+  "t": 50.74,
+  "dur": 0.45,
+  "heard": "Supprimer le casque.",
+  "ratio": 0.79
+ },
+ {
+  "i": 165,
+  "word": "le",
+  "t": 51.19,
+  "dur": 0.08,
+  "heard": "café.",
+  "ratio": 0.8
+ },
+ {
+  "i": 166,
+  "word": "café.",
+  "t": 51.27,
+  "dur": 0.29,
+  "heard": "café. Parfois,",
+  "ratio": 1.0
+ },
+ {
+  "i": 167,
+  "word": "Parfois,",
+  "t": 52.16,
+  "dur": 0.44,
+  "heard": "Parfois, il se",
+  "ratio": 0.9
+ },
+ {
+  "i": 168,
+  "word": "il",
+  "t": 53.14,
+  "dur": 0.1,
+  "heard": "Il suffit simplement",
+  "ratio": 0.62
+ },
+ {
+  "i": 169,
+  "word": "suffit",
+  "t": 53.24,
+  "dur": 0.29,
+  "heard": "Il suffit simplement de",
+  "ratio": 0.89
+ },
+ {
+  "i": 170,
+  "word": "simplement",
+  "t": 53.53,
+  "dur": 0.48,
+  "heard": "simplement de le",
+  "ratio": 0.92
+ },
+ {
+  "i": 171,
+  "word": "de",
+  "t": 54.09,
+  "dur": 0.08,
+  "heard": "de le bon",
+  "ratio": 0.73
+ },
+ {
+  "i": 172,
+  "word": "le",
+  "t": 54.17,
+  "dur": 0.16,
+  "heard": "Le boire au",
+  "ratio": 0.88
+ },
+ {
+  "i": 173,
+  "word": "boire",
+  "t": 54.33,
+  "dur": 0.26,
+  "heard": "Boire au",
+  "ratio": 1.0
+ },
+ {
+  "i": 174,
+  "word": "au",
+  "t": 54.59,
+  "dur": 0.06,
+  "heard": "au bon moment.",
+  "ratio": 0.62
+ },
+ {
+  "i": 175,
+  "word": "bon",
+  "t": 54.74,
+  "dur": 0.11,
+  "heard": "bon moment.",
+  "ratio": 1.0
+ },
+ {
+  "i": 176,
+  "word": "moment.",
+  "t": 54.85,
+  "dur": 0.26,
+  "heard": "moment. Si tu",
+  "ratio": 0.89
+ },
+ {
+  "i": 177,
+  "word": "Si",
+  "t": 55.87,
+  "dur": 0.08,
+  "heard": "Si tu veux",
+  "ratio": 0.67
+ },
+ {
+  "i": 178,
+  "word": "tu",
+  "t": 56.03,
+  "dur": 0.11,
+  "heard": "Si tu veux",
+  "ratio": 0.86
+ },
+ {
+  "i": 179,
+  "word": "veux",
+  "t": 56.14,
+  "dur": 0.13,
+  "heard": "Tu veux d'autres",
+  "ratio": 0.92
+ },
+ {
+  "i": 180,
+  "word": "d'autres",
+  "t": 56.35,
+  "dur": 0.39,
+  "heard": "D'autres astuces simples",
+  "ratio": 0.8
+ },
+ {
+  "i": 181,
+  "word": "astuces",
+  "t": 56.77,
+  "dur": 0.47,
+  "heard": "Astuces simples pour",
+  "ratio": 0.88
+ },
+ {
+  "i": 182,
+  "word": "simples",
+  "t": 57.24,
+  "dur": 0.31,
+  "heard": "Simple pour",
+  "ratio": 0.95
+ },
+ {
+  "i": 183,
+  "word": "pour",
+  "t": 57.56,
+  "dur": 0.16,
+  "heard": "Pour prendre soin",
+  "ratio": 0.85
+ },
+ {
+  "i": 184,
+  "word": "prendre",
+  "t": 57.72,
+  "dur": 0.31,
+  "heard": "Prendre soin de",
+  "ratio": 0.92
+ },
+ {
+  "i": 185,
+  "word": "soin",
+  "t": 58.04,
+  "dur": 0.19,
+  "heard": "Prends soin de toi.",
+  "ratio": 0.57
+ },
+ {
+  "i": 186,
+  "word": "de",
+  "t": 58.24,
+  "dur": 0.13,
+  "heard": "de toi.",
+  "ratio": 1.0
+ },
+ {
+  "i": 187,
+  "word": "toi,",
+  "t": 58.37,
+  "dur": 0.21,
+  "heard": "toi, abonne-toi.",
+  "ratio": 1.0
+ },
+ {
+  "i": 188,
+  "word": "abonne-toi.",
+  "t": 58.78,
+  "dur": 0.52,
+  "heard": "Abonne-toi, on en",
+  "ratio": 0.92
+ },
+ {
+  "i": 189,
+  "word": "On",
+  "t": 59.67,
+  "dur": 0.03,
+  "heard": "On avance ensemble.",
+  "ratio": 0.67
+ },
+ {
+  "i": 190,
+  "word": "avance",
+  "t": 59.83,
+  "dur": 0.24,
+  "heard": "On avance ensemble.",
+  "ratio": 0.93
+ },
+ {
+  "i": 191,
+  "word": "ensemble,",
+  "t": 60.07,
+  "dur": 0.36,
+  "heard": "ensemble, un petit",
+  "ratio": 0.8
+ },
+ {
+  "i": 192,
+  "word": "un",
+  "t": 60.8,
+  "dur": 0.02,
+  "heard": "petit pas.",
+  "ratio": 0.67
+ },
+ {
+  "i": 193,
+  "word": "petit",
+  "t": 60.81,
+  "dur": 0.21,
+  "heard": "type à la",
+  "ratio": 0.4,
+  "flag": null,
+  "heard_wide": "un petit pas là."
+ },
+ {
+  "i": 194,
+  "word": "pas",
+  "t": 61.02,
+  "dur": 0.13,
+  "heard": "Voilà.",
+  "ratio": 0.22,
+  "flag": "COURT"
+ },
+ {
+  "i": 195,
+  "word": "à",
+  "t": 61.15,
+  "dur": 0.03,
+  "heard": "Voilà.",
+  "ratio": 0.5
+ },
+ {
+  "i": 196,
+  "word": "la",
+  "t": 61.19,
+  "dur": 0.08,
+  "heard": "la foi.",
+  "ratio": 0.91
+ },
+ {
+  "i": 197,
+  "word": "fois.",
+  "t": 61.35,
+  "dur": 0.13,
+  "heard": "Retrouve-nous sur",
+  "ratio": 0.77
+ },
+ {
+  "i": 198,
+  "word": "Retrouve-nous",
+  "t": 62.15,
+  "dur": 0.48,
+  "heard": "Retrouve-nous sur",
+  "ratio": 1.0
+ },
+ {
+  "i": 199,
+  "word": "sur",
+  "t": 62.64,
+  "dur": 0.21,
+  "heard": "calibody.com.",
+  "ratio": 0.8
+ },
+ {
+  "i": 200,
+  "word": "calibodi.com !",
+  "t": 62.85,
+  "dur": 0.97,
+  "heard": "calibody.com.",
+  "ratio": 0.91
+ }
+]

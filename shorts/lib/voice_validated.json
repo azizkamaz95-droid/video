@@ -305,6 +305,26 @@
   "retrouve-nous": {
    "mode": "raw",
    "auto": true
+  },
+  "l'après": {
+   "mode": "ipa",
+   "value": "lapʁɛ",
+   "auto": true
+  },
+  "m'empêche": {
+   "mode": "ipa",
+   "value": "mɑ̃pɛʃ",
+   "auto": true
+  },
+  "t'endormir": {
+   "mode": "ipa",
+   "value": "tɑ̃dɔʁmiʁ",
+   "auto": true
+  },
+  "t'endors": {
+   "mode": "ipa",
+   "value": "tɑ̃dɔʁ",
+   "auto": true
   }
  }
 }

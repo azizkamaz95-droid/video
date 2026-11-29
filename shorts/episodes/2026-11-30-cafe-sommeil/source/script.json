@@ -1,0 +1,70 @@
+{
+ "voice": "fr-FR-Chirp3-HD-Iapetus",
+ "rate": 1.0,
+ "lead": 0.15,
+ "max_gap": 0.5,
+ "sentences": [
+  {
+   "id": "s01",
+   "text": "Tu es épuisé toute la journée, mais dès que tu te couches, impossible de trouver le sommeil ? Et si ton café de l'après-midi était en train de te jouer un mauvais tour ?",
+   "pause": 0.6
+  },
+  {
+   "id": "s02",
+   "text": "Tu te dis peut-être : « Moi, le café, ça ne m'empêche pas de dormir. »",
+   "pause": 0.5,
+   "take": 2
+  },
+  {
+   "id": "s03",
+   "text": "Mais attention, tu peux réussir à t'endormir tout en ayant un sommeil moins réparateur.",
+   "pause": 0.6
+  },
+  {
+   "id": "s04",
+   "text": "La caféine reste plusieurs heures dans ton corps. Même si tu ne ressens plus son effet, elle peut encore gêner ton sommeil.",
+   "pause": 0.6
+  },
+  {
+   "id": "s05",
+   "text": "Alors, voici un petit test que tu peux faire dès aujourd'hui.",
+   "pause": 0.6
+  },
+  {
+   "id": "s06",
+   "text": "Pendant une semaine, avance progressivement ton dernier café. Essaie de ne plus en boire dans les six heures avant de te coucher, voire plus tôt si tu es sensible.",
+   "pause": 0.6
+  },
+  {
+   "id": "s07",
+   "text": "Et si tu as besoin d'une boisson chaude le soir, remplace ton café par une infusion sans caféine.",
+   "pause": 0.6
+  },
+  {
+   "id": "s08",
+   "text": "Le plus intéressant, c'est de comparer : est-ce que tu t'endors plus facilement ? Est-ce que tu te réveilles moins fatigué ?",
+   "pause": 0.6
+  },
+  {
+   "id": "s09",
+   "text": "Tu n'as pas forcément besoin de supprimer le café.",
+   "pause": 0.5
+  },
+  {
+   "id": "s10",
+   "text": "Parfois, il suffit simplement de le boire au bon moment.",
+   "pause": 0.5
+  },
+  {
+   "id": "s11",
+   "text": "Si tu veux d'autres astuces simples pour prendre soin de toi, abonne-toi. On avance ensemble, un petit pas à la fois.",
+   "pause": 0.4
+  },
+  {
+   "id": "s12",
+   "text": "Retrouve-nous sur calibodi.com !",
+   "pause": 0.3,
+   "say": "Retrouve-nous sur CaliBodi point com !"
+  }
+ ]
+}
