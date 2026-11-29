@@ -1,0 +1,242 @@
+{
+ "title": "Grignotage et stress",
+ "tail": 0.7,
+ "bpm": 120,
+ "style": "drive",
+ "music_lufs": -29.5,
+ "duck_db": -6.0,
+ "science_db": -3.0,
+ "science": [],
+ "hits": [
+  7.8,
+  45.69
+ ],
+ "blocks": [
+  {
+   "type": "myth",
+   "start": 0.0,
+   "end": 19.5
+  },
+  {
+   "type": "body",
+   "start": 19.5,
+   "end": 62.6
+  },
+  {
+   "type": "outro",
+   "start": 62.6,
+   "end": 65.79
+  }
+ ],
+ "sfx": [
+  [
+   "whoosh_in",
+   0.1
+  ],
+  [
+   "tick",
+   0.34
+  ],
+  [
+   "whoosh",
+   2.0
+  ],
+  [
+   "tick",
+   2.02
+  ],
+  [
+   "pop",
+   3.55
+  ],
+  [
+   "tick",
+   3.65
+  ],
+  [
+   "click",
+   5.5
+  ],
+  [
+   "tick",
+   5.56
+  ],
+  [
+   "thump",
+   7.8
+  ],
+  [
+   "whoosh",
+   9.0
+  ],
+  [
+   "tick",
+   9.03
+  ],
+  [
+   "pop",
+   12.55
+  ],
+  [
+   "tick",
+   12.62
+  ],
+  [
+   "ventre",
+   13.75
+  ],
+  [
+   "click",
+   14.45
+  ],
+  [
+   "tick",
+   14.58
+  ],
+  [
+   "battement-lent",
+   15.95
+  ],
+  [
+   "tick",
+   16.91
+  ],
+  [
+   "whoosh",
+   17.0
+  ],
+  [
+   "pop",
+   19.7
+  ],
+  [
+   "tick",
+   20.57
+  ],
+  [
+   "click",
+   22.95
+  ],
+  [
+   "tick",
+   23.08
+  ],
+  [
+   "whoosh",
+   24.6
+  ],
+  [
+   "tick",
+   24.67
+  ],
+  [
+   "pop",
+   29.3
+  ],
+  [
+   "tick",
+   29.73
+  ],
+  [
+   "check",
+   31.33
+  ],
+  [
+   "click",
+   32.2
+  ],
+  [
+   "tick",
+   32.29
+  ],
+  [
+   "plinks",
+   32.29
+  ],
+  [
+   "tick",
+   33.34
+  ],
+  [
+   "whoosh",
+   33.4
+  ],
+  [
+   "pop",
+   34.4
+  ],
+  [
+   "tick",
+   34.46
+  ],
+  [
+   "click",
+   38.0
+  ],
+  [
+   "tick",
+   38.02
+  ],
+  [
+   "ventre",
+   38.71
+  ],
+  [
+   "whoosh",
+   40.6
+  ],
+  [
+   "tick",
+   40.75
+  ],
+  [
+   "pop",
+   44.3
+  ],
+  [
+   "tick",
+   44.41
+  ],
+  [
+   "click",
+   47.2
+  ],
+  [
+   "tick",
+   47.46
+  ],
+  [
+   "whoosh",
+   50.8
+  ],
+  [
+   "tick",
+   51.55
+  ],
+  [
+   "pop",
+   55.2
+  ],
+  [
+   "tick",
+   55.66
+  ],
+  [
+   "click",
+   59.0
+  ],
+  [
+   "tick",
+   59.15
+  ],
+  [
+   "shimmer",
+   62.7
+  ]
+ ],
+ "music_file": "assets/music/documentaire-motivation.mp3",
+ "music_loop": [
+  0.0,
+  80.0
+ ]
+}
