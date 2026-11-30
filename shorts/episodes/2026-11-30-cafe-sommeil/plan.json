@@ -1,0 +1,234 @@
+{
+ "title": "Café et sommeil",
+ "tail": 0.7,
+ "bpm": 120,
+ "style": "drive",
+ "music_lufs": -29.5,
+ "duck_db": -6.0,
+ "science_db": -3.0,
+ "science": [],
+ "hits": [
+  12.12,
+  20.42
+ ],
+ "blocks": [
+  {
+   "type": "myth",
+   "start": 0.0,
+   "end": 25.4
+  },
+  {
+   "type": "body",
+   "start": 25.4,
+   "end": 62.0
+  },
+  {
+   "type": "outro",
+   "start": 62.0,
+   "end": 65.26
+  }
+ ],
+ "sfx": [
+  [
+   "whoosh_in",
+   0.1
+  ],
+  [
+   "tick",
+   0.18
+  ],
+  [
+   "whoosh",
+   3.2
+  ],
+  [
+   "tick",
+   3.24
+  ],
+  [
+   "reveil",
+   3.24
+  ],
+  [
+   "pop",
+   5.17
+  ],
+  [
+   "tick",
+   5.23
+  ],
+  [
+   "click",
+   7.9
+  ],
+  [
+   "tick",
+   8.77
+  ],
+  [
+   "whoosh",
+   10.2
+  ],
+  [
+   "tick",
+   10.21
+  ],
+  [
+   "thump",
+   12.12
+  ],
+  [
+   "pop",
+   13.7
+  ],
+  [
+   "tick",
+   13.74
+  ],
+  [
+   "click",
+   16.0
+  ],
+  [
+   "tick",
+   16.23
+  ],
+  [
+   "whoosh",
+   18.9
+  ],
+  [
+   "tick",
+   18.96
+  ],
+  [
+   "battement-lent",
+   20.42
+  ],
+  [
+   "pop",
+   21.5
+  ],
+  [
+   "tick",
+   21.61
+  ],
+  [
+   "click",
+   25.5
+  ],
+  [
+   "tick",
+   25.79
+  ],
+  [
+   "notification",
+   27.48
+  ],
+  [
+   "whoosh",
+   28.6
+  ],
+  [
+   "tick",
+   28.67
+  ],
+  [
+   "pop",
+   31.9
+  ],
+  [
+   "tick",
+   32.52
+  ],
+  [
+   "click",
+   35.1
+  ],
+  [
+   "tick",
+   35.16
+  ],
+  [
+   "whoosh",
+   37.2
+  ],
+  [
+   "tick",
+   37.73
+  ],
+  [
+   "tick",
+   39.81
+  ],
+  [
+   "pop",
+   39.9
+  ],
+  [
+   "plinks",
+   41.03
+  ],
+  [
+   "click",
+   43.0
+  ],
+  [
+   "tick",
+   43.02
+  ],
+  [
+   "check",
+   44.54
+  ],
+  [
+   "whoosh",
+   45.5
+  ],
+  [
+   "tick",
+   45.82
+  ],
+  [
+   "pop",
+   47.4
+  ],
+  [
+   "tick",
+   47.67
+  ],
+  [
+   "click",
+   49.4
+  ],
+  [
+   "tick",
+   49.54
+  ],
+  [
+   "whoosh",
+   52.1
+  ],
+  [
+   "tick",
+   52.16
+  ],
+  [
+   "pop",
+   55.7
+  ],
+  [
+   "tick",
+   56.35
+  ],
+  [
+   "shimmer",
+   62.15
+  ]
+ ],
+ "music_file": "assets/music/motivation-quotidienne.mp3",
+ "music_loop": [
+  0.0,
+  48.0
+ ]
+}
