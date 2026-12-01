@@ -1,0 +1,206 @@
+{
+ "title": "Faim ou soif",
+ "tail": 0.7,
+ "bpm": 120,
+ "style": "drive",
+ "music_lufs": -29.5,
+ "duck_db": -6.0,
+ "science_db": -3.0,
+ "science": [],
+ "hits": [
+  11.64,
+  42.76
+ ],
+ "blocks": [
+  {
+   "type": "myth",
+   "start": 0.0,
+   "end": 16.9
+  },
+  {
+   "type": "body",
+   "start": 16.9,
+   "end": 60.9
+  },
+  {
+   "type": "outro",
+   "start": 60.9,
+   "end": 64.05
+  }
+ ],
+ "sfx": [
+  [
+   "whoosh_in",
+   0.1
+  ],
+  [
+   "tick",
+   0.25
+  ],
+  [
+   "whoosh",
+   2.8
+  ],
+  [
+   "tick",
+   2.92
+  ],
+  [
+   "pop",
+   5.7
+  ],
+  [
+   "tick",
+   5.72
+  ],
+  [
+   "click",
+   8.85
+  ],
+  [
+   "tick",
+   8.85
+  ],
+  [
+   "thump",
+   11.64
+  ],
+  [
+   "whoosh",
+   12.5
+  ],
+  [
+   "tick",
+   12.7
+  ],
+  [
+   "pop",
+   16.9
+  ],
+  [
+   "tick",
+   17.73
+  ],
+  [
+   "click",
+   19.9
+  ],
+  [
+   "tick",
+   20.13
+  ],
+  [
+   "notification",
+   20.13
+  ],
+  [
+   "whoosh",
+   24.0
+  ],
+  [
+   "tick",
+   24.25
+  ],
+  [
+   "pop",
+   27.9
+  ],
+  [
+   "tick",
+   28.0
+  ],
+  [
+   "plinks",
+   28.79
+  ],
+  [
+   "click",
+   31.7
+  ],
+  [
+   "tick",
+   31.78
+  ],
+  [
+   "plinks",
+   34.73
+  ],
+  [
+   "whoosh",
+   37.0
+  ],
+  [
+   "tick",
+   37.25
+  ],
+  [
+   "pop",
+   37.9
+  ],
+  [
+   "tick",
+   37.97
+  ],
+  [
+   "click",
+   38.9
+  ],
+  [
+   "tick",
+   38.94
+  ],
+  [
+   "whoosh",
+   40.5
+  ],
+  [
+   "tick",
+   40.65
+  ],
+  [
+   "check",
+   42.76
+  ],
+  [
+   "pop",
+   43.5
+  ],
+  [
+   "tick",
+   43.51
+  ],
+  [
+   "click",
+   45.4
+  ],
+  [
+   "tick",
+   45.49
+  ],
+  [
+   "whoosh",
+   49.8
+  ],
+  [
+   "tick",
+   49.92
+  ],
+  [
+   "pop",
+   54.2
+  ],
+  [
+   "tick",
+   54.64
+  ],
+  [
+   "shimmer",
+   60.95
+  ]
+ ],
+ "music_file": "assets/music/documentaire-motivation.mp3",
+ "music_loop": [
+  0.0,
+  80.0
+ ]
+}
