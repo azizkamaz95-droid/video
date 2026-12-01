@@ -325,6 +325,18 @@
    "mode": "ipa",
    "value": "tɑ̃dɔʁ",
    "auto": true
+  },
+  "d'apprendre": {
+   "mode": "respell",
+   "value": "dapprendre",
+   "auto": true,
+   "tested": "collé 3/3"
+  },
+  "d'avoir": {
+   "mode": "ipa",
+   "value": "davwaʁ",
+   "auto": true,
+   "tested": "ipa 2/3"
   }
  }
 }
