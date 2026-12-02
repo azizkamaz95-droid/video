@@ -1,0 +1,222 @@
+{
+ "title": "Nuque et posture",
+ "tail": 0.7,
+ "bpm": 120,
+ "style": "drive",
+ "music_lufs": -29.5,
+ "duck_db": -6.0,
+ "science_db": -3.0,
+ "science": [],
+ "hits": [
+  9.88,
+  51.61
+ ],
+ "blocks": [
+  {
+   "type": "myth",
+   "start": 0.0,
+   "end": 17.7
+  },
+  {
+   "type": "body",
+   "start": 17.7,
+   "end": 71.4
+  },
+  {
+   "type": "outro",
+   "start": 71.4,
+   "end": 74.74
+  }
+ ],
+ "sfx": [
+  [
+   "whoosh_in",
+   0.1
+  ],
+  [
+   "tick",
+   0.34
+  ],
+  [
+   "whoosh",
+   2.8
+  ],
+  [
+   "tick",
+   2.98
+  ],
+  [
+   "pop",
+   5.0
+  ],
+  [
+   "tick",
+   5.15
+  ],
+  [
+   "click",
+   9.5
+  ],
+  [
+   "tick",
+   9.58
+  ],
+  [
+   "thump",
+   9.88
+  ],
+  [
+   "whoosh",
+   11.3
+  ],
+  [
+   "tick",
+   11.41
+  ],
+  [
+   "pop",
+   14.0
+  ],
+  [
+   "tick",
+   14.73
+  ],
+  [
+   "battement-lent",
+   16.78
+  ],
+  [
+   "click",
+   17.7
+  ],
+  [
+   "tick",
+   17.98
+  ],
+  [
+   "whoosh",
+   20.7
+  ],
+  [
+   "tick",
+   20.79
+  ],
+  [
+   "pop",
+   24.7
+  ],
+  [
+   "tick",
+   24.72
+  ],
+  [
+   "click",
+   26.9
+  ],
+  [
+   "tick",
+   26.97
+  ],
+  [
+   "whoosh",
+   28.7
+  ],
+  [
+   "tick",
+   28.73
+  ],
+  [
+   "pop",
+   30.5
+  ],
+  [
+   "tick",
+   30.57
+  ],
+  [
+   "check",
+   30.57
+  ],
+  [
+   "click",
+   33.4
+  ],
+  [
+   "tick",
+   33.57
+  ],
+  [
+   "notification",
+   34.5
+  ],
+  [
+   "tick",
+   37.08
+  ],
+  [
+   "whoosh",
+   37.3
+  ],
+  [
+   "pop",
+   41.4
+  ],
+  [
+   "tick",
+   41.48
+  ],
+  [
+   "click",
+   46.3
+  ],
+  [
+   "tick",
+   46.61
+  ],
+  [
+   "whoosh",
+   49.6
+  ],
+  [
+   "tick",
+   50.3
+  ],
+  [
+   "thump",
+   51.61
+  ],
+  [
+   "pop",
+   54.6
+  ],
+  [
+   "tick",
+   54.63
+  ],
+  [
+   "click",
+   57.1
+  ],
+  [
+   "tick",
+   57.2
+  ],
+  [
+   "whoosh",
+   64.2
+  ],
+  [
+   "tick",
+   64.74
+  ],
+  [
+   "shimmer",
+   71.55
+  ]
+ ],
+ "music_file": "assets/music/motivation-quotidienne.mp3",
+ "music_loop": [
+  0.0,
+  48.0
+ ]
+}
