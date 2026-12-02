@@ -1,0 +1,75 @@
+{
+ "voice": "fr-FR-Chirp3-HD-Iapetus",
+ "rate": 1.0,
+ "lead": 0.15,
+ "max_gap": 0.5,
+ "sentences": [
+  {
+   "id": "s01",
+   "text": "Tu termines ta journée avec la nuque toute tendue ? Tu tournes la tête et tu sens que ça tire ? Et tu penses qu'il faut absolument te tenir droit toute la journée pour régler le problème ?",
+   "pause": 0.6
+  },
+  {
+   "id": "s02",
+   "text": "Eh bien, pas forcément !",
+   "pause": 0.6
+  },
+  {
+   "id": "s03",
+   "text": "Le problème, ce n'est pas toujours ta posture. C'est aussi le fait de rester longtemps dans la même position, sans bouger.",
+   "pause": 0.6
+  },
+  {
+   "id": "s04",
+   "text": "Alors, voici une petite astuce à tester dès aujourd'hui.",
+   "pause": 0.6
+  },
+  {
+   "id": "s05",
+   "text": "Toutes les trente à soixante minutes, prends une petite pause de mouvement. Pas besoin de faire une séance de sport !",
+   "pause": 0.6
+  },
+  {
+   "id": "s06",
+   "text": "Lève-toi, marche quelques instants, fais doucement rouler tes épaules et tourne la tête de chaque côté, sans forcer.",
+   "pause": 0.6
+  },
+  {
+   "id": "s07",
+   "text": "Et si tu travailles sur ton téléphone, essaie de le remonter un peu plus près de la hauteur de tes yeux, plutôt que de garder la tête penchée pendant de longues minutes.",
+   "pause": 0.6
+  },
+  {
+   "id": "s08",
+   "text": "Le plus important, ce n'est pas de trouver la posture parfaite et de la garder toute la journée.",
+   "pause": 0.5
+  },
+  {
+   "id": "s09",
+   "text": "C'est de donner régulièrement à ton corps l'occasion de bouger.",
+   "pause": 0.6
+  },
+  {
+   "id": "s10",
+   "text": "Alors, la prochaine fois que tu sens ta nuque se raidir, ne reste pas figé à chercher la position idéale. Fais une petite pause et bouge doucement.",
+   "pause": 0.6,
+   "take": 2
+  },
+  {
+   "id": "s11",
+   "text": "Si la douleur est forte, persistante ou accompagnée de symptômes inhabituels, demande conseil à un professionnel de santé.",
+   "pause": 0.6
+  },
+  {
+   "id": "s12",
+   "text": "Si tu veux d'autres astuces simples pour prendre soin de toi au quotidien, abonne-toi. On avance ensemble, un petit pas à la fois.",
+   "pause": 0.4
+  },
+  {
+   "id": "s13",
+   "text": "Retrouve-nous sur calibodi.com !",
+   "pause": 0.3,
+   "say": "Retrouve-nous sur CaliBodi point com !"
+  }
+ ]
+}

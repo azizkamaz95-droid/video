@@ -337,6 +337,16 @@
    "value": "davwaʁ",
    "auto": true,
    "tested": "ipa 2/3"
+  },
+  "lève-toi": {
+   "mode": "raw",
+   "auto": true
+  },
+  "l'occasion": {
+   "mode": "ipa",
+   "value": "lɔkazjɔ̃",
+   "auto": true,
+   "tested": "ipa 3/3"
   }
  }
 }
