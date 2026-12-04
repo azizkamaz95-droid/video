@@ -1,0 +1,1051 @@
+{
+ "duration": 67.095,
+ "words": [
+  {
+   "word": "Il",
+   "start": 0.192,
+   "end": 0.289
+  },
+  {
+   "word": "est",
+   "start": 0.353,
+   "end": 0.417
+  },
+  {
+   "word": "15",
+   "start": 0.417,
+   "end": 0.674
+  },
+  {
+   "word": "ou",
+   "start": 0.674,
+   "end": 0.69
+  },
+  {
+   "word": "16",
+   "start": 0.69,
+   "end": 0.915
+  },
+  {
+   "word": "heures,",
+   "start": 0.915,
+   "end": 1.124
+  },
+  {
+   "word": "tu",
+   "start": 1.622,
+   "end": 1.782
+  },
+  {
+   "word": "commences",
+   "start": 1.782,
+   "end": 2.039
+  },
+  {
+   "word": "à",
+   "start": 2.039,
+   "end": 2.12
+  },
+  {
+   "word": "avoir",
+   "start": 2.12,
+   "end": 2.441
+  },
+  {
+   "word": "un",
+   "start": 2.441,
+   "end": 2.585
+  },
+  {
+   "word": "gros",
+   "start": 2.585,
+   "end": 2.746
+  },
+  {
+   "word": "coup",
+   "start": 2.826,
+   "end": 2.907
+  },
+  {
+   "word": "de",
+   "start": 2.907,
+   "end": 2.987
+  },
+  {
+   "word": "fatigue",
+   "start": 2.987,
+   "end": 3.324
+  },
+  {
+   "word": "et",
+   "start": 3.324,
+   "end": 3.421
+  },
+  {
+   "word": "tu",
+   "start": 3.421,
+   "end": 3.565
+  },
+  {
+   "word": "as",
+   "start": 3.565,
+   "end": 3.645
+  },
+  {
+   "word": "une",
+   "start": 3.645,
+   "end": 3.79
+  },
+  {
+   "word": "seule",
+   "start": 3.79,
+   "end": 3.967
+  },
+  {
+   "word": "envie:",
+   "start": 3.967,
+   "end": 4.24
+  },
+  {
+   "word": "manger",
+   "start": 4.673,
+   "end": 4.995
+  },
+  {
+   "word": "du",
+   "start": 4.995,
+   "end": 5.075
+  },
+  {
+   "word": "chocolat,",
+   "start": 5.075,
+   "end": 5.444
+  },
+  {
+   "word": "des",
+   "start": 5.958,
+   "end": 6.119
+  },
+  {
+   "word": "biscuits,",
+   "start": 6.119,
+   "end": 6.472
+  },
+  {
+   "word": "ou",
+   "start": 6.858,
+   "end": 6.922
+  },
+  {
+   "word": "quelque",
+   "start": 6.922,
+   "end": 7.243
+  },
+  {
+   "word": "chose",
+   "start": 7.243,
+   "end": 7.404
+  },
+  {
+   "word": "de",
+   "start": 7.404,
+   "end": 7.484
+  },
+  {
+   "word": "sucré?",
+   "start": 7.484,
+   "end": 7.773
+  },
+  {
+   "word": "Tu",
+   "start": 8.608,
+   "end": 8.689
+  },
+  {
+   "word": "te",
+   "start": 8.689,
+   "end": 8.849
+  },
+  {
+   "word": "dis",
+   "start": 8.849,
+   "end": 9.01
+  },
+  {
+   "word": "que",
+   "start": 9.01,
+   "end": 9.09
+  },
+  {
+   "word": "tu",
+   "start": 9.122,
+   "end": 9.251
+  },
+  {
+   "word": "manques",
+   "start": 9.251,
+   "end": 9.428
+  },
+  {
+   "word": "de",
+   "start": 9.492,
+   "end": 9.572
+  },
+  {
+   "word": "volonté?",
+   "start": 9.572,
+   "end": 9.942
+  },
+  {
+   "word": "Attends,",
+   "start": 10.632,
+   "end": 10.905
+  },
+  {
+   "word": "parce",
+   "start": 11.259,
+   "end": 11.5
+  },
+  {
+   "word": "que",
+   "start": 11.5,
+   "end": 11.58
+  },
+  {
+   "word": "le",
+   "start": 11.58,
+   "end": 11.66
+  },
+  {
+   "word": "problème",
+   "start": 11.66,
+   "end": 12.062
+  },
+  {
+   "word": "vient",
+   "start": 12.062,
+   "end": 12.222
+  },
+  {
+   "word": "peut-être",
+   "start": 12.222,
+   "end": 12.656
+  },
+  {
+   "word": "de",
+   "start": 12.656,
+   "end": 12.784
+  },
+  {
+   "word": "ton",
+   "start": 12.784,
+   "end": 12.945
+  },
+  {
+   "word": "déjeuner!",
+   "start": 12.945,
+   "end": 13.315
+  },
+  {
+   "word": "Si",
+   "start": 14.15,
+   "end": 14.23
+  },
+  {
+   "word": "ton",
+   "start": 14.23,
+   "end": 14.391
+  },
+  {
+   "word": "repas",
+   "start": 14.391,
+   "end": 14.712
+  },
+  {
+   "word": "était",
+   "start": 14.728,
+   "end": 14.872
+  },
+  {
+   "word": "trop",
+   "start": 14.872,
+   "end": 15.113
+  },
+  {
+   "word": "léger",
+   "start": 15.113,
+   "end": 15.435
+  },
+  {
+   "word": "ou",
+   "start": 15.531,
+   "end": 15.595
+  },
+  {
+   "word": "qu'il",
+   "start": 15.595,
+   "end": 15.708
+  },
+  {
+   "word": "ne",
+   "start": 15.708,
+   "end": 15.836
+  },
+  {
+   "word": "t'a",
+   "start": 15.836,
+   "end": 15.997
+  },
+  {
+   "word": "pas",
+   "start": 15.997,
+   "end": 16.077
+  },
+  {
+   "word": "suffisamment",
+   "start": 16.077,
+   "end": 16.639
+  },
+  {
+   "word": "rassasié,",
+   "start": 16.639,
+   "end": 17.089
+  },
+  {
+   "word": "tu",
+   "start": 17.603,
+   "end": 17.764
+  },
+  {
+   "word": "peux",
+   "start": 17.764,
+   "end": 17.94
+  },
+  {
+   "word": "avoir",
+   "start": 17.94,
+   "end": 18.101
+  },
+  {
+   "word": "faim",
+   "start": 18.165,
+   "end": 18.326
+  },
+  {
+   "word": "quelques",
+   "start": 18.326,
+   "end": 18.663
+  },
+  {
+   "word": "heures",
+   "start": 18.663,
+   "end": 18.792
+  },
+  {
+   "word": "plus",
+   "start": 18.808,
+   "end": 18.968
+  },
+  {
+   "word": "tard.",
+   "start": 18.968,
+   "end": 19.161
+  },
+  {
+   "word": "Et",
+   "start": 19.787,
+   "end": 19.852
+  },
+  {
+   "word": "quand",
+   "start": 19.852,
+   "end": 20.012
+  },
+  {
+   "word": "tu",
+   "start": 20.012,
+   "end": 20.109
+  },
+  {
+   "word": "es",
+   "start": 20.109,
+   "end": 20.173
+  },
+  {
+   "word": "fatigué,",
+   "start": 20.173,
+   "end": 20.735
+  },
+  {
+   "word": "les",
+   "start": 20.976,
+   "end": 21.153
+  },
+  {
+   "word": "aliments",
+   "start": 21.153,
+   "end": 21.458
+  },
+  {
+   "word": "sucrés",
+   "start": 21.458,
+   "end": 21.859
+  },
+  {
+   "word": "peuvent",
+   "start": 21.859,
+   "end": 22.1
+  },
+  {
+   "word": "devenir",
+   "start": 22.1,
+   "end": 22.373
+  },
+  {
+   "word": "encore",
+   "start": 22.437,
+   "end": 22.727
+  },
+  {
+   "word": "plus",
+   "start": 22.743,
+   "end": 22.903
+  },
+  {
+   "word": "attirants.",
+   "start": 22.919,
+   "end": 23.273
+  },
+  {
+   "word": "Alors",
+   "start": 24.044,
+   "end": 24.204
+  },
+  {
+   "word": "voici",
+   "start": 24.22,
+   "end": 24.509
+  },
+  {
+   "word": "3",
+   "start": 24.509,
+   "end": 24.831
+  },
+  {
+   "word": "petites",
+   "start": 24.831,
+   "end": 25.088
+  },
+  {
+   "word": "astuces",
+   "start": 25.088,
+   "end": 25.489
+  },
+  {
+   "word": "à",
+   "start": 25.489,
+   "end": 25.553
+  },
+  {
+   "word": "tester.",
+   "start": 25.553,
+   "end": 25.843
+  },
+  {
+   "word": "Premièrement,",
+   "start": 26.517,
+   "end": 26.999
+  },
+  {
+   "word": "ajoute",
+   "start": 27.337,
+   "end": 27.578
+  },
+  {
+   "word": "une",
+   "start": 27.578,
+   "end": 27.674
+  },
+  {
+   "word": "bonne",
+   "start": 27.722,
+   "end": 27.883
+  },
+  {
+   "word": "source",
+   "start": 27.883,
+   "end": 28.124
+  },
+  {
+   "word": "de",
+   "start": 28.124,
+   "end": 28.204
+  },
+  {
+   "word": "protéines",
+   "start": 28.285,
+   "end": 28.622
+  },
+  {
+   "word": "à",
+   "start": 28.622,
+   "end": 28.686
+  },
+  {
+   "word": "ton",
+   "start": 28.686,
+   "end": 28.847
+  },
+  {
+   "word": "déjeuner:",
+   "start": 28.847,
+   "end": 29.217
+  },
+  {
+   "word": "des",
+   "start": 29.731,
+   "end": 29.924
+  },
+  {
+   "word": "œufs,",
+   "start": 30.068,
+   "end": 30.1
+  },
+  {
+   "word": "du",
+   "start": 30.454,
+   "end": 30.663
+  },
+  {
+   "word": "poulet,",
+   "start": 30.695,
+   "end": 30.936
+  },
+  {
+   "word": "du",
+   "start": 31.338,
+   "end": 31.498
+  },
+  {
+   "word": "poisson",
+   "start": 31.498,
+   "end": 31.9
+  },
+  {
+   "word": "ou",
+   "start": 31.996,
+   "end": 32.061
+  },
+  {
+   "word": "des",
+   "start": 32.061,
+   "end": 32.141
+  },
+  {
+   "word": "lentilles.",
+   "start": 32.141,
+   "end": 32.51
+  },
+  {
+   "word": "Deuxièmement,",
+   "start": 33.426,
+   "end": 33.957
+  },
+  {
+   "word": "pense",
+   "start": 34.471,
+   "end": 34.663
+  },
+  {
+   "word": "aux",
+   "start": 34.728,
+   "end": 34.824
+  },
+  {
+   "word": "fibres",
+   "start": 34.824,
+   "end": 35.21
+  },
+  {
+   "word": "avec",
+   "start": 35.21,
+   "end": 35.354
+  },
+  {
+   "word": "des",
+   "start": 35.354,
+   "end": 35.515
+  },
+  {
+   "word": "légumes,",
+   "start": 35.515,
+   "end": 35.885
+  },
+  {
+   "word": "des",
+   "start": 36.158,
+   "end": 36.238
+  },
+  {
+   "word": "fruits",
+   "start": 36.318,
+   "end": 36.672
+  },
+  {
+   "word": "ou",
+   "start": 36.977,
+   "end": 37.041
+  },
+  {
+   "word": "des",
+   "start": 37.041,
+   "end": 37.122
+  },
+  {
+   "word": "féculents",
+   "start": 37.122,
+   "end": 37.604
+  },
+  {
+   "word": "complets.",
+   "start": 37.604,
+   "end": 37.813
+  },
+  {
+   "word": "Ils",
+   "start": 38.423,
+   "end": 38.471
+  },
+  {
+   "word": "contribuent",
+   "start": 38.488,
+   "end": 38.986
+  },
+  {
+   "word": "à",
+   "start": 38.986,
+   "end": 39.034
+  },
+  {
+   "word": "te",
+   "start": 39.13,
+   "end": 39.243
+  },
+  {
+   "word": "rassasier.",
+   "start": 39.243,
+   "end": 39.66
+  },
+  {
+   "word": "Et",
+   "start": 40.432,
+   "end": 40.496
+  },
+  {
+   "word": "troisièmement,",
+   "start": 40.496,
+   "end": 41.026
+  },
+  {
+   "word": "prévois",
+   "start": 41.38,
+   "end": 41.717
+  },
+  {
+   "word": "une",
+   "start": 41.717,
+   "end": 41.862
+  },
+  {
+   "word": "collation",
+   "start": 41.862,
+   "end": 42.263
+  },
+  {
+   "word": "si",
+   "start": 42.263,
+   "end": 42.424
+  },
+  {
+   "word": "tu",
+   "start": 42.424,
+   "end": 42.537
+  },
+  {
+   "word": "as",
+   "start": 42.601,
+   "end": 42.665
+  },
+  {
+   "word": "faim",
+   "start": 42.665,
+   "end": 42.778
+  },
+  {
+   "word": "dans",
+   "start": 42.778,
+   "end": 42.89
+  },
+  {
+   "word": "l'après-midi.",
+   "start": 42.89,
+   "end": 43.356
+  },
+  {
+   "word": "Par",
+   "start": 43.87,
+   "end": 43.967
+  },
+  {
+   "word": "exemple,",
+   "start": 43.967,
+   "end": 44.384
+  },
+  {
+   "word": "un",
+   "start": 44.85,
+   "end": 44.915
+  },
+  {
+   "word": "yaourt",
+   "start": 44.915,
+   "end": 45.236
+  },
+  {
+   "word": "nature",
+   "start": 45.236,
+   "end": 45.509
+  },
+  {
+   "word": "avec",
+   "start": 45.573,
+   "end": 45.734
+  },
+  {
+   "word": "un",
+   "start": 45.734,
+   "end": 45.798
+  },
+  {
+   "word": "fruit",
+   "start": 45.879,
+   "end": 46.055
+  },
+  {
+   "word": "et",
+   "start": 46.055,
+   "end": 46.2
+  },
+  {
+   "word": "quelques",
+   "start": 46.2,
+   "end": 46.537
+  },
+  {
+   "word": "amandes.",
+   "start": 46.537,
+   "end": 46.81
+  },
+  {
+   "word": "Et",
+   "start": 47.582,
+   "end": 47.646
+  },
+  {
+   "word": "surtout,",
+   "start": 47.646,
+   "end": 48.016
+  },
+  {
+   "word": "arrête",
+   "start": 48.546,
+   "end": 48.771
+  },
+  {
+   "word": "de",
+   "start": 48.771,
+   "end": 48.851
+  },
+  {
+   "word": "culpabiliser",
+   "start": 48.931,
+   "end": 49.574
+  },
+  {
+   "word": "parce",
+   "start": 49.654,
+   "end": 49.815
+  },
+  {
+   "word": "que",
+   "start": 49.815,
+   "end": 49.895
+  },
+  {
+   "word": "tu",
+   "start": 49.895,
+   "end": 50.072
+  },
+  {
+   "word": "as",
+   "start": 50.072,
+   "end": 50.153
+  },
+  {
+   "word": "envie",
+   "start": 50.153,
+   "end": 50.297
+  },
+  {
+   "word": "de",
+   "start": 50.297,
+   "end": 50.458
+  },
+  {
+   "word": "sucre.",
+   "start": 50.458,
+   "end": 50.811
+  },
+  {
+   "word": "Le",
+   "start": 51.583,
+   "end": 51.743
+  },
+  {
+   "word": "but,",
+   "start": 51.743,
+   "end": 52.097
+  },
+  {
+   "word": "ce",
+   "start": 52.306,
+   "end": 52.354
+  },
+  {
+   "word": "n'est",
+   "start": 52.402,
+   "end": 52.547
+  },
+  {
+   "word": "pas",
+   "start": 52.547,
+   "end": 52.66
+  },
+  {
+   "word": "de",
+   "start": 52.66,
+   "end": 52.788
+  },
+  {
+   "word": "supprimer",
+   "start": 52.788,
+   "end": 53.191
+  },
+  {
+   "word": "toutes",
+   "start": 53.271,
+   "end": 53.432
+  },
+  {
+   "word": "tes",
+   "start": 53.513,
+   "end": 53.673
+  },
+  {
+   "word": "envies,",
+   "start": 53.69,
+   "end": 53.963
+  },
+  {
+   "word": "c'est",
+   "start": 54.559,
+   "end": 54.639
+  },
+  {
+   "word": "d'éviter",
+   "start": 54.719,
+   "end": 55.122
+  },
+  {
+   "word": "de",
+   "start": 55.122,
+   "end": 55.202
+  },
+  {
+   "word": "passer",
+   "start": 55.202,
+   "end": 55.444
+  },
+  {
+   "word": "ta",
+   "start": 55.444,
+   "end": 55.605
+  },
+  {
+   "word": "journée",
+   "start": 55.605,
+   "end": 55.943
+  },
+  {
+   "word": "à",
+   "start": 55.943,
+   "end": 56.007
+  },
+  {
+   "word": "lutter",
+   "start": 56.007,
+   "end": 56.248
+  },
+  {
+   "word": "contre",
+   "start": 56.248,
+   "end": 56.474
+  },
+  {
+   "word": "ta",
+   "start": 56.49,
+   "end": 56.651
+  },
+  {
+   "word": "faim.",
+   "start": 56.651,
+   "end": 56.779
+  },
+  {
+   "word": "Si",
+   "start": 57.616,
+   "end": 57.697
+  },
+  {
+   "word": "tu",
+   "start": 57.729,
+   "end": 57.858
+  },
+  {
+   "word": "veux",
+   "start": 57.858,
+   "end": 57.97
+  },
+  {
+   "word": "d'autres",
+   "start": 58.018,
+   "end": 58.437
+  },
+  {
+   "word": "astuces",
+   "start": 58.437,
+   "end": 58.743
+  },
+  {
+   "word": "simples",
+   "start": 58.743,
+   "end": 59.145
+  },
+  {
+   "word": "pour",
+   "start": 59.145,
+   "end": 59.306
+  },
+  {
+   "word": "mieux",
+   "start": 59.306,
+   "end": 59.467
+  },
+  {
+   "word": "manger",
+   "start": 59.499,
+   "end": 59.756
+  },
+  {
+   "word": "et",
+   "start": 59.805,
+   "end": 59.837
+  },
+  {
+   "word": "prendre",
+   "start": 59.95,
+   "end": 60.159
+  },
+  {
+   "word": "soin",
+   "start": 60.271,
+   "end": 60.432
+  },
+  {
+   "word": "de",
+   "start": 60.432,
+   "end": 60.513
+  },
+  {
+   "word": "toi,",
+   "start": 60.593,
+   "end": 60.722
+  },
+  {
+   "word": "abonne-toi.",
+   "start": 61.092,
+   "end": 61.527
+  },
+  {
+   "word": "On",
+   "start": 62.138,
+   "end": 62.219
+  },
+  {
+   "word": "avance",
+   "start": 62.219,
+   "end": 62.541
+  },
+  {
+   "word": "ensemble,",
+   "start": 62.541,
+   "end": 62.895
+  },
+  {
+   "word": "un",
+   "start": 63.265,
+   "end": 63.329
+  },
+  {
+   "word": "petit",
+   "start": 63.329,
+   "end": 63.57
+  },
+  {
+   "word": "pas",
+   "start": 63.651,
+   "end": 63.747
+  },
+  {
+   "word": "à",
+   "start": 63.747,
+   "end": 63.764
+  },
+  {
+   "word": "la",
+   "start": 63.764,
+   "end": 63.892
+  },
+  {
+   "word": "fois.",
+   "start": 63.892,
+   "end": 64.102
+  },
+  {
+   "word": "Retrouve-nous",
+   "start": 64.697,
+   "end": 65.099
+  },
+  {
+   "word": "sur",
+   "start": 65.099,
+   "end": 65.244
+  },
+  {
+   "word": "kalibody.com.",
+   "start": 65.308,
+   "end": 66.435
+  }
+ ],
+ "text": "Il est 15 ou 16 heures, tu commences à avoir un gros coup de fatigue et tu as une seule envie: manger du chocolat, des biscuits, ou quelque chose de sucré? Tu te dis que tu manques de volonté? Attends, parce que le problème vient peut-être de ton déjeuner! Si ton repas était trop léger ou qu'il ne t'a pas suffisamment rassasié, tu peux avoir faim quelques heures plus tard. Et quand tu es fatigué, les aliments sucrés peuvent devenir encore plus attirants. Alors voici 3 petites astuces à tester. Premièrement, ajoute une bonne source de protéines à ton déjeuner: des œufs, du poulet, du poisson ou des lentilles. Deuxièmement, pense aux fibres avec des légumes, des fruits ou des féculents complets. Ils contribuent à te rassasier. Et troisièmement, prévois une collation si tu as faim dans l'après-midi. Par exemple, un yaourt nature avec un fruit et quelques amandes. Et surtout, arrête de culpabiliser parce que tu as envie de sucre. Le but, ce n'est pas de supprimer toutes tes envies, c'est d'éviter de passer ta journée à lutter contre ta faim. Si tu veux d'autres astuces simples pour mieux manger et prendre soin de toi, abonne-toi. On avance ensemble, un petit pas à la fois. Retrouve-nous sur kalibody.com."
+}

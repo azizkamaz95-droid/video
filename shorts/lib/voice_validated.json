@@ -347,6 +347,11 @@
    "value": "lɔkazjɔ̃",
    "auto": true,
    "tested": "ipa 3/3"
+  },
+  "d'éviter": {
+   "mode": "ipa",
+   "value": "devite",
+   "auto": true
   }
  }
 }
