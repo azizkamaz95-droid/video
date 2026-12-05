@@ -352,6 +352,16 @@
    "mode": "ipa",
    "value": "devite",
    "auto": true
+  },
+  "t'oblige": {
+   "mode": "respell",
+   "value": "toblige",
+   "auto": true,
+   "tested": "collé 0/3"
+  },
+  "ressers": {
+   "mode": "ipa",
+   "value": "ʁəsɛʁ"
   }
  }
 }

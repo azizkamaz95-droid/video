@@ -1,0 +1,71 @@
+{
+ "voice": "fr-FR-Chirp3-HD-Iapetus",
+ "rate": 1.0,
+ "lead": 0.15,
+ "max_gap": 0.5,
+ "sentences": [
+  {
+   "id": "s01",
+   "text": "Tu termines ton assiette en cinq minutes et, juste après, tu as encore envie de manger ? Tu te ressers parfois alors que tu viens à peine de finir ton repas ?",
+   "pause": 0.6,
+   "take": 5,
+   "say": "Tu termines ton assiette en cinq minutes et, juste après, tu as encore envie de manger ? Tu te resserre parfois alors que tu viens à peine de finir ton repas ?"
+  },
+  {
+   "id": "s02",
+   "text": "Et si le problème venait simplement de ta vitesse pour manger ?",
+   "pause": 0.6
+  },
+  {
+   "id": "s03",
+   "text": "Attention, ce n'est pas forcément parce que tu manques de volonté ou que tu as un gros appétit.",
+   "pause": 0.6
+  },
+  {
+   "id": "s04",
+   "text": "Quand tu manges très vite, tu laisses moins de temps à ton cerveau pour recevoir les signaux de satiété envoyés par ton corps.",
+   "pause": 0.6
+  },
+  {
+   "id": "s05",
+   "text": "Alors, voici une petite astuce à tester dès ton prochain repas.",
+   "pause": 0.6
+  },
+  {
+   "id": "s06",
+   "text": "Première chose : pose tes couverts entre quelques bouchées. Ça peut paraître tout bête, mais ça t'oblige à ralentir.",
+   "pause": 0.6
+  },
+  {
+   "id": "s07",
+   "text": "Deuxième chose : prends le temps de bien mâcher et évite de manger systématiquement devant ton téléphone ou la télévision.",
+   "pause": 0.6
+  },
+  {
+   "id": "s08",
+   "text": "Et troisième chose : essaie de faire durer ton repas au lieu de vouloir terminer ton assiette le plus rapidement possible.",
+   "pause": 0.6
+  },
+  {
+   "id": "s09",
+   "text": "Tu n'as pas besoin de manger moins pour commencer. Essaie déjà de manger plus tranquillement et observe la différence.",
+   "pause": 0.6
+  },
+  {
+   "id": "s10",
+   "text": "Parce que parfois, le problème n'est pas ce que tu manges… mais la façon dont tu le manges.",
+   "pause": 0.6
+  },
+  {
+   "id": "s11",
+   "text": "Si tu veux d'autres astuces simples pour mieux manger et prendre soin de toi, abonne-toi. On avance ensemble, un petit pas à la fois.",
+   "pause": 0.4
+  },
+  {
+   "id": "s12",
+   "text": "Retrouve-nous sur calibodi.com !",
+   "pause": 0.3,
+   "say": "Retrouve-nous sur CaliBodi point com !"
+  }
+ ]
+}
