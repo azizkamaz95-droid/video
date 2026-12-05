@@ -53,7 +53,7 @@ duration 66.02s · bpm 120 · 60 kicks
   sfx check       59.32 ->  59.47  -13.1 dB vs voice (lowered -5.1 dB) · own file
   sfx click       60.20 ->  60.10  -18.3 dB vs voice (lowered -10.3 dB, word attack) · own file
   sfx tick        60.28 ->  60.18  -17.5 dB vs voice (lowered -7.5 dB) · own file
-  sfx shimmer     62.90 ->  63.05  dropped (would mask a word) · own file
-voice -13.5 LUFS · music -29.5 LUFS · sfx -31.7 LUFS · mix -13.6 LUFS
+  sfx shimmer     64.90 ->  64.90   -8.0 dB vs voice · in a breath · own file
+voice -13.5 LUFS · music -29.5 LUFS · sfx -30.2 LUFS · mix -13.6 LUFS
 speech band (300-3400 Hz) while talking: voice is 21.0 dB above the music
 music in pauses: -30.3 dBFS · voice while talking: -15.0 dBFS
