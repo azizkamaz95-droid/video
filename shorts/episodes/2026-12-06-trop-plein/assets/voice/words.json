@@ -1,0 +1,1427 @@
+{
+ "duration": 74.299,
+ "words": [
+  {
+   "i": 0,
+   "word": "Tu",
+   "start": 0.176,
+   "end": 0.305
+  },
+  {
+   "i": 1,
+   "word": "as",
+   "start": 0.305,
+   "end": 0.353
+  },
+  {
+   "i": 2,
+   "word": "une",
+   "start": 0.353,
+   "end": 0.497
+  },
+  {
+   "i": 3,
+   "word": "liste",
+   "start": 0.497,
+   "end": 0.738
+  },
+  {
+   "i": 4,
+   "word": "de",
+   "start": 0.738,
+   "end": 0.819
+  },
+  {
+   "i": 5,
+   "word": "dix",
+   "start": 0.899,
+   "end": 0.979
+  },
+  {
+   "i": 6,
+   "word": "choses",
+   "start": 0.979,
+   "end": 1.236
+  },
+  {
+   "i": 7,
+   "word": "à",
+   "start": 1.236,
+   "end": 1.301
+  },
+  {
+   "i": 8,
+   "word": "faire,",
+   "start": 1.301,
+   "end": 1.525
+  },
+  {
+   "i": 9,
+   "word": "mais",
+   "start": 2.104,
+   "end": 2.28
+  },
+  {
+   "i": 10,
+   "word": "à",
+   "start": 2.28,
+   "end": 2.296
+  },
+  {
+   "i": 11,
+   "word": "la",
+   "start": 2.296,
+   "end": 2.425
+  },
+  {
+   "i": 12,
+   "word": "fin",
+   "start": 2.425,
+   "end": 2.586
+  },
+  {
+   "i": 13,
+   "word": "de",
+   "start": 2.586,
+   "end": 2.618
+  },
+  {
+   "i": 14,
+   "word": "la",
+   "start": 2.618,
+   "end": 2.698
+  },
+  {
+   "i": 15,
+   "word": "journée,",
+   "start": 2.698,
+   "end": 2.987
+  },
+  {
+   "i": 16,
+   "word": "tu",
+   "start": 2.987,
+   "end": 3.083
+  },
+  {
+   "i": 17,
+   "word": "n'en",
+   "start": 3.083,
+   "end": 3.244
+  },
+  {
+   "i": 18,
+   "word": "as",
+   "start": 3.244,
+   "end": 3.308
+  },
+  {
+   "i": 19,
+   "word": "terminé",
+   "start": 3.308,
+   "end": 3.726
+  },
+  {
+   "i": 20,
+   "word": "aucune ?",
+   "start": 3.726,
+   "end": 3.999
+  },
+  {
+   "i": 21,
+   "word": "Tu",
+   "start": 4.593,
+   "end": 4.754
+  },
+  {
+   "i": 22,
+   "word": "passes",
+   "start": 4.754,
+   "end": 4.995
+  },
+  {
+   "i": 23,
+   "word": "ton",
+   "start": 4.995,
+   "end": 5.155
+  },
+  {
+   "i": 24,
+   "word": "temps",
+   "start": 5.155,
+   "end": 5.3
+  },
+  {
+   "i": 25,
+   "word": "à",
+   "start": 5.332,
+   "end": 5.396
+  },
+  {
+   "i": 26,
+   "word": "réfléchir",
+   "start": 5.396,
+   "end": 5.894
+  },
+  {
+   "i": 27,
+   "word": "à",
+   "start": 5.894,
+   "end": 5.959
+  },
+  {
+   "i": 28,
+   "word": "ce",
+   "start": 5.959,
+   "end": 6.039
+  },
+  {
+   "i": 29,
+   "word": "que",
+   "start": 6.039,
+   "end": 6.119
+  },
+  {
+   "i": 30,
+   "word": "tu",
+   "start": 6.151,
+   "end": 6.28
+  },
+  {
+   "i": 31,
+   "word": "dois",
+   "start": 6.28,
+   "end": 6.44
+  },
+  {
+   "i": 32,
+   "word": "faire,",
+   "start": 6.44,
+   "end": 6.73
+  },
+  {
+   "i": 33,
+   "word": "et",
+   "start": 7.179,
+   "end": 7.244
+  },
+  {
+   "i": 34,
+   "word": "pourtant",
+   "start": 7.324,
+   "end": 7.645
+  },
+  {
+   "i": 35,
+   "word": "tu",
+   "start": 7.645,
+   "end": 7.758
+  },
+  {
+   "i": 36,
+   "word": "n'arrives",
+   "start": 7.758,
+   "end": 8.031
+  },
+  {
+   "i": 37,
+   "word": "pas",
+   "start": 8.047,
+   "end": 8.143
+  },
+  {
+   "i": 38,
+   "word": "à",
+   "start": 8.143,
+   "end": 8.288
+  },
+  {
+   "i": 39,
+   "word": "commencer ?",
+   "start": 8.288,
+   "end": 8.657
+  },
+  {
+   "i": 40,
+   "word": "Et",
+   "start": 9.508,
+   "end": 9.573
+  },
+  {
+   "i": 41,
+   "word": "si",
+   "start": 9.573,
+   "end": 9.733
+  },
+  {
+   "i": 42,
+   "word": "ton",
+   "start": 9.733,
+   "end": 9.894
+  },
+  {
+   "i": 43,
+   "word": "problème,",
+   "start": 9.894,
+   "end": 10.424
+  },
+  {
+   "i": 44,
+   "word": "ce",
+   "start": 10.697,
+   "end": 10.793
+  },
+  {
+   "i": 45,
+   "word": "n'était",
+   "start": 10.793,
+   "end": 11.018
+  },
+  {
+   "i": 46,
+   "word": "pas",
+   "start": 11.098,
+   "end": 11.179
+  },
+  {
+   "i": 47,
+   "word": "la",
+   "start": 11.179,
+   "end": 11.227
+  },
+  {
+   "i": 48,
+   "word": "paresse,",
+   "start": 11.339,
+   "end": 11.693
+  },
+  {
+   "i": 49,
+   "word": "mais",
+   "start": 12.062,
+   "end": 12.142
+  },
+  {
+   "i": 50,
+   "word": "simplement",
+   "start": 12.142,
+   "end": 12.608
+  },
+  {
+   "i": 51,
+   "word": "le",
+   "start": 12.608,
+   "end": 12.705
+  },
+  {
+   "i": 52,
+   "word": "trop-plein",
+   "start": 12.705,
+   "end": 13.058
+  },
+  {
+   "i": 53,
+   "word": "dans",
+   "start": 13.058,
+   "end": 13.186
+  },
+  {
+   "i": 54,
+   "word": "ta",
+   "start": 13.186,
+   "end": 13.347
+  },
+  {
+   "i": 55,
+   "word": "tête ?",
+   "start": 13.347,
+   "end": 13.636
+  },
+  {
+   "i": 56,
+   "word": "Quand",
+   "start": 14.391,
+   "end": 14.471
+  },
+  {
+   "i": 57,
+   "word": "tu",
+   "start": 14.471,
+   "end": 14.648
+  },
+  {
+   "i": 58,
+   "word": "as",
+   "start": 14.648,
+   "end": 14.712
+  },
+  {
+   "i": 59,
+   "word": "trop",
+   "start": 14.712,
+   "end": 14.905
+  },
+  {
+   "i": 60,
+   "word": "de",
+   "start": 14.905,
+   "end": 15.034
+  },
+  {
+   "i": 61,
+   "word": "choses",
+   "start": 15.034,
+   "end": 15.291
+  },
+  {
+   "i": 62,
+   "word": "en",
+   "start": 15.291,
+   "end": 15.355
+  },
+  {
+   "i": 63,
+   "word": "tête,",
+   "start": 15.435,
+   "end": 15.644
+  },
+  {
+   "i": 64,
+   "word": "tu",
+   "start": 15.997,
+   "end": 16.238
+  },
+  {
+   "i": 65,
+   "word": "peux",
+   "start": 16.238,
+   "end": 16.399
+  },
+  {
+   "i": 66,
+   "word": "avoir",
+   "start": 16.415,
+   "end": 16.624
+  },
+  {
+   "i": 67,
+   "word": "du",
+   "start": 16.64,
+   "end": 16.752
+  },
+  {
+   "i": 68,
+   "word": "mal",
+   "start": 16.752,
+   "end": 16.977
+  },
+  {
+   "i": 69,
+   "word": "à",
+   "start": 16.977,
+   "end": 16.993
+  },
+  {
+   "i": 70,
+   "word": "savoir",
+   "start": 16.993,
+   "end": 17.363
+  },
+  {
+   "i": 71,
+   "word": "par",
+   "start": 17.363,
+   "end": 17.507
+  },
+  {
+   "i": 72,
+   "word": "quoi",
+   "start": 17.604,
+   "end": 17.668
+  },
+  {
+   "i": 73,
+   "word": "commencer.",
+   "start": 17.764,
+   "end": 18.134
+  },
+  {
+   "i": 74,
+   "word": "Résultat :",
+   "start": 18.728,
+   "end": 19.178
+  },
+  {
+   "i": 75,
+   "word": "tu",
+   "start": 19.692,
+   "end": 19.852
+  },
+  {
+   "i": 76,
+   "word": "repousses,",
+   "start": 19.852,
+   "end": 20.286
+  },
+  {
+   "i": 77,
+   "word": "tu",
+   "start": 20.575,
+   "end": 20.736
+  },
+  {
+   "i": 78,
+   "word": "culpabilises",
+   "start": 20.736,
+   "end": 21.426
+  },
+  {
+   "i": 79,
+   "word": "et",
+   "start": 21.796,
+   "end": 21.86
+  },
+  {
+   "i": 80,
+   "word": "tu",
+   "start": 21.86,
+   "end": 22.021
+  },
+  {
+   "i": 81,
+   "word": "te",
+   "start": 22.021,
+   "end": 22.149
+  },
+  {
+   "i": 82,
+   "word": "retrouves",
+   "start": 22.149,
+   "end": 22.519
+  },
+  {
+   "i": 83,
+   "word": "encore",
+   "start": 22.519,
+   "end": 22.808
+  },
+  {
+   "i": 84,
+   "word": "plus",
+   "start": 22.824,
+   "end": 22.952
+  },
+  {
+   "i": 85,
+   "word": "débordé.",
+   "start": 23.0,
+   "end": 23.354
+  },
+  {
+   "i": 86,
+   "word": "Alors,",
+   "start": 24.205,
+   "end": 24.382
+  },
+  {
+   "i": 87,
+   "word": "voici",
+   "start": 24.43,
+   "end": 24.767
+  },
+  {
+   "i": 88,
+   "word": "une",
+   "start": 24.767,
+   "end": 24.815
+  },
+  {
+   "i": 89,
+   "word": "astuce",
+   "start": 24.848,
+   "end": 25.137
+  },
+  {
+   "i": 90,
+   "word": "toute",
+   "start": 25.233,
+   "end": 25.394
+  },
+  {
+   "i": 91,
+   "word": "simple.",
+   "start": 25.394,
+   "end": 25.683
+  },
+  {
+   "i": 92,
+   "word": "Demain",
+   "start": 26.277,
+   "end": 26.469
+  },
+  {
+   "i": 93,
+   "word": "matin,",
+   "start": 26.517,
+   "end": 26.886
+  },
+  {
+   "i": 94,
+   "word": "prends",
+   "start": 26.918,
+   "end": 27.175
+  },
+  {
+   "i": 95,
+   "word": "une",
+   "start": 27.175,
+   "end": 27.319
+  },
+  {
+   "i": 96,
+   "word": "feuille",
+   "start": 27.319,
+   "end": 27.528
+  },
+  {
+   "i": 97,
+   "word": "et",
+   "start": 27.656,
+   "end": 27.721
+  },
+  {
+   "i": 98,
+   "word": "note",
+   "start": 27.753,
+   "end": 27.961
+  },
+  {
+   "i": 99,
+   "word": "tout",
+   "start": 28.041,
+   "end": 28.202
+  },
+  {
+   "i": 100,
+   "word": "ce",
+   "start": 28.202,
+   "end": 28.362
+  },
+  {
+   "i": 101,
+   "word": "que",
+   "start": 28.362,
+   "end": 28.443
+  },
+  {
+   "i": 102,
+   "word": "tu",
+   "start": 28.443,
+   "end": 28.619
+  },
+  {
+   "i": 103,
+   "word": "as",
+   "start": 28.619,
+   "end": 28.699
+  },
+  {
+   "i": 104,
+   "word": "à",
+   "start": 28.699,
+   "end": 28.763
+  },
+  {
+   "i": 105,
+   "word": "faire.",
+   "start": 28.763,
+   "end": 28.972
+  },
+  {
+   "i": 106,
+   "word": "Ensuite,",
+   "start": 29.662,
+   "end": 30.079
+  },
+  {
+   "i": 107,
+   "word": "choisis",
+   "start": 30.528,
+   "end": 30.769
+  },
+  {
+   "i": 108,
+   "word": "seulement",
+   "start": 30.769,
+   "end": 31.09
+  },
+  {
+   "i": 109,
+   "word": "trois",
+   "start": 31.09,
+   "end": 31.314
+  },
+  {
+   "i": 110,
+   "word": "priorités",
+   "start": 31.411,
+   "end": 31.892
+  },
+  {
+   "i": 111,
+   "word": "pour",
+   "start": 31.892,
+   "end": 32.036
+  },
+  {
+   "i": 112,
+   "word": "ta",
+   "start": 32.052,
+   "end": 32.213
+  },
+  {
+   "i": 113,
+   "word": "journée.",
+   "start": 32.213,
+   "end": 32.421
+  },
+  {
+   "i": 114,
+   "word": "Pas",
+   "start": 33.176,
+   "end": 33.336
+  },
+  {
+   "i": 115,
+   "word": "dix.",
+   "start": 33.336,
+   "end": 33.545
+  },
+  {
+   "i": 116,
+   "word": "Pas",
+   "start": 34.218,
+   "end": 34.379
+  },
+  {
+   "i": 117,
+   "word": "quinze.",
+   "start": 34.379,
+   "end": 34.652
+  },
+  {
+   "i": 118,
+   "word": "Trois.",
+   "start": 35.021,
+   "end": 35.229
+  },
+  {
+   "i": 119,
+   "word": "Et",
+   "start": 35.919,
+   "end": 35.983
+  },
+  {
+   "i": 120,
+   "word": "commence",
+   "start": 35.983,
+   "end": 36.288
+  },
+  {
+   "i": 121,
+   "word": "par",
+   "start": 36.384,
+   "end": 36.545
+  },
+  {
+   "i": 122,
+   "word": "la",
+   "start": 36.545,
+   "end": 36.625
+  },
+  {
+   "i": 123,
+   "word": "plus",
+   "start": 36.625,
+   "end": 36.866
+  },
+  {
+   "i": 124,
+   "word": "petite",
+   "start": 36.866,
+   "end": 37.122
+  },
+  {
+   "i": 125,
+   "word": "action",
+   "start": 37.122,
+   "end": 37.507
+  },
+  {
+   "i": 126,
+   "word": "possible.",
+   "start": 37.507,
+   "end": 37.876
+  },
+  {
+   "i": 127,
+   "word": "Tu",
+   "start": 38.63,
+   "end": 38.743
+  },
+  {
+   "i": 128,
+   "word": "dois",
+   "start": 38.743,
+   "end": 38.903
+  },
+  {
+   "i": 129,
+   "word": "reprendre",
+   "start": 38.903,
+   "end": 39.336
+  },
+  {
+   "i": 130,
+   "word": "le",
+   "start": 39.352,
+   "end": 39.433
+  },
+  {
+   "i": 131,
+   "word": "sport ?",
+   "start": 39.433,
+   "end": 39.721
+  },
+  {
+   "i": 132,
+   "word": "Prépare",
+   "start": 40.235,
+   "end": 40.572
+  },
+  {
+   "i": 133,
+   "word": "simplement",
+   "start": 40.636,
+   "end": 41.037
+  },
+  {
+   "i": 134,
+   "word": "tes",
+   "start": 41.037,
+   "end": 41.197
+  },
+  {
+   "i": 135,
+   "word": "vêtements.",
+   "start": 41.197,
+   "end": 41.47
+  },
+  {
+   "i": 136,
+   "word": "Tu",
+   "start": 42.24,
+   "end": 42.321
+  },
+  {
+   "i": 137,
+   "word": "veux",
+   "start": 42.321,
+   "end": 42.401
+  },
+  {
+   "i": 138,
+   "word": "mieux",
+   "start": 42.433,
+   "end": 42.593
+  },
+  {
+   "i": 139,
+   "word": "manger ?",
+   "start": 42.593,
+   "end": 42.93
+  },
+  {
+   "i": 140,
+   "word": "Prépare",
+   "start": 43.444,
+   "end": 43.845
+  },
+  {
+   "i": 141,
+   "word": "déjà",
+   "start": 43.845,
+   "end": 44.085
+  },
+  {
+   "i": 142,
+   "word": "ton",
+   "start": 44.085,
+   "end": 44.246
+  },
+  {
+   "i": 143,
+   "word": "prochain",
+   "start": 44.246,
+   "end": 44.583
+  },
+  {
+   "i": 144,
+   "word": "repas.",
+   "start": 44.583,
+   "end": 44.839
+  },
+  {
+   "i": 145,
+   "word": "Tu",
+   "start": 45.61,
+   "end": 45.722
+  },
+  {
+   "i": 146,
+   "word": "dois",
+   "start": 45.722,
+   "end": 45.882
+  },
+  {
+   "i": 147,
+   "word": "ranger",
+   "start": 45.882,
+   "end": 46.091
+  },
+  {
+   "i": 148,
+   "word": "ta",
+   "start": 46.171,
+   "end": 46.203
+  },
+  {
+   "i": 149,
+   "word": "maison ?",
+   "start": 46.203,
+   "end": 46.46
+  },
+  {
+   "i": 150,
+   "word": "Commence",
+   "start": 47.053,
+   "end": 47.326
+  },
+  {
+   "i": 151,
+   "word": "par",
+   "start": 47.374,
+   "end": 47.551
+  },
+  {
+   "i": 152,
+   "word": "un",
+   "start": 47.551,
+   "end": 47.615
+  },
+  {
+   "i": 153,
+   "word": "seul",
+   "start": 47.615,
+   "end": 47.856
+  },
+  {
+   "i": 154,
+   "word": "tiroir.",
+   "start": 47.856,
+   "end": 48.225
+  },
+  {
+   "i": 155,
+   "word": "Pourquoi ?",
+   "start": 48.899,
+   "end": 49.251
+  },
+  {
+   "i": 156,
+   "word": "Parce",
+   "start": 49.701,
+   "end": 49.941
+  },
+  {
+   "i": 157,
+   "word": "que",
+   "start": 49.941,
+   "end": 50.022
+  },
+  {
+   "i": 158,
+   "word": "commencer",
+   "start": 50.102,
+   "end": 50.439
+  },
+  {
+   "i": 159,
+   "word": "une",
+   "start": 50.439,
+   "end": 50.583
+  },
+  {
+   "i": 160,
+   "word": "petite",
+   "start": 50.583,
+   "end": 50.904
+  },
+  {
+   "i": 161,
+   "word": "tâche",
+   "start": 50.904,
+   "end": 51.241
+  },
+  {
+   "i": 162,
+   "word": "est",
+   "start": 51.562,
+   "end": 51.626
+  },
+  {
+   "i": 163,
+   "word": "souvent",
+   "start": 51.626,
+   "end": 51.947
+  },
+  {
+   "i": 164,
+   "word": "beaucoup",
+   "start": 51.947,
+   "end": 52.187
+  },
+  {
+   "i": 165,
+   "word": "plus",
+   "start": 52.187,
+   "end": 52.347
+  },
+  {
+   "i": 166,
+   "word": "facile",
+   "start": 52.347,
+   "end": 52.7
+  },
+  {
+   "i": 167,
+   "word": "que",
+   "start": 52.748,
+   "end": 52.828
+  },
+  {
+   "i": 168,
+   "word": "d'affronter",
+   "start": 52.828,
+   "end": 53.31
+  },
+  {
+   "i": 169,
+   "word": "tout",
+   "start": 53.39,
+   "end": 53.502
+  },
+  {
+   "i": 170,
+   "word": "ce",
+   "start": 53.502,
+   "end": 53.55
+  },
+  {
+   "i": 171,
+   "word": "que",
+   "start": 53.55,
+   "end": 53.71
+  },
+  {
+   "i": 172,
+   "word": "tu",
+   "start": 53.71,
+   "end": 53.887
+  },
+  {
+   "i": 173,
+   "word": "as",
+   "start": 53.887,
+   "end": 54.015
+  },
+  {
+   "i": 174,
+   "word": "en",
+   "start": 54.015,
+   "end": 54.031
+  },
+  {
+   "i": 175,
+   "word": "tête.",
+   "start": 54.031,
+   "end": 54.24
+  },
+  {
+   "i": 176,
+   "word": "Et",
+   "start": 54.929,
+   "end": 54.993
+  },
+  {
+   "i": 177,
+   "word": "surtout,",
+   "start": 54.993,
+   "end": 55.362
+  },
+  {
+   "i": 178,
+   "word": "ne",
+   "start": 55.394,
+   "end": 55.506
+  },
+  {
+   "i": 179,
+   "word": "cherche",
+   "start": 55.506,
+   "end": 55.795
+  },
+  {
+   "i": 180,
+   "word": "pas",
+   "start": 55.795,
+   "end": 55.971
+  },
+  {
+   "i": 181,
+   "word": "à",
+   "start": 55.971,
+   "end": 56.003
+  },
+  {
+   "i": 182,
+   "word": "avoir",
+   "start": 56.051,
+   "end": 56.292
+  },
+  {
+   "i": 183,
+   "word": "une",
+   "start": 56.292,
+   "end": 56.436
+  },
+  {
+   "i": 184,
+   "word": "journée",
+   "start": 56.436,
+   "end": 56.677
+  },
+  {
+   "i": 185,
+   "word": "parfaite.",
+   "start": 56.677,
+   "end": 57.126
+  },
+  {
+   "i": 186,
+   "word": "Cherche",
+   "start": 57.479,
+   "end": 57.719
+  },
+  {
+   "i": 187,
+   "word": "simplement",
+   "start": 57.719,
+   "end": 58.152
+  },
+  {
+   "i": 188,
+   "word": "à",
+   "start": 58.168,
+   "end": 58.216
+  },
+  {
+   "i": 189,
+   "word": "avancer",
+   "start": 58.216,
+   "end": 58.617
+  },
+  {
+   "i": 190,
+   "word": "un",
+   "start": 58.617,
+   "end": 58.681
+  },
+  {
+   "i": 191,
+   "word": "peu.",
+   "start": 58.761,
+   "end": 58.89
+  },
+  {
+   "i": 192,
+   "word": "Rappelle-toi :",
+   "start": 59.884,
+   "end": 60.253
+  },
+  {
+   "i": 193,
+   "word": "tu",
+   "start": 60.285,
+   "end": 60.381
+  },
+  {
+   "i": 194,
+   "word": "n'as",
+   "start": 60.381,
+   "end": 60.525
+  },
+  {
+   "i": 195,
+   "word": "pas",
+   "start": 60.525,
+   "end": 60.685
+  },
+  {
+   "i": 196,
+   "word": "besoin",
+   "start": 60.685,
+   "end": 60.926
+  },
+  {
+   "i": 197,
+   "word": "de",
+   "start": 60.926,
+   "end": 61.006
+  },
+  {
+   "i": 198,
+   "word": "tout",
+   "start": 61.086,
+   "end": 61.199
+  },
+  {
+   "i": 199,
+   "word": "réussir",
+   "start": 61.199,
+   "end": 61.583
+  },
+  {
+   "i": 200,
+   "word": "aujourd'hui.",
+   "start": 61.583,
+   "end": 61.936
+  },
+  {
+   "i": 201,
+   "word": "Tu",
+   "start": 61.936,
+   "end": 62.054
+  },
+  {
+   "i": 202,
+   "word": "as",
+   "start": 62.054,
+   "end": 62.172
+  },
+  {
+   "i": 203,
+   "word": "juste",
+   "start": 62.289,
+   "end": 62.61
+  },
+  {
+   "i": 204,
+   "word": "besoin",
+   "start": 62.61,
+   "end": 63.01
+  },
+  {
+   "i": 205,
+   "word": "de",
+   "start": 63.01,
+   "end": 63.171
+  },
+  {
+   "i": 206,
+   "word": "commencer.",
+   "start": 63.171,
+   "end": 63.459
+  },
+  {
+   "i": 207,
+   "word": "Si",
+   "start": 64.213,
+   "end": 64.293
+  },
+  {
+   "i": 208,
+   "word": "tu",
+   "start": 64.293,
+   "end": 64.454
+  },
+  {
+   "i": 209,
+   "word": "veux",
+   "start": 64.454,
+   "end": 64.534
+  },
+  {
+   "i": 210,
+   "word": "d'autres",
+   "start": 64.598,
+   "end": 64.822
+  },
+  {
+   "i": 211,
+   "word": "astuces",
+   "start": 64.951,
+   "end": 65.336
+  },
+  {
+   "i": 212,
+   "word": "simples",
+   "start": 65.336,
+   "end": 65.608
+  },
+  {
+   "i": 213,
+   "word": "pour",
+   "start": 65.656,
+   "end": 65.801
+  },
+  {
+   "i": 214,
+   "word": "reprendre",
+   "start": 65.801,
+   "end": 66.298
+  },
+  {
+   "i": 215,
+   "word": "le",
+   "start": 66.298,
+   "end": 66.378
+  },
+  {
+   "i": 216,
+   "word": "contrôle",
+   "start": 66.378,
+   "end": 66.714
+  },
+  {
+   "i": 217,
+   "word": "de",
+   "start": 66.714,
+   "end": 66.859
+  },
+  {
+   "i": 218,
+   "word": "tes",
+   "start": 66.859,
+   "end": 66.939
+  },
+  {
+   "i": 219,
+   "word": "habitudes",
+   "start": 67.035,
+   "end": 67.436
+  },
+  {
+   "i": 220,
+   "word": "et",
+   "start": 67.436,
+   "end": 67.5
+  },
+  {
+   "i": 221,
+   "word": "de",
+   "start": 67.5,
+   "end": 67.58
+  },
+  {
+   "i": 222,
+   "word": "ton",
+   "start": 67.612,
+   "end": 67.741
+  },
+  {
+   "i": 223,
+   "word": "quotidien,",
+   "start": 67.741,
+   "end": 68.19
+  },
+  {
+   "i": 224,
+   "word": "abonne-toi.",
+   "start": 68.639,
+   "end": 69.056
+  },
+  {
+   "i": 225,
+   "word": "On",
+   "start": 69.601,
+   "end": 69.665
+  },
+  {
+   "i": 226,
+   "word": "avance",
+   "start": 69.681,
+   "end": 70.002
+  },
+  {
+   "i": 227,
+   "word": "ensemble,",
+   "start": 70.002,
+   "end": 70.354
+  },
+  {
+   "i": 228,
+   "word": "un",
+   "start": 70.643,
+   "end": 70.707
+  },
+  {
+   "i": 229,
+   "word": "petit",
+   "start": 70.707,
+   "end": 70.948
+  },
+  {
+   "i": 230,
+   "word": "pas",
+   "start": 70.948,
+   "end": 71.044
+  },
+  {
+   "i": 231,
+   "word": "à",
+   "start": 71.044,
+   "end": 71.14
+  },
+  {
+   "i": 232,
+   "word": "la",
+   "start": 71.14,
+   "end": 71.268
+  },
+  {
+   "i": 233,
+   "word": "fois.",
+   "start": 71.268,
+   "end": 71.461
+  },
+  {
+   "i": 234,
+   "word": "Retrouve-nous",
+   "start": 72.07,
+   "end": 72.471
+  },
+  {
+   "i": 235,
+   "word": "sur",
+   "start": 72.471,
+   "end": 72.599
+  },
+  {
+   "i": 236,
+   "word": "calibodi.com !",
+   "start": 72.599,
+   "end": 73.561
+  }
+ ]
+}
