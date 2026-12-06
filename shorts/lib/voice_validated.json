@@ -88,8 +88,10 @@
    "auto": true
   },
   "n'arrives": {
-   "mode": "raw",
-   "auto": true
+   "mode": "respell",
+   "value": "narrives",
+   "auto": true,
+   "tested": "collé 0/3"
   },
   "t'empêcher": {
    "mode": "raw",
@@ -362,6 +364,22 @@
   "ressers": {
    "mode": "ipa",
    "value": "ʁəsɛʁ"
+  },
+  "n'en": {
+   "mode": "respell",
+   "value": "nen",
+   "auto": true,
+   "tested": "collé 0/3"
+  },
+  "d'affronter": {
+   "mode": "respell",
+   "value": "daffronter",
+   "auto": true,
+   "tested": "collé 0/3"
+  },
+  "rappelle-toi": {
+   "mode": "raw",
+   "auto": true
   }
  }
 }
