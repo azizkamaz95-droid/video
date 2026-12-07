@@ -172,8 +172,10 @@
    "value": "lɛfɔʁ"
   },
   "l'amplitude": {
-   "mode": "glue",
-   "auto": true
+   "mode": "respell",
+   "value": "lamplitude",
+   "auto": true,
+   "tested": "collé 3/3"
   },
   "t'entraînes": {
    "mode": "glue"
@@ -380,6 +382,22 @@
   "rappelle-toi": {
    "mode": "raw",
    "auto": true
+  },
+  "fais-en": {
+   "mode": "raw",
+   "auto": true
+  },
+  "l'exercice": {
+   "mode": "respell",
+   "value": "lexercice",
+   "auto": true,
+   "tested": "collé 3/3"
+  },
+  "l'avis": {
+   "mode": "respell",
+   "value": "lavis",
+   "auto": true,
+   "tested": "collé 2/3"
   }
  }
 }

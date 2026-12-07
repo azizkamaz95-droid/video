@@ -1,0 +1,986 @@
+{
+ "duration": 63.852,
+ "words": [
+  {
+   "word": "Tu",
+   "start": 0.176,
+   "end": 0.337
+  },
+  {
+   "word": "veux",
+   "start": 0.337,
+   "end": 0.497
+  },
+  {
+   "word": "travailler",
+   "start": 0.497,
+   "end": 0.899
+  },
+  {
+   "word": "tes",
+   "start": 0.899,
+   "end": 1.156
+  },
+  {
+   "word": "abdos,",
+   "start": 1.156,
+   "end": 1.429
+  },
+  {
+   "word": "mais",
+   "start": 1.863,
+   "end": 2.023
+  },
+  {
+   "word": "dès",
+   "start": 2.023,
+   "end": 2.184
+  },
+  {
+   "word": "que",
+   "start": 2.184,
+   "end": 2.264
+  },
+  {
+   "word": "tu",
+   "start": 2.264,
+   "end": 2.345
+  },
+  {
+   "word": "commences",
+   "start": 2.345,
+   "end": 2.65
+  },
+  {
+   "word": "les",
+   "start": 2.746,
+   "end": 2.794
+  },
+  {
+   "word": "crunchs",
+   "start": 2.794,
+   "end": 3.324
+  },
+  {
+   "word": "ou",
+   "start": 3.389,
+   "end": 3.421
+  },
+  {
+   "word": "les",
+   "start": 3.421,
+   "end": 3.549
+  },
+  {
+   "word": "relevés",
+   "start": 3.549,
+   "end": 3.758
+  },
+  {
+   "word": "de",
+   "start": 3.822,
+   "end": 3.871
+  },
+  {
+   "word": "jambes,",
+   "start": 3.871,
+   "end": 4.128
+  },
+  {
+   "word": "tu",
+   "start": 4.593,
+   "end": 4.754
+  },
+  {
+   "word": "sens",
+   "start": 4.754,
+   "end": 4.915
+  },
+  {
+   "word": "ton",
+   "start": 4.915,
+   "end": 5.156
+  },
+  {
+   "word": "bas",
+   "start": 5.156,
+   "end": 5.236
+  },
+  {
+   "word": "du",
+   "start": 5.268,
+   "end": 5.364
+  },
+  {
+   "word": "dos",
+   "start": 5.364,
+   "end": 5.541
+  },
+  {
+   "word": "qui",
+   "start": 5.557,
+   "end": 5.718
+  },
+  {
+   "word": "tire?",
+   "start": 5.718,
+   "end": 5.926
+  },
+  {
+   "word": "Et",
+   "start": 6.778,
+   "end": 6.826
+  },
+  {
+   "word": "le",
+   "start": 6.826,
+   "end": 7.003
+  },
+  {
+   "word": "pire,",
+   "start": 7.003,
+   "end": 7.292
+  },
+  {
+   "word": "c'est",
+   "start": 7.645,
+   "end": 7.725
+  },
+  {
+   "word": "que",
+   "start": 7.725,
+   "end": 7.886
+  },
+  {
+   "word": "tu",
+   "start": 7.886,
+   "end": 8.047
+  },
+  {
+   "word": "continues",
+   "start": 8.047,
+   "end": 8.448
+  },
+  {
+   "word": "parfois",
+   "start": 8.448,
+   "end": 8.786
+  },
+  {
+   "word": "en",
+   "start": 8.786,
+   "end": 8.93
+  },
+  {
+   "word": "pensant",
+   "start": 8.93,
+   "end": 9.251
+  },
+  {
+   "word": "que",
+   "start": 9.251,
+   "end": 9.364
+  },
+  {
+   "word": "c'est",
+   "start": 9.364,
+   "end": 9.524
+  },
+  {
+   "word": "normal.",
+   "start": 9.524,
+   "end": 9.846
+  },
+  {
+   "word": "Mais",
+   "start": 10.777,
+   "end": 10.938
+  },
+  {
+   "word": "attends,",
+   "start": 11.002,
+   "end": 11.147
+  },
+  {
+   "word": "si",
+   "start": 11.661,
+   "end": 11.741
+  },
+  {
+   "word": "tu",
+   "start": 11.741,
+   "end": 11.902
+  },
+  {
+   "word": "fais",
+   "start": 11.902,
+   "end": 12.062
+  },
+  {
+   "word": "des",
+   "start": 12.062,
+   "end": 12.239
+  },
+  {
+   "word": "abdos",
+   "start": 12.239,
+   "end": 12.56
+  },
+  {
+   "word": "et",
+   "start": 12.56,
+   "end": 12.592
+  },
+  {
+   "word": "que",
+   "start": 12.624,
+   "end": 12.785
+  },
+  {
+   "word": "tu",
+   "start": 12.785,
+   "end": 12.865
+  },
+  {
+   "word": "sens",
+   "start": 12.865,
+   "end": 13.058
+  },
+  {
+   "word": "surtout",
+   "start": 13.058,
+   "end": 13.347
+  },
+  {
+   "word": "ton",
+   "start": 13.347,
+   "end": 13.395
+  },
+  {
+   "word": "dos,",
+   "start": 13.395,
+   "end": 13.652
+  },
+  {
+   "word": "ce",
+   "start": 14.231,
+   "end": 14.327
+  },
+  {
+   "word": "n'est",
+   "start": 14.327,
+   "end": 14.423
+  },
+  {
+   "word": "pas",
+   "start": 14.472,
+   "end": 14.552
+  },
+  {
+   "word": "forcément",
+   "start": 14.552,
+   "end": 15.034
+  },
+  {
+   "word": "tes",
+   "start": 15.034,
+   "end": 15.291
+  },
+  {
+   "word": "abdos",
+   "start": 15.291,
+   "end": 15.516
+  },
+  {
+   "word": "qui",
+   "start": 15.516,
+   "end": 15.628
+  },
+  {
+   "word": "travaillent",
+   "start": 15.628,
+   "end": 15.982
+  },
+  {
+   "word": "comme",
+   "start": 15.998,
+   "end": 16.062
+  },
+  {
+   "word": "tu",
+   "start": 16.158,
+   "end": 16.239
+  },
+  {
+   "word": "le",
+   "start": 16.239,
+   "end": 16.319
+  },
+  {
+   "word": "voudrais.",
+   "start": 16.319,
+   "end": 16.608
+  },
+  {
+   "word": "Certains",
+   "start": 17.363,
+   "end": 17.684
+  },
+  {
+   "word": "exercices",
+   "start": 17.78,
+   "end": 18.246
+  },
+  {
+   "word": "peuvent",
+   "start": 18.246,
+   "end": 18.471
+  },
+  {
+   "word": "être",
+   "start": 18.503,
+   "end": 18.712
+  },
+  {
+   "word": "trop",
+   "start": 18.808,
+   "end": 18.969
+  },
+  {
+   "word": "difficiles",
+   "start": 18.969,
+   "end": 19.355
+  },
+  {
+   "word": "pour",
+   "start": 19.451,
+   "end": 19.547
+  },
+  {
+   "word": "ton",
+   "start": 19.612,
+   "end": 19.692
+  },
+  {
+   "word": "niveau,",
+   "start": 19.692,
+   "end": 19.981
+  },
+  {
+   "word": "ou",
+   "start": 20.431,
+   "end": 20.495
+  },
+  {
+   "word": "provoquer",
+   "start": 20.495,
+   "end": 20.993
+  },
+  {
+   "word": "une",
+   "start": 20.993,
+   "end": 21.138
+  },
+  {
+   "word": "gêne",
+   "start": 21.138,
+   "end": 21.378
+  },
+  {
+   "word": "dans",
+   "start": 21.378,
+   "end": 21.459
+  },
+  {
+   "word": "le",
+   "start": 21.459,
+   "end": 21.507
+  },
+  {
+   "word": "bas",
+   "start": 21.539,
+   "end": 21.619
+  },
+  {
+   "word": "du",
+   "start": 21.619,
+   "end": 21.748
+  },
+  {
+   "word": "dos.",
+   "start": 21.748,
+   "end": 21.844
+  },
+  {
+   "word": "Alors",
+   "start": 22.68,
+   "end": 22.872
+  },
+  {
+   "word": "essaie",
+   "start": 23.001,
+   "end": 23.306
+  },
+  {
+   "word": "plutôt",
+   "start": 23.306,
+   "end": 23.499
+  },
+  {
+   "word": "ces",
+   "start": 23.627,
+   "end": 23.788
+  },
+  {
+   "word": "3",
+   "start": 23.788,
+   "end": 23.948
+  },
+  {
+   "word": "petits",
+   "start": 23.948,
+   "end": 24.27
+  },
+  {
+   "word": "changements.",
+   "start": 24.27,
+   "end": 24.639
+  },
+  {
+   "word": "Premièrement,",
+   "start": 25.314,
+   "end": 25.876
+  },
+  {
+   "word": "arrête",
+   "start": 26.213,
+   "end": 26.438
+  },
+  {
+   "word": "de",
+   "start": 26.438,
+   "end": 26.518
+  },
+  {
+   "word": "chercher",
+   "start": 26.518,
+   "end": 26.856
+  },
+  {
+   "word": "à",
+   "start": 26.856,
+   "end": 26.92
+  },
+  {
+   "word": "faire",
+   "start": 26.92,
+   "end": 27.081
+  },
+  {
+   "word": "50",
+   "start": 27.081,
+   "end": 27.595
+  },
+  {
+   "word": "répétitions.",
+   "start": 27.595,
+   "end": 28.093
+  },
+  {
+   "word": "Fais-en",
+   "start": 28.526,
+   "end": 28.767
+  },
+  {
+   "word": "moins,",
+   "start": 28.799,
+   "end": 28.976
+  },
+  {
+   "word": "mais",
+   "start": 29.409,
+   "end": 29.49
+  },
+  {
+   "word": "contrôle",
+   "start": 29.49,
+   "end": 29.891
+  },
+  {
+   "word": "chaque",
+   "start": 29.891,
+   "end": 30.212
+  },
+  {
+   "word": "mouvement.",
+   "start": 30.212,
+   "end": 30.501
+  },
+  {
+   "word": "Deuxièmement,",
+   "start": 31.336,
+   "end": 31.786
+  },
+  {
+   "word": "réduis",
+   "start": 32.059,
+   "end": 32.364
+  },
+  {
+   "word": "l'amplitude.",
+   "start": 32.364,
+   "end": 32.91
+  },
+  {
+   "word": "Tu",
+   "start": 33.423,
+   "end": 33.536
+  },
+  {
+   "word": "n'as",
+   "start": 33.536,
+   "end": 33.745
+  },
+  {
+   "word": "pas",
+   "start": 33.745,
+   "end": 33.905
+  },
+  {
+   "word": "besoin",
+   "start": 33.905,
+   "end": 34.226
+  },
+  {
+   "word": "de",
+   "start": 34.226,
+   "end": 34.323
+  },
+  {
+   "word": "lever",
+   "start": 34.323,
+   "end": 34.547
+  },
+  {
+   "word": "les",
+   "start": 34.547,
+   "end": 34.628
+  },
+  {
+   "word": "jambes",
+   "start": 34.708,
+   "end": 34.869
+  },
+  {
+   "word": "très",
+   "start": 34.869,
+   "end": 35.125
+  },
+  {
+   "word": "haut",
+   "start": 35.125,
+   "end": 35.158
+  },
+  {
+   "word": "ni",
+   "start": 35.222,
+   "end": 35.35
+  },
+  {
+   "word": "de",
+   "start": 35.35,
+   "end": 35.511
+  },
+  {
+   "word": "forcer",
+   "start": 35.511,
+   "end": 35.912
+  },
+  {
+   "word": "pour",
+   "start": 35.912,
+   "end": 36.025
+  },
+  {
+   "word": "aller",
+   "start": 36.089,
+   "end": 36.233
+  },
+  {
+   "word": "plus",
+   "start": 36.233,
+   "end": 36.346
+  },
+  {
+   "word": "loin.",
+   "start": 36.346,
+   "end": 36.442
+  },
+  {
+   "word": "Et",
+   "start": 37.293,
+   "end": 37.357
+  },
+  {
+   "word": "troisièmement,",
+   "start": 37.357,
+   "end": 37.887
+  },
+  {
+   "word": "essaie",
+   "start": 37.935,
+   "end": 38.16
+  },
+  {
+   "word": "le",
+   "start": 38.16,
+   "end": 38.208
+  },
+  {
+   "word": "dead",
+   "start": 38.208,
+   "end": 38.401
+  },
+  {
+   "word": "bug.",
+   "start": 38.401,
+   "end": 38.69
+  },
+  {
+   "word": "Allongé",
+   "start": 39.3,
+   "end": 39.637
+  },
+  {
+   "word": "sur",
+   "start": 39.637,
+   "end": 39.798
+  },
+  {
+   "word": "le",
+   "start": 39.846,
+   "end": 39.894
+  },
+  {
+   "word": "dos,",
+   "start": 39.894,
+   "end": 40.071
+  },
+  {
+   "word": "genoux",
+   "start": 40.729,
+   "end": 40.97
+  },
+  {
+   "word": "pliés,",
+   "start": 40.97,
+   "end": 41.339
+  },
+  {
+   "word": "tu",
+   "start": 41.693,
+   "end": 41.853
+  },
+  {
+   "word": "tends",
+   "start": 41.853,
+   "end": 41.966
+  },
+  {
+   "word": "lentement",
+   "start": 41.966,
+   "end": 42.351
+  },
+  {
+   "word": "un",
+   "start": 42.351,
+   "end": 42.415
+  },
+  {
+   "word": "bras",
+   "start": 42.415,
+   "end": 42.608
+  },
+  {
+   "word": "et",
+   "start": 42.608,
+   "end": 42.656
+  },
+  {
+   "word": "la",
+   "start": 42.656,
+   "end": 42.817
+  },
+  {
+   "word": "jambe",
+   "start": 42.817,
+   "end": 42.993
+  },
+  {
+   "word": "opposée",
+   "start": 42.993,
+   "end": 43.379
+  },
+  {
+   "word": "puis",
+   "start": 43.379,
+   "end": 43.459
+  },
+  {
+   "word": "tu",
+   "start": 43.459,
+   "end": 43.62
+  },
+  {
+   "word": "changes",
+   "start": 43.62,
+   "end": 43.812
+  },
+  {
+   "word": "de",
+   "start": 43.86,
+   "end": 43.941
+  },
+  {
+   "word": "côté,",
+   "start": 43.941,
+   "end": 44.262
+  },
+  {
+   "word": "sans",
+   "start": 44.744,
+   "end": 44.824
+  },
+  {
+   "word": "cambrer",
+   "start": 44.904,
+   "end": 45.177
+  },
+  {
+   "word": "le",
+   "start": 45.177,
+   "end": 45.273
+  },
+  {
+   "word": "dos.",
+   "start": 45.273,
+   "end": 45.45
+  },
+  {
+   "word": "Le",
+   "start": 46.269,
+   "end": 46.429
+  },
+  {
+   "word": "but,",
+   "start": 46.429,
+   "end": 46.719
+  },
+  {
+   "word": "ce",
+   "start": 47.232,
+   "end": 47.329
+  },
+  {
+   "word": "n'est",
+   "start": 47.329,
+   "end": 47.473
+  },
+  {
+   "word": "pas",
+   "start": 47.473,
+   "end": 47.553
+  },
+  {
+   "word": "de",
+   "start": 47.553,
+   "end": 47.634
+  },
+  {
+   "word": "souffrir",
+   "start": 47.634,
+   "end": 47.987
+  },
+  {
+   "word": "pour",
+   "start": 48.035,
+   "end": 48.212
+  },
+  {
+   "word": "avoir",
+   "start": 48.212,
+   "end": 48.404
+  },
+  {
+   "word": "des",
+   "start": 48.437,
+   "end": 48.597
+  },
+  {
+   "word": "abdos.",
+   "start": 48.613,
+   "end": 48.806
+  },
+  {
+   "word": "C'est",
+   "start": 49.561,
+   "end": 49.721
+  },
+  {
+   "word": "de",
+   "start": 49.721,
+   "end": 49.801
+  },
+  {
+   "word": "les",
+   "start": 49.801,
+   "end": 49.882
+  },
+  {
+   "word": "travailler",
+   "start": 49.882,
+   "end": 50.363
+  },
+  {
+   "word": "correctement.",
+   "start": 50.363,
+   "end": 50.893
+  },
+  {
+   "word": "Et",
+   "start": 51.664,
+   "end": 51.728
+  },
+  {
+   "word": "si",
+   "start": 51.728,
+   "end": 51.889
+  },
+  {
+   "word": "la",
+   "start": 51.889,
+   "end": 52.049
+  },
+  {
+   "word": "douleur",
+   "start": 52.049,
+   "end": 52.274
+  },
+  {
+   "word": "persiste,",
+   "start": 52.371,
+   "end": 52.884
+  },
+  {
+   "word": "arrête",
+   "start": 53.43,
+   "end": 53.607
+  },
+  {
+   "word": "l'exercice",
+   "start": 53.607,
+   "end": 54.249
+  },
+  {
+   "word": "et",
+   "start": 54.474,
+   "end": 54.538
+  },
+  {
+   "word": "demande",
+   "start": 54.538,
+   "end": 54.875
+  },
+  {
+   "word": "l'avis",
+   "start": 54.875,
+   "end": 55.18
+  },
+  {
+   "word": "d'un",
+   "start": 55.18,
+   "end": 55.341
+  },
+  {
+   "word": "professionnel",
+   "start": 55.341,
+   "end": 55.983
+  },
+  {
+   "word": "de",
+   "start": 55.983,
+   "end": 56.064
+  },
+  {
+   "word": "santé.",
+   "start": 56.064,
+   "end": 56.353
+  },
+  {
+   "word": "Abonne-toi",
+   "start": 57.044,
+   "end": 57.511
+  },
+  {
+   "word": "pour",
+   "start": 57.511,
+   "end": 57.736
+  },
+  {
+   "word": "d'autres",
+   "start": 57.752,
+   "end": 58.01
+  },
+  {
+   "word": "conseils",
+   "start": 58.074,
+   "end": 58.396
+  },
+  {
+   "word": "simples",
+   "start": 58.396,
+   "end": 58.766
+  },
+  {
+   "word": "et",
+   "start": 58.895,
+   "end": 58.959
+  },
+  {
+   "word": "pratiques.",
+   "start": 58.959,
+   "end": 59.41
+  },
+  {
+   "word": "On",
+   "start": 59.941,
+   "end": 59.973
+  },
+  {
+   "word": "avance",
+   "start": 60.102,
+   "end": 60.343
+  },
+  {
+   "word": "ensemble!",
+   "start": 60.343,
+   "end": 60.778
+  },
+  {
+   "word": "Retrouve-nous",
+   "start": 61.373,
+   "end": 61.856
+  },
+  {
+   "word": "sur",
+   "start": 61.856,
+   "end": 62.017
+  },
+  {
+   "word": "Calibody.com.",
+   "start": 62.065,
+   "end": 63.031
+  }
+ ],
+ "text": "Tu veux travailler tes abdos, mais dès que tu commences les crunchs ou les relevés de jambes, tu sens ton bas du dos qui tire? Et le pire, c'est que tu continues parfois en pensant que c'est normal. Mais attends, si tu fais des abdos et que tu sens surtout ton dos, ce n'est pas forcément tes abdos qui travaillent comme tu le voudrais. Certains exercices peuvent être trop difficiles pour ton niveau, ou provoquer une gêne dans le bas du dos. Alors essaie plutôt ces 3 petits changements. Premièrement, arrête de chercher à faire 50 répétitions. Fais-en moins, mais contrôle chaque mouvement. Deuxièmement, réduis l'amplitude. Tu n'as pas besoin de lever les jambes très haut ni de forcer pour aller plus loin. Et troisièmement, essaie le dead bug. Allongé sur le dos, genoux pliés, tu tends lentement un bras et la jambe opposée puis tu changes de côté, sans cambrer le dos. Le but, ce n'est pas de souffrir pour avoir des abdos. C'est de les travailler correctement. Et si la douleur persiste, arrête l'exercice et demande l'avis d'un professionnel de santé. Abonne-toi pour d'autres conseils simples et pratiques. On avance ensemble! Retrouve-nous sur Calibody.com."
+}
