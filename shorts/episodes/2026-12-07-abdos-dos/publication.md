@@ -29,6 +29,6 @@ Vidéo générée par IA.
 ## Réglages à cocher
 - Contenu généré par IA : oui (voix de synthèse), à cocher dans chaque application
 - Musique : corporate-motivation (énergie 4, Freesound 720615, audiocoffee, licence à confirmer)
-- Miniature : collée sur la 1re image (0,1 s) ; jambes au sol, « ABDOS : TON DOS TIRE ? ATTENTION À CETTE ERREUR », Calix choqué
+- Miniature : collée sur la 1re image (0,1 s) ; abdos (photo), « ABDOS : TON DOS TIRE ? ATTENTION À CETTE ERREUR », Calix choqué
 - Accent couleur utilisé : jaune #FFC93C
-- Images : pas de séquence d'abdos disponible sur Pixabay (sans femme ni visage) : salle de sport, jambes, kettlebell, nature ; Calix montre les crunchs
+- Images : photos d'abdos d'hommes (Pixabay), cadrées sans visage ni logo, avec zoom lent sur chaque plan
