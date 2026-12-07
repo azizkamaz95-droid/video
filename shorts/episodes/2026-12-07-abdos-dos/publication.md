@@ -31,4 +31,4 @@ Vidéo générée par IA.
 - Musique : corporate-motivation (énergie 4, Freesound 720615, audiocoffee, licence à confirmer)
 - Miniature : collée sur la 1re image (0,1 s) ; abdos (photo), « ABDOS : TON DOS TIRE ? ATTENTION À CETTE ERREUR », Calix choqué
 - Accent couleur utilisé : jaune #FFC93C
-- Images : photos d'abdos d'hommes (Pixabay), cadrées sans visage ni logo, avec zoom lent sur chaque plan
+- Images : vraie vidéo d'un homme qui fait des relevés de jambes (Pixabay 8291, visage flouté), photos d'hommes qui font des crunchs (visages floutés) et photos d'abdos coupées au nombril avec bandeau noir ; aucune femme, aucun logo, rien sous le nombril

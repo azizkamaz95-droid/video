@@ -1,80 +1,80 @@
 {
   "version": 1,
-  "historyId": "5d375170-311c-4f9d-83d1-ca969104a47d",
+  "historyId": "6194f73d-0fb8-48fa-aaf5-f680bfd55dce",
   "currentRevision": null,
   "pendingChanges": false,
   "files": {
     "assets/brand/icon-512.png": {
       "hash": "1944b8525c899450deff18a23cba1c90734b2d008ea0455f5095532986b17f22",
-      "content": "/root/.cache/hyperframes/history/5d375170-311c-4f9d-83d1-ca969104a47d/blobs/19/1944b8525c899450deff18a23cba1c90734b2d008ea0455f5095532986b17f22"
+      "content": "/root/.cache/hyperframes/history/6194f73d-0fb8-48fa-aaf5-f680bfd55dce/blobs/19/1944b8525c899450deff18a23cba1c90734b2d008ea0455f5095532986b17f22"
     },
     "assets/fonts/Caveat-700-latin-ext.woff2": {
       "hash": "f97b55783e417e37fce40600ad946b11eb63741a1cfdb2cd3907febc3cd8927f",
-      "content": "/root/.cache/hyperframes/history/5d375170-311c-4f9d-83d1-ca969104a47d/blobs/f9/f97b55783e417e37fce40600ad946b11eb63741a1cfdb2cd3907febc3cd8927f"
+      "content": "/root/.cache/hyperframes/history/6194f73d-0fb8-48fa-aaf5-f680bfd55dce/blobs/f9/f97b55783e417e37fce40600ad946b11eb63741a1cfdb2cd3907febc3cd8927f"
     },
     "assets/fonts/Caveat-700-latin.woff2": {
       "hash": "15f9638095ad5ec9816f93d66805ca1a87e71dc5a76b596bfce1c78d4704c405",
-      "content": "/root/.cache/hyperframes/history/5d375170-311c-4f9d-83d1-ca969104a47d/blobs/15/15f9638095ad5ec9816f93d66805ca1a87e71dc5a76b596bfce1c78d4704c405"
+      "content": "/root/.cache/hyperframes/history/6194f73d-0fb8-48fa-aaf5-f680bfd55dce/blobs/15/15f9638095ad5ec9816f93d66805ca1a87e71dc5a76b596bfce1c78d4704c405"
     },
     "assets/fonts/Montserrat-500-latin-ext.woff2": {
       "hash": "54d9a78b7ff60b689ad9f3017ffac8547b5d871afec733f6c1c3ae36577ee504",
-      "content": "/root/.cache/hyperframes/history/5d375170-311c-4f9d-83d1-ca969104a47d/blobs/54/54d9a78b7ff60b689ad9f3017ffac8547b5d871afec733f6c1c3ae36577ee504"
+      "content": "/root/.cache/hyperframes/history/6194f73d-0fb8-48fa-aaf5-f680bfd55dce/blobs/54/54d9a78b7ff60b689ad9f3017ffac8547b5d871afec733f6c1c3ae36577ee504"
     },
     "assets/fonts/Montserrat-500-latin.woff2": {
       "hash": "06b16db7a969135d48d38c49183be7fb88d4452e2a3011957c7851941f4e4879",
-      "content": "/root/.cache/hyperframes/history/5d375170-311c-4f9d-83d1-ca969104a47d/blobs/06/06b16db7a969135d48d38c49183be7fb88d4452e2a3011957c7851941f4e4879"
+      "content": "/root/.cache/hyperframes/history/6194f73d-0fb8-48fa-aaf5-f680bfd55dce/blobs/06/06b16db7a969135d48d38c49183be7fb88d4452e2a3011957c7851941f4e4879"
     },
     "assets/fonts/Montserrat-600-latin-ext.woff2": {
       "hash": "54d9a78b7ff60b689ad9f3017ffac8547b5d871afec733f6c1c3ae36577ee504",
-      "content": "/root/.cache/hyperframes/history/5d375170-311c-4f9d-83d1-ca969104a47d/blobs/54/54d9a78b7ff60b689ad9f3017ffac8547b5d871afec733f6c1c3ae36577ee504"
+      "content": "/root/.cache/hyperframes/history/6194f73d-0fb8-48fa-aaf5-f680bfd55dce/blobs/54/54d9a78b7ff60b689ad9f3017ffac8547b5d871afec733f6c1c3ae36577ee504"
     },
     "assets/fonts/Montserrat-600-latin.woff2": {
       "hash": "06b16db7a969135d48d38c49183be7fb88d4452e2a3011957c7851941f4e4879",
-      "content": "/root/.cache/hyperframes/history/5d375170-311c-4f9d-83d1-ca969104a47d/blobs/06/06b16db7a969135d48d38c49183be7fb88d4452e2a3011957c7851941f4e4879"
+      "content": "/root/.cache/hyperframes/history/6194f73d-0fb8-48fa-aaf5-f680bfd55dce/blobs/06/06b16db7a969135d48d38c49183be7fb88d4452e2a3011957c7851941f4e4879"
     },
     "assets/fonts/Montserrat-800-latin-ext.woff2": {
       "hash": "54d9a78b7ff60b689ad9f3017ffac8547b5d871afec733f6c1c3ae36577ee504",
-      "content": "/root/.cache/hyperframes/history/5d375170-311c-4f9d-83d1-ca969104a47d/blobs/54/54d9a78b7ff60b689ad9f3017ffac8547b5d871afec733f6c1c3ae36577ee504"
+      "content": "/root/.cache/hyperframes/history/6194f73d-0fb8-48fa-aaf5-f680bfd55dce/blobs/54/54d9a78b7ff60b689ad9f3017ffac8547b5d871afec733f6c1c3ae36577ee504"
     },
     "assets/fonts/Montserrat-800-latin.woff2": {
       "hash": "06b16db7a969135d48d38c49183be7fb88d4452e2a3011957c7851941f4e4879",
-      "content": "/root/.cache/hyperframes/history/5d375170-311c-4f9d-83d1-ca969104a47d/blobs/06/06b16db7a969135d48d38c49183be7fb88d4452e2a3011957c7851941f4e4879"
+      "content": "/root/.cache/hyperframes/history/6194f73d-0fb8-48fa-aaf5-f680bfd55dce/blobs/06/06b16db7a969135d48d38c49183be7fb88d4452e2a3011957c7851941f4e4879"
     },
     "assets/fonts/Montserrat-900-latin-ext.woff2": {
       "hash": "f4fcedc59ae41e24d67bcbd406c7a5f0b6e21ab57d2f4c198e1b1486f3832330",
-      "content": "/root/.cache/hyperframes/history/5d375170-311c-4f9d-83d1-ca969104a47d/blobs/f4/f4fcedc59ae41e24d67bcbd406c7a5f0b6e21ab57d2f4c198e1b1486f3832330"
+      "content": "/root/.cache/hyperframes/history/6194f73d-0fb8-48fa-aaf5-f680bfd55dce/blobs/f4/f4fcedc59ae41e24d67bcbd406c7a5f0b6e21ab57d2f4c198e1b1486f3832330"
     },
     "assets/fonts/Montserrat-900-latin.woff2": {
       "hash": "5b6958520638bb8609f9eacb17c4d189563efeae96d5da49f7c2043988697205",
-      "content": "/root/.cache/hyperframes/history/5d375170-311c-4f9d-83d1-ca969104a47d/blobs/5b/5b6958520638bb8609f9eacb17c4d189563efeae96d5da49f7c2043988697205"
+      "content": "/root/.cache/hyperframes/history/6194f73d-0fb8-48fa-aaf5-f680bfd55dce/blobs/5b/5b6958520638bb8609f9eacb17c4d189563efeae96d5da49f7c2043988697205"
     },
     "assets/fx/grain.png": {
       "hash": "f31725459f1e6ed1268a65f9e7080751ad0519767014bf4d76c951a6d1b16bce",
-      "content": "/root/.cache/hyperframes/history/5d375170-311c-4f9d-83d1-ca969104a47d/blobs/f3/f31725459f1e6ed1268a65f9e7080751ad0519767014bf4d76c951a6d1b16bce"
+      "content": "/root/.cache/hyperframes/history/6194f73d-0fb8-48fa-aaf5-f680bfd55dce/blobs/f3/f31725459f1e6ed1268a65f9e7080751ad0519767014bf4d76c951a6d1b16bce"
     },
     "assets/vendor/gsap.min.js": {
       "hash": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
-      "content": "/root/.cache/hyperframes/history/5d375170-311c-4f9d-83d1-ca969104a47d/blobs/92/92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+      "content": "/root/.cache/hyperframes/history/6194f73d-0fb8-48fa-aaf5-f680bfd55dce/blobs/92/92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
     },
     "hyperframes.json": {
       "hash": "59f217caa367f193d879fd3e5b84dee5b0793b5a617094711df1f4d4de5b30bc",
-      "content": "/root/.cache/hyperframes/history/5d375170-311c-4f9d-83d1-ca969104a47d/blobs/59/59f217caa367f193d879fd3e5b84dee5b0793b5a617094711df1f4d4de5b30bc"
+      "content": "/root/.cache/hyperframes/history/6194f73d-0fb8-48fa-aaf5-f680bfd55dce/blobs/59/59f217caa367f193d879fd3e5b84dee5b0793b5a617094711df1f4d4de5b30bc"
     },
     "img/calix-choc.png": {
       "hash": "60761d980aa3b15277d9a8b1a7c2a097f73c94989c14abe546a3cafac285bb24",
-      "content": "/root/.cache/hyperframes/history/5d375170-311c-4f9d-83d1-ca969104a47d/blobs/60/60761d980aa3b15277d9a8b1a7c2a097f73c94989c14abe546a3cafac285bb24"
+      "content": "/root/.cache/hyperframes/history/6194f73d-0fb8-48fa-aaf5-f680bfd55dce/blobs/60/60761d980aa3b15277d9a8b1a7c2a097f73c94989c14abe546a3cafac285bb24"
     },
     "img/fond.jpg": {
-      "hash": "88c5365e8de32c50bc3c81cbf5f283a5186dfef7ac554ea9cfab567f8c1d63cb",
-      "content": "/root/.cache/hyperframes/history/5d375170-311c-4f9d-83d1-ca969104a47d/blobs/88/88c5365e8de32c50bc3c81cbf5f283a5186dfef7ac554ea9cfab567f8c1d63cb"
+      "hash": "e966cefeadfb57638aa6f8f676ca881311ce5dcfe806ce40f50fe8cf0864bf37",
+      "content": "/root/.cache/hyperframes/history/6194f73d-0fb8-48fa-aaf5-f680bfd55dce/blobs/e9/e966cefeadfb57638aa6f8f676ca881311ce5dcfe806ce40f50fe8cf0864bf37"
     },
     "index.html": {
       "hash": "839c76b69d153445c5122e40d99539eb86a4a3a1d5d5fd8eb07561e4f3af6325",
-      "content": "/root/.cache/hyperframes/history/5d375170-311c-4f9d-83d1-ca969104a47d/blobs/83/839c76b69d153445c5122e40d99539eb86a4a3a1d5d5fd8eb07561e4f3af6325"
+      "content": "/root/.cache/hyperframes/history/6194f73d-0fb8-48fa-aaf5-f680bfd55dce/blobs/83/839c76b69d153445c5122e40d99539eb86a4a3a1d5d5fd8eb07561e4f3af6325"
     },
     "meta.json": {
       "hash": "1f875f3c9012f8e2048025f3a1602a94310752d3777931ac5959ca867b8f8db8",
-      "content": "/root/.cache/hyperframes/history/5d375170-311c-4f9d-83d1-ca969104a47d/blobs/1f/1f875f3c9012f8e2048025f3a1602a94310752d3777931ac5959ca867b8f8db8"
+      "content": "/root/.cache/hyperframes/history/6194f73d-0fb8-48fa-aaf5-f680bfd55dce/blobs/1f/1f875f3c9012f8e2048025f3a1602a94310752d3777931ac5959ca867b8f8db8"
     }
   },
   "revisions": {},
@@ -86,14 +86,14 @@
   "snapshots": {
     "latest": {
       "revision": null,
-      "id": "dab157bd-b5c3-4944-b76b-11acd5e24b48-1"
+      "id": "a73e05d9-9de8-49a0-8bdb-6fce675e8d1b-1"
     },
     "revisions": {},
     "unversioned": [
       {
         "scope": "full",
-        "id": "dab157bd-b5c3-4944-b76b-11acd5e24b48-0",
-        "image": "/home/user/video/shorts/episodes/2026-12-07-abdos-dos/thumbnail/.hyperframes/artifacts/snapshots/af8d70c6-e08e-46ee-ac93-8670154e454e/frame-00-at-0.5s.png",
+        "id": "a73e05d9-9de8-49a0-8bdb-6fce675e8d1b-0",
+        "image": "/home/user/video/shorts/episodes/2026-12-07-abdos-dos/thumbnail/.hyperframes/artifacts/snapshots/c39985a9-f34c-4019-8a45-19abee3d214e/frame-00-at-0.5s.png",
         "time": 0.5,
         "metadata": {
           "width": 1080,
@@ -103,17 +103,17 @@
           "warnings": [],
           "partial": false
         },
-        "createdAt": 1796670574546,
-        "contentHash": "c311c5eae93712218cbfc4a3931c46d8c4b3a83014a0ed8c6e6eb2286c9f3c00",
+        "createdAt": 1796676655189,
+        "contentHash": "3697230dd6383a8b9d128074ce0ae21c2fd40c7af827b594c3e1c5208296f7f8",
         "revision": null,
-        "inputFingerprint": "90d987ec25ad211cf921fd2906f153e40b0e3067d3ec6da0017ce56b3dff5a62",
+        "inputFingerprint": "daf2100e68b3624440b4973491498146a1004c9bfd1e9a7d9ad312c1885a89ae",
         "inputScope": "local-project-files",
         "attribution": "unversioned"
       },
       {
         "scope": "full",
-        "id": "dab157bd-b5c3-4944-b76b-11acd5e24b48-1",
-        "image": "/home/user/video/shorts/episodes/2026-12-07-abdos-dos/thumbnail/.hyperframes/artifacts/snapshots/af8d70c6-e08e-46ee-ac93-8670154e454e/frame-01-at-0.95s.png",
+        "id": "a73e05d9-9de8-49a0-8bdb-6fce675e8d1b-1",
+        "image": "/home/user/video/shorts/episodes/2026-12-07-abdos-dos/thumbnail/.hyperframes/artifacts/snapshots/c39985a9-f34c-4019-8a45-19abee3d214e/frame-01-at-0.95s.png",
         "time": 0.95,
         "metadata": {
           "width": 1080,
@@ -123,10 +123,10 @@
           "warnings": [],
           "partial": false
         },
-        "createdAt": 1796670574546,
-        "contentHash": "c311c5eae93712218cbfc4a3931c46d8c4b3a83014a0ed8c6e6eb2286c9f3c00",
+        "createdAt": 1796676655190,
+        "contentHash": "3697230dd6383a8b9d128074ce0ae21c2fd40c7af827b594c3e1c5208296f7f8",
         "revision": null,
-        "inputFingerprint": "90d987ec25ad211cf921fd2906f153e40b0e3067d3ec6da0017ce56b3dff5a62",
+        "inputFingerprint": "daf2100e68b3624440b4973491498146a1004c9bfd1e9a7d9ad312c1885a89ae",
         "inputScope": "local-project-files",
         "attribution": "unversioned"
       }
