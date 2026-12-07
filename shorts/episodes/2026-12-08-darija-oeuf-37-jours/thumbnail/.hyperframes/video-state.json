@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "historyId": "a015ad22-3681-44be-807f-058f3109e35f",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/fonts/Cairo-900.ttf": {
+      "hash": "f1ee9aa0c8f71b955ade18df058037eced413e89e07bf9a6cc32834bef445abe",
+      "content": "/root/.cache/hyperframes/history/a015ad22-3681-44be-807f-058f3109e35f/blobs/f1/f1ee9aa0c8f71b955ade18df058037eced413e89e07bf9a6cc32834bef445abe"
+    },
+    "assets/vendor/gsap.min.js": {
+      "hash": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+      "content": "/root/.cache/hyperframes/history/a015ad22-3681-44be-807f-058f3109e35f/blobs/92/92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+    },
+    "hyperframes.json": {
+      "hash": "59f217caa367f193d879fd3e5b84dee5b0793b5a617094711df1f4d4de5b30bc",
+      "content": "/root/.cache/hyperframes/history/a015ad22-3681-44be-807f-058f3109e35f/blobs/59/59f217caa367f193d879fd3e5b84dee5b0793b5a617094711df1f4d4de5b30bc"
+    },
+    "img/fond.jpg": {
+      "hash": "664b2815b6762be003357d8be8e07a716c686bf6cdfb1bbe82d8f6bb5aa1932f",
+      "content": "/root/.cache/hyperframes/history/a015ad22-3681-44be-807f-058f3109e35f/blobs/66/664b2815b6762be003357d8be8e07a716c686bf6cdfb1bbe82d8f6bb5aa1932f"
+    },
+    "index.html": {
+      "hash": "d99155f33ddef171b474db340992091fef351c18e970b7317393438ed92193ee",
+      "content": "/root/.cache/hyperframes/history/a015ad22-3681-44be-807f-058f3109e35f/blobs/d9/d99155f33ddef171b474db340992091fef351c18e970b7317393438ed92193ee"
+    },
+    "meta.json": {
+      "hash": "5899e9c5898f94b0f557807fe896ddeb4e39395fa4714845d65656b3f4a40dab",
+      "content": "/root/.cache/hyperframes/history/a015ad22-3681-44be-807f-058f3109e35f/blobs/58/5899e9c5898f94b0f557807fe896ddeb4e39395fa4714845d65656b3f4a40dab"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "acb7607b-c5ca-4814-b871-03b76b101e68-1"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "acb7607b-c5ca-4814-b871-03b76b101e68-0",
+        "image": "/home/user/video/shorts/episodes/2026-12-08-darija-oeuf-37-jours/thumbnail/.hyperframes/artifacts/snapshots/8fd7bf7a-c2df-4392-9bbb-7908ade6885a/frame-00-at-0.5s.png",
+        "time": 0.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796679009022,
+        "contentHash": "3b2fda4584a0402575b7176ded0b8e026203d77c6cd1b27717f50fc76561b80c",
+        "revision": null,
+        "inputFingerprint": "d56c253e40958254425839fcc6db2dadbd960af4046c0d15f31e7acbc0983d5c",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "acb7607b-c5ca-4814-b871-03b76b101e68-1",
+        "image": "/home/user/video/shorts/episodes/2026-12-08-darija-oeuf-37-jours/thumbnail/.hyperframes/artifacts/snapshots/8fd7bf7a-c2df-4392-9bbb-7908ade6885a/frame-01-at-0.95s.png",
+        "time": 0.95,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796679009022,
+        "contentHash": "3b2fda4584a0402575b7176ded0b8e026203d77c6cd1b27717f50fc76561b80c",
+        "revision": null,
+        "inputFingerprint": "d56c253e40958254425839fcc6db2dadbd960af4046c0d15f31e7acbc0983d5c",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  }
+}

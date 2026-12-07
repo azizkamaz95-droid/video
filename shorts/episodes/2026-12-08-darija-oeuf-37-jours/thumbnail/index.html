@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>miniature oeuf 37 jours</title>
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+@font-face { font-family:"Cairo"; src:url("assets/fonts/Cairo-900.ttf") format("truetype"); font-weight:900; font-style:normal; font-display:block; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+      .v { position: absolute; inset: 0; opacity: 0; background: #000; }
+      .bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+      .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.65) 0%, rgba(0,0,0,.05) 38%, rgba(0,0,0,.1) 60%, rgba(0,0,0,.75) 100%); }
+      .t { position: absolute; left: 0; width: 1080px; text-align: center; font-family: "Cairo", sans-serif; font-weight: 900; direction: rtl; line-height: 1.12; white-space: nowrap; text-shadow: 0 14px 44px rgba(0,0,0,.75); }
+      #a1 { top: 215px; font-size: 98px; color: #fff; }
+      #a2 { top: 380px; font-size: 330px; color: #FFC93C; line-height: 1; }
+      #a3 { top: 760px; font-size: 130px; color: #fff; }
+      #b1 { bottom: 150px; font-size: 118px; color: #FFC93C; }
+      #b2 { bottom: 60px; font-size: 64px; color: #fff; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="1" data-width="1080" data-height="1920">
+      <div class="v" id="vA">
+        <img class="bg" src="img/fond.jpg" alt="oeuf" /><div class="shade"></div>
+        <div class="t" id="a1">بيض مسلوق ومقشّر</div>
+        <div class="t" id="a2">37</div>
+        <div class="t" id="a3">يوم صالح؟!</div>
+        <div class="t" id="b1">خالي السالك</div>
+      </div>
+    </div>
+    <script>
+      (function () {
+        const build = () => { const tl = gsap.timeline({ paused: true }); tl.set("#vA", { opacity: 1 }, 0); window.__timelines = window.__timelines || {}; window.__timelines["main"] = tl; };
+        document.fonts.ready.then(build);
+      })();
+    </script>
+  </body>
+</html>
