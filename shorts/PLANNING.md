@@ -4,6 +4,8 @@ Décision de l'utilisateur (2026-11-08) : il écrit le script chaque jour, je pr
 et je m'occupe du reste (description, hashtags, miniature, planification) **aux heures ci-dessous, sans qu'il les redonne**.
 La validation de la vidéo par l'utilisateur vaut accord de publication aux heures de ce fichier.
 
+> **Règle du 2026-12-08 :** si l'utilisateur dit seulement « publie », on publie immédiatement (publish_at dans le passé, envois lancés à la main). Les heures ci-dessous ne servent que s'il demande « planifie » ou « selon le planning ».
+
 ## Heures par réseau et par jour
 
 | Jour | TikTok | Instagram | YouTube | Facebook |
