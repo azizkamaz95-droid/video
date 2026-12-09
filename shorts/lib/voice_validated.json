@@ -398,6 +398,16 @@
    "value": "lavis",
    "auto": true,
    "tested": "collé 2/3"
+  },
+  "l'étiquette": {
+   "mode": "ipa",
+   "value": "letikɛt",
+   "auto": true
+  },
+  "d'arrêter": {
+   "mode": "ipa",
+   "value": "daʁɛte",
+   "auto": true
   }
  }
 }

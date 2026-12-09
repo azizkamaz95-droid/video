@@ -1,0 +1,81 @@
+{
+ "voice": "fr-FR-Chirp3-HD-Iapetus",
+ "rate": 1.0,
+ "lead": 0.15,
+ "max_gap": 0.5,
+ "sentences": [
+  {
+   "id": "s01",
+   "text": "Il est midi, tu as 20 minutes pour manger, tu cours entre deux rendez-vous… Alors tu prends un sandwich triangle au supermarché.",
+   "pause": 0.6,
+   "say": "Il est midi, tu as vingt minutes pour manger, tu cours entre deux rendez-vous… Alors tu prends un sandwich triangle au supermarché."
+  },
+  {
+   "id": "s02",
+   "text": "Tu te dis que ce n'est pas idéal, mais que ça reste un petit sandwich, donc rien de grave.",
+   "pause": 0.6
+  },
+  {
+   "id": "s03",
+   "text": "Sauf qu'il y a un détail auquel tu ne fais peut-être jamais attention : le sel.",
+   "pause": 0.6
+  },
+  {
+   "id": "s04",
+   "text": "Le pain, le fromage, le jambon, les sauces… tout ça peut faire grimper rapidement la quantité de sel de ton repas.",
+   "pause": 0.6
+  },
+  {
+   "id": "s05",
+   "text": "Et le piège, c'est que tu ne le vois pas forcément au goût.",
+   "pause": 0.6
+  },
+  {
+   "id": "s06",
+   "text": "Pour te donner un repère, le site Manger Bouger indique qu'un tiers de sandwich apporte environ un gramme de sel. Or, pour un adulte, la recommandation est de ne pas dépasser cinq grammes sur toute la journée.",
+   "pause": 0.6
+  },
+  {
+   "id": "s07",
+   "text": "Alors, la prochaine fois que tu achètes ton déjeuner, fais trois choses.",
+   "pause": 0.6
+  },
+  {
+   "id": "s08",
+   "text": "Premièrement, regarde la quantité de sel sur l'étiquette, pour 100 grammes, et compare deux sandwichs.",
+   "pause": 0.6,
+   "say": "Premièrement, regarde la quantité de sel sur l'étiquette, pour cent grammes, et compare deux sandwichs."
+  },
+  {
+   "id": "s09",
+   "text": "Deuxièmement, évite de cumuler sandwich très salé, chips et biscuits apéritifs.",
+   "pause": 0.6
+  },
+  {
+   "id": "s10",
+   "text": "Troisièmement, ajoute un fruit et prends de l'eau plutôt qu'un soda.",
+   "pause": 0.6
+  },
+  {
+   "id": "s11",
+   "text": "Et retiens bien : tu n'as pas besoin d'arrêter les sandwichs parce que tu travailles ou que tu manques de temps.",
+   "pause": 0.6
+  },
+  {
+   "id": "s12",
+   "text": "Tu dois simplement apprendre à mieux les choisir.",
+   "pause": 0.6
+  },
+  {
+   "id": "s13",
+   "text": "Abonne-toi, on va apprendre à mieux manger, même quand on a une journée complètement chargée !",
+   "pause": 0.4
+  },
+  {
+   "id": "s14",
+   "text": "Retrouve-nous sur calibodi.com !",
+   "pause": 0.3,
+   "say": "Retrouve-nous sur CaliBodi point com !"
+  }
+ ]
+}

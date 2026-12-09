@@ -1,0 +1,1116 @@
+{
+ "duration": 73.43,
+ "words": [
+  {
+   "word": "Il",
+   "start": 0.192,
+   "end": 0.304
+  },
+  {
+   "word": "est",
+   "start": 0.352,
+   "end": 0.368
+  },
+  {
+   "word": "midi,",
+   "start": 0.368,
+   "end": 0.657
+  },
+  {
+   "word": "tu",
+   "start": 1.219,
+   "end": 1.395
+  },
+  {
+   "word": "as",
+   "start": 1.395,
+   "end": 1.459
+  },
+  {
+   "word": "20",
+   "start": 1.459,
+   "end": 1.572
+  },
+  {
+   "word": "minutes",
+   "start": 1.572,
+   "end": 1.86
+  },
+  {
+   "word": "pour",
+   "start": 1.86,
+   "end": 2.021
+  },
+  {
+   "word": "manger,",
+   "start": 2.021,
+   "end": 2.31
+  },
+  {
+   "word": "tu",
+   "start": 2.663,
+   "end": 2.823
+  },
+  {
+   "word": "cours",
+   "start": 2.823,
+   "end": 2.999
+  },
+  {
+   "word": "entre",
+   "start": 2.999,
+   "end": 3.288
+  },
+  {
+   "word": "2",
+   "start": 3.304,
+   "end": 3.417
+  },
+  {
+   "word": "rendez-vous,",
+   "start": 3.417,
+   "end": 3.834
+  },
+  {
+   "word": "alors",
+   "start": 4.363,
+   "end": 4.572
+  },
+  {
+   "word": "tu",
+   "start": 4.588,
+   "end": 4.748
+  },
+  {
+   "word": "prends",
+   "start": 4.748,
+   "end": 4.924
+  },
+  {
+   "word": "un",
+   "start": 4.924,
+   "end": 4.989
+  },
+  {
+   "word": "sandwich",
+   "start": 4.989,
+   "end": 5.39
+  },
+  {
+   "word": "triangle",
+   "start": 5.39,
+   "end": 5.807
+  },
+  {
+   "word": "au",
+   "start": 5.807,
+   "end": 5.871
+  },
+  {
+   "word": "supermarché.",
+   "start": 5.871,
+   "end": 6.4
+  },
+  {
+   "word": "Tu",
+   "start": 7.154,
+   "end": 7.315
+  },
+  {
+   "word": "te",
+   "start": 7.315,
+   "end": 7.395
+  },
+  {
+   "word": "dis",
+   "start": 7.395,
+   "end": 7.555
+  },
+  {
+   "word": "que",
+   "start": 7.555,
+   "end": 7.636
+  },
+  {
+   "word": "ce",
+   "start": 7.636,
+   "end": 7.732
+  },
+  {
+   "word": "n'est",
+   "start": 7.732,
+   "end": 7.876
+  },
+  {
+   "word": "pas",
+   "start": 7.876,
+   "end": 8.053
+  },
+  {
+   "word": "idéal,",
+   "start": 8.053,
+   "end": 8.406
+  },
+  {
+   "word": "mais",
+   "start": 8.839,
+   "end": 8.999
+  },
+  {
+   "word": "que",
+   "start": 8.999,
+   "end": 9.079
+  },
+  {
+   "word": "ça",
+   "start": 9.079,
+   "end": 9.24
+  },
+  {
+   "word": "reste",
+   "start": 9.24,
+   "end": 9.416
+  },
+  {
+   "word": "un",
+   "start": 9.416,
+   "end": 9.48
+  },
+  {
+   "word": "petit",
+   "start": 9.48,
+   "end": 9.721
+  },
+  {
+   "word": "sandwich,",
+   "start": 9.721,
+   "end": 10.17
+  },
+  {
+   "word": "donc",
+   "start": 10.363,
+   "end": 10.603
+  },
+  {
+   "word": "rien",
+   "start": 10.603,
+   "end": 10.764
+  },
+  {
+   "word": "de",
+   "start": 10.764,
+   "end": 10.844
+  },
+  {
+   "word": "grave.",
+   "start": 10.844,
+   "end": 11.117
+  },
+  {
+   "word": "Sauf",
+   "start": 11.887,
+   "end": 11.999
+  },
+  {
+   "word": "qu'il",
+   "start": 12.047,
+   "end": 12.176
+  },
+  {
+   "word": "y",
+   "start": 12.176,
+   "end": 12.304
+  },
+  {
+   "word": "a",
+   "start": 12.304,
+   "end": 12.32
+  },
+  {
+   "word": "un",
+   "start": 12.32,
+   "end": 12.368
+  },
+  {
+   "word": "détail",
+   "start": 12.368,
+   "end": 12.785
+  },
+  {
+   "word": "auquel",
+   "start": 12.785,
+   "end": 13.074
+  },
+  {
+   "word": "tu",
+   "start": 13.09,
+   "end": 13.202
+  },
+  {
+   "word": "ne",
+   "start": 13.202,
+   "end": 13.331
+  },
+  {
+   "word": "fais",
+   "start": 13.331,
+   "end": 13.411
+  },
+  {
+   "word": "peut-être",
+   "start": 13.411,
+   "end": 13.796
+  },
+  {
+   "word": "jamais",
+   "start": 13.844,
+   "end": 14.149
+  },
+  {
+   "word": "attention:",
+   "start": 14.149,
+   "end": 14.582
+  },
+  {
+   "word": "le",
+   "start": 15.176,
+   "end": 15.256
+  },
+  {
+   "word": "sel.",
+   "start": 15.256,
+   "end": 15.528
+  },
+  {
+   "word": "Le",
+   "start": 16.379,
+   "end": 16.539
+  },
+  {
+   "word": "pain,",
+   "start": 16.539,
+   "end": 16.667
+  },
+  {
+   "word": "le",
+   "start": 17.101,
+   "end": 17.181
+  },
+  {
+   "word": "fromage,",
+   "start": 17.261,
+   "end": 17.71
+  },
+  {
+   "word": "le",
+   "start": 18.143,
+   "end": 18.224
+  },
+  {
+   "word": "jambon,",
+   "start": 18.224,
+   "end": 18.544
+  },
+  {
+   "word": "les",
+   "start": 19.026,
+   "end": 19.138
+  },
+  {
+   "word": "sauces,",
+   "start": 19.138,
+   "end": 19.603
+  },
+  {
+   "word": "tout",
+   "start": 19.988,
+   "end": 20.068
+  },
+  {
+   "word": "ça",
+   "start": 20.068,
+   "end": 20.309
+  },
+  {
+   "word": "peut",
+   "start": 20.309,
+   "end": 20.389
+  },
+  {
+   "word": "faire",
+   "start": 20.469,
+   "end": 20.614
+  },
+  {
+   "word": "grimper",
+   "start": 20.63,
+   "end": 20.967
+  },
+  {
+   "word": "rapidement",
+   "start": 20.967,
+   "end": 21.432
+  },
+  {
+   "word": "la",
+   "start": 21.432,
+   "end": 21.512
+  },
+  {
+   "word": "quantité",
+   "start": 21.512,
+   "end": 21.913
+  },
+  {
+   "word": "de",
+   "start": 21.913,
+   "end": 21.945
+  },
+  {
+   "word": "sel",
+   "start": 21.993,
+   "end": 22.186
+  },
+  {
+   "word": "de",
+   "start": 22.234,
+   "end": 22.314
+  },
+  {
+   "word": "ton",
+   "start": 22.314,
+   "end": 22.475
+  },
+  {
+   "word": "repas.",
+   "start": 22.475,
+   "end": 22.683
+  },
+  {
+   "word": "Et",
+   "start": 23.534,
+   "end": 23.598
+  },
+  {
+   "word": "le",
+   "start": 23.598,
+   "end": 23.758
+  },
+  {
+   "word": "piège,",
+   "start": 23.758,
+   "end": 24.047
+  },
+  {
+   "word": "c'est",
+   "start": 24.721,
+   "end": 24.801
+  },
+  {
+   "word": "que",
+   "start": 24.801,
+   "end": 24.913
+  },
+  {
+   "word": "tu",
+   "start": 24.961,
+   "end": 25.042
+  },
+  {
+   "word": "ne",
+   "start": 25.042,
+   "end": 25.154
+  },
+  {
+   "word": "le",
+   "start": 25.154,
+   "end": 25.266
+  },
+  {
+   "word": "vois",
+   "start": 25.266,
+   "end": 25.362
+  },
+  {
+   "word": "pas",
+   "start": 25.443,
+   "end": 25.523
+  },
+  {
+   "word": "forcément",
+   "start": 25.523,
+   "end": 25.924
+  },
+  {
+   "word": "au",
+   "start": 25.94,
+   "end": 26.084
+  },
+  {
+   "word": "goût.",
+   "start": 26.164,
+   "end": 26.293
+  },
+  {
+   "word": "Pour",
+   "start": 26.967,
+   "end": 27.111
+  },
+  {
+   "word": "te",
+   "start": 27.128,
+   "end": 27.288
+  },
+  {
+   "word": "donner",
+   "start": 27.288,
+   "end": 27.417
+  },
+  {
+   "word": "un",
+   "start": 27.465,
+   "end": 27.481
+  },
+  {
+   "word": "repère,",
+   "start": 27.481,
+   "end": 27.979
+  },
+  {
+   "word": "le",
+   "start": 28.573,
+   "end": 28.653
+  },
+  {
+   "word": "site",
+   "start": 28.653,
+   "end": 28.894
+  },
+  {
+   "word": "Manger",
+   "start": 28.894,
+   "end": 29.215
+  },
+  {
+   "word": "Bouger",
+   "start": 29.215,
+   "end": 29.536
+  },
+  {
+   "word": "indique",
+   "start": 30.034,
+   "end": 30.339
+  },
+  {
+   "word": "qu'un",
+   "start": 30.339,
+   "end": 30.532
+  },
+  {
+   "word": "tiers",
+   "start": 30.532,
+   "end": 30.74
+  },
+  {
+   "word": "de",
+   "start": 30.74,
+   "end": 30.901
+  },
+  {
+   "word": "sandwich",
+   "start": 30.901,
+   "end": 31.399
+  },
+  {
+   "word": "apporte",
+   "start": 31.399,
+   "end": 31.72
+  },
+  {
+   "word": "environ",
+   "start": 31.72,
+   "end": 32.121
+  },
+  {
+   "word": "1",
+   "start": 32.121,
+   "end": 32.185
+  },
+  {
+   "word": "gramme",
+   "start": 32.185,
+   "end": 32.33
+  },
+  {
+   "word": "de",
+   "start": 32.426,
+   "end": 32.507
+  },
+  {
+   "word": "sel.",
+   "start": 32.539,
+   "end": 32.796
+  },
+  {
+   "word": "Or,",
+   "start": 33.406,
+   "end": 33.518
+  },
+  {
+   "word": "pour",
+   "start": 33.952,
+   "end": 34.128
+  },
+  {
+   "word": "un",
+   "start": 34.128,
+   "end": 34.192
+  },
+  {
+   "word": "adulte,",
+   "start": 34.289,
+   "end": 34.642
+  },
+  {
+   "word": "la",
+   "start": 34.915,
+   "end": 35.043
+  },
+  {
+   "word": "recommandation",
+   "start": 35.043,
+   "end": 35.702
+  },
+  {
+   "word": "est",
+   "start": 35.702,
+   "end": 35.75
+  },
+  {
+   "word": "de",
+   "start": 35.798,
+   "end": 35.878
+  },
+  {
+   "word": "ne",
+   "start": 35.911,
+   "end": 36.039
+  },
+  {
+   "word": "pas",
+   "start": 36.039,
+   "end": 36.151
+  },
+  {
+   "word": "dépasser",
+   "start": 36.151,
+   "end": 36.553
+  },
+  {
+   "word": "5",
+   "start": 36.553,
+   "end": 36.762
+  },
+  {
+   "word": "grammes",
+   "start": 36.762,
+   "end": 37.002
+  },
+  {
+   "word": "sur",
+   "start": 37.002,
+   "end": 37.163
+  },
+  {
+   "word": "toute",
+   "start": 37.163,
+   "end": 37.404
+  },
+  {
+   "word": "la",
+   "start": 37.404,
+   "end": 37.484
+  },
+  {
+   "word": "journée.",
+   "start": 37.484,
+   "end": 37.693
+  },
+  {
+   "word": "Alors,",
+   "start": 38.544,
+   "end": 38.736
+  },
+  {
+   "word": "la",
+   "start": 39.25,
+   "end": 39.331
+  },
+  {
+   "word": "prochaine",
+   "start": 39.331,
+   "end": 39.636
+  },
+  {
+   "word": "fois",
+   "start": 39.652,
+   "end": 39.764
+  },
+  {
+   "word": "que",
+   "start": 39.764,
+   "end": 39.812
+  },
+  {
+   "word": "tu",
+   "start": 39.812,
+   "end": 39.925
+  },
+  {
+   "word": "achètes",
+   "start": 39.989,
+   "end": 40.214
+  },
+  {
+   "word": "ton",
+   "start": 40.214,
+   "end": 40.294
+  },
+  {
+   "word": "déjeuner,",
+   "start": 40.294,
+   "end": 40.663
+  },
+  {
+   "word": "fais",
+   "start": 41.177,
+   "end": 41.338
+  },
+  {
+   "word": "3",
+   "start": 41.338,
+   "end": 41.53
+  },
+  {
+   "word": "choses.",
+   "start": 41.53,
+   "end": 41.787
+  },
+  {
+   "word": "Premièrement,",
+   "start": 42.542,
+   "end": 42.991
+  },
+  {
+   "word": "regarde",
+   "start": 43.537,
+   "end": 43.907
+  },
+  {
+   "word": "la",
+   "start": 43.907,
+   "end": 43.987
+  },
+  {
+   "word": "quantité",
+   "start": 43.987,
+   "end": 44.469
+  },
+  {
+   "word": "de",
+   "start": 44.469,
+   "end": 44.549
+  },
+  {
+   "word": "sel",
+   "start": 44.549,
+   "end": 44.742
+  },
+  {
+   "word": "sur",
+   "start": 44.79,
+   "end": 44.934
+  },
+  {
+   "word": "l'étiquette",
+   "start": 44.934,
+   "end": 45.609
+  },
+  {
+   "word": "pour",
+   "start": 45.914,
+   "end": 46.058
+  },
+  {
+   "word": "100",
+   "start": 46.074,
+   "end": 46.235
+  },
+  {
+   "word": "grammes",
+   "start": 46.235,
+   "end": 46.54
+  },
+  {
+   "word": "et",
+   "start": 46.893,
+   "end": 46.957
+  },
+  {
+   "word": "compare",
+   "start": 47.038,
+   "end": 47.327
+  },
+  {
+   "word": "2",
+   "start": 47.439,
+   "end": 47.471
+  },
+  {
+   "word": "sandwichs.",
+   "start": 47.519,
+   "end": 47.889
+  },
+  {
+   "word": "Deuxièmement,",
+   "start": 48.884,
+   "end": 49.334
+  },
+  {
+   "word": "évite",
+   "start": 49.944,
+   "end": 50.249
+  },
+  {
+   "word": "de",
+   "start": 50.249,
+   "end": 50.329
+  },
+  {
+   "word": "cumuler",
+   "start": 50.41,
+   "end": 50.843
+  },
+  {
+   "word": "sandwichs",
+   "start": 50.843,
+   "end": 51.373
+  },
+  {
+   "word": "très",
+   "start": 51.373,
+   "end": 51.534
+  },
+  {
+   "word": "salés,",
+   "start": 51.534,
+   "end": 51.823
+  },
+  {
+   "word": "chips",
+   "start": 52.176,
+   "end": 52.513
+  },
+  {
+   "word": "et",
+   "start": 52.754,
+   "end": 52.818
+  },
+  {
+   "word": "biscuits",
+   "start": 52.818,
+   "end": 53.235
+  },
+  {
+   "word": "apéritifs.",
+   "start": 53.235,
+   "end": 53.749
+  },
+  {
+   "word": "Troisièmement,",
+   "start": 54.503,
+   "end": 55.033
+  },
+  {
+   "word": "ajoute",
+   "start": 55.402,
+   "end": 55.723
+  },
+  {
+   "word": "un",
+   "start": 55.723,
+   "end": 55.788
+  },
+  {
+   "word": "fruit",
+   "start": 55.788,
+   "end": 56.109
+  },
+  {
+   "word": "et",
+   "start": 56.125,
+   "end": 56.189
+  },
+  {
+   "word": "prends",
+   "start": 56.221,
+   "end": 56.43
+  },
+  {
+   "word": "de",
+   "start": 56.43,
+   "end": 56.51
+  },
+  {
+   "word": "l'eau",
+   "start": 56.526,
+   "end": 56.671
+  },
+  {
+   "word": "plutôt",
+   "start": 56.671,
+   "end": 56.992
+  },
+  {
+   "word": "qu'un",
+   "start": 57.152,
+   "end": 57.265
+  },
+  {
+   "word": "soda.",
+   "start": 57.265,
+   "end": 57.521
+  },
+  {
+   "word": "Et",
+   "start": 58.292,
+   "end": 58.388
+  },
+  {
+   "word": "retiens",
+   "start": 58.388,
+   "end": 58.757
+  },
+  {
+   "word": "bien,",
+   "start": 58.757,
+   "end": 58.886
+  },
+  {
+   "word": "tu",
+   "start": 59.48,
+   "end": 59.544
+  },
+  {
+   "word": "n'as",
+   "start": 59.544,
+   "end": 59.721
+  },
+  {
+   "word": "pas",
+   "start": 59.721,
+   "end": 59.801
+  },
+  {
+   "word": "besoin",
+   "start": 59.881,
+   "end": 60.122
+  },
+  {
+   "word": "d'arrêter",
+   "start": 60.122,
+   "end": 60.443
+  },
+  {
+   "word": "les",
+   "start": 60.443,
+   "end": 60.523
+  },
+  {
+   "word": "sandwichs",
+   "start": 60.523,
+   "end": 61.005
+  },
+  {
+   "word": "parce",
+   "start": 61.005,
+   "end": 61.246
+  },
+  {
+   "word": "que",
+   "start": 61.246,
+   "end": 61.326
+  },
+  {
+   "word": "tu",
+   "start": 61.326,
+   "end": 61.438
+  },
+  {
+   "word": "travailles",
+   "start": 61.438,
+   "end": 61.84
+  },
+  {
+   "word": "ou",
+   "start": 61.984,
+   "end": 62.016
+  },
+  {
+   "word": "que",
+   "start": 62.129,
+   "end": 62.209
+  },
+  {
+   "word": "tu",
+   "start": 62.209,
+   "end": 62.369
+  },
+  {
+   "word": "manques",
+   "start": 62.369,
+   "end": 62.482
+  },
+  {
+   "word": "de",
+   "start": 62.53,
+   "end": 62.61
+  },
+  {
+   "word": "temps.",
+   "start": 62.69,
+   "end": 62.819
+  },
+  {
+   "word": "Tu",
+   "start": 63.573,
+   "end": 63.734
+  },
+  {
+   "word": "dois",
+   "start": 63.734,
+   "end": 63.894
+  },
+  {
+   "word": "simplement",
+   "start": 63.894,
+   "end": 64.392
+  },
+  {
+   "word": "apprendre",
+   "start": 64.392,
+   "end": 64.874
+  },
+  {
+   "word": "à",
+   "start": 64.874,
+   "end": 64.89
+  },
+  {
+   "word": "mieux",
+   "start": 64.89,
+   "end": 65.098
+  },
+  {
+   "word": "les",
+   "start": 65.098,
+   "end": 65.179
+  },
+  {
+   "word": "choisir.",
+   "start": 65.179,
+   "end": 65.548
+  },
+  {
+   "word": "Abonne-toi,",
+   "start": 66.399,
+   "end": 66.912
+  },
+  {
+   "word": "on",
+   "start": 66.96,
+   "end": 67.057
+  },
+  {
+   "word": "va",
+   "start": 67.057,
+   "end": 67.249
+  },
+  {
+   "word": "apprendre",
+   "start": 67.249,
+   "end": 67.474
+  },
+  {
+   "word": "à",
+   "start": 67.522,
+   "end": 67.538
+  },
+  {
+   "word": "mieux",
+   "start": 67.538,
+   "end": 67.699
+  },
+  {
+   "word": "manger",
+   "start": 67.699,
+   "end": 68.068
+  },
+  {
+   "word": "même",
+   "start": 68.469,
+   "end": 68.534
+  },
+  {
+   "word": "quand",
+   "start": 68.63,
+   "end": 68.758
+  },
+  {
+   "word": "on",
+   "start": 68.806,
+   "end": 68.822
+  },
+  {
+   "word": "a",
+   "start": 68.822,
+   "end": 68.871
+  },
+  {
+   "word": "une",
+   "start": 68.887,
+   "end": 69.031
+  },
+  {
+   "word": "journée",
+   "start": 69.031,
+   "end": 69.352
+  },
+  {
+   "word": "complètement",
+   "start": 69.432,
+   "end": 69.994
+  },
+  {
+   "word": "chargée.",
+   "start": 69.994,
+   "end": 70.364
+  },
+  {
+   "word": "Retrouve-nous",
+   "start": 70.958,
+   "end": 71.439
+  },
+  {
+   "word": "sur",
+   "start": 71.439,
+   "end": 71.648
+  },
+  {
+   "word": "kalibody.com.",
+   "start": 71.648,
+   "end": 72.691
+  }
+ ],
+ "text": "Il est midi, tu as 20 minutes pour manger, tu cours entre 2 rendez-vous, alors tu prends un sandwich triangle au supermarché. Tu te dis que ce n'est pas idéal, mais que ça reste un petit sandwich, donc rien de grave. Sauf qu'il y a un détail auquel tu ne fais peut-être jamais attention: le sel. Le pain, le fromage, le jambon, les sauces, tout ça peut faire grimper rapidement la quantité de sel de ton repas. Et le piège, c'est que tu ne le vois pas forcément au goût. Pour te donner un repère, le site Manger Bouger indique qu'un tiers de sandwich apporte environ 1 gramme de sel. Or, pour un adulte, la recommandation est de ne pas dépasser 5 grammes sur toute la journée. Alors, la prochaine fois que tu achètes ton déjeuner, fais 3 choses. Premièrement, regarde la quantité de sel sur l'étiquette pour 100 grammes et compare 2 sandwichs. Deuxièmement, évite de cumuler sandwichs très salés, chips et biscuits apéritifs. Troisièmement, ajoute un fruit et prends de l'eau plutôt qu'un soda. Et retiens bien, tu n'as pas besoin d'arrêter les sandwichs parce que tu travailles ou que tu manques de temps. Tu dois simplement apprendre à mieux les choisir. Abonne-toi, on va apprendre à mieux manger même quand on a une journée complètement chargée. Retrouve-nous sur kalibody.com."
+}
