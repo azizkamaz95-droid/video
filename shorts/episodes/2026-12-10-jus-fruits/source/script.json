@@ -1,0 +1,74 @@
+{
+ "voice": "fr-FR-Chirp3-HD-Iapetus",
+ "rate": 1.0,
+ "lead": 0.15,
+ "max_gap": 0.5,
+ "sentences": [
+  {
+   "id": "s01",
+   "text": "Imagine : tu pars au travail, tu prends ton petit-déjeuner rapidement, puis à 10 h, tu passes au supermarché ou à la boulangerie prendre un jus d'orange ou un thé glacé.",
+   "pause": 0.6,
+   "say": "Imagine : tu pars au travail, tu prends ton petit-déjeuner rapidement, puis à dix heures, tu passes au supermarché ou à la boulangerie prendre un jus d'orange ou un thé glacé."
+  },
+  {
+   "id": "s02",
+   "text": "Tu te dis que c'est mieux qu'un soda.",
+   "pause": 0.6,
+   "take": 2
+  },
+  {
+   "id": "s03",
+   "text": "Mais attention, tu fais peut-être une erreur.",
+   "pause": 0.6
+  },
+  {
+   "id": "s04",
+   "text": "Même un jus de fruits 100 % pur jus, sans sucre ajouté, contient des sucres libres. Et contrairement à un fruit entier, il contient très peu de fibres et rassasie moins.",
+   "pause": 0.6,
+   "say": "Même un jus de fruits cent pour cent pur jus, sans sucre ajouté, contient des sucres libres. Et contrairement à un fruit entier, il contient très peu de fibres et rassasie moins."
+  },
+  {
+   "id": "s05",
+   "text": "Alors, voici trois astuces.",
+   "pause": 0.6
+  },
+  {
+   "id": "s06",
+   "text": "Premièrement, remplace progressivement les boissons sucrées par de l'eau. Tu peux y ajouter quelques rondelles de citron ou de menthe.",
+   "pause": 0.6
+  },
+  {
+   "id": "s07",
+   "text": "Deuxièmement, quand tu as envie de fruits, privilégie une pomme, une orange ou une banane entière plutôt qu'un grand verre de jus.",
+   "pause": 0.6,
+   "take": 2
+  },
+  {
+   "id": "s08",
+   "text": "Troisièmement, regarde les étiquettes. Compare les sucres pour 100 millilitres, surtout sur les thés glacés, les nectars et les boissons aux fruits.",
+   "pause": 0.6,
+   "say": "Troisièmement, regarde les étiquettes. Compare les sucres pour cent millilitres, surtout sur les thés glacés, les nectars et les boissons aux fruits."
+  },
+  {
+   "id": "s09",
+   "text": "Et retiens bien : boire quelque chose qui contient des fruits ne signifie pas forcément boire quelque chose de peu sucré.",
+   "pause": 0.6
+  },
+  {
+   "id": "s10",
+   "text": "Prends soin de toi, même dans les petits choix du quotidien.",
+   "pause": 0.6
+  },
+  {
+   "id": "s11",
+   "text": "Abonne-toi pour d'autres conseils simples qui peuvent vraiment changer tes habitudes. Allez, ciao !",
+   "pause": 0.6
+  },
+  {
+   "id": "s12",
+   "text": "Retrouve-nous sur calibodi.com !",
+   "pause": 0.6,
+   "say": "Retrouve-nous sur CaliBodi point com !"
+  }
+ ]
+}

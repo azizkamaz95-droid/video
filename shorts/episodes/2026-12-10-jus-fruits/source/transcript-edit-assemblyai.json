@@ -1,0 +1,956 @@
+{
+ "duration": 65.923,
+ "words": [
+  {
+   "word": "Imagine,",
+   "start": 0.192,
+   "end": 0.546
+  },
+  {
+   "word": "tu",
+   "start": 1.14,
+   "end": 1.221
+  },
+  {
+   "word": "pars",
+   "start": 1.221,
+   "end": 1.446
+  },
+  {
+   "word": "au",
+   "start": 1.478,
+   "end": 1.542
+  },
+  {
+   "word": "travail,",
+   "start": 1.542,
+   "end": 1.992
+  },
+  {
+   "word": "tu",
+   "start": 2.346,
+   "end": 2.506
+  },
+  {
+   "word": "prends",
+   "start": 2.506,
+   "end": 2.667
+  },
+  {
+   "word": "ton",
+   "start": 2.667,
+   "end": 2.828
+  },
+  {
+   "word": "petit-déjeuner",
+   "start": 2.828,
+   "end": 3.39
+  },
+  {
+   "word": "rapidement,",
+   "start": 3.39,
+   "end": 3.84
+  },
+  {
+   "word": "puis",
+   "start": 4.274,
+   "end": 4.451
+  },
+  {
+   "word": "à",
+   "start": 4.451,
+   "end": 4.515
+  },
+  {
+   "word": "10",
+   "start": 4.515,
+   "end": 4.772
+  },
+  {
+   "word": "heures,",
+   "start": 4.772,
+   "end": 4.9
+  },
+  {
+   "word": "tu",
+   "start": 5.238,
+   "end": 5.399
+  },
+  {
+   "word": "passes",
+   "start": 5.399,
+   "end": 5.656
+  },
+  {
+   "word": "au",
+   "start": 5.656,
+   "end": 5.72
+  },
+  {
+   "word": "supermarché",
+   "start": 5.72,
+   "end": 6.234
+  },
+  {
+   "word": "ou",
+   "start": 6.298,
+   "end": 6.315
+  },
+  {
+   "word": "à",
+   "start": 6.379,
+   "end": 6.443
+  },
+  {
+   "word": "la",
+   "start": 6.443,
+   "end": 6.491
+  },
+  {
+   "word": "boulangerie",
+   "start": 6.604,
+   "end": 7.005
+  },
+  {
+   "word": "prendre",
+   "start": 7.005,
+   "end": 7.263
+  },
+  {
+   "word": "un",
+   "start": 7.263,
+   "end": 7.407
+  },
+  {
+   "word": "jus",
+   "start": 7.407,
+   "end": 7.488
+  },
+  {
+   "word": "d'orange",
+   "start": 7.488,
+   "end": 8.05
+  },
+  {
+   "word": "ou",
+   "start": 8.066,
+   "end": 8.098
+  },
+  {
+   "word": "un",
+   "start": 8.146,
+   "end": 8.291
+  },
+  {
+   "word": "thé",
+   "start": 8.291,
+   "end": 8.371
+  },
+  {
+   "word": "glacé.",
+   "start": 8.371,
+   "end": 8.661
+  },
+  {
+   "word": "Tu",
+   "start": 9.416,
+   "end": 9.576
+  },
+  {
+   "word": "te",
+   "start": 9.576,
+   "end": 9.657
+  },
+  {
+   "word": "dis",
+   "start": 9.657,
+   "end": 9.898
+  },
+  {
+   "word": "que",
+   "start": 9.898,
+   "end": 10.01
+  },
+  {
+   "word": "c'est",
+   "start": 10.01,
+   "end": 10.171
+  },
+  {
+   "word": "mieux",
+   "start": 10.171,
+   "end": 10.348
+  },
+  {
+   "word": "qu'un",
+   "start": 10.38,
+   "end": 10.621
+  },
+  {
+   "word": "soda.",
+   "start": 10.621,
+   "end": 10.91
+  },
+  {
+   "word": "Mais",
+   "start": 11.665,
+   "end": 11.746
+  },
+  {
+   "word": "attention,",
+   "start": 11.81,
+   "end": 12.147
+  },
+  {
+   "word": "tu",
+   "start": 12.63,
+   "end": 12.742
+  },
+  {
+   "word": "fais",
+   "start": 12.742,
+   "end": 12.871
+  },
+  {
+   "word": "peut-être",
+   "start": 12.951,
+   "end": 13.288
+  },
+  {
+   "word": "une",
+   "start": 13.288,
+   "end": 13.369
+  },
+  {
+   "word": "erreur.",
+   "start": 13.369,
+   "end": 13.642
+  },
+  {
+   "word": "Même",
+   "start": 14.397,
+   "end": 14.622
+  },
+  {
+   "word": "un",
+   "start": 14.654,
+   "end": 14.718
+  },
+  {
+   "word": "jus",
+   "start": 14.799,
+   "end": 14.879
+  },
+  {
+   "word": "de",
+   "start": 14.879,
+   "end": 15.04
+  },
+  {
+   "word": "fruits",
+   "start": 15.04,
+   "end": 15.281
+  },
+  {
+   "word": "100%",
+   "start": 15.281,
+   "end": 15.634
+  },
+  {
+   "word": "pur",
+   "start": 15.924,
+   "end": 16.116
+  },
+  {
+   "word": "jus,",
+   "start": 16.116,
+   "end": 16.325
+  },
+  {
+   "word": "sans",
+   "start": 16.807,
+   "end": 16.968
+  },
+  {
+   "word": "sucre",
+   "start": 17.0,
+   "end": 17.306
+  },
+  {
+   "word": "ajouté,",
+   "start": 17.306,
+   "end": 17.659
+  },
+  {
+   "word": "contient",
+   "start": 17.772,
+   "end": 18.173
+  },
+  {
+   "word": "des",
+   "start": 18.173,
+   "end": 18.334
+  },
+  {
+   "word": "sucres",
+   "start": 18.334,
+   "end": 18.639
+  },
+  {
+   "word": "libres.",
+   "start": 18.655,
+   "end": 18.928
+  },
+  {
+   "word": "Et",
+   "start": 19.394,
+   "end": 19.459
+  },
+  {
+   "word": "contrairement",
+   "start": 19.539,
+   "end": 19.989
+  },
+  {
+   "word": "à",
+   "start": 20.037,
+   "end": 20.102
+  },
+  {
+   "word": "un",
+   "start": 20.118,
+   "end": 20.182
+  },
+  {
+   "word": "fruit",
+   "start": 20.182,
+   "end": 20.439
+  },
+  {
+   "word": "entier,",
+   "start": 20.439,
+   "end": 20.712
+  },
+  {
+   "word": "il",
+   "start": 21.242,
+   "end": 21.291
+  },
+  {
+   "word": "contient",
+   "start": 21.339,
+   "end": 21.708
+  },
+  {
+   "word": "très",
+   "start": 21.708,
+   "end": 21.869
+  },
+  {
+   "word": "peu",
+   "start": 21.949,
+   "end": 22.062
+  },
+  {
+   "word": "de",
+   "start": 22.062,
+   "end": 22.19
+  },
+  {
+   "word": "fibres",
+   "start": 22.19,
+   "end": 22.528
+  },
+  {
+   "word": "et",
+   "start": 22.689,
+   "end": 22.705
+  },
+  {
+   "word": "rassasie",
+   "start": 22.705,
+   "end": 23.187
+  },
+  {
+   "word": "moins.",
+   "start": 23.187,
+   "end": 23.283
+  },
+  {
+   "word": "Alors",
+   "start": 24.135,
+   "end": 24.328
+  },
+  {
+   "word": "voici",
+   "start": 24.36,
+   "end": 24.681
+  },
+  {
+   "word": "3",
+   "start": 24.681,
+   "end": 25.019
+  },
+  {
+   "word": "astuces.",
+   "start": 25.019,
+   "end": 25.372
+  },
+  {
+   "word": "Premièrement,",
+   "start": 26.127,
+   "end": 26.577
+  },
+  {
+   "word": "remplace",
+   "start": 27.203,
+   "end": 27.652
+  },
+  {
+   "word": "progressivement",
+   "start": 27.652,
+   "end": 28.294
+  },
+  {
+   "word": "les",
+   "start": 28.294,
+   "end": 28.455
+  },
+  {
+   "word": "boissons",
+   "start": 28.455,
+   "end": 28.776
+  },
+  {
+   "word": "sucrées",
+   "start": 28.776,
+   "end": 29.097
+  },
+  {
+   "word": "par",
+   "start": 29.178,
+   "end": 29.29
+  },
+  {
+   "word": "de",
+   "start": 29.338,
+   "end": 29.402
+  },
+  {
+   "word": "l'eau.",
+   "start": 29.402,
+   "end": 29.467
+  },
+  {
+   "word": "Tu",
+   "start": 30.061,
+   "end": 30.221
+  },
+  {
+   "word": "peux",
+   "start": 30.221,
+   "end": 30.318
+  },
+  {
+   "word": "y",
+   "start": 30.318,
+   "end": 30.446
+  },
+  {
+   "word": "ajouter",
+   "start": 30.446,
+   "end": 30.767
+  },
+  {
+   "word": "quelques",
+   "start": 30.767,
+   "end": 31.056
+  },
+  {
+   "word": "rondelles",
+   "start": 31.056,
+   "end": 31.345
+  },
+  {
+   "word": "de",
+   "start": 31.345,
+   "end": 31.506
+  },
+  {
+   "word": "citron",
+   "start": 31.506,
+   "end": 31.923
+  },
+  {
+   "word": "ou",
+   "start": 31.923,
+   "end": 31.987
+  },
+  {
+   "word": "de",
+   "start": 31.987,
+   "end": 32.036
+  },
+  {
+   "word": "menthe.",
+   "start": 32.036,
+   "end": 32.373
+  },
+  {
+   "word": "Deuxièmement,",
+   "start": 33.272,
+   "end": 33.641
+  },
+  {
+   "word": "quand",
+   "start": 34.155,
+   "end": 34.235
+  },
+  {
+   "word": "tu",
+   "start": 34.267,
+   "end": 34.412
+  },
+  {
+   "word": "as",
+   "start": 34.412,
+   "end": 34.492
+  },
+  {
+   "word": "envie",
+   "start": 34.492,
+   "end": 34.637
+  },
+  {
+   "word": "de",
+   "start": 34.637,
+   "end": 34.797
+  },
+  {
+   "word": "fruits,",
+   "start": 34.797,
+   "end": 35.086
+  },
+  {
+   "word": "privilégie",
+   "start": 35.359,
+   "end": 35.937
+  },
+  {
+   "word": "une",
+   "start": 35.937,
+   "end": 36.082
+  },
+  {
+   "word": "pomme,",
+   "start": 36.082,
+   "end": 36.306
+  },
+  {
+   "word": "une",
+   "start": 36.66,
+   "end": 36.772
+  },
+  {
+   "word": "orange",
+   "start": 36.82,
+   "end": 37.27
+  },
+  {
+   "word": "ou",
+   "start": 37.462,
+   "end": 37.543
+  },
+  {
+   "word": "une",
+   "start": 37.543,
+   "end": 37.591
+  },
+  {
+   "word": "banane",
+   "start": 37.687,
+   "end": 37.944
+  },
+  {
+   "word": "entière",
+   "start": 37.944,
+   "end": 38.378
+  },
+  {
+   "word": "plutôt",
+   "start": 38.57,
+   "end": 38.859
+  },
+  {
+   "word": "qu'un",
+   "start": 38.891,
+   "end": 39.052
+  },
+  {
+   "word": "grand",
+   "start": 39.084,
+   "end": 39.293
+  },
+  {
+   "word": "verre",
+   "start": 39.293,
+   "end": 39.437
+  },
+  {
+   "word": "de",
+   "start": 39.453,
+   "end": 39.614
+  },
+  {
+   "word": "jus.",
+   "start": 39.614,
+   "end": 39.662
+  },
+  {
+   "word": "Troisièmement,",
+   "start": 40.417,
+   "end": 41.348
+  },
+  {
+   "word": "regarde",
+   "start": 41.412,
+   "end": 41.781
+  },
+  {
+   "word": "les",
+   "start": 41.781,
+   "end": 41.862
+  },
+  {
+   "word": "étiquettes.",
+   "start": 41.958,
+   "end": 42.472
+  },
+  {
+   "word": "Compare",
+   "start": 42.986,
+   "end": 43.339
+  },
+  {
+   "word": "les",
+   "start": 43.387,
+   "end": 43.467
+  },
+  {
+   "word": "sucres",
+   "start": 43.467,
+   "end": 43.853
+  },
+  {
+   "word": "pour",
+   "start": 43.869,
+   "end": 44.093
+  },
+  {
+   "word": "100",
+   "start": 44.11,
+   "end": 44.174
+  },
+  {
+   "word": "ml,",
+   "start": 44.174,
+   "end": 44.639
+  },
+  {
+   "word": "surtout",
+   "start": 45.073,
+   "end": 45.394
+  },
+  {
+   "word": "sur",
+   "start": 45.394,
+   "end": 45.587
+  },
+  {
+   "word": "les",
+   "start": 45.587,
+   "end": 45.715
+  },
+  {
+   "word": "thés",
+   "start": 45.715,
+   "end": 45.795
+  },
+  {
+   "word": "glacés,",
+   "start": 45.876,
+   "end": 46.197
+  },
+  {
+   "word": "les",
+   "start": 46.438,
+   "end": 46.55
+  },
+  {
+   "word": "nectars",
+   "start": 46.55,
+   "end": 47.144
+  },
+  {
+   "word": "et",
+   "start": 47.256,
+   "end": 47.273
+  },
+  {
+   "word": "les",
+   "start": 47.273,
+   "end": 47.401
+  },
+  {
+   "word": "boissons",
+   "start": 47.401,
+   "end": 47.658
+  },
+  {
+   "word": "aux",
+   "start": 47.658,
+   "end": 47.722
+  },
+  {
+   "word": "fruits.",
+   "start": 47.802,
+   "end": 47.931
+  },
+  {
+   "word": "Et",
+   "start": 48.782,
+   "end": 48.846
+  },
+  {
+   "word": "retiens",
+   "start": 48.846,
+   "end": 49.167
+  },
+  {
+   "word": "bien,",
+   "start": 49.167,
+   "end": 49.376
+  },
+  {
+   "word": "boire",
+   "start": 49.809,
+   "end": 50.05
+  },
+  {
+   "word": "quelque",
+   "start": 50.05,
+   "end": 50.371
+  },
+  {
+   "word": "chose",
+   "start": 50.371,
+   "end": 50.612
+  },
+  {
+   "word": "qui",
+   "start": 50.612,
+   "end": 50.692
+  },
+  {
+   "word": "contient",
+   "start": 50.692,
+   "end": 51.014
+  },
+  {
+   "word": "des",
+   "start": 51.014,
+   "end": 51.174
+  },
+  {
+   "word": "fruits",
+   "start": 51.174,
+   "end": 51.415
+  },
+  {
+   "word": "ne",
+   "start": 51.816,
+   "end": 51.977
+  },
+  {
+   "word": "signifie",
+   "start": 51.977,
+   "end": 52.378
+  },
+  {
+   "word": "pas",
+   "start": 52.378,
+   "end": 52.539
+  },
+  {
+   "word": "forcément",
+   "start": 52.539,
+   "end": 52.94
+  },
+  {
+   "word": "boire",
+   "start": 53.021,
+   "end": 53.165
+  },
+  {
+   "word": "quelque",
+   "start": 53.181,
+   "end": 53.422
+  },
+  {
+   "word": "chose",
+   "start": 53.422,
+   "end": 53.582
+  },
+  {
+   "word": "de",
+   "start": 53.582,
+   "end": 53.743
+  },
+  {
+   "word": "peu",
+   "start": 53.743,
+   "end": 53.871
+  },
+  {
+   "word": "sucré.",
+   "start": 53.904,
+   "end": 54.193
+  },
+  {
+   "word": "Prends",
+   "start": 54.87,
+   "end": 55.064
+  },
+  {
+   "word": "soin",
+   "start": 55.064,
+   "end": 55.306
+  },
+  {
+   "word": "de",
+   "start": 55.306,
+   "end": 55.435
+  },
+  {
+   "word": "toi,",
+   "start": 55.435,
+   "end": 55.645
+  },
+  {
+   "word": "même",
+   "start": 56.162,
+   "end": 56.324
+  },
+  {
+   "word": "dans",
+   "start": 56.324,
+   "end": 56.486
+  },
+  {
+   "word": "les",
+   "start": 56.486,
+   "end": 56.566
+  },
+  {
+   "word": "petits",
+   "start": 56.566,
+   "end": 56.89
+  },
+  {
+   "word": "choix",
+   "start": 56.89,
+   "end": 57.051
+  },
+  {
+   "word": "du",
+   "start": 57.051,
+   "end": 57.213
+  },
+  {
+   "word": "quotidien.",
+   "start": 57.213,
+   "end": 57.584
+  },
+  {
+   "word": "Abonne-toi",
+   "start": 58.441,
+   "end": 58.829
+  },
+  {
+   "word": "pour",
+   "start": 58.829,
+   "end": 58.99
+  },
+  {
+   "word": "d'autres",
+   "start": 58.99,
+   "end": 59.2
+  },
+  {
+   "word": "conseils",
+   "start": 59.233,
+   "end": 59.475
+  },
+  {
+   "word": "simples",
+   "start": 59.475,
+   "end": 59.879
+  },
+  {
+   "word": "qui",
+   "start": 59.879,
+   "end": 59.96
+  },
+  {
+   "word": "peuvent",
+   "start": 59.96,
+   "end": 60.122
+  },
+  {
+   "word": "vraiment",
+   "start": 60.122,
+   "end": 60.445
+  },
+  {
+   "word": "changer",
+   "start": 60.445,
+   "end": 60.768
+  },
+  {
+   "word": "tes",
+   "start": 60.768,
+   "end": 60.946
+  },
+  {
+   "word": "habitudes.",
+   "start": 60.946,
+   "end": 61.382
+  },
+  {
+   "word": "Allez,",
+   "start": 61.915,
+   "end": 62.109
+  },
+  {
+   "word": "ciao!",
+   "start": 62.141,
+   "end": 62.836
+  },
+  {
+   "word": "Retrouve-nous",
+   "start": 63.273,
+   "end": 63.757
+  },
+  {
+   "word": "sur",
+   "start": 63.757,
+   "end": 63.903
+  },
+  {
+   "word": "Calibody.com.",
+   "start": 63.968,
+   "end": 64.937
+  }
+ ],
+ "text": "Imagine, tu pars au travail, tu prends ton petit-déjeuner rapidement, puis à 10 heures, tu passes au supermarché ou à la boulangerie prendre un jus d'orange ou un thé glacé. Tu te dis que c'est mieux qu'un soda. Mais attention, tu fais peut-être une erreur. Même un jus de fruits 100% pur jus, sans sucre ajouté, contient des sucres libres. Et contrairement à un fruit entier, il contient très peu de fibres et rassasie moins. Alors voici 3 astuces. Premièrement, remplace progressivement les boissons sucrées par de l'eau. Tu peux y ajouter quelques rondelles de citron ou de menthe. Deuxièmement, quand tu as envie de fruits, privilégie une pomme, une orange ou une banane entière plutôt qu'un grand verre de jus. Troisièmement, regarde les étiquettes. Compare les sucres pour 100 ml, surtout sur les thés glacés, les nectars et les boissons aux fruits. Et retiens bien, boire quelque chose qui contient des fruits ne signifie pas forcément boire quelque chose de peu sucré. Prends soin de toi, même dans les petits choix du quotidien. Abonne-toi pour d'autres conseils simples qui peuvent vraiment changer tes habitudes. Allez, ciao! Retrouve-nous sur Calibody.com."
+}

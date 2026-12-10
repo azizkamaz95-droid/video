@@ -1,0 +1,1562 @@
+[
+ {
+  "i": 0,
+  "word": "Imagine :",
+  "t": 0.19,
+  "dur": 0.35,
+  "heard": "Imagine, tu",
+  "ratio": 1.0
+ },
+ {
+  "i": 1,
+  "word": "tu",
+  "t": 1.14,
+  "dur": 0.08,
+  "heard": "Tu pars au",
+  "ratio": 0.86
+ },
+ {
+  "i": 2,
+  "word": "pars",
+  "t": 1.22,
+  "dur": 0.22,
+  "heard": "Tu pars au travail",
+  "ratio": 0.57
+ },
+ {
+  "i": 3,
+  "word": "au",
+  "t": 1.48,
+  "dur": 0.06,
+  "heard": "travail.",
+  "ratio": 0.88
+ },
+ {
+  "i": 4,
+  "word": "travail,",
+  "t": 1.54,
+  "dur": 0.45,
+  "heard": "Au travail, tu prends",
+  "ratio": 0.69
+ },
+ {
+  "i": 5,
+  "word": "tu",
+  "t": 2.35,
+  "dur": 0.16,
+  "heard": "Tu prends ton",
+  "ratio": 0.84
+ },
+ {
+  "i": 6,
+  "word": "prends",
+  "t": 2.51,
+  "dur": 0.16,
+  "heard": "Tu prends ton",
+  "ratio": 0.9
+ },
+ {
+  "i": 7,
+  "word": "ton",
+  "t": 2.67,
+  "dur": 0.16,
+  "heard": "Ton petit déjeuner rapide.",
+  "ratio": 0.84
+ },
+ {
+  "i": 8,
+  "word": "petit-déjeuner",
+  "t": 2.83,
+  "dur": 0.56,
+  "heard": "petit-déjeuner rapidement.",
+  "ratio": 1.0
+ },
+ {
+  "i": 9,
+  "word": "rapidement,",
+  "t": 3.39,
+  "dur": 0.45,
+  "heard": "rapidement, puis à",
+  "ratio": 0.97
+ },
+ {
+  "i": 10,
+  "word": "puis",
+  "t": 4.27,
+  "dur": 0.18,
+  "heard": "Plus il y a",
+  "ratio": 0.62,
+  "flag": null,
+  "heard_wide": "rapidement, puis a dit"
+ },
+ {
+  "i": 11,
+  "word": "à",
+  "t": 4.45,
+  "dur": 0.06,
+  "heard": "à 10 heures.",
+  "ratio": 0.5
+ },
+ {
+  "i": 12,
+  "word": "10",
+  "t": 4.51,
+  "dur": 0.26,
+  "heard": "10 heures.",
+  "ratio": 0.55
+ },
+ {
+  "i": 13,
+  "word": "h,",
+  "t": 4.77,
+  "dur": 0.13,
+  "heard": "Tu parles",
+  "ratio": 0.36,
+  "flag": "COURT"
+ },
+ {
+  "i": 14,
+  "word": "tu",
+  "t": 5.24,
+  "dur": 0.16,
+  "heard": "Tu passes au",
+  "ratio": 0.89
+ },
+ {
+  "i": 15,
+  "word": "passes",
+  "t": 5.4,
+  "dur": 0.26,
+  "heard": "Il passe au-dessus",
+  "ratio": 0.61
+ },
+ {
+  "i": 16,
+  "word": "au",
+  "t": 5.66,
+  "dur": 0.06,
+  "heard": "supermarché ou",
+  "ratio": 0.85
+ },
+ {
+  "i": 17,
+  "word": "supermarché",
+  "t": 5.72,
+  "dur": 0.51,
+  "heard": "Au supermarché ou à",
+  "ratio": 0.9
+ },
+ {
+  "i": 18,
+  "word": "ou",
+  "t": 6.3,
+  "dur": 0.02,
+  "heard": "Voilà.",
+  "ratio": 0.5,
+  "flag": "COURT"
+ },
+ {
+  "i": 19,
+  "word": "à",
+  "t": 6.38,
+  "dur": 0.06,
+  "heard": "Voilà.",
+  "ratio": 0.5
+ },
+ {
+  "i": 20,
+  "word": "la",
+  "t": 6.44,
+  "dur": 0.05,
+  "heard": "La boulangerie pour",
+  "ratio": 0.87
+ },
+ {
+  "i": 21,
+  "word": "boulangerie",
+  "t": 6.6,
+  "dur": 0.4,
+  "heard": "Boulangerie prendra un",
+  "ratio": 0.89
+ },
+ {
+  "i": 22,
+  "word": "prendre",
+  "t": 7.0,
+  "dur": 0.26,
+  "heard": "Prendre un jus",
+  "ratio": 0.86
+ },
+ {
+  "i": 23,
+  "word": "un",
+  "t": 7.26,
+  "dur": 0.14,
+  "heard": "Un jus de",
+  "ratio": 0.83
+ },
+ {
+  "i": 24,
+  "word": "jus",
+  "t": 7.41,
+  "dur": 0.08,
+  "heard": "Jus d'orange ou",
+  "ratio": 0.91
+ },
+ {
+  "i": 25,
+  "word": "d'orange",
+  "t": 7.49,
+  "dur": 0.56,
+  "heard": "d'orange ou un",
+  "ratio": 0.9
+ },
+ {
+  "i": 26,
+  "word": "ou",
+  "t": 8.07,
+  "dur": 0.03,
+  "heard": "Ou un texte",
+  "ratio": 0.62
+ },
+ {
+  "i": 27,
+  "word": "un",
+  "t": 8.15,
+  "dur": 0.14,
+  "heard": "intègre",
+  "ratio": 0.5,
+  "flag": "COURT"
+ },
+ {
+  "i": 28,
+  "word": "thé",
+  "t": 8.29,
+  "dur": 0.08,
+  "heard": "glacés.",
+  "ratio": 0.71
+ },
+ {
+  "i": 29,
+  "word": "glacé.",
+  "t": 8.37,
+  "dur": 0.29,
+  "heard": "Tu te dis",
+  "ratio": 0.29,
+  "flag": "ECART",
+  "heard_wide": "Tu te dis"
+ },
+ {
+  "i": 30,
+  "word": "Tu",
+  "t": 9.42,
+  "dur": 0.16,
+  "heard": "Tu te dis",
+  "ratio": 0.73
+ },
+ {
+  "i": 31,
+  "word": "te",
+  "t": 9.58,
+  "dur": 0.08,
+  "heard": "Je te dis que",
+  "ratio": 0.67
+ },
+ {
+  "i": 32,
+  "word": "dis",
+  "t": 9.66,
+  "dur": 0.24,
+  "heard": "Je dis que c'est",
+  "ratio": 0.67
+ },
+ {
+  "i": 33,
+  "word": "que",
+  "t": 9.9,
+  "dur": 0.11,
+  "heard": "que c'est mieux",
+  "ratio": 0.74
+ },
+ {
+  "i": 34,
+  "word": "c'est",
+  "t": 10.01,
+  "dur": 0.16,
+  "heard": "C'est mieux que",
+  "ratio": 0.86
+ },
+ {
+  "i": 35,
+  "word": "mieux",
+  "t": 10.17,
+  "dur": 0.18,
+  "heard": "C'est mieux qu'un seul.",
+  "ratio": 0.69
+ },
+ {
+  "i": 36,
+  "word": "qu'un",
+  "t": 10.38,
+  "dur": 0.24,
+  "heard": "qu'un soda.",
+  "ratio": 1.0
+ },
+ {
+  "i": 37,
+  "word": "soda.",
+  "t": 10.62,
+  "dur": 0.29,
+  "heard": "soudain.",
+  "ratio": 0.67
+ },
+ {
+  "i": 38,
+  "word": "Mais",
+  "t": 11.66,
+  "dur": 0.08,
+  "heard": "Mais attention!",
+  "ratio": 1.0
+ },
+ {
+  "i": 39,
+  "word": "attention,",
+  "t": 11.81,
+  "dur": 0.34,
+  "heard": "Attention, tu fais",
+  "ratio": 0.85
+ },
+ {
+  "i": 40,
+  "word": "tu",
+  "t": 12.63,
+  "dur": 0.11,
+  "heard": "Tu fais partie",
+  "ratio": 0.67
+ },
+ {
+  "i": 41,
+  "word": "fais",
+  "t": 12.74,
+  "dur": 0.13,
+  "heard": "Tu fais peut-être une",
+  "ratio": 0.83
+ },
+ {
+  "i": 42,
+  "word": "peut-être",
+  "t": 12.95,
+  "dur": 0.34,
+  "heard": "Peut-être une erreur",
+  "ratio": 0.79
+ },
+ {
+  "i": 43,
+  "word": "une",
+  "t": 13.29,
+  "dur": 0.08,
+  "heard": "erreur.",
+  "ratio": 0.8
+ },
+ {
+  "i": 44,
+  "word": "erreur.",
+  "t": 13.37,
+  "dur": 0.27,
+  "heard": "erreur. Même un",
+  "ratio": 0.91
+ },
+ {
+  "i": 45,
+  "word": "Même",
+  "t": 14.4,
+  "dur": 0.22,
+  "heard": "Même un jeu",
+  "ratio": 0.8
+ },
+ {
+  "i": 46,
+  "word": "un",
+  "t": 14.65,
+  "dur": 0.06,
+  "heard": "un jus de",
+  "ratio": 0.83
+ },
+ {
+  "i": 47,
+  "word": "jus",
+  "t": 14.8,
+  "dur": 0.08,
+  "heard": "de fruits.",
+  "ratio": 0.31,
+  "flag": "COURT"
+ },
+ {
+  "i": 48,
+  "word": "de",
+  "t": 14.88,
+  "dur": 0.16,
+  "heard": "de fruits.",
+  "ratio": 1.0
+ },
+ {
+  "i": 49,
+  "word": "fruits",
+  "t": 15.04,
+  "dur": 0.24,
+  "heard": "fruits 100%",
+  "ratio": 1.0
+ },
+ {
+  "i": 50,
+  "word": "100 %",
+  "t": 15.28,
+  "dur": 0.35,
+  "heard": "100% pur jus.",
+  "ratio": 0.8
+ },
+ {
+  "i": 51,
+  "word": "pur",
+  "t": 15.92,
+  "dur": 0.19,
+  "heard": "pur jus.",
+  "ratio": 1.0
+ },
+ {
+  "i": 52,
+  "word": "jus,",
+  "t": 16.12,
+  "dur": 0.21,
+  "heard": "Sans",
+  "ratio": 0.73
+ },
+ {
+  "i": 53,
+  "word": "sans",
+  "t": 16.81,
+  "dur": 0.16,
+  "heard": "Sans sucre ajouté.",
+  "ratio": 0.75
+ },
+ {
+  "i": 54,
+  "word": "sucre",
+  "t": 17.0,
+  "dur": 0.31,
+  "heard": "sucres ajoutés.",
+  "ratio": 0.92
+ },
+ {
+  "i": 55,
+  "word": "ajouté,",
+  "t": 17.31,
+  "dur": 0.35,
+  "heard": "rajouté contient des",
+  "ratio": 0.88
+ },
+ {
+  "i": 56,
+  "word": "contient",
+  "t": 17.77,
+  "dur": 0.4,
+  "heard": "Contient des sucres",
+  "ratio": 0.79
+ },
+ {
+  "i": 57,
+  "word": "des",
+  "t": 18.17,
+  "dur": 0.16,
+  "heard": "sucres libres.",
+  "ratio": 0.57,
+  "flag": "COURT"
+ },
+ {
+  "i": 58,
+  "word": "sucres",
+  "t": 18.33,
+  "dur": 0.3,
+  "heard": "sucres libres.",
+  "ratio": 1.0
+ },
+ {
+  "i": 59,
+  "word": "libres.",
+  "t": 18.66,
+  "dur": 0.27,
+  "heard": "Écoutez.",
+  "ratio": 0.27,
+  "flag": null,
+  "heard_wide": "sucres libres."
+ },
+ {
+  "i": 60,
+  "word": "Et",
+  "t": 19.39,
+  "dur": 0.07,
+  "heard": "Et contrairement à un",
+  "ratio": 0.91
+ },
+ {
+  "i": 61,
+  "word": "contrairement",
+  "t": 19.54,
+  "dur": 0.45,
+  "heard": "Contrairement à un feu",
+  "ratio": 0.85
+ },
+ {
+  "i": 62,
+  "word": "à",
+  "t": 20.04,
+  "dur": 0.07,
+  "heard": "français.",
+  "ratio": 0.36
+ },
+ {
+  "i": 63,
+  "word": "un",
+  "t": 20.12,
+  "dur": 0.06,
+  "heard": "Fruyant.",
+  "ratio": 0.57,
+  "flag": "COURT"
+ },
+ {
+  "i": 64,
+  "word": "fruit",
+  "t": 20.18,
+  "dur": 0.26,
+  "heard": "fruit entier.",
+  "ratio": 1.0
+ },
+ {
+  "i": 65,
+  "word": "entier,",
+  "t": 20.44,
+  "dur": 0.27,
+  "heard": "entier, il",
+  "ratio": 1.0
+ },
+ {
+  "i": 66,
+  "word": "il",
+  "t": 21.24,
+  "dur": 0.05,
+  "heard": "Il contient très",
+  "ratio": 0.83
+ },
+ {
+  "i": 67,
+  "word": "contient",
+  "t": 21.34,
+  "dur": 0.37,
+  "heard": "contient très peu",
+  "ratio": 0.89
+ },
+ {
+  "i": 68,
+  "word": "très",
+  "t": 21.71,
+  "dur": 0.16,
+  "heard": "Très peu de",
+  "ratio": 0.88
+ },
+ {
+  "i": 69,
+  "word": "peu",
+  "t": 21.95,
+  "dur": 0.11,
+  "heard": "de filles.",
+  "ratio": 0.31,
+  "flag": "COURT"
+ },
+ {
+  "i": 70,
+  "word": "de",
+  "t": 22.06,
+  "dur": 0.13,
+  "heard": "fibres.",
+  "ratio": 0.86
+ },
+ {
+  "i": 71,
+  "word": "fibres",
+  "t": 22.19,
+  "dur": 0.34,
+  "heard": "Fibre, érable.",
+  "ratio": 0.63
+ },
+ {
+  "i": 72,
+  "word": "et",
+  "t": 22.69,
+  "dur": 0.02,
+  "heard": "rassasiement.",
+  "ratio": 0.73
+ },
+ {
+  "i": 73,
+  "word": "rassasie",
+  "t": 22.7,
+  "dur": 0.48,
+  "heard": "rassasié, moi.",
+  "ratio": 0.92
+ },
+ {
+  "i": 74,
+  "word": "moins.",
+  "t": 23.19,
+  "dur": 0.1,
+  "heard": "Alors voici",
+  "ratio": 0.5,
+  "flag": "COURT"
+ },
+ {
+  "i": 75,
+  "word": "Alors,",
+  "t": 24.14,
+  "dur": 0.19,
+  "heard": "Alors voici 3",
+  "ratio": 0.95
+ },
+ {
+  "i": 76,
+  "word": "voici",
+  "t": 24.36,
+  "dur": 0.32,
+  "heard": "Voici 3 astuces.",
+  "ratio": 0.61
+ },
+ {
+  "i": 77,
+  "word": "trois",
+  "t": 24.68,
+  "dur": 0.34,
+  "heard": "3 astuces.",
+  "ratio": 0.7
+ },
+ {
+  "i": 78,
+  "word": "astuces.",
+  "t": 25.02,
+  "dur": 0.35,
+  "heard": "Premièrement,",
+  "ratio": 0.77
+ },
+ {
+  "i": 79,
+  "word": "Premièrement,",
+  "t": 26.13,
+  "dur": 0.45,
+  "heard": "Premièrement, remplace",
+  "ratio": 1.0
+ },
+ {
+  "i": 80,
+  "word": "remplace",
+  "t": 27.2,
+  "dur": 0.45,
+  "heard": "Remplace progressivement les",
+  "ratio": 0.94
+ },
+ {
+  "i": 81,
+  "word": "progressivement",
+  "t": 27.65,
+  "dur": 0.64,
+  "heard": "Progressivement, les boules",
+  "ratio": 0.86
+ },
+ {
+  "i": 82,
+  "word": "les",
+  "t": 28.29,
+  "dur": 0.16,
+  "heard": "Les boissons sont",
+  "ratio": 0.85
+ },
+ {
+  "i": 83,
+  "word": "boissons",
+  "t": 28.45,
+  "dur": 0.32,
+  "heard": "Les boissons sucrées",
+  "ratio": 0.91
+ },
+ {
+  "i": 84,
+  "word": "sucrées",
+  "t": 28.78,
+  "dur": 0.32,
+  "heard": "sucrées par défaut.",
+  "ratio": 0.77
+ },
+ {
+  "i": 85,
+  "word": "par",
+  "t": 29.18,
+  "dur": 0.11,
+  "heard": "par-delà.",
+  "ratio": 0.83
+ },
+ {
+  "i": 86,
+  "word": "de",
+  "t": 29.34,
+  "dur": 0.06,
+  "heard": "de l'eau.",
+  "ratio": 1.0
+ },
+ {
+  "i": 87,
+  "word": "l'eau.",
+  "t": 29.4,
+  "dur": 0.06,
+  "heard": "Tu peux",
+  "ratio": 0.33,
+  "flag": "ECART",
+  "eli": true,
+  "heard_wide": "de l'eau. Tu peux"
+ },
+ {
+  "i": 88,
+  "word": "Tu",
+  "t": 30.06,
+  "dur": 0.16,
+  "heard": "Tu peux y",
+  "ratio": 0.92
+ },
+ {
+  "i": 89,
+  "word": "peux",
+  "t": 30.22,
+  "dur": 0.1,
+  "heard": "Il peut y avoir",
+  "ratio": 0.47,
+  "flag": "COURT"
+ },
+ {
+  "i": 90,
+  "word": "y",
+  "t": 30.32,
+  "dur": 0.13,
+  "heard": "y ajouter quelques",
+  "ratio": 0.67
+ },
+ {
+  "i": 91,
+  "word": "ajouter",
+  "t": 30.45,
+  "dur": 0.32,
+  "heard": "ajouter quelques rangs.",
+  "ratio": 0.86
+ },
+ {
+  "i": 92,
+  "word": "quelques",
+  "t": 30.77,
+  "dur": 0.29,
+  "heard": "quelques rondelles.",
+  "ratio": 1.0
+ },
+ {
+  "i": 93,
+  "word": "rondelles",
+  "t": 31.06,
+  "dur": 0.29,
+  "heard": "rondelles de sel.",
+  "ratio": 0.88
+ },
+ {
+  "i": 94,
+  "word": "de",
+  "t": 31.34,
+  "dur": 0.16,
+  "heard": "de Citroën ou de",
+  "ratio": 0.76
+ },
+ {
+  "i": 95,
+  "word": "citron",
+  "t": 31.51,
+  "dur": 0.42,
+  "heard": "De citron ou de",
+  "ratio": 0.8
+ },
+ {
+  "i": 96,
+  "word": "ou",
+  "t": 31.92,
+  "dur": 0.06,
+  "heard": "Donc",
+  "ratio": 0.25,
+  "flag": "COURT"
+ },
+ {
+  "i": 97,
+  "word": "de",
+  "t": 31.99,
+  "dur": 0.05,
+  "heard": "demande.",
+  "ratio": 0.53
+ },
+ {
+  "i": 98,
+  "word": "menthe.",
+  "t": 32.04,
+  "dur": 0.34,
+  "heard": "Deuxièmement,",
+  "ratio": 0.8
+ },
+ {
+  "i": 99,
+  "word": "Deuxièmement,",
+  "t": 33.27,
+  "dur": 0.37,
+  "heard": "Deuxièmement, quand",
+  "ratio": 1.0
+ },
+ {
+  "i": 100,
+  "word": "quand",
+  "t": 34.16,
+  "dur": 0.08,
+  "heard": "Culture",
+  "ratio": 0.43,
+  "flag": "COURT"
+ },
+ {
+  "i": 101,
+  "word": "tu",
+  "t": 34.27,
+  "dur": 0.14,
+  "heard": "Quand tu en",
+  "ratio": 0.31
+ },
+ {
+  "i": 102,
+  "word": "as",
+  "t": 34.41,
+  "dur": 0.08,
+  "heard": "Si tu as envie de",
+  "ratio": 0.7
+ },
+ {
+  "i": 103,
+  "word": "envie",
+  "t": 34.49,
+  "dur": 0.15,
+  "heard": "de faire.",
+  "ratio": 0.29,
+  "flag": null,
+  "heard_wide": "envie de faire."
+ },
+ {
+  "i": 104,
+  "word": "de",
+  "t": 34.64,
+  "dur": 0.16,
+  "heard": "de fruits.",
+  "ratio": 1.0
+ },
+ {
+  "i": 105,
+  "word": "fruits,",
+  "t": 34.8,
+  "dur": 0.29,
+  "heard": "fruit, privilégiez une",
+  "ratio": 0.86
+ },
+ {
+  "i": 106,
+  "word": "privilégie",
+  "t": 35.36,
+  "dur": 0.58,
+  "heard": "Privilégiez une",
+  "ratio": 0.96
+ },
+ {
+  "i": 107,
+  "word": "une",
+  "t": 35.94,
+  "dur": 0.15,
+  "heard": "une pomme.",
+  "ratio": 1.0
+ },
+ {
+  "i": 108,
+  "word": "pomme,",
+  "t": 36.08,
+  "dur": 0.22,
+  "heard": "Une pomme, une orange.",
+  "ratio": 0.64
+ },
+ {
+  "i": 109,
+  "word": "une",
+  "t": 36.66,
+  "dur": 0.11,
+  "heard": "orange.",
+  "ratio": 0.8
+ },
+ {
+  "i": 110,
+  "word": "orange",
+  "t": 36.82,
+  "dur": 0.45,
+  "heard": "orange ou une",
+  "ratio": 0.84
+ },
+ {
+  "i": 111,
+  "word": "ou",
+  "t": 37.46,
+  "dur": 0.08,
+  "heard": "Windows",
+  "ratio": 0.17,
+  "flag": "COURT"
+ },
+ {
+  "i": 112,
+  "word": "une",
+  "t": 37.54,
+  "dur": 0.05,
+  "heard": "Une banane en",
+  "ratio": 0.9
+ },
+ {
+  "i": 113,
+  "word": "banane",
+  "t": 37.69,
+  "dur": 0.26,
+  "heard": "banane entière.",
+  "ratio": 1.0
+ },
+ {
+  "i": 114,
+  "word": "entière",
+  "t": 37.94,
+  "dur": 0.43,
+  "heard": "entière plutôt que",
+  "ratio": 0.9
+ },
+ {
+  "i": 115,
+  "word": "plutôt",
+  "t": 38.57,
+  "dur": 0.29,
+  "heard": "Plutôt qu'un",
+  "ratio": 1.0
+ },
+ {
+  "i": 116,
+  "word": "qu'un",
+  "t": 38.89,
+  "dur": 0.16,
+  "heard": "Qu'un grand verre",
+  "ratio": 0.78
+ },
+ {
+  "i": 117,
+  "word": "grand",
+  "t": 39.08,
+  "dur": 0.21,
+  "heard": "Un grand verre de",
+  "ratio": 0.83
+ },
+ {
+  "i": 118,
+  "word": "verre",
+  "t": 39.29,
+  "dur": 0.14,
+  "heard": "verre de jus.",
+  "ratio": 0.82
+ },
+ {
+  "i": 119,
+  "word": "de",
+  "t": 39.45,
+  "dur": 0.16,
+  "heard": "de jeu.",
+  "ratio": 0.8
+ },
+ {
+  "i": 120,
+  "word": "jus.",
+  "t": 39.61,
+  "dur": 0.05,
+  "heard": "Troisièmement,",
+  "ratio": 0.9
+ },
+ {
+  "i": 121,
+  "word": "Troisièmement,",
+  "t": 40.42,
+  "dur": 0.93,
+  "heard": "Troisièmement, regarde les",
+  "ratio": 0.93
+ },
+ {
+  "i": 122,
+  "word": "regarde",
+  "t": 41.41,
+  "dur": 0.37,
+  "heard": "Regarde les",
+  "ratio": 1.0
+ },
+ {
+  "i": 123,
+  "word": "les",
+  "t": 41.78,
+  "dur": 0.08,
+  "heard": "les étiquettes.",
+  "ratio": 1.0
+ },
+ {
+  "i": 124,
+  "word": "étiquettes.",
+  "t": 41.96,
+  "dur": 0.51,
+  "heard": "Étiquettes. Compare les",
+  "ratio": 0.92
+ },
+ {
+  "i": 125,
+  "word": "Compare",
+  "t": 42.99,
+  "dur": 0.35,
+  "heard": "Qu'on parlait sur",
+  "ratio": 0.5,
+  "flag": null,
+  "heard_wide": "Étiquette. Compare les"
+ },
+ {
+  "i": 126,
+  "word": "les",
+  "t": 43.39,
+  "dur": 0.08,
+  "heard": "sucres pour",
+  "ratio": 0.63
+ },
+ {
+  "i": 127,
+  "word": "sucres",
+  "t": 43.47,
+  "dur": 0.39,
+  "heard": "sucre pour 100",
+  "ratio": 0.82
+ },
+ {
+  "i": 128,
+  "word": "pour",
+  "t": 43.87,
+  "dur": 0.22,
+  "heard": "Pour s'en",
+  "ratio": 0.57
+ },
+ {
+  "i": 129,
+  "word": "100",
+  "t": 44.11,
+  "dur": 0.06,
+  "heard": "100 ml.",
+  "ratio": 0.53
+ },
+ {
+  "i": 130,
+  "word": "millilitres,",
+  "t": 44.17,
+  "dur": 0.47,
+  "heard": "100 ml, surtout sur",
+  "ratio": 0.55,
+  "flag": "ECART",
+  "heard_wide": "100 ml, surtout sur"
+ },
+ {
+  "i": 131,
+  "word": "surtout",
+  "t": 45.07,
+  "dur": 0.32,
+  "heard": "Surtout sur les",
+  "ratio": 0.87
+ },
+ {
+  "i": 132,
+  "word": "sur",
+  "t": 45.39,
+  "dur": 0.19,
+  "heard": "sur les techniques",
+  "ratio": 0.55
+ },
+ {
+  "i": 133,
+  "word": "les",
+  "t": 45.59,
+  "dur": 0.13,
+  "heard": "Les tigres",
+  "ratio": 0.75
+ },
+ {
+  "i": 134,
+  "word": "thés",
+  "t": 45.72,
+  "dur": 0.08,
+  "heard": "glacé.",
+  "ratio": 0.67
+ },
+ {
+  "i": 135,
+  "word": "glacés,",
+  "t": 45.88,
+  "dur": 0.32,
+  "heard": "Les nez.",
+  "ratio": 0.4,
+  "flag": null,
+  "heard_wide": "glacés, les nez"
+ },
+ {
+  "i": 136,
+  "word": "les",
+  "t": 46.44,
+  "dur": 0.11,
+  "heard": "Les nectars et",
+  "ratio": 0.91
+ },
+ {
+  "i": 137,
+  "word": "nectars",
+  "t": 46.55,
+  "dur": 0.59,
+  "heard": "nectars et les",
+  "ratio": 0.86
+ },
+ {
+  "i": 138,
+  "word": "et",
+  "t": 47.26,
+  "dur": 0.02,
+  "heard": "Il vous",
+  "ratio": 0.36,
+  "flag": "COURT"
+ },
+ {
+  "i": 139,
+  "word": "les",
+  "t": 47.27,
+  "dur": 0.13,
+  "heard": "Les boissons au",
+  "ratio": 0.92
+ },
+ {
+  "i": 140,
+  "word": "boissons",
+  "t": 47.4,
+  "dur": 0.26,
+  "heard": "boisson au fond.",
+  "ratio": 0.75
+ },
+ {
+  "i": 141,
+  "word": "aux",
+  "t": 47.66,
+  "dur": 0.06,
+  "heard": "fruits.",
+  "ratio": 0.8
+ },
+ {
+  "i": 142,
+  "word": "fruits.",
+  "t": 47.8,
+  "dur": 0.13,
+  "heard": "fruit.",
+  "ratio": 0.77
+ },
+ {
+  "i": 143,
+  "word": "Et",
+  "t": 48.78,
+  "dur": 0.06,
+  "heard": "Et retiens bien",
+  "ratio": 0.82
+ },
+ {
+  "i": 144,
+  "word": "retiens",
+  "t": 48.85,
+  "dur": 0.32,
+  "heard": "Retiens bien.",
+  "ratio": 1.0
+ },
+ {
+  "i": 145,
+  "word": "bien :",
+  "t": 49.17,
+  "dur": 0.21,
+  "heard": "Boire quelque chose.",
+  "ratio": 0.38,
+  "flag": null,
+  "heard_wide": "Retiens bien, boire quelque"
+ },
+ {
+  "i": 146,
+  "word": "boire",
+  "t": 49.81,
+  "dur": 0.24,
+  "heard": "Voir quelque chose",
+  "ratio": 0.71
+ },
+ {
+  "i": 147,
+  "word": "quelque",
+  "t": 50.05,
+  "dur": 0.32,
+  "heard": "Quelque chose qui",
+  "ratio": 0.89
+ },
+ {
+  "i": 148,
+  "word": "chose",
+  "t": 50.37,
+  "dur": 0.24,
+  "heard": "chose qui compte",
+  "ratio": 0.73
+ },
+ {
+  "i": 149,
+  "word": "qui",
+  "t": 50.61,
+  "dur": 0.08,
+  "heard": "contient des",
+  "ratio": 0.73
+ },
+ {
+  "i": 150,
+  "word": "contient",
+  "t": 50.69,
+  "dur": 0.32,
+  "heard": "contient des fruits",
+  "ratio": 0.79
+ },
+ {
+  "i": 151,
+  "word": "des",
+  "t": 51.01,
+  "dur": 0.16,
+  "heard": "des fruits.",
+  "ratio": 1.0
+ },
+ {
+  "i": 152,
+  "word": "fruits",
+  "t": 51.17,
+  "dur": 0.24,
+  "heard": "Fruits ne signifie",
+  "ratio": 0.67
+ },
+ {
+  "i": 153,
+  "word": "ne",
+  "t": 51.82,
+  "dur": 0.16,
+  "heard": "ne signifie pas",
+  "ratio": 0.87
+ },
+ {
+  "i": 154,
+  "word": "signifie",
+  "t": 51.98,
+  "dur": 0.4,
+  "heard": "Ça signifie pas forcément",
+  "ratio": 0.67
+ },
+ {
+  "i": 155,
+  "word": "pas",
+  "t": 52.38,
+  "dur": 0.16,
+  "heard": "forcément boire",
+  "ratio": 0.69
+ },
+ {
+  "i": 156,
+  "word": "forcément",
+  "t": 52.54,
+  "dur": 0.4,
+  "heard": "Forcément, boire quelque chose",
+  "ratio": 0.7
+ },
+ {
+  "i": 157,
+  "word": "boire",
+  "t": 53.02,
+  "dur": 0.14,
+  "heard": "quelque chose",
+  "ratio": 0.58,
+  "flag": null,
+  "heard_wide": "boire quelque chose"
+ },
+ {
+  "i": 158,
+  "word": "quelque",
+  "t": 53.18,
+  "dur": 0.24,
+  "heard": "quelque chose de",
+  "ratio": 0.92
+ },
+ {
+  "i": 159,
+  "word": "chose",
+  "t": 53.42,
+  "dur": 0.16,
+  "heard": "Donc,",
+  "ratio": 0.18,
+  "flag": null,
+  "heard_wide": "C'est quelque chose de positif."
+ },
+ {
+  "i": 160,
+  "word": "de",
+  "t": 53.58,
+  "dur": 0.16,
+  "heard": "De potions.",
+  "ratio": 0.43
+ },
+ {
+  "i": 161,
+  "word": "peu",
+  "t": 53.74,
+  "dur": 0.13,
+  "heard": "sucré.",
+  "ratio": 0.77
+ },
+ {
+  "i": 162,
+  "word": "sucré.",
+  "t": 53.9,
+  "dur": 0.29,
+  "heard": "Prends soin de toi.",
+  "ratio": 0.46,
+  "flag": null,
+  "heard_wide": "sucrée. Prends soin"
+ },
+ {
+  "i": 163,
+  "word": "Prends",
+  "t": 54.87,
+  "dur": 0.19,
+  "heard": "Prends soin de",
+  "ratio": 0.91
+ },
+ {
+  "i": 164,
+  "word": "soin",
+  "t": 55.06,
+  "dur": 0.24,
+  "heard": "soin de toi.",
+  "ratio": 0.8
+ },
+ {
+  "i": 165,
+  "word": "de",
+  "t": 55.31,
+  "dur": 0.13,
+  "heard": "de toi.",
+  "ratio": 1.0
+ },
+ {
+  "i": 166,
+  "word": "toi,",
+  "t": 55.44,
+  "dur": 0.21,
+  "heard": "toi, même de",
+  "ratio": 0.88
+ },
+ {
+  "i": 167,
+  "word": "même",
+  "t": 56.16,
+  "dur": 0.16,
+  "heard": "Même dans les",
+  "ratio": 0.84
+ },
+ {
+  "i": 168,
+  "word": "dans",
+  "t": 56.32,
+  "dur": 0.16,
+  "heard": "Dans les",
+  "ratio": 1.0
+ },
+ {
+  "i": 169,
+  "word": "les",
+  "t": 56.49,
+  "dur": 0.08,
+  "heard": "les petits choix.",
+  "ratio": 0.78
+ },
+ {
+  "i": 170,
+  "word": "petits",
+  "t": 56.57,
+  "dur": 0.32,
+  "heard": "Les petits choix du",
+  "ratio": 0.81
+ },
+ {
+  "i": 171,
+  "word": "choix",
+  "t": 56.89,
+  "dur": 0.16,
+  "heard": "Les choix du collectif",
+  "ratio": 0.54
+ },
+ {
+  "i": 172,
+  "word": "du",
+  "t": 57.05,
+  "dur": 0.16,
+  "heard": "du quotidien.",
+  "ratio": 1.0
+ },
+ {
+  "i": 173,
+  "word": "quotidien.",
+  "t": 57.21,
+  "dur": 0.37,
+  "heard": "quotidien. Abonne-toi pour",
+  "ratio": 0.9
+ },
+ {
+  "i": 174,
+  "word": "Abonne-toi",
+  "t": 58.44,
+  "dur": 0.39,
+  "heard": "Abonne-toi pour d'autres",
+  "ratio": 0.79
+ },
+ {
+  "i": 175,
+  "word": "pour",
+  "t": 58.83,
+  "dur": 0.16,
+  "heard": "Pour d'autres",
+  "ratio": 1.0
+ },
+ {
+  "i": 176,
+  "word": "d'autres",
+  "t": 58.99,
+  "dur": 0.21,
+  "heard": "D'autres conseils",
+  "ratio": 1.0
+ },
+ {
+  "i": 177,
+  "word": "conseils",
+  "t": 59.23,
+  "dur": 0.24,
+  "heard": "Un conseil simple qui peut",
+  "ratio": 0.7
+ },
+ {
+  "i": 178,
+  "word": "simples",
+  "t": 59.48,
+  "dur": 0.4,
+  "heard": "Simple qui peut",
+  "ratio": 0.78
+ },
+ {
+  "i": 179,
+  "word": "qui",
+  "t": 59.88,
+  "dur": 0.08,
+  "heard": "qui peuvent",
+  "ratio": 1.0
+ },
+ {
+  "i": 180,
+  "word": "peuvent",
+  "t": 59.96,
+  "dur": 0.16,
+  "heard": "Il peut vraiment changer",
+  "ratio": 0.67
+ },
+ {
+  "i": 181,
+  "word": "vraiment",
+  "t": 60.12,
+  "dur": 0.32,
+  "heard": "Vraiment changer tes",
+  "ratio": 0.91
+ },
+ {
+  "i": 182,
+  "word": "changer",
+  "t": 60.45,
+  "dur": 0.32,
+  "heard": "changer tes habitudes.",
+  "ratio": 0.69
+ },
+ {
+  "i": 183,
+  "word": "tes",
+  "t": 60.77,
+  "dur": 0.18,
+  "heard": "tes habitudes.",
+  "ratio": 1.0
+ },
+ {
+  "i": 184,
+  "word": "habitudes.",
+  "t": 60.95,
+  "dur": 0.44,
+  "heard": "Allez, ciao!",
+  "ratio": 0.43,
+  "flag": null,
+  "heard_wide": "habitudes. Allez, ciao!"
+ },
+ {
+  "i": 185,
+  "word": "Allez,",
+  "t": 61.91,
+  "dur": 0.19,
+  "heard": "Allez, ciao!",
+  "ratio": 1.0
+ },
+ {
+  "i": 186,
+  "word": "ciao !",
+  "t": 62.14,
+  "dur": 0.7,
+  "heard": "Ciao Retrouve-nous sur",
+  "ratio": 0.91
+ },
+ {
+  "i": 187,
+  "word": "Retrouve-nous",
+  "t": 63.27,
+  "dur": 0.48,
+  "heard": "Retrouve-nous sur",
+  "ratio": 1.0
+ },
+ {
+  "i": 188,
+  "word": "sur",
+  "t": 63.76,
+  "dur": 0.15,
+  "heard": "sur kalibody.com.",
+  "ratio": 0.86
+ },
+ {
+  "i": 189,
+  "word": "calibodi.com !",
+  "t": 63.97,
+  "dur": 0.97,
+  "heard": "calibody.com.",
+  "ratio": 0.91
+ }
+]
