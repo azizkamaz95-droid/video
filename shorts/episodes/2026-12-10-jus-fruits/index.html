@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="fr" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Marche après le repas</title>
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+@font-face { font-family:"Caveat"; src:url("assets/fonts/Caveat-700-latin-ext.woff2") format("woff2"); font-weight:700; font-style:normal; font-display:block; unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family:"Caveat"; src:url("assets/fonts/Caveat-700-latin.woff2") format("woff2"); font-weight:700; font-style:normal; font-display:block; unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-500-latin-ext.woff2") format("woff2"); font-weight:500; font-style:normal; font-display:block; unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-500-latin.woff2") format("woff2"); font-weight:500; font-style:normal; font-display:block; unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-600-latin-ext.woff2") format("woff2"); font-weight:600; font-style:normal; font-display:block; unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-600-latin.woff2") format("woff2"); font-weight:600; font-style:normal; font-display:block; unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-800-latin-ext.woff2") format("woff2"); font-weight:800; font-style:normal; font-display:block; unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-800-latin.woff2") format("woff2"); font-weight:800; font-style:normal; font-display:block; unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-900-latin-ext.woff2") format("woff2"); font-weight:900; font-style:normal; font-display:block; unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-900-latin.woff2") format("woff2"); font-weight:900; font-style:normal; font-display:block; unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+      * { margin:0; padding:0; box-sizing:border-box; }
+      html, body { width:1080px; height:1920px; overflow:hidden; background:#000; }
+      #root { position:relative; width:100%; height:100%; overflow:hidden; background:#000; }
+      #cam { position:absolute; inset:0; transform-origin:50% 45%; }
+      [data-composition-id="main"] div[data-composition-src] { position:absolute; inset:0; }
+      .hf-font-a { font-family:"Montserrat"; font-weight:900; } .hf-font-b { font-family:"Caveat"; font-weight:700; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="66.62" data-width="1080" data-height="1920">
+      <div id="cam">
+        <div id="el-s1" data-composition-id="s1" data-composition-src="compositions/scenes/s1.html" data-start="0" data-duration="1.46" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s2" data-composition-id="s2" data-composition-src="compositions/scenes/s2.html" data-start="1.34" data-duration="1.07" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s3" data-composition-id="s3" data-composition-src="compositions/scenes/s3.html" data-start="2.29" data-duration="2.04" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s4" data-composition-id="s4" data-composition-src="compositions/scenes/s4.html" data-start="4.21" data-duration="1.09" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s5" data-composition-id="s5" data-composition-src="compositions/scenes/s5.html" data-start="5.18" data-duration="1.18" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s6" data-composition-id="s6" data-composition-src="compositions/scenes/s6.html" data-start="6.24" data-duration="1.08" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s7" data-composition-id="s7" data-composition-src="compositions/scenes/s7.html" data-start="7.2" data-duration="0.93" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s8" data-composition-id="s8" data-composition-src="compositions/scenes/s8.html" data-start="8.01" data-duration="1.45" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s9" data-composition-id="s9" data-composition-src="compositions/scenes/s9.html" data-start="9.34" data-duration="1.27" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s10" data-composition-id="s10" data-composition-src="compositions/scenes/s10.html" data-start="10.49" data-duration="1.23" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s11" data-composition-id="s11" data-composition-src="compositions/scenes/s11.html" data-start="11.6" data-duration="1.36" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s12" data-composition-id="s12" data-composition-src="compositions/scenes/s12.html" data-start="12.84" data-duration="1.62" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s13" data-composition-id="s13" data-composition-src="compositions/scenes/s13.html" data-start="14.34" data-duration="1.62" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s14" data-composition-id="s14" data-composition-src="compositions/scenes/s14.html" data-start="15.84" data-duration="1.22" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s15" data-composition-id="s15" data-composition-src="compositions/scenes/s15.html" data-start="16.94" data-duration="0.89" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s16" data-composition-id="s16" data-composition-src="compositions/scenes/s16.html" data-start="17.71" data-duration="1.74" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s17" data-composition-id="s17" data-composition-src="compositions/scenes/s17.html" data-start="19.33" data-duration="1.97" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s18" data-composition-id="s18" data-composition-src="compositions/scenes/s18.html" data-start="21.18" data-duration="1.57" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s19" data-composition-id="s19" data-composition-src="compositions/scenes/s19.html" data-start="22.63" data-duration="1.57" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s20" data-composition-id="s20" data-composition-src="compositions/scenes/s20.html" data-start="24.08" data-duration="2.11" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s21" data-composition-id="s21" data-composition-src="compositions/scenes/s21.html" data-start="26.07" data-duration="1.64" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s22" data-composition-id="s22" data-composition-src="compositions/scenes/s22.html" data-start="27.59" data-duration="1.87" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s23" data-composition-id="s23" data-composition-src="compositions/scenes/s23.html" data-start="29.34" data-duration="1.17" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s24" data-composition-id="s24" data-composition-src="compositions/scenes/s24.html" data-start="30.39" data-duration="1.59" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s25" data-composition-id="s25" data-composition-src="compositions/scenes/s25.html" data-start="31.86" data-duration="1.47" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s26" data-composition-id="s26" data-composition-src="compositions/scenes/s26.html" data-start="33.21" data-duration="2.21" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s27" data-composition-id="s27" data-composition-src="compositions/scenes/s27.html" data-start="35.3" data-duration="1.42" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s28" data-composition-id="s28" data-composition-src="compositions/scenes/s28.html" data-start="36.6" data-duration="1.0" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s29" data-composition-id="s29" data-composition-src="compositions/scenes/s29.html" data-start="37.48" data-duration="1.15" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s30" data-composition-id="s30" data-composition-src="compositions/scenes/s30.html" data-start="38.51" data-duration="1.97" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s31" data-composition-id="s31" data-composition-src="compositions/scenes/s31.html" data-start="40.36" data-duration="1.66" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s32" data-composition-id="s32" data-composition-src="compositions/scenes/s32.html" data-start="41.9" data-duration="1.56" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s33" data-composition-id="s33" data-composition-src="compositions/scenes/s33.html" data-start="43.34" data-duration="0.89" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s34" data-composition-id="s34" data-composition-src="compositions/scenes/s34.html" data-start="44.11" data-duration="1.45" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s35" data-composition-id="s35" data-composition-src="compositions/scenes/s35.html" data-start="45.44" data-duration="1.06" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s36" data-composition-id="s36" data-composition-src="compositions/scenes/s36.html" data-start="46.38" data-duration="0.95" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s37" data-composition-id="s37" data-composition-src="compositions/scenes/s37.html" data-start="47.21" data-duration="1.63" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s38" data-composition-id="s38" data-composition-src="compositions/scenes/s38.html" data-start="48.72" data-duration="1.15" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s39" data-composition-id="s39" data-composition-src="compositions/scenes/s39.html" data-start="49.75" data-duration="2.11" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s40" data-composition-id="s40" data-composition-src="compositions/scenes/s40.html" data-start="51.74" data-duration="2.06" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s41" data-composition-id="s41" data-composition-src="compositions/scenes/s41.html" data-start="53.68" data-duration="1.25" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s42" data-composition-id="s42" data-composition-src="compositions/scenes/s42.html" data-start="54.81" data-duration="1.41" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s43" data-composition-id="s43" data-composition-src="compositions/scenes/s43.html" data-start="56.1" data-duration="2.4" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s44" data-composition-id="s44" data-composition-src="compositions/scenes/s44.html" data-start="58.38" data-duration="1.68" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s45" data-composition-id="s45" data-composition-src="compositions/scenes/s45.html" data-start="59.94" data-duration="2.02" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s46" data-composition-id="s46" data-composition-src="compositions/scenes/s46.html" data-start="61.84" data-duration="1.23" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s47" data-composition-id="s47" data-composition-src="compositions/scenes/s47.html" data-start="62.95" data-duration="3.67" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      </div>
+      <div id="el-fx" data-composition-id="fx" data-composition-src="compositions/fx.html" data-start="0" data-duration="66.62" data-track-index="3" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="el-calix" data-composition-id="calix" data-composition-src="compositions/calix.html" data-start="0" data-duration="66.62" data-track-index="4" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="el-captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="66.62" data-track-index="5" data-track-kind="captions" data-width="1080" data-height="1920"></div>
+      <div id="el-hud" data-composition-id="hud" data-composition-src="compositions/hud.html" data-start="0" data-duration="66.62" data-track-index="6" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <audio id="voice" src="assets/voice/voice.wav" data-start="0" data-duration="65.923" data-track-index="10" data-volume="1"></audio>
+      <audio id="music" src="assets/audio/music.wav" data-start="0" data-duration="66.62" data-track-index="11" data-volume="1"></audio>
+      <audio id="sfx" src="assets/audio/sfx.wav" data-start="0" data-duration="66.62" data-track-index="12" data-volume="1"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#cam",{scale:1},{scale:1.05,duration:.1,ease:"power2.out",immediateRender:false},0.16);
+      tl.fromTo("#cam",{scale:1.05},{scale:1,duration:.6,ease:"power2.inOut",immediateRender:false},0.29);
+      tl.fromTo("#cam",{scale:1},{scale:1.06,duration:.1,ease:"power2.out",immediateRender:false},4.48);
+      tl.fromTo("#cam",{scale:1.06},{scale:1,duration:.6,ease:"power2.inOut",immediateRender:false},4.61);
+      tl.fromTo("#cam",{scale:1},{scale:1.05,duration:.1,ease:"power2.out",immediateRender:false},7.38);
+      tl.fromTo("#cam",{scale:1.05},{scale:1,duration:.6,ease:"power2.inOut",immediateRender:false},7.51);
+      tl.fromTo("#cam",{scale:1},{scale:1.07,duration:.1,ease:"power2.out",immediateRender:false},10.59);
+      tl.fromTo("#cam",{scale:1.07},{scale:1,duration:.6,ease:"power2.inOut",immediateRender:false},10.72);
+      tl.fromTo("#cam",{scale:1},{scale:1.06,duration:.1,ease:"power2.out",immediateRender:false},14.77);
+      tl.fromTo("#cam",{scale:1.06},{scale:1,duration:.6,ease:"power2.inOut",immediateRender:false},14.9);
+      tl.fromTo("#cam",{scale:1},{scale:1.09,duration:.1,ease:"power2.out",immediateRender:false},15.27);
+      tl.fromTo("#cam",{scale:1.09},{scale:1,duration:.6,ease:"power2.inOut",immediateRender:false},15.4);
+      tl.fromTo("#cam",{scale:1},{scale:1.07,duration:.1,ease:"power2.out",immediateRender:false},18.3);
+      tl.fromTo("#cam",{scale:1.07},{scale:1,duration:.6,ease:"power2.inOut",immediateRender:false},18.43);
+      tl.fromTo("#cam",{scale:1},{scale:1.06,duration:.1,ease:"power2.out",immediateRender:false},22.16);
+      tl.fromTo("#cam",{scale:1.06},{scale:1,duration:.6,ease:"power2.inOut",immediateRender:false},22.29);
+      tl.fromTo("#cam",{scale:1},{scale:1.06,duration:.1,ease:"power2.out",immediateRender:false},24.33);
+      tl.fromTo("#cam",{scale:1.06},{scale:1,duration:.6,ease:"power2.inOut",immediateRender:false},24.46);
+      tl.fromTo("#cam",{scale:1},{scale:1.05,duration:.1,ease:"power2.out",immediateRender:false},26.1);
+      tl.fromTo("#cam",{scale:1.05},{scale:1,duration:.6,ease:"power2.inOut",immediateRender:false},26.23);
+      tl.fromTo("#cam",{scale:1},{scale:1.05,duration:.1,ease:"power2.out",immediateRender:false},33.24);
+      tl.fromTo("#cam",{scale:1.05},{scale:1,duration:.6,ease:"power2.inOut",immediateRender:false},33.37);
+      tl.fromTo("#cam",{scale:1},{scale:1.05,duration:.1,ease:"power2.out",immediateRender:false},40.39);
+      tl.fromTo("#cam",{scale:1.05},{scale:1,duration:.6,ease:"power2.inOut",immediateRender:false},40.52);
+      tl.fromTo("#cam",{scale:1},{scale:1.06,duration:.1,ease:"power2.out",immediateRender:false},44.14);
+      tl.fromTo("#cam",{scale:1.06},{scale:1,duration:.6,ease:"power2.inOut",immediateRender:false},44.27);
+      tl.fromTo("#cam",{scale:1},{scale:1.06,duration:.1,ease:"power2.out",immediateRender:false},48.82);
+      tl.fromTo("#cam",{scale:1.06},{scale:1,duration:.6,ease:"power2.inOut",immediateRender:false},48.95);
+      tl.fromTo("#cam",{scale:1},{scale:1.05,duration:.1,ease:"power2.out",immediateRender:false},58.41);
+      tl.fromTo("#cam",{scale:1.05},{scale:1,duration:.6,ease:"power2.inOut",immediateRender:false},58.54);
+      tl.fromTo("#cam",{scale:1},{scale:1.05,duration:.1,ease:"power2.out",immediateRender:false},63.18);
+      tl.fromTo("#cam",{scale:1.05},{scale:1,duration:.6,ease:"power2.inOut",immediateRender:false},63.31);
+      tl.fromTo("#cam",{x:0,y:0},{x:14,y:-8,duration:.04,ease:"none",yoyo:true,repeat:7,immediateRender:false},15.3);
+      tl.fromTo("#cam",{x:0,y:0},{x:14,y:-8,duration:.04,ease:"none",yoyo:true,repeat:7,immediateRender:false},24.68);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
