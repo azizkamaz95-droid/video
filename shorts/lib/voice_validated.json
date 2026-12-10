@@ -408,6 +408,12 @@
    "mode": "ipa",
    "value": "daʁɛte",
    "auto": true
+  },
+  "d'orange": {
+   "mode": "respell",
+   "value": "dorange",
+   "auto": true,
+   "tested": "collé 3/3"
   }
  }
 }
