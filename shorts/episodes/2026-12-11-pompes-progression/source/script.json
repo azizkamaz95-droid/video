@@ -13,7 +13,7 @@
    "id": "s02",
    "text": "Tu essaies une deuxième fois, puis une troisième, mais rien à faire.",
    "pause": 0.6,
-   "take": 2
+   "take": 3
   },
   {
    "id": "s03",
@@ -23,19 +23,22 @@
   {
    "id": "s04",
    "text": "Mais attends, tu n'as pas besoin de commencer directement au sol pour apprendre à faire des pompes.",
-   "pause": 0.6
+   "pause": 0.6,
+   "take": 1
   },
   {
    "id": "s05",
    "text": "Voici trois étapes pour y arriver.",
    "pause": 0.6,
-   "take": 1
+   "take": 1,
+   "say": "Voici trois étapes, pour y arriver."
   },
   {
    "id": "s06",
    "text": "Premièrement, commence contre un mur. Place tes mains à hauteur de poitrine, recule légèrement les pieds et fais des pompes en gardant ton corps aligné.",
    "pause": 0.6,
-   "take": 5
+   "take": 4,
+   "say": "Premièrement, commence contre un mur. Place tes mains, à hauteur de poitrine, recule légèrement les pieds et fais des pompes en gardant ton corps aligné."
   },
   {
    "id": "s07",

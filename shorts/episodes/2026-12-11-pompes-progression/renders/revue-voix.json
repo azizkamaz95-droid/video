@@ -14,9 +14,9 @@
    "i": 1,
    "word": "es",
    "t": 0.35,
-   "aai": "chez toi.",
+   "aai": "Je suis",
    "google": "",
-   "ok_aai": false,
+   "ok_aai": true,
    "ok_google": false,
    "verdict": "OK"
   },
@@ -54,7 +54,7 @@
    "i": 5,
    "word": "décides",
    "t": 1.38,
-   "aai": "décides de",
+   "aai": "Tu décides de",
    "google": "tu déc",
    "ok_aai": true,
    "ok_google": false,
@@ -64,7 +64,7 @@
    "i": 6,
    "word": "de",
    "t": 1.7,
-   "aai": "De reprendre",
+   "aai": "De reprendre le",
    "google": "décide de reprendre",
    "ok_aai": true,
    "ok_google": true,
@@ -104,7 +104,7 @@
    "i": 10,
    "word": "tu",
    "t": 2.98,
-   "aai": "Tu t'amuses",
+   "aai": "Tu te",
    "google": "",
    "ok_aai": true,
    "ok_google": false,
@@ -143,7 +143,7 @@
   {
    "i": 14,
    "word": "sol",
-   "t": 3.5,
+   "t": 3.49,
    "aai": "seul pour faire",
    "google": "au",
    "ok_aai": false,
@@ -154,7 +154,7 @@
    "i": 15,
    "word": "pour",
    "t": 3.86,
-   "aai": "Pour faire",
+   "aai": "Pour faire de",
    "google": "",
    "ok_aai": true,
    "ok_google": false,
@@ -164,7 +164,7 @@
    "i": 16,
    "word": "faire",
    "t": 3.94,
-   "aai": "faire des points.",
+   "aai": "Pour faire des",
    "google": "pour faire",
    "ok_aai": true,
    "ok_google": true,
@@ -173,9 +173,9 @@
   {
    "i": 17,
    "word": "des",
-   "t": 4.11,
+   "t": 4.13,
    "aai": "des pompes.",
-   "google": "faire des",
+   "google": "par des",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -184,7 +184,7 @@
    "i": 18,
    "word": "pompes…",
    "t": 4.26,
-   "aai": "pompes et",
+   "aai": "pompes, et là,",
    "google": "des pompes",
    "ok_aai": true,
    "ok_google": true,
@@ -193,20 +193,20 @@
   {
    "i": 19,
    "word": "et",
-   "t": 4.92,
-   "aai": "Et là,",
-   "google": "et là",
+   "t": 5.0,
+   "aai": "Et là?",
+   "google": "",
    "ok_aai": true,
-   "ok_google": true,
+   "ok_google": false,
    "verdict": "OK"
   },
   {
    "i": 20,
    "word": "là,",
-   "t": 5.07,
-   "aai": "Impossible de",
-   "google": "là impossible",
-   "ok_aai": false,
+   "t": 5.06,
+   "aai": "Et là, impossible de",
+   "google": "et là impossible",
+   "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
   },
@@ -214,7 +214,7 @@
    "i": 21,
    "word": "impossible",
    "t": 5.56,
-   "aai": "Impossible de remonter.",
+   "aai": "Impossible de",
    "google": "impossible",
    "ok_aai": true,
    "ok_google": true,
@@ -233,7 +233,7 @@
   {
    "i": 23,
    "word": "remonter !",
-   "t": 6.21,
+   "t": 6.2,
    "aai": "de remonter. Tu es",
    "google": "de remonter",
    "ok_aai": true,
@@ -244,7 +244,7 @@
    "i": 24,
    "word": "Tu",
    "t": 7.31,
-   "aai": "Tu essayes",
+   "aai": "Tu es aimé.",
    "google": "",
    "ok_aai": true,
    "ok_google": false,
@@ -253,19 +253,19 @@
   {
    "i": 25,
    "word": "essaies",
-   "t": 7.41,
-   "aai": "Tu essaies une deuxième",
-   "google": "tu",
+   "t": 7.4,
+   "aai": "Tu essayes une",
+   "google": "",
    "ok_aai": true,
    "ok_google": false,
-   "verdict": "DOUTE"
+   "verdict": "OK"
   },
   {
    "i": 26,
    "word": "une",
-   "t": 7.65,
+   "t": 7.64,
    "aai": "Une deuxième",
-   "google": "tu as une",
+   "google": "c'est une",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -273,9 +273,9 @@
   {
    "i": 27,
    "word": "deuxième",
-   "t": 7.79,
+   "t": 7.74,
    "aai": "deuxième fois.",
-   "google": "une deuxième fois",
+   "google": "une deuxième",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -283,18 +283,18 @@
   {
    "i": 28,
    "word": "fois,",
-   "t": 8.19,
-   "aai": "fois, puis",
+   "t": 8.11,
+   "aai": "Puis une",
    "google": "une fois",
-   "ok_aai": true,
+   "ok_aai": false,
    "ok_google": true,
    "verdict": "OK"
   },
   {
    "i": 29,
    "word": "puis",
-   "t": 8.9,
-   "aai": "Puis une",
+   "t": 8.75,
+   "aai": "Puis entre",
    "google": "",
    "ok_aai": true,
    "ok_google": false,
@@ -303,18 +303,18 @@
   {
    "i": 30,
    "word": "une",
-   "t": 9.01,
-   "aai": "Puis une troisième.",
-   "google": "puis une troisième",
-   "ok_aai": true,
+   "t": 8.93,
+   "aai": "troisième.",
+   "google": "il y a une troisième",
+   "ok_aai": false,
    "ok_google": true,
    "verdict": "OK"
   },
   {
    "i": 31,
    "word": "troisième,",
-   "t": 9.16,
-   "aai": "une troisième, mais",
+   "t": 8.99,
+   "aai": "troisième, mais rien.",
    "google": "une troisième",
    "ok_aai": true,
    "ok_google": true,
@@ -323,9 +323,9 @@
   {
    "i": 32,
    "word": "mais",
-   "t": 10.04,
-   "aai": "Mais rien à faire,",
-   "google": "mets",
+   "t": 10.03,
+   "aai": "Mais rien à",
+   "google": "",
    "ok_aai": true,
    "ok_google": false,
    "verdict": "OK"
@@ -333,9 +333,9 @@
   {
    "i": 33,
    "word": "rien",
-   "t": 10.13,
-   "aai": "rien à faire.",
-   "google": "mets",
+   "t": 10.19,
+   "aai": "Rien à faire.",
+   "google": "",
    "ok_aai": true,
    "ok_google": false,
    "verdict": "OK"
@@ -343,9 +343,9 @@
   {
    "i": 34,
    "word": "à",
-   "t": 10.38,
-   "aai": "faire.",
-   "google": "à rien",
+   "t": 10.37,
+   "aai": "à faire.",
+   "google": "a rien à",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -353,17 +353,17 @@
   {
    "i": 35,
    "word": "faire.",
-   "t": 10.44,
-   "aai": "Et tu",
-   "google": "chiffre d'affaires",
-   "ok_aai": false,
+   "t": 10.43,
+   "aai": "faire et tu",
+   "google": "d'affaires",
+   "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
   },
   {
    "i": 36,
    "word": "Et",
-   "t": 11.42,
+   "t": 11.49,
    "aai": "Et tu fais",
    "google": "",
    "ok_aai": true,
@@ -373,7 +373,7 @@
   {
    "i": 37,
    "word": "tu",
-   "t": 11.48,
+   "t": 11.55,
    "aai": "Et tu finis par",
    "google": "et tu",
    "ok_aai": true,
@@ -383,9 +383,9 @@
   {
    "i": 38,
    "word": "finis",
-   "t": 11.64,
-   "aai": "finis par te...",
-   "google": "j'ai fini",
+   "t": 11.71,
+   "aai": "fini par",
+   "google": "a fini",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -393,8 +393,8 @@
   {
    "i": 39,
    "word": "par",
-   "t": 11.88,
-   "aai": "Il part",
+   "t": 11.95,
+   "aai": "par te dire.",
    "google": "",
    "ok_aai": true,
    "ok_google": false,
@@ -403,8 +403,8 @@
   {
    "i": 40,
    "word": "te",
-   "t": 12.12,
-   "aai": "te dire que...",
+   "t": 12.11,
+   "aai": "Pour te dire que",
    "google": "pour te",
    "ok_aai": true,
    "ok_google": true,
@@ -413,18 +413,18 @@
   {
    "i": 41,
    "word": "dire",
-   "t": 12.2,
-   "aai": "dire que tu",
-   "google": "c'est à dire que",
-   "ok_aai": true,
+   "t": 12.27,
+   "aai": "que tu...",
+   "google": "veut dire",
+   "ok_aai": false,
    "ok_google": true,
    "verdict": "OK"
   },
   {
    "i": 42,
    "word": "que",
-   "t": 12.44,
-   "aai": "Que tu n'as",
+   "t": 12.52,
+   "aai": "que tu ne",
    "google": "",
    "ok_aai": true,
    "ok_google": false,
@@ -433,8 +433,8 @@
   {
    "i": 43,
    "word": "tu",
-   "t": 12.56,
-   "aai": "tu n'as pas.",
+   "t": 12.6,
+   "aai": "Tu n'as pas",
    "google": "que tu",
    "ok_aai": true,
    "ok_google": true,
@@ -443,18 +443,18 @@
   {
    "i": 44,
    "word": "n'as",
-   "t": 12.67,
-   "aai": "Tu n'as pas",
-   "google": "",
+   "t": 12.71,
+   "aai": "n'as pas",
+   "google": "tu",
    "ok_aai": true,
    "ok_google": false,
-   "verdict": "OK"
+   "verdict": "DOUTE"
   },
   {
    "i": 45,
    "word": "pas",
-   "t": 12.85,
-   "aai": "Pas cette",
+   "t": 12.91,
+   "aai": "Passe cette",
    "google": "",
    "ok_aai": true,
    "ok_google": false,
@@ -463,8 +463,8 @@
   {
    "i": 46,
    "word": "assez",
-   "t": 12.94,
-   "aai": "cette fois.",
+   "t": 13.01,
+   "aai": "C'est",
    "google": "pas",
    "ok_aai": false,
    "ok_google": false,
@@ -473,8 +473,8 @@
   {
    "i": 47,
    "word": "de",
-   "t": 13.17,
-   "aai": "cette force.",
+   "t": 13.24,
+   "aai": "force.",
    "google": "cette",
    "ok_aai": false,
    "ok_google": false,
@@ -483,9 +483,9 @@
   {
    "i": 48,
    "word": "force.",
-   "t": 13.25,
-   "aai": "force. Mais à",
-   "google": "cette force",
+   "t": 13.32,
+   "aai": "force.",
+   "google": "de force",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -493,9 +493,9 @@
   {
    "i": 49,
    "word": "Mais",
-   "t": 14.37,
-   "aai": "Mais attention,",
-   "google": "mets",
+   "t": 14.36,
+   "aai": "Maintenant,",
+   "google": "",
    "ok_aai": true,
    "ok_google": false,
    "verdict": "OK"
@@ -503,17 +503,17 @@
   {
    "i": 50,
    "word": "attends,",
-   "t": 14.51,
-   "aai": "attends une",
-   "google": "",
+   "t": 14.42,
+   "aai": "Attends, tu",
+   "google": "mais attends",
    "ok_aai": true,
-   "ok_google": false,
+   "ok_google": true,
    "verdict": "OK"
   },
   {
    "i": 51,
    "word": "tu",
-   "t": 14.69,
+   "t": 14.84,
    "aai": "Tu n'as pas",
    "google": "",
    "ok_aai": true,
@@ -523,19 +523,19 @@
   {
    "i": 52,
    "word": "n'as",
-   "t": 14.8,
+   "t": 14.87,
    "aai": "Tu n'as pas besoin",
-   "google": "tu n'as",
+   "google": "que tu",
    "ok_aai": true,
-   "ok_google": true,
-   "verdict": "OK"
+   "ok_google": false,
+   "verdict": "DOUTE"
   },
   {
    "i": 53,
    "word": "pas",
-   "t": 14.93,
-   "aai": "Pas besoin de",
-   "google": "on n'a pas",
+   "t": 15.0,
+   "aai": "Il n'y a pas besoin de",
+   "google": "n'a pas",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -543,29 +543,29 @@
   {
    "i": 54,
    "word": "besoin",
-   "t": 15.09,
-   "aai": "Vous",
-   "google": "pas",
-   "ok_aai": false,
-   "ok_google": false,
-   "verdict": "ERREUR"
+   "t": 15.16,
+   "aai": "On a besoin de connaître",
+   "google": "on a besoin",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
   },
   {
    "i": 55,
    "word": "de",
-   "t": 15.25,
-   "aai": "commencer directement",
+   "t": 15.4,
+   "aai": "Avant de commencer,",
    "google": "avant de",
-   "ok_aai": false,
+   "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
   },
   {
    "i": 56,
    "word": "commencer",
-   "t": 15.33,
+   "t": 15.48,
    "aai": "commencer directement.",
-   "google": "de commencer directement",
+   "google": "commencer directement",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -573,9 +573,9 @@
   {
    "i": 57,
    "word": "directement",
-   "t": 15.65,
-   "aai": "directement.",
-   "google": "passer directement",
+   "t": 15.88,
+   "aai": "directement aussi.",
+   "google": "directement",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -583,19 +583,19 @@
   {
    "i": 58,
    "word": "au",
-   "t": 16.07,
-   "aai": "Mousser.",
+   "t": 16.38,
+   "aai": "au sol.",
    "google": "",
-   "ok_aai": false,
+   "ok_aai": true,
    "ok_google": false,
    "verdict": "OK"
   },
   {
    "i": 59,
    "word": "sol",
-   "t": 16.21,
-   "aai": "au sol pour",
-   "google": "au sol",
+   "t": 16.47,
+   "aai": "sol pour apprendre",
+   "google": "aérosol",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -603,8 +603,8 @@
   {
    "i": 60,
    "word": "pour",
-   "t": 16.53,
-   "aai": "Pour apprendre à",
+   "t": 16.76,
+   "aai": "Pour apprendre à faire",
    "google": "pour apprendre",
    "ok_aai": true,
    "ok_google": true,
@@ -613,7 +613,7 @@
   {
    "i": 61,
    "word": "apprendre",
-   "t": 16.63,
+   "t": 16.94,
    "aai": "apprendre à faire.",
    "google": "pour apprendre",
    "ok_aai": true,
@@ -623,19 +623,19 @@
   {
    "i": 62,
    "word": "à",
-   "t": 16.95,
-   "aai": "faire des.",
-   "google": "faudra",
+   "t": 17.26,
+   "aai": "On va faire des",
+   "google": "",
    "ok_aai": true,
-   "ok_google": true,
+   "ok_google": false,
    "verdict": "OK"
   },
   {
    "i": 63,
    "word": "faire",
-   "t": 17.01,
-   "aai": "On va faire des points.",
-   "google": "on va",
+   "t": 17.32,
+   "aai": "À faire des plans.",
+   "google": "à",
    "ok_aai": true,
    "ok_google": false,
    "verdict": "OK"
@@ -643,27 +643,27 @@
   {
    "i": 64,
    "word": "des",
-   "t": 17.21,
+   "t": 17.48,
    "aai": "des pompes.",
-   "google": "encore",
+   "google": "par des",
    "ok_aai": true,
-   "ok_google": false,
+   "ok_google": true,
    "verdict": "OK"
   },
   {
    "i": 65,
    "word": "pompes.",
-   "t": 17.34,
-   "aai": "Voici 3 exemples.",
-   "google": "une pompe voici",
-   "ok_aai": false,
+   "t": 17.56,
+   "aai": "pompes. Voici 3",
+   "google": "des pompes",
+   "ok_aai": true,
    "ok_google": true,
-   "verdict": "DOUTE"
+   "verdict": "OK"
   },
   {
    "i": 66,
    "word": "Voici",
-   "t": 18.38,
+   "t": 18.52,
    "aai": "Voici 3",
    "google": "voici",
    "ok_aai": true,
@@ -673,9 +673,9 @@
   {
    "i": 67,
    "word": "trois",
-   "t": 18.7,
+   "t": 18.84,
    "aai": "3 étapes.",
-   "google": "les trois étapes",
+   "google": "trois étapes",
    "ok_aai": false,
    "ok_google": true,
    "verdict": "OK"
@@ -683,9 +683,9 @@
   {
    "i": 68,
    "word": "étapes",
-   "t": 18.88,
-   "aai": "étapes pour y",
-   "google": "trois étapes",
+   "t": 19.1,
+   "aai": "Étape pour y",
+   "google": "les étapes",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -693,7 +693,7 @@
   {
    "i": 69,
    "word": "pour",
-   "t": 19.34,
+   "t": 19.64,
    "aai": "Pour y arriver,",
    "google": "",
    "ok_aai": true,
@@ -703,9 +703,9 @@
   {
    "i": 70,
    "word": "y",
-   "t": 19.44,
+   "t": 19.82,
    "aai": "y arriver.",
-   "google": "pour y",
+   "google": "pour y arriver",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -713,7 +713,7 @@
   {
    "i": 71,
    "word": "arriver.",
-   "t": 19.6,
+   "t": 19.95,
    "aai": "Premièrement,",
    "google": "première",
    "ok_aai": false,
@@ -723,8 +723,8 @@
   {
    "i": 72,
    "word": "Premièrement,",
-   "t": 20.54,
-   "aai": "Premièrement, comment se",
+   "t": 20.93,
+   "aai": "Premièrement, commençons",
    "google": "premièrement",
    "ok_aai": true,
    "ok_google": true,
@@ -733,9 +733,9 @@
   {
    "i": 73,
    "word": "commence",
-   "t": 21.34,
-   "aai": "Comment se contraindre",
-   "google": "comment",
+   "t": 21.41,
+   "aai": "Comment est-ce qu'on travaille",
+   "google": "on recommence",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -743,8 +743,8 @@
   {
    "i": 74,
    "word": "contre",
-   "t": 21.66,
-   "aai": "contre un mur.",
+   "t": 21.76,
+   "aai": "contre un",
    "google": "",
    "ok_aai": true,
    "ok_google": false,
@@ -753,8 +753,8 @@
   {
    "i": 75,
    "word": "un",
-   "t": 21.92,
-   "aai": "mur.",
+   "t": 21.98,
+   "aai": "camion.",
    "google": "",
    "ok_aai": false,
    "ok_google": false,
@@ -763,9 +763,9 @@
   {
    "i": 76,
    "word": "mur.",
-   "t": 21.99,
-   "aai": "Place tes mains",
-   "google": "un mur",
+   "t": 22.0,
+   "aai": "Plaster.",
+   "google": "être un mur",
    "ok_aai": false,
    "ok_google": true,
    "verdict": "OK"
@@ -773,29 +773,29 @@
   {
    "i": 77,
    "word": "Place",
-   "t": 22.71,
-   "aai": "Place tes mains",
-   "google": "",
-   "ok_aai": true,
-   "ok_google": false,
-   "verdict": "OK"
-  },
-  {
-   "i": 78,
-   "word": "tes",
-   "t": 23.03,
-   "aai": "théma.",
+   "t": 22.77,
+   "aai": "plastique.",
    "google": "",
    "ok_aai": false,
    "ok_google": false,
    "verdict": "OK"
   },
   {
+   "i": 78,
+   "word": "tes",
+   "t": 22.93,
+   "aai": "testament.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
    "i": 79,
    "word": "mains",
-   "t": 23.14,
-   "aai": "mais ma route",
-   "google": "les mains",
+   "t": 23.04,
+   "aai": "mains à hauteur",
+   "google": "ses mains",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -803,9 +803,9 @@
   {
    "i": 80,
    "word": "à",
-   "t": 23.45,
+   "t": 23.67,
    "aai": "À hauteur de",
-   "google": "à",
+   "google": "à O",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -813,8 +813,8 @@
   {
    "i": 81,
    "word": "hauteur",
-   "t": 23.61,
-   "aai": "de...",
+   "t": 23.75,
+   "aai": "de production.",
    "google": "la hauteur",
    "ok_aai": false,
    "ok_google": true,
@@ -823,7 +823,7 @@
   {
    "i": 82,
    "word": "de",
-   "t": 23.83,
+   "t": 23.97,
    "aai": "de poitrine.",
    "google": "de poitrine",
    "ok_aai": true,
@@ -833,9 +833,9 @@
   {
    "i": 83,
    "word": "poitrine,",
-   "t": 23.99,
-   "aai": "poitrine, recule-les.",
-   "google": "la poitrine rec",
+   "t": 24.05,
+   "aai": "poitrine, recule légèrement",
+   "google": "de poitrine rec",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -843,9 +843,9 @@
   {
    "i": 84,
    "word": "recule",
-   "t": 24.82,
+   "t": 24.93,
    "aai": "Recule légèrement les",
-   "google": "on recule légèrement",
+   "google": "recule légère",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -853,7 +853,7 @@
   {
    "i": 85,
    "word": "légèrement",
-   "t": 25.19,
+   "t": 25.33,
    "aai": "légèrement les pieds.",
    "google": "légèrement",
    "ok_aai": true,
@@ -863,27 +863,27 @@
   {
    "i": 86,
    "word": "les",
-   "t": 25.61,
+   "t": 25.69,
    "aai": "les pieds.",
-   "google": "dans les",
-   "ok_aai": true,
-   "ok_google": true,
-   "verdict": "OK"
-  },
-  {
-   "i": 87,
-   "word": "pieds",
-   "t": 25.75,
-   "aai": "pieds.",
-   "google": "",
+   "google": "dans",
    "ok_aai": true,
    "ok_google": false,
    "verdict": "OK"
   },
   {
+   "i": 87,
+   "word": "pieds",
+   "t": 25.82,
+   "aai": "pieds et",
+   "google": "les pieds",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
    "i": 88,
    "word": "et",
-   "t": 25.96,
+   "t": 26.31,
    "aai": "Effet",
    "google": "",
    "ok_aai": true,
@@ -893,9 +893,9 @@
   {
    "i": 89,
    "word": "fais",
-   "t": 26.32,
-   "aai": "fait des",
-   "google": "",
+   "t": 26.38,
+   "aai": "Il fait des",
+   "google": "à été",
    "ok_aai": true,
    "ok_google": false,
    "verdict": "OK"
@@ -903,27 +903,27 @@
   {
    "i": 90,
    "word": "des",
-   "t": 26.48,
+   "t": 26.54,
    "aai": "des pompes.",
-   "google": "fait des",
+   "google": "on fait",
    "ok_aai": true,
-   "ok_google": true,
+   "ok_google": false,
    "verdict": "OK"
   },
   {
    "i": 91,
    "word": "pompes",
-   "t": 26.64,
-   "aai": "Les pompes en gaz",
-   "google": "les",
+   "t": 26.7,
+   "aai": "pompes en gaz.",
+   "google": "",
    "ok_aai": true,
    "ok_google": false,
-   "verdict": "DOUTE"
+   "verdict": "OK"
   },
   {
    "i": 92,
    "word": "en",
-   "t": 26.89,
+   "t": 26.87,
    "aai": "En gardant",
    "google": "en",
    "ok_aai": true,
@@ -933,18 +933,18 @@
   {
    "i": 93,
    "word": "gardant",
-   "t": 27.04,
+   "t": 27.02,
    "aai": "En gardant ton corps",
-   "google": "en gardant",
+   "google": "en Gard",
    "ok_aai": true,
-   "ok_google": true,
-   "verdict": "OK"
+   "ok_google": false,
+   "verdict": "DOUTE"
   },
   {
    "i": 94,
    "word": "ton",
-   "t": 27.36,
-   "aai": "Ton corps a",
+   "t": 27.26,
+   "aai": "ton corps est.",
    "google": "",
    "ok_aai": true,
    "ok_google": false,
@@ -953,9 +953,9 @@
   {
    "i": 95,
    "word": "corps",
-   "t": 27.52,
+   "t": 27.42,
    "aai": "corps aligné.",
-   "google": "son corps al",
+   "google": "son corps",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -963,18 +963,18 @@
   {
    "i": 96,
    "word": "aligné.",
-   "t": 27.77,
-   "aai": "Deuxièmement,",
-   "google": "sera aligné deuxième",
-   "ok_aai": false,
+   "t": 27.59,
+   "aai": "alignés. Deuxièmement,",
+   "google": "aligner deuxième",
+   "ok_aai": true,
    "ok_google": true,
-   "verdict": "DOUTE"
+   "verdict": "OK"
   },
   {
    "i": 97,
    "word": "Deuxièmement,",
-   "t": 28.88,
-   "aai": "Deuxièmement, passe",
+   "t": 28.7,
+   "aai": "Deuxièmement, passion.",
    "google": "deuxièmement",
    "ok_aai": true,
    "ok_google": true,
@@ -983,9 +983,9 @@
   {
    "i": 98,
    "word": "passe",
-   "t": 29.76,
+   "t": 29.58,
    "aai": "Pas sur un",
-   "google": "",
+   "google": "pas",
    "ok_aai": true,
    "ok_google": false,
    "verdict": "OK"
@@ -993,9 +993,9 @@
   {
    "i": 99,
    "word": "sur",
-   "t": 29.87,
-   "aai": "sur un",
-   "google": "se passe",
+   "t": 29.82,
+   "aai": "sur un sujet.",
+   "google": "",
    "ok_aai": true,
    "ok_google": false,
    "verdict": "OK"
@@ -1003,17 +1003,17 @@
   {
    "i": 100,
    "word": "un",
-   "t": 30.1,
-   "aai": "un support.",
-   "google": "sur",
-   "ok_aai": true,
+   "t": 30.0,
+   "aai": "support.",
+   "google": "pour",
+   "ok_aai": false,
    "ok_google": false,
    "verdict": "OK"
   },
   {
    "i": 101,
    "word": "support",
-   "t": 30.19,
+   "t": 30.06,
    "aai": "support stable.",
    "google": "un support",
    "ok_aai": true,
@@ -1023,17 +1023,17 @@
   {
    "i": 102,
    "word": "stable,",
-   "t": 30.56,
-   "aai": "Comme un",
-   "google": "stable comme",
-   "ok_aai": false,
+   "t": 30.38,
+   "aai": "stable, comme un",
+   "google": "stable",
+   "ok_aai": true,
    "ok_google": true,
-   "verdict": "DOUTE"
+   "verdict": "OK"
   },
   {
    "i": 103,
    "word": "comme",
-   "t": 31.28,
+   "t": 31.1,
    "aai": "Comme un",
    "google": "",
    "ok_aai": true,
@@ -1043,8 +1043,8 @@
   {
    "i": 104,
    "word": "un",
-   "t": 31.46,
-   "aai": "plan",
+   "t": 31.28,
+   "aai": "plan de jeu.",
    "google": "",
    "ok_aai": false,
    "ok_google": false,
@@ -1053,7 +1053,7 @@
   {
    "i": 105,
    "word": "plan",
-   "t": 31.52,
+   "t": 31.34,
    "aai": "plan de travail.",
    "google": "un",
    "ok_aai": true,
@@ -1063,7 +1063,7 @@
   {
    "i": 106,
    "word": "de",
-   "t": 31.71,
+   "t": 31.54,
    "aai": "de travail.",
    "google": "le temps de travail",
    "ok_aai": true,
@@ -1073,7 +1073,7 @@
   {
    "i": 107,
    "word": "travail",
-   "t": 31.84,
+   "t": 31.66,
    "aai": "travail solide.",
    "google": "de travail solide",
    "ok_aai": true,
@@ -1083,7 +1083,7 @@
   {
    "i": 108,
    "word": "solide.",
-   "t": 32.16,
+   "t": 31.99,
    "aai": "solide. Plus le",
    "google": "est solide",
    "ok_aai": true,
@@ -1093,17 +1093,17 @@
   {
    "i": 109,
    "word": "Plus",
-   "t": 33.05,
-   "aai": "Puis le sucre.",
+   "t": 32.87,
+   "aai": "plus le sucre.",
    "google": "",
-   "ok_aai": false,
+   "ok_aai": true,
    "ok_google": false,
    "verdict": "OK"
   },
   {
    "i": 110,
    "word": "le",
-   "t": 33.16,
+   "t": 32.98,
    "aai": "le support est",
    "google": "le support",
    "ok_aai": true,
@@ -1113,7 +1113,7 @@
   {
    "i": 111,
    "word": "support",
-   "t": 33.29,
+   "t": 33.11,
    "aai": "support est bon.",
    "google": "le",
    "ok_aai": true,
@@ -1123,27 +1123,27 @@
   {
    "i": 112,
    "word": "est",
-   "t": 33.62,
-   "aai": "bas.",
+   "t": 33.44,
+   "aai": "est bas.",
    "google": "",
-   "ok_aai": false,
+   "ok_aai": true,
    "ok_google": false,
    "verdict": "OK"
   },
   {
    "i": 113,
    "word": "bas,",
-   "t": 33.69,
-   "aai": "bas, plus il",
-   "google": "très bas",
-   "ok_aai": true,
-   "ok_google": true,
+   "t": 33.59,
+   "aai": "Plus les",
+   "google": "tabac",
+   "ok_aai": false,
+   "ok_google": false,
    "verdict": "OK"
   },
   {
    "i": 114,
    "word": "plus",
-   "t": 34.25,
+   "t": 34.07,
    "aai": "Plus l'exercice de",
    "google": "plus l'ex",
    "ok_aai": true,
@@ -1153,9 +1153,9 @@
   {
    "i": 115,
    "word": "l'exercice",
-   "t": 34.36,
+   "t": 34.21,
    "aai": "l'exercice devient difficile.",
-   "google": "plus l'exercice Dave",
+   "google": "plus l'exercice",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -1163,7 +1163,7 @@
   {
    "i": 116,
    "word": "devient",
-   "t": 34.89,
+   "t": 34.71,
    "aai": "devient difficile.",
    "google": "devient difficile",
    "ok_aai": true,
@@ -1173,9 +1173,9 @@
   {
    "i": 117,
    "word": "difficile.",
-   "t": 35.21,
+   "t": 35.03,
    "aai": "difficile. Troisièmement,",
-   "google": "moins difficile troisième",
+   "google": "très bien difficile troisième",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -1183,8 +1183,8 @@
   {
    "i": 118,
    "word": "Troisièmement,",
-   "t": 36.41,
-   "aai": "Troisièmement, quand",
+   "t": 36.23,
+   "aai": "Troisièmement, quand tu",
    "google": "troisièmement",
    "ok_aai": true,
    "ok_google": true,
@@ -1193,7 +1193,7 @@
   {
    "i": 119,
    "word": "quand",
-   "t": 37.45,
+   "t": 37.35,
    "aai": "Quand tu mets",
    "google": "",
    "ok_aai": true,
@@ -1203,9 +1203,9 @@
   {
    "i": 120,
    "word": "tu",
-   "t": 37.61,
+   "t": 37.52,
    "aai": "Tu maîtrises",
-   "google": "quand tu",
+   "google": "tu",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -1213,8 +1213,8 @@
   {
    "i": 121,
    "word": "maîtrises",
-   "t": 37.77,
-   "aai": "maîtrise cette",
+   "t": 37.6,
+   "aai": "maîtrise cette étape.",
    "google": "je maîtrise",
    "ok_aai": true,
    "ok_google": true,
@@ -1223,7 +1223,7 @@
   {
    "i": 122,
    "word": "cette",
-   "t": 38.09,
+   "t": 37.92,
    "aai": "cette étape.",
    "google": "cette étape",
    "ok_aai": true,
@@ -1233,7 +1233,7 @@
   {
    "i": 123,
    "word": "étape,",
-   "t": 38.35,
+   "t": 38.17,
    "aai": "étape, essaye les",
    "google": "cette étape",
    "ok_aai": true,
@@ -1243,18 +1243,18 @@
   {
    "i": 124,
    "word": "essaie",
-   "t": 38.91,
-   "aai": "Essaye les points",
+   "t": 38.73,
+   "aai": "Essayez les points",
    "google": "essaye",
-   "ok_aai": true,
+   "ok_aai": false,
    "ok_google": true,
-   "verdict": "OK"
+   "verdict": "DOUTE"
   },
   {
    "i": 125,
    "word": "les",
-   "t": 39.21,
-   "aai": "les pompons.",
+   "t": 39.04,
+   "aai": "Les pompes",
    "google": "",
    "ok_aai": true,
    "ok_google": false,
@@ -1263,8 +1263,8 @@
   {
    "i": 126,
    "word": "pompes",
-   "t": 39.37,
-   "aai": "On peut aussi",
+   "t": 39.2,
+   "aai": "réponses.",
    "google": "",
    "ok_aai": false,
    "ok_google": false,
@@ -1273,8 +1273,8 @@
   {
    "i": 127,
    "word": "au",
-   "t": 39.55,
-   "aai": "peu seul.",
+   "t": 39.38,
+   "aai": "seul.",
    "google": "",
    "ok_aai": false,
    "ok_google": false,
@@ -1283,8 +1283,8 @@
   {
    "i": 128,
    "word": "sol.",
-   "t": 39.62,
-   "aai": "au sol, commence à",
+   "t": 39.47,
+   "aai": "au sol. Commence à",
    "google": "au sol",
    "ok_aai": true,
    "ok_google": true,
@@ -1293,7 +1293,7 @@
   {
    "i": 129,
    "word": "Commence",
-   "t": 40.42,
+   "t": 40.24,
    "aai": "Commence avec",
    "google": "commence",
    "ok_aai": true,
@@ -1303,8 +1303,8 @@
   {
    "i": 130,
    "word": "avec",
-   "t": 40.75,
-   "aai": "Avec quelques",
+   "t": 40.58,
+   "aai": "avec quelques",
    "google": "avec",
    "ok_aai": true,
    "ok_google": true,
@@ -1313,8 +1313,8 @@
   {
    "i": 131,
    "word": "quelques",
-   "t": 40.98,
-   "aai": "quelques répétitions.",
+   "t": 40.8,
+   "aai": "Quelques répétitions propres",
    "google": "quelques répétitions",
    "ok_aai": true,
    "ok_google": true,
@@ -1323,9 +1323,9 @@
   {
    "i": 132,
    "word": "répétitions",
-   "t": 41.25,
+   "t": 41.07,
    "aai": "répétitions propres.",
-   "google": "de répétitions propres",
+   "google": "quelques répétitions propres",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -1333,9 +1333,9 @@
   {
    "i": 133,
    "word": "propres,",
-   "t": 41.78,
+   "t": 41.68,
    "aai": "propre, sans",
-   "google": "sont propres",
+   "google": "propre",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -1343,18 +1343,18 @@
   {
    "i": 134,
    "word": "sans",
-   "t": 42.42,
-   "aai": "Sans chercher à",
-   "google": "sens",
+   "t": 42.24,
+   "aai": "Sans chercher à en",
+   "google": "sans chercher",
    "ok_aai": true,
-   "ok_google": false,
+   "ok_google": true,
    "verdict": "OK"
   },
   {
    "i": 135,
    "word": "chercher",
-   "t": 42.53,
-   "aai": "chercher en",
+   "t": 42.36,
+   "aai": "chercher en haut.",
    "google": "vraiment",
    "ok_aai": true,
    "ok_google": false,
@@ -1363,8 +1363,8 @@
   {
    "i": 136,
    "word": "à",
-   "t": 42.85,
-   "aai": "enfants.",
+   "t": 42.71,
+   "aai": "En fait,",
    "google": "",
    "ok_aai": true,
    "ok_google": false,
@@ -1373,19 +1373,19 @@
   {
    "i": 137,
    "word": "en",
-   "t": 42.91,
-   "aai": "On va",
+   "t": 42.74,
+   "aai": "En faire 20.",
    "google": "",
-   "ok_aai": false,
+   "ok_aai": true,
    "ok_google": false,
    "verdict": "OK"
   },
   {
    "i": 138,
    "word": "faire",
-   "t": 42.98,
-   "aai": "faire 20",
-   "google": "",
+   "t": 42.8,
+   "aai": "faire 20 d'années.",
+   "google": "en",
    "ok_aai": true,
    "ok_google": false,
    "verdict": "OK"
@@ -1393,8 +1393,8 @@
   {
    "i": 139,
    "word": "vingt",
-   "t": 43.22,
-   "aai": "Avant d'encourager",
+   "t": 43.05,
+   "aai": "Avant d'encore",
    "google": "",
    "ok_aai": false,
    "ok_google": false,
@@ -1403,7 +1403,7 @@
   {
    "i": 140,
    "word": "d'un",
-   "t": 43.3,
+   "t": 43.19,
    "aai": "d'un coup.",
    "google": "",
    "ok_aai": true,
@@ -1413,28 +1413,28 @@
   {
    "i": 141,
    "word": "coup.",
-   "t": 43.46,
-   "aai": "coup. Et ce",
+   "t": 43.29,
+   "aai": "Et",
    "google": "un coup",
-   "ok_aai": true,
+   "ok_aai": false,
    "ok_google": true,
    "verdict": "OK"
   },
   {
    "i": 142,
    "word": "Et",
-   "t": 44.36,
-   "aai": "Et surtout,",
-   "google": "et surtout",
-   "ok_aai": true,
+   "t": 44.26,
+   "aai": "surtout.",
+   "google": "et",
+   "ok_aai": false,
    "ok_google": true,
    "verdict": "OK"
   },
   {
    "i": 143,
    "word": "surtout,",
-   "t": 44.42,
-   "aai": "Et surtout, ne",
+   "t": 44.28,
+   "aai": "Et surtout, ne branchez pas",
    "google": "et surtout",
    "ok_aai": true,
    "ok_google": true,
@@ -1443,7 +1443,7 @@
   {
    "i": 144,
    "word": "ne",
-   "t": 45.22,
+   "t": 45.21,
    "aai": "Ne brûle",
    "google": "",
    "ok_aai": true,
@@ -1453,9 +1453,9 @@
   {
    "i": 145,
    "word": "brûle",
-   "t": 45.3,
-   "aai": "brûle pas les",
-   "google": "ne br",
+   "t": 45.37,
+   "aai": "Ne brûle pas les",
+   "google": "ne Brû",
    "ok_aai": true,
    "ok_google": false,
    "verdict": "OK"
@@ -1463,8 +1463,8 @@
   {
    "i": 146,
    "word": "pas",
-   "t": 45.54,
-   "aai": "pas les étapes.",
+   "t": 45.61,
+   "aai": "pas les",
    "google": "",
    "ok_aai": true,
    "ok_google": false,
@@ -1473,9 +1473,9 @@
   {
    "i": 147,
    "word": "les",
-   "t": 45.7,
+   "t": 45.77,
    "aai": "les étapes.",
-   "google": "pas les",
+   "google": "les étapes",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -1483,7 +1483,7 @@
   {
    "i": 148,
    "word": "étapes.",
-   "t": 45.88,
+   "t": 45.87,
    "aai": "C'est en",
    "google": "les étapes",
    "ok_aai": false,
@@ -1493,7 +1493,7 @@
   {
    "i": 149,
    "word": "C'est",
-   "t": 46.74,
+   "t": 46.89,
    "aai": "C'est en",
    "google": "",
    "ok_aai": true,
@@ -1503,9 +1503,9 @@
   {
    "i": 150,
    "word": "en",
-   "t": 46.92,
+   "t": 47.0,
    "aai": "En adaptant la",
-   "google": "en HAD",
+   "google": "en adaptant",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -1513,8 +1513,8 @@
   {
    "i": 151,
    "word": "adaptant",
-   "t": 47.08,
-   "aai": "adaptant la",
+   "t": 47.15,
+   "aai": "En adaptant la",
    "google": "en adaptant",
    "ok_aai": true,
    "ok_google": true,
@@ -1523,8 +1523,8 @@
   {
    "i": 152,
    "word": "la",
-   "t": 47.42,
-   "aai": "La difficulté à",
+   "t": 47.53,
+   "aai": "La difficulté",
    "google": "la difficulté",
    "ok_aai": true,
    "ok_google": true,
@@ -1533,8 +1533,8 @@
   {
    "i": 153,
    "word": "difficulté",
-   "t": 47.55,
-   "aai": "difficulté à tendre",
+   "t": 47.61,
+   "aai": "difficulté à t'entendre.",
    "google": "la difficulté",
    "ok_aai": true,
    "ok_google": true,
@@ -1543,18 +1543,18 @@
   {
    "i": 154,
    "word": "à",
-   "t": 48.12,
-   "aai": "attendu.",
+   "t": 48.27,
+   "aai": "Ton",
    "google": "",
-   "ok_aai": true,
+   "ok_aai": false,
    "ok_google": false,
    "verdict": "OK"
   },
   {
    "i": 155,
    "word": "ton",
-   "t": 48.27,
-   "aai": "ton niveau.",
+   "t": 48.34,
+   "aai": "ton niveau que",
    "google": "ton niveau",
    "ok_aai": true,
    "ok_google": true,
@@ -1563,9 +1563,9 @@
   {
    "i": 156,
    "word": "niveau",
-   "t": 48.35,
+   "t": 48.45,
    "aai": "niveau que tu",
-   "google": "à son niveau",
+   "google": "son niveau que",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -1573,19 +1573,19 @@
   {
    "i": 157,
    "word": "que",
-   "t": 48.75,
-   "aai": "Que tu vas",
-   "google": "",
+   "t": 48.82,
+   "aai": "que tu vas",
+   "google": "que",
    "ok_aai": true,
-   "ok_google": false,
+   "ok_google": true,
    "verdict": "OK"
   },
   {
    "i": 158,
    "word": "tu",
-   "t": 48.84,
-   "aai": "Tu vas",
-   "google": "que tu",
+   "t": 48.91,
+   "aai": "Tu vas comprendre",
+   "google": "que tu vas",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -1593,7 +1593,7 @@
   {
    "i": 159,
    "word": "vas",
-   "t": 48.94,
+   "t": 49.06,
    "aai": "Tu vas construire ta",
    "google": "tu vas construire",
    "ok_aai": true,
@@ -1603,9 +1603,9 @@
   {
    "i": 160,
    "word": "construire",
-   "t": 49.07,
-   "aai": "construire ta force.",
-   "google": "on va construire",
+   "t": 49.22,
+   "aai": "Construire ta femme.",
+   "google": "de construire",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -1613,9 +1613,9 @@
   {
    "i": 161,
    "word": "ta",
-   "t": 49.47,
+   "t": 49.62,
    "aai": "ta force.",
-   "google": "de ta",
+   "google": "pour ta",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -1623,9 +1623,9 @@
   {
    "i": 162,
    "word": "force.",
-   "t": 49.63,
+   "t": 49.78,
    "aai": "Retiens bien",
-   "google": "de force rate",
+   "google": "la force rate",
    "ok_aai": false,
    "ok_google": true,
    "verdict": "OK"
@@ -1633,7 +1633,7 @@
   {
    "i": 163,
    "word": "Retiens",
-   "t": 50.75,
+   "t": 50.9,
    "aai": "Retiens bien.",
    "google": "retiens bien",
    "ok_aai": true,
@@ -1643,9 +1643,9 @@
   {
    "i": 164,
    "word": "bien :",
-   "t": 51.07,
-   "aai": "Bien, t'as pas",
-   "google": "bien bien",
+   "t": 51.25,
+   "aai": "Bien, t'apprends.",
+   "google": "bien",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -1653,9 +1653,9 @@
   {
    "i": 165,
    "word": "ta",
-   "t": 51.63,
-   "aai": "Ta première",
-   "google": "ta",
+   "t": 51.78,
+   "aai": "Ta première pompe",
+   "google": "ta première",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -1663,7 +1663,7 @@
   {
    "i": 166,
    "word": "première",
-   "t": 51.71,
+   "t": 51.94,
    "aai": "La première pompe ne",
    "google": "la première",
    "ok_aai": true,
@@ -1673,8 +1673,8 @@
   {
    "i": 167,
    "word": "pompe",
-   "t": 52.11,
-   "aai": "pompe ne",
+   "t": 52.34,
+   "aai": "La pompe ne commence",
    "google": "la",
    "ok_aai": true,
    "ok_google": false,
@@ -1683,9 +1683,9 @@
   {
    "i": 168,
    "word": "ne",
-   "t": 52.43,
+   "t": 52.58,
    "aai": "ne commence pas",
-   "google": "ne commence",
+   "google": "ne",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -1693,17 +1693,17 @@
   {
    "i": 169,
    "word": "commence",
-   "t": 52.59,
-   "aai": "Commence pas",
-   "google": "",
+   "t": 52.74,
+   "aai": "On commence pas forcément",
+   "google": "ne commence",
    "ok_aai": true,
-   "ok_google": false,
+   "ok_google": true,
    "verdict": "OK"
   },
   {
    "i": 170,
    "word": "pas",
-   "t": 52.91,
+   "t": 53.06,
    "aai": "Pas forcément.",
    "google": "pas forcément",
    "ok_aai": true,
@@ -1713,8 +1713,8 @@
   {
    "i": 171,
    "word": "forcément",
-   "t": 52.99,
-   "aai": "forcément aussi.",
+   "t": 53.17,
+   "aai": "forcément aux",
    "google": "pas forcément",
    "ok_aai": true,
    "ok_google": true,
@@ -1723,7 +1723,7 @@
   {
    "i": 172,
    "word": "au",
-   "t": 53.41,
+   "t": 53.56,
    "aai": "au sol.",
    "google": "",
    "ok_aai": true,
@@ -1733,9 +1733,9 @@
   {
    "i": 173,
    "word": "sol !",
-   "t": 53.55,
-   "aai": "Abonne-toi",
-   "google": "dans le sol abonnes",
+   "t": 53.7,
+   "aai": "seul. Abonne-toi.",
+   "google": "le sol abonnes",
    "ok_aai": false,
    "ok_google": true,
    "verdict": "OK"
@@ -1743,7 +1743,7 @@
   {
    "i": 174,
    "word": "Abonne-toi",
-   "t": 54.61,
+   "t": 54.77,
    "aai": "Abonne-toi pour plus",
    "google": "abonne-toi",
    "ok_aai": true,
@@ -1753,9 +1753,9 @@
   {
    "i": 175,
    "word": "pour",
-   "t": 55.08,
-   "aai": "pour progresser à",
-   "google": "pour prog",
+   "t": 55.23,
+   "aai": "pour progresser.",
+   "google": "pour progresser",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -1763,8 +1763,8 @@
   {
    "i": 176,
    "word": "progresser",
-   "t": 55.24,
-   "aai": "progresser avec nous.",
+   "t": 55.39,
+   "aai": "Pour progresser avec nous.",
    "google": "pour progresser avec",
    "ok_aai": true,
    "ok_google": true,
@@ -1773,9 +1773,9 @@
   {
    "i": 177,
    "word": "avec",
-   "t": 55.66,
+   "t": 55.83,
    "aai": "avec nous.",
-   "google": "succès avec nous",
+   "google": "avec nous",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -1783,9 +1783,9 @@
   {
    "i": 178,
    "word": "nous,",
-   "t": 55.97,
-   "aai": "Nous, même",
-   "google": "avec nous",
+   "t": 56.12,
+   "aai": "Nous, même si",
+   "google": "avec nous même",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -1793,7 +1793,7 @@
   {
    "i": 179,
    "word": "même",
-   "t": 56.45,
+   "t": 56.6,
    "aai": "Même si tu",
    "google": "même",
    "ok_aai": true,
@@ -1803,8 +1803,8 @@
   {
    "i": 180,
    "word": "si",
-   "t": 56.61,
-   "aai": "si tu parles.",
+   "t": 56.76,
+   "aai": "Si tu passes",
    "google": "même",
    "ok_aai": true,
    "ok_google": false,
@@ -1813,8 +1813,8 @@
   {
    "i": 181,
    "word": "tu",
-   "t": 56.77,
-   "aai": "tu parles de.",
+   "t": 56.92,
+   "aai": "Si tu pars de",
    "google": "si",
    "ok_aai": true,
    "ok_google": false,
@@ -1823,19 +1823,19 @@
   {
    "i": 182,
    "word": "pars",
-   "t": 56.93,
-   "aai": "Par exemple,",
+   "t": 57.09,
+   "aai": "de zéro.",
    "google": "",
-   "ok_aai": true,
+   "ok_aai": false,
    "ok_google": false,
    "verdict": "OK"
   },
   {
    "i": 183,
    "word": "de",
-   "t": 57.09,
+   "t": 57.25,
    "aai": "de zéro.",
-   "google": "part de",
+   "google": "milliard de",
    "ok_aai": true,
    "ok_google": true,
    "verdict": "OK"
@@ -1843,7 +1843,7 @@
   {
    "i": 184,
    "word": "zéro.",
-   "t": 57.21,
+   "t": 57.41,
    "aai": "Allez!",
    "google": "de zéro",
    "ok_aai": false,
@@ -1853,7 +1853,7 @@
   {
    "i": 185,
    "word": "Allez,",
-   "t": 58.0,
+   "t": 58.15,
    "aai": "Allez, ciao!",
    "google": "allez ciao",
    "ok_aai": true,
@@ -1863,7 +1863,7 @@
   {
    "i": 186,
    "word": "ciao !",
-   "t": 58.22,
+   "t": 58.38,
    "aai": "Ciao Retrouve-nous sur",
    "google": "ciao retrouve",
    "ok_aai": true,
@@ -1873,7 +1873,7 @@
   {
    "i": 187,
    "word": "Retrouve-nous",
-   "t": 59.35,
+   "t": 59.5,
    "aai": "Retrouve-nous sur",
    "google": "retrouve-nous",
    "ok_aai": true,
@@ -1883,8 +1883,8 @@
   {
    "i": 188,
    "word": "sur",
-   "t": 59.87,
-   "aai": "sur calibody.com.",
+   "t": 60.02,
+   "aai": "sur kalibody.com.",
    "google": "sur Kaly body.com",
    "ok_aai": true,
    "ok_google": true,
@@ -1893,7 +1893,7 @@
   {
    "i": 189,
    "word": "calibodi.com !",
-   "t": 60.04,
+   "t": 60.2,
    "aai": "calibody.com.",
    "google": "Kaly body.com",
    "ok_aai": true,

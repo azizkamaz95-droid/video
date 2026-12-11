@@ -1,5 +1,5 @@
 {
- "duration": 61.232,
+ "duration": 62.227,
  "segments": [
   {
    "id": "s01",
@@ -11,67 +11,67 @@
    "id": "s02",
    "text": "Tu essaies une deuxième fois, puis une troisième, mais rien à faire.",
    "start": 7.254,
-   "end": 10.746
+   "end": 10.787
   },
   {
    "id": "s03",
    "text": "Et tu finis par te dire que tu n'as pas assez de force.",
-   "start": 11.346,
-   "end": 13.653
+   "start": 11.387,
+   "end": 13.695
   },
   {
    "id": "s04",
    "text": "Mais attends, tu n'as pas besoin de commencer directement au sol pour apprendre à faire des pompes.",
-   "start": 14.253,
-   "end": 17.687
+   "start": 14.295,
+   "end": 17.895
   },
   {
    "id": "s05",
    "text": "Voici trois étapes pour y arriver.",
-   "start": 18.287,
-   "end": 19.917
+   "start": 18.495,
+   "end": 20.29
   },
   {
    "id": "s06",
    "text": "Premièrement, commence contre un mur. Place tes mains à hauteur de poitrine, recule légèrement les pieds et fais des pompes en gardant ton corps aligné.",
-   "start": 20.517,
-   "end": 27.049
+   "start": 20.89,
+   "end": 28.044
   },
   {
    "id": "s07",
    "text": "Deuxièmement, passe sur un support stable, comme un plan de travail solide. Plus le support est bas, plus l'exercice devient difficile.",
-   "start": 27.649,
-   "end": 34.599
+   "start": 28.644,
+   "end": 35.594
   },
   {
    "id": "s08",
    "text": "Troisièmement, quand tu maîtrises cette étape, essaie les pompes au sol. Commence avec quelques répétitions propres, sans chercher à en faire vingt d'un coup.",
-   "start": 35.199,
-   "end": 42.538
+   "start": 36.194,
+   "end": 43.533
   },
   {
    "id": "s09",
    "text": "Et surtout, ne brûle pas les étapes. C'est en adaptant la difficulté à ton niveau que tu vas construire ta force.",
-   "start": 43.138,
-   "end": 49.191
+   "start": 44.133,
+   "end": 50.186
   },
   {
    "id": "s10",
    "text": "Retiens bien : ta première pompe ne commence pas forcément au sol !",
-   "start": 49.791,
-   "end": 53.106
+   "start": 50.786,
+   "end": 54.101
   },
   {
    "id": "s11",
    "text": "Abonne-toi pour progresser avec nous, même si tu pars de zéro. Allez, ciao !",
-   "start": 53.706,
-   "end": 57.851
+   "start": 54.701,
+   "end": 58.846
   },
   {
    "id": "s12",
    "text": "Retrouve-nous sur calibodi.com !",
-   "start": 58.451,
-   "end": 60.332
+   "start": 59.446,
+   "end": 61.327
   }
  ]
 }
