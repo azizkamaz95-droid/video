@@ -44,8 +44,7 @@ S = [
     (56.92, 59.24, "home", .8, .5, "out", [("DE ZÉRO", 57.41), ("ALLEZ, CIAO !", 58.38)]),
 ]
 OUTRO_T = 59.24
-FACE = {"studio1": (.05, .45, .20, .80), "studio2": (.15, .30, .32, .65), "burp": (.0, .45, .17, .80), "grass": (.63, .30, 1.0, .67),
-        "ledge": (.64, .50, .82, .88), "gym": (.36, .08, .54, .38)}
+FACE = {}  # règle du 2026-12-11 : l'utilisateur ne veut PLUS de visages floutés
 TR = ["whip", "zoom", "flash"]
 
 
@@ -63,7 +62,7 @@ def cut():
         n = int(dur * 30)
         if key.startswith("v:"):
             vid, st = key[2:].split("@")
-            flt = ("crop=608:1080:900:0,split[a][b];[b]crop=278:540:330:130,boxblur=30:3[bb];[a][bb]overlay=330:130,"
+            flt = ("crop=700:1080:760:0,"
                    "scale=1080:1920:flags=lanczos,fps=30,format=yuv420p")
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", st, "-t", str(dur), "-i", os.path.join(EP, f"assets/stock/pixabay-video-{vid}.mp4"),
                             "-vf", flt, "-an", "-c:v", "libx264", "-crf", "14", "-pix_fmt", "yuv420p", os.path.join(EP, f"assets/clips/{sid}.mp4")], check=True)

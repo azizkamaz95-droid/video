@@ -7,7 +7,7 @@ Guide à suivre à la lettre, d'une session à l'autre. Il résume ce qu'on a ap
 ## 0. Règles non négociables
 
 1. **Rien n'est publié sans accord explicite** de l'utilisateur sur le script, puis sur la vidéo finale, puis sur l'heure.
-2. **Aucune femme** dans les images et vidéos (hommes de dos, silhouettes, mannequins 3D, objets, lieux). Aucun visage identifiable. Aucun logo ni marque. Rien de sexuel à l'image.
+2. **Aucune femme** dans les images et vidéos. **Les visages d'hommes ne sont PLUS floutés ni cachés (règle de l'utilisateur du 2026-12-11 : « ne refloute pas les visages »)** : montrer les hommes normalement, sans bloc flou. Aucun logo ni marque. Rien de sexuel à l'image.
 3. **Jamais de chiffre inventé.** Chaque chiffre vient d'une étude retrouvée sur le web, avec sa source affichée à l'écran. Si une étude est retirée ou fragile, on le dit (« retirée en 2021 », « petite étude »), on ne la présente jamais comme fausse sans preuve.
 4. **Phrases simples et courtes**, une idée et un seul chiffre par phrase. L'utilisateur a déjà refusé des phrases compliquées (« cinq minutes quatre », « les femmes accordent plus d'importance… »).
 5. **Une seule thématique par vidéo.** La question posée aux spectateurs porte sur le même sujet que la vidéo, jamais sur un autre.
