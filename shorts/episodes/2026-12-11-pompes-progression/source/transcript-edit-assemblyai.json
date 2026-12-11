@@ -1,0 +1,956 @@
+{
+ "duration": 61.232,
+ "words": [
+  {
+   "word": "Tu",
+   "start": 0.176,
+   "end": 0.352
+  },
+  {
+   "word": "es",
+   "start": 0.352,
+   "end": 0.368
+  },
+  {
+   "word": "chez",
+   "start": 0.368,
+   "end": 0.497
+  },
+  {
+   "word": "toi,",
+   "start": 0.577,
+   "end": 0.786
+  },
+  {
+   "word": "tu",
+   "start": 1.219,
+   "end": 1.379
+  },
+  {
+   "word": "décides",
+   "start": 1.379,
+   "end": 1.7
+  },
+  {
+   "word": "de",
+   "start": 1.7,
+   "end": 1.812
+  },
+  {
+   "word": "reprendre",
+   "start": 1.812,
+   "end": 2.229
+  },
+  {
+   "word": "le",
+   "start": 2.261,
+   "end": 2.342
+  },
+  {
+   "word": "sport,",
+   "start": 2.374,
+   "end": 2.646
+  },
+  {
+   "word": "tu",
+   "start": 2.983,
+   "end": 3.063
+  },
+  {
+   "word": "te",
+   "start": 3.063,
+   "end": 3.176
+  },
+  {
+   "word": "mets",
+   "start": 3.176,
+   "end": 3.304
+  },
+  {
+   "word": "au",
+   "start": 3.48,
+   "end": 3.496
+  },
+  {
+   "word": "sol",
+   "start": 3.496,
+   "end": 3.769
+  },
+  {
+   "word": "pour",
+   "start": 3.865,
+   "end": 3.946
+  },
+  {
+   "word": "faire",
+   "start": 3.946,
+   "end": 4.138
+  },
+  {
+   "word": "des",
+   "start": 4.138,
+   "end": 4.266
+  },
+  {
+   "word": "pompes,",
+   "start": 4.266,
+   "end": 4.555
+  },
+  {
+   "word": "et",
+   "start": 4.924,
+   "end": 5.069
+  },
+  {
+   "word": "là,",
+   "start": 5.069,
+   "end": 5.197
+  },
+  {
+   "word": "impossible",
+   "start": 5.566,
+   "end": 6.111
+  },
+  {
+   "word": "de",
+   "start": 6.111,
+   "end": 6.207
+  },
+  {
+   "word": "remonter.",
+   "start": 6.207,
+   "end": 6.48
+  },
+  {
+   "word": "Tu",
+   "start": 7.314,
+   "end": 7.411
+  },
+  {
+   "word": "essayes",
+   "start": 7.411,
+   "end": 7.651
+  },
+  {
+   "word": "une",
+   "start": 7.651,
+   "end": 7.796
+  },
+  {
+   "word": "deuxième",
+   "start": 7.796,
+   "end": 8.1
+  },
+  {
+   "word": "fois,",
+   "start": 8.197,
+   "end": 8.325
+  },
+  {
+   "word": "puis",
+   "start": 8.902,
+   "end": 9.015
+  },
+  {
+   "word": "une",
+   "start": 9.015,
+   "end": 9.159
+  },
+  {
+   "word": "troisième,",
+   "start": 9.159,
+   "end": 9.544
+  },
+  {
+   "word": "mais",
+   "start": 10.041,
+   "end": 10.138
+  },
+  {
+   "word": "rien",
+   "start": 10.138,
+   "end": 10.378
+  },
+  {
+   "word": "à",
+   "start": 10.378,
+   "end": 10.442
+  },
+  {
+   "word": "faire.",
+   "start": 10.442,
+   "end": 10.651
+  },
+  {
+   "word": "Et",
+   "start": 11.421,
+   "end": 11.485
+  },
+  {
+   "word": "tu",
+   "start": 11.485,
+   "end": 11.645
+  },
+  {
+   "word": "finis",
+   "start": 11.645,
+   "end": 11.886
+  },
+  {
+   "word": "par",
+   "start": 11.886,
+   "end": 12.127
+  },
+  {
+   "word": "te",
+   "start": 12.127,
+   "end": 12.207
+  },
+  {
+   "word": "dire",
+   "start": 12.207,
+   "end": 12.447
+  },
+  {
+   "word": "que",
+   "start": 12.447,
+   "end": 12.56
+  },
+  {
+   "word": "tu",
+   "start": 12.56,
+   "end": 12.672
+  },
+  {
+   "word": "n'as",
+   "start": 12.672,
+   "end": 12.848
+  },
+  {
+   "word": "pas",
+   "start": 12.848,
+   "end": 12.945
+  },
+  {
+   "word": "assez",
+   "start": 12.945,
+   "end": 13.169
+  },
+  {
+   "word": "de",
+   "start": 13.169,
+   "end": 13.25
+  },
+  {
+   "word": "force.",
+   "start": 13.25,
+   "end": 13.538
+  },
+  {
+   "word": "Mais",
+   "start": 14.372,
+   "end": 14.453
+  },
+  {
+   "word": "attends,",
+   "start": 14.517,
+   "end": 14.661
+  },
+  {
+   "word": "tu",
+   "start": 14.693,
+   "end": 14.806
+  },
+  {
+   "word": "n'as",
+   "start": 14.806,
+   "end": 14.934
+  },
+  {
+   "word": "pas",
+   "start": 14.934,
+   "end": 15.094
+  },
+  {
+   "word": "besoin",
+   "start": 15.094,
+   "end": 15.255
+  },
+  {
+   "word": "de",
+   "start": 15.255,
+   "end": 15.335
+  },
+  {
+   "word": "commencer",
+   "start": 15.335,
+   "end": 15.656
+  },
+  {
+   "word": "directement",
+   "start": 15.656,
+   "end": 16.057
+  },
+  {
+   "word": "au",
+   "start": 16.073,
+   "end": 16.137
+  },
+  {
+   "word": "sol",
+   "start": 16.217,
+   "end": 16.442
+  },
+  {
+   "word": "pour",
+   "start": 16.538,
+   "end": 16.634
+  },
+  {
+   "word": "apprendre",
+   "start": 16.634,
+   "end": 16.955
+  },
+  {
+   "word": "à",
+   "start": 16.955,
+   "end": 17.019
+  },
+  {
+   "word": "faire",
+   "start": 17.019,
+   "end": 17.212
+  },
+  {
+   "word": "des",
+   "start": 17.212,
+   "end": 17.34
+  },
+  {
+   "word": "pompes.",
+   "start": 17.34,
+   "end": 17.533
+  },
+  {
+   "word": "Voici",
+   "start": 18.383,
+   "end": 18.704
+  },
+  {
+   "word": "3",
+   "start": 18.704,
+   "end": 18.88
+  },
+  {
+   "word": "étapes",
+   "start": 18.88,
+   "end": 19.281
+  },
+  {
+   "word": "pour",
+   "start": 19.345,
+   "end": 19.441
+  },
+  {
+   "word": "y",
+   "start": 19.441,
+   "end": 19.602
+  },
+  {
+   "word": "arriver.",
+   "start": 19.602,
+   "end": 19.794
+  },
+  {
+   "word": "Premièrement,",
+   "start": 20.548,
+   "end": 21.029
+  },
+  {
+   "word": "commence",
+   "start": 21.11,
+   "end": 21.382
+  },
+  {
+   "word": "contre",
+   "start": 21.382,
+   "end": 21.607
+  },
+  {
+   "word": "un",
+   "start": 21.607,
+   "end": 21.623
+  },
+  {
+   "word": "mur.",
+   "start": 21.623,
+   "end": 21.88
+  },
+  {
+   "word": "Place",
+   "start": 22.393,
+   "end": 22.634
+  },
+  {
+   "word": "tes",
+   "start": 22.634,
+   "end": 22.746
+  },
+  {
+   "word": "mains",
+   "start": 22.746,
+   "end": 22.954
+  },
+  {
+   "word": "à",
+   "start": 23.019,
+   "end": 23.051
+  },
+  {
+   "word": "hauteur",
+   "start": 23.051,
+   "end": 23.275
+  },
+  {
+   "word": "de",
+   "start": 23.275,
+   "end": 23.355
+  },
+  {
+   "word": "poitrine,",
+   "start": 23.355,
+   "end": 23.724
+  },
+  {
+   "word": "recule",
+   "start": 23.789,
+   "end": 24.158
+  },
+  {
+   "word": "légèrement",
+   "start": 24.158,
+   "end": 24.591
+  },
+  {
+   "word": "les",
+   "start": 24.591,
+   "end": 24.719
+  },
+  {
+   "word": "pieds,",
+   "start": 24.719,
+   "end": 24.927
+  },
+  {
+   "word": "et",
+   "start": 25.296,
+   "end": 25.329
+  },
+  {
+   "word": "fais",
+   "start": 25.361,
+   "end": 25.521
+  },
+  {
+   "word": "des",
+   "start": 25.521,
+   "end": 25.601
+  },
+  {
+   "word": "pompes",
+   "start": 25.681,
+   "end": 25.858
+  },
+  {
+   "word": "en",
+   "start": 25.858,
+   "end": 25.97
+  },
+  {
+   "word": "gardant",
+   "start": 26.002,
+   "end": 26.323
+  },
+  {
+   "word": "ton",
+   "start": 26.323,
+   "end": 26.483
+  },
+  {
+   "word": "corps",
+   "start": 26.483,
+   "end": 26.628
+  },
+  {
+   "word": "aligné.",
+   "start": 26.66,
+   "end": 26.933
+  },
+  {
+   "word": "Deuxièmement,",
+   "start": 27.687,
+   "end": 28.136
+  },
+  {
+   "word": "passe",
+   "start": 28.569,
+   "end": 28.81
+  },
+  {
+   "word": "sur",
+   "start": 28.81,
+   "end": 28.938
+  },
+  {
+   "word": "un",
+   "start": 28.986,
+   "end": 29.05
+  },
+  {
+   "word": "support",
+   "start": 29.05,
+   "end": 29.355
+  },
+  {
+   "word": "stable,",
+   "start": 29.371,
+   "end": 29.724
+  },
+  {
+   "word": "comme",
+   "start": 30.093,
+   "end": 30.237
+  },
+  {
+   "word": "un",
+   "start": 30.27,
+   "end": 30.334
+  },
+  {
+   "word": "plan",
+   "start": 30.414,
+   "end": 30.574
+  },
+  {
+   "word": "de",
+   "start": 30.574,
+   "end": 30.655
+  },
+  {
+   "word": "travail",
+   "start": 30.655,
+   "end": 30.975
+  },
+  {
+   "word": "solide.",
+   "start": 30.975,
+   "end": 31.344
+  },
+  {
+   "word": "Plus",
+   "start": 31.858,
+   "end": 32.018
+  },
+  {
+   "word": "le",
+   "start": 32.018,
+   "end": 32.098
+  },
+  {
+   "word": "support",
+   "start": 32.098,
+   "end": 32.435
+  },
+  {
+   "word": "est",
+   "start": 32.435,
+   "end": 32.5
+  },
+  {
+   "word": "bas,",
+   "start": 32.58,
+   "end": 32.708
+  },
+  {
+   "word": "plus",
+   "start": 33.061,
+   "end": 33.205
+  },
+  {
+   "word": "l'exercice",
+   "start": 33.205,
+   "end": 33.783
+  },
+  {
+   "word": "devient",
+   "start": 33.783,
+   "end": 34.024
+  },
+  {
+   "word": "difficile.",
+   "start": 34.024,
+   "end": 34.473
+  },
+  {
+   "word": "Troisièmement,",
+   "start": 35.227,
+   "end": 35.756
+  },
+  {
+   "word": "quand",
+   "start": 36.35,
+   "end": 36.43
+  },
+  {
+   "word": "tu",
+   "start": 36.51,
+   "end": 36.591
+  },
+  {
+   "word": "maîtrises",
+   "start": 36.591,
+   "end": 36.911
+  },
+  {
+   "word": "cette",
+   "start": 36.911,
+   "end": 37.168
+  },
+  {
+   "word": "étape,",
+   "start": 37.168,
+   "end": 37.521
+  },
+  {
+   "word": "essaye",
+   "start": 37.73,
+   "end": 38.034
+  },
+  {
+   "word": "les",
+   "start": 38.034,
+   "end": 38.195
+  },
+  {
+   "word": "pompes",
+   "start": 38.195,
+   "end": 38.452
+  },
+  {
+   "word": "au",
+   "start": 38.452,
+   "end": 38.516
+  },
+  {
+   "word": "sol.",
+   "start": 38.516,
+   "end": 38.708
+  },
+  {
+   "word": "Commence",
+   "start": 39.238,
+   "end": 39.575
+  },
+  {
+   "word": "avec",
+   "start": 39.575,
+   "end": 39.799
+  },
+  {
+   "word": "quelques",
+   "start": 39.799,
+   "end": 40.12
+  },
+  {
+   "word": "répétitions",
+   "start": 40.12,
+   "end": 40.682
+  },
+  {
+   "word": "propres,",
+   "start": 40.682,
+   "end": 40.97
+  },
+  {
+   "word": "sans",
+   "start": 41.243,
+   "end": 41.403
+  },
+  {
+   "word": "chercher",
+   "start": 41.403,
+   "end": 41.676
+  },
+  {
+   "word": "à",
+   "start": 41.676,
+   "end": 41.708
+  },
+  {
+   "word": "en",
+   "start": 41.74,
+   "end": 41.805
+  },
+  {
+   "word": "faire",
+   "start": 41.885,
+   "end": 42.045
+  },
+  {
+   "word": "20",
+   "start": 42.045,
+   "end": 42.19
+  },
+  {
+   "word": "d'un",
+   "start": 42.19,
+   "end": 42.366
+  },
+  {
+   "word": "coup.",
+   "start": 42.366,
+   "end": 42.478
+  },
+  {
+   "word": "Et",
+   "start": 43.264,
+   "end": 43.329
+  },
+  {
+   "word": "surtout,",
+   "start": 43.329,
+   "end": 43.698
+  },
+  {
+   "word": "ne",
+   "start": 44.211,
+   "end": 44.371
+  },
+  {
+   "word": "brûle",
+   "start": 44.371,
+   "end": 44.564
+  },
+  {
+   "word": "pas",
+   "start": 44.612,
+   "end": 44.772
+  },
+  {
+   "word": "les",
+   "start": 44.772,
+   "end": 44.949
+  },
+  {
+   "word": "étapes.",
+   "start": 44.949,
+   "end": 45.302
+  },
+  {
+   "word": "C'est",
+   "start": 45.896,
+   "end": 46.072
+  },
+  {
+   "word": "en",
+   "start": 46.072,
+   "end": 46.152
+  },
+  {
+   "word": "adaptant",
+   "start": 46.152,
+   "end": 46.537
+  },
+  {
+   "word": "la",
+   "start": 46.537,
+   "end": 46.617
+  },
+  {
+   "word": "difficulté",
+   "start": 46.617,
+   "end": 47.275
+  },
+  {
+   "word": "à",
+   "start": 47.275,
+   "end": 47.339
+  },
+  {
+   "word": "ton",
+   "start": 47.339,
+   "end": 47.452
+  },
+  {
+   "word": "niveau",
+   "start": 47.452,
+   "end": 47.821
+  },
+  {
+   "word": "que",
+   "start": 47.821,
+   "end": 47.933
+  },
+  {
+   "word": "tu",
+   "start": 47.933,
+   "end": 48.061
+  },
+  {
+   "word": "vas",
+   "start": 48.061,
+   "end": 48.222
+  },
+  {
+   "word": "construire",
+   "start": 48.222,
+   "end": 48.607
+  },
+  {
+   "word": "ta",
+   "start": 48.623,
+   "end": 48.783
+  },
+  {
+   "word": "force.",
+   "start": 48.783,
+   "end": 49.072
+  },
+  {
+   "word": "Retiens",
+   "start": 49.938,
+   "end": 50.307
+  },
+  {
+   "word": "bien,",
+   "start": 50.307,
+   "end": 50.516
+  },
+  {
+   "word": "ta",
+   "start": 50.789,
+   "end": 50.949
+  },
+  {
+   "word": "première",
+   "start": 50.949,
+   "end": 51.334
+  },
+  {
+   "word": "pompe",
+   "start": 51.35,
+   "end": 51.591
+  },
+  {
+   "word": "ne",
+   "start": 51.607,
+   "end": 51.751
+  },
+  {
+   "word": "commence",
+   "start": 51.751,
+   "end": 52.072
+  },
+  {
+   "word": "pas",
+   "start": 52.072,
+   "end": 52.233
+  },
+  {
+   "word": "forcément",
+   "start": 52.233,
+   "end": 52.569
+  },
+  {
+   "word": "au",
+   "start": 52.569,
+   "end": 52.634
+  },
+  {
+   "word": "sol.",
+   "start": 52.714,
+   "end": 52.987
+  },
+  {
+   "word": "Abonne-toi",
+   "start": 53.774,
+   "end": 54.241
+  },
+  {
+   "word": "pour",
+   "start": 54.241,
+   "end": 54.402
+  },
+  {
+   "word": "progresser",
+   "start": 54.402,
+   "end": 54.821
+  },
+  {
+   "word": "avec",
+   "start": 54.821,
+   "end": 55.127
+  },
+  {
+   "word": "nous,",
+   "start": 55.127,
+   "end": 55.256
+  },
+  {
+   "word": "même",
+   "start": 55.61,
+   "end": 55.771
+  },
+  {
+   "word": "si",
+   "start": 55.771,
+   "end": 55.933
+  },
+  {
+   "word": "tu",
+   "start": 55.933,
+   "end": 56.094
+  },
+  {
+   "word": "pars",
+   "start": 56.094,
+   "end": 56.255
+  },
+  {
+   "word": "de",
+   "start": 56.255,
+   "end": 56.367
+  },
+  {
+   "word": "zéro.",
+   "start": 56.367,
+   "end": 56.625
+  },
+  {
+   "word": "Allez,",
+   "start": 57.157,
+   "end": 57.35
+  },
+  {
+   "word": "ciao!",
+   "start": 57.382,
+   "end": 57.752
+  },
+  {
+   "word": "Retrouve-nous",
+   "start": 58.509,
+   "end": 59.025
+  },
+  {
+   "word": "sur",
+   "start": 59.025,
+   "end": 59.17
+  },
+  {
+   "word": "kalibody.com.",
+   "start": 59.202,
+   "end": 60.168
+  }
+ ],
+ "text": "Tu es chez toi, tu décides de reprendre le sport, tu te mets au sol pour faire des pompes, et là, impossible de remonter. Tu essayes une deuxième fois, puis une troisième, mais rien à faire. Et tu finis par te dire que tu n'as pas assez de force. Mais attends, tu n'as pas besoin de commencer directement au sol pour apprendre à faire des pompes. Voici 3 étapes pour y arriver. Premièrement, commence contre un mur. Place tes mains à hauteur de poitrine, recule légèrement les pieds, et fais des pompes en gardant ton corps aligné. Deuxièmement, passe sur un support stable, comme un plan de travail solide. Plus le support est bas, plus l'exercice devient difficile. Troisièmement, quand tu maîtrises cette étape, essaye les pompes au sol. Commence avec quelques répétitions propres, sans chercher à en faire 20 d'un coup. Et surtout, ne brûle pas les étapes. C'est en adaptant la difficulté à ton niveau que tu vas construire ta force. Retiens bien, ta première pompe ne commence pas forcément au sol. Abonne-toi pour progresser avec nous, même si tu pars de zéro. Allez, ciao! Retrouve-nous sur kalibody.com."
+}

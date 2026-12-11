@@ -1,0 +1,1145 @@
+{
+ "duration": 61.232,
+ "words": [
+  {
+   "i": 0,
+   "word": "Tu",
+   "start": 0.176,
+   "end": 0.352
+  },
+  {
+   "i": 1,
+   "word": "es",
+   "start": 0.352,
+   "end": 0.368
+  },
+  {
+   "i": 2,
+   "word": "chez",
+   "start": 0.368,
+   "end": 0.497
+  },
+  {
+   "i": 3,
+   "word": "toi,",
+   "start": 0.577,
+   "end": 0.786
+  },
+  {
+   "i": 4,
+   "word": "tu",
+   "start": 1.219,
+   "end": 1.379
+  },
+  {
+   "i": 5,
+   "word": "décides",
+   "start": 1.379,
+   "end": 1.7
+  },
+  {
+   "i": 6,
+   "word": "de",
+   "start": 1.7,
+   "end": 1.812
+  },
+  {
+   "i": 7,
+   "word": "reprendre",
+   "start": 1.812,
+   "end": 2.229
+  },
+  {
+   "i": 8,
+   "word": "le",
+   "start": 2.261,
+   "end": 2.342
+  },
+  {
+   "i": 9,
+   "word": "sport,",
+   "start": 2.374,
+   "end": 2.646
+  },
+  {
+   "i": 10,
+   "word": "tu",
+   "start": 2.983,
+   "end": 3.063
+  },
+  {
+   "i": 11,
+   "word": "te",
+   "start": 3.063,
+   "end": 3.176
+  },
+  {
+   "i": 12,
+   "word": "mets",
+   "start": 3.176,
+   "end": 3.304
+  },
+  {
+   "i": 13,
+   "word": "au",
+   "start": 3.48,
+   "end": 3.496
+  },
+  {
+   "i": 14,
+   "word": "sol",
+   "start": 3.496,
+   "end": 3.769
+  },
+  {
+   "i": 15,
+   "word": "pour",
+   "start": 3.865,
+   "end": 3.946
+  },
+  {
+   "i": 16,
+   "word": "faire",
+   "start": 3.946,
+   "end": 4.138
+  },
+  {
+   "i": 17,
+   "word": "des",
+   "start": 4.138,
+   "end": 4.266
+  },
+  {
+   "i": 18,
+   "word": "pompes…",
+   "start": 4.266,
+   "end": 4.555
+  },
+  {
+   "i": 19,
+   "word": "et",
+   "start": 4.924,
+   "end": 5.069
+  },
+  {
+   "i": 20,
+   "word": "là,",
+   "start": 5.069,
+   "end": 5.197
+  },
+  {
+   "i": 21,
+   "word": "impossible",
+   "start": 5.566,
+   "end": 6.111
+  },
+  {
+   "i": 22,
+   "word": "de",
+   "start": 6.111,
+   "end": 6.207
+  },
+  {
+   "i": 23,
+   "word": "remonter !",
+   "start": 6.207,
+   "end": 6.48
+  },
+  {
+   "i": 24,
+   "word": "Tu",
+   "start": 7.314,
+   "end": 7.411
+  },
+  {
+   "i": 25,
+   "word": "essaies",
+   "start": 7.411,
+   "end": 7.651
+  },
+  {
+   "i": 26,
+   "word": "une",
+   "start": 7.651,
+   "end": 7.796
+  },
+  {
+   "i": 27,
+   "word": "deuxième",
+   "start": 7.796,
+   "end": 8.1
+  },
+  {
+   "i": 28,
+   "word": "fois,",
+   "start": 8.197,
+   "end": 8.325
+  },
+  {
+   "i": 29,
+   "word": "puis",
+   "start": 8.902,
+   "end": 9.015
+  },
+  {
+   "i": 30,
+   "word": "une",
+   "start": 9.015,
+   "end": 9.159
+  },
+  {
+   "i": 31,
+   "word": "troisième,",
+   "start": 9.159,
+   "end": 9.544
+  },
+  {
+   "i": 32,
+   "word": "mais",
+   "start": 10.041,
+   "end": 10.138
+  },
+  {
+   "i": 33,
+   "word": "rien",
+   "start": 10.138,
+   "end": 10.378
+  },
+  {
+   "i": 34,
+   "word": "à",
+   "start": 10.378,
+   "end": 10.442
+  },
+  {
+   "i": 35,
+   "word": "faire.",
+   "start": 10.442,
+   "end": 10.651
+  },
+  {
+   "i": 36,
+   "word": "Et",
+   "start": 11.421,
+   "end": 11.485
+  },
+  {
+   "i": 37,
+   "word": "tu",
+   "start": 11.485,
+   "end": 11.645
+  },
+  {
+   "i": 38,
+   "word": "finis",
+   "start": 11.645,
+   "end": 11.886
+  },
+  {
+   "i": 39,
+   "word": "par",
+   "start": 11.886,
+   "end": 12.127
+  },
+  {
+   "i": 40,
+   "word": "te",
+   "start": 12.127,
+   "end": 12.207
+  },
+  {
+   "i": 41,
+   "word": "dire",
+   "start": 12.207,
+   "end": 12.447
+  },
+  {
+   "i": 42,
+   "word": "que",
+   "start": 12.447,
+   "end": 12.56
+  },
+  {
+   "i": 43,
+   "word": "tu",
+   "start": 12.56,
+   "end": 12.672
+  },
+  {
+   "i": 44,
+   "word": "n'as",
+   "start": 12.672,
+   "end": 12.848
+  },
+  {
+   "i": 45,
+   "word": "pas",
+   "start": 12.848,
+   "end": 12.945
+  },
+  {
+   "i": 46,
+   "word": "assez",
+   "start": 12.945,
+   "end": 13.169
+  },
+  {
+   "i": 47,
+   "word": "de",
+   "start": 13.169,
+   "end": 13.25
+  },
+  {
+   "i": 48,
+   "word": "force.",
+   "start": 13.25,
+   "end": 13.538
+  },
+  {
+   "i": 49,
+   "word": "Mais",
+   "start": 14.372,
+   "end": 14.453
+  },
+  {
+   "i": 50,
+   "word": "attends,",
+   "start": 14.517,
+   "end": 14.661
+  },
+  {
+   "i": 51,
+   "word": "tu",
+   "start": 14.693,
+   "end": 14.806
+  },
+  {
+   "i": 52,
+   "word": "n'as",
+   "start": 14.806,
+   "end": 14.934
+  },
+  {
+   "i": 53,
+   "word": "pas",
+   "start": 14.934,
+   "end": 15.094
+  },
+  {
+   "i": 54,
+   "word": "besoin",
+   "start": 15.094,
+   "end": 15.255
+  },
+  {
+   "i": 55,
+   "word": "de",
+   "start": 15.255,
+   "end": 15.335
+  },
+  {
+   "i": 56,
+   "word": "commencer",
+   "start": 15.335,
+   "end": 15.656
+  },
+  {
+   "i": 57,
+   "word": "directement",
+   "start": 15.656,
+   "end": 16.057
+  },
+  {
+   "i": 58,
+   "word": "au",
+   "start": 16.073,
+   "end": 16.137
+  },
+  {
+   "i": 59,
+   "word": "sol",
+   "start": 16.217,
+   "end": 16.442
+  },
+  {
+   "i": 60,
+   "word": "pour",
+   "start": 16.538,
+   "end": 16.634
+  },
+  {
+   "i": 61,
+   "word": "apprendre",
+   "start": 16.634,
+   "end": 16.955
+  },
+  {
+   "i": 62,
+   "word": "à",
+   "start": 16.955,
+   "end": 17.019
+  },
+  {
+   "i": 63,
+   "word": "faire",
+   "start": 17.019,
+   "end": 17.212
+  },
+  {
+   "i": 64,
+   "word": "des",
+   "start": 17.212,
+   "end": 17.34
+  },
+  {
+   "i": 65,
+   "word": "pompes.",
+   "start": 17.34,
+   "end": 17.533
+  },
+  {
+   "i": 66,
+   "word": "Voici",
+   "start": 18.383,
+   "end": 18.704
+  },
+  {
+   "i": 67,
+   "word": "trois",
+   "start": 18.704,
+   "end": 18.88
+  },
+  {
+   "i": 68,
+   "word": "étapes",
+   "start": 18.88,
+   "end": 19.281
+  },
+  {
+   "i": 69,
+   "word": "pour",
+   "start": 19.345,
+   "end": 19.441
+  },
+  {
+   "i": 70,
+   "word": "y",
+   "start": 19.441,
+   "end": 19.602
+  },
+  {
+   "i": 71,
+   "word": "arriver.",
+   "start": 19.602,
+   "end": 19.794
+  },
+  {
+   "i": 72,
+   "word": "Premièrement,",
+   "start": 20.548,
+   "end": 21.029
+  },
+  {
+   "i": 73,
+   "word": "commence",
+   "start": 21.11,
+   "end": 21.382
+  },
+  {
+   "i": 74,
+   "word": "contre",
+   "start": 21.382,
+   "end": 21.607
+  },
+  {
+   "i": 75,
+   "word": "un",
+   "start": 21.607,
+   "end": 21.623
+  },
+  {
+   "i": 76,
+   "word": "mur.",
+   "start": 21.623,
+   "end": 21.88
+  },
+  {
+   "i": 77,
+   "word": "Place",
+   "start": 22.393,
+   "end": 22.634
+  },
+  {
+   "i": 78,
+   "word": "tes",
+   "start": 22.634,
+   "end": 22.746
+  },
+  {
+   "i": 79,
+   "word": "mains",
+   "start": 22.746,
+   "end": 22.954
+  },
+  {
+   "i": 80,
+   "word": "à",
+   "start": 23.019,
+   "end": 23.051
+  },
+  {
+   "i": 81,
+   "word": "hauteur",
+   "start": 23.051,
+   "end": 23.275
+  },
+  {
+   "i": 82,
+   "word": "de",
+   "start": 23.275,
+   "end": 23.355
+  },
+  {
+   "i": 83,
+   "word": "poitrine,",
+   "start": 23.355,
+   "end": 23.724
+  },
+  {
+   "i": 84,
+   "word": "recule",
+   "start": 23.789,
+   "end": 24.158
+  },
+  {
+   "i": 85,
+   "word": "légèrement",
+   "start": 24.158,
+   "end": 24.591
+  },
+  {
+   "i": 86,
+   "word": "les",
+   "start": 24.591,
+   "end": 24.719
+  },
+  {
+   "i": 87,
+   "word": "pieds",
+   "start": 24.719,
+   "end": 24.927
+  },
+  {
+   "i": 88,
+   "word": "et",
+   "start": 25.296,
+   "end": 25.329
+  },
+  {
+   "i": 89,
+   "word": "fais",
+   "start": 25.361,
+   "end": 25.521
+  },
+  {
+   "i": 90,
+   "word": "des",
+   "start": 25.521,
+   "end": 25.601
+  },
+  {
+   "i": 91,
+   "word": "pompes",
+   "start": 25.681,
+   "end": 25.858
+  },
+  {
+   "i": 92,
+   "word": "en",
+   "start": 25.858,
+   "end": 25.97
+  },
+  {
+   "i": 93,
+   "word": "gardant",
+   "start": 26.002,
+   "end": 26.323
+  },
+  {
+   "i": 94,
+   "word": "ton",
+   "start": 26.323,
+   "end": 26.483
+  },
+  {
+   "i": 95,
+   "word": "corps",
+   "start": 26.483,
+   "end": 26.628
+  },
+  {
+   "i": 96,
+   "word": "aligné.",
+   "start": 26.66,
+   "end": 26.933
+  },
+  {
+   "i": 97,
+   "word": "Deuxièmement,",
+   "start": 27.687,
+   "end": 28.136
+  },
+  {
+   "i": 98,
+   "word": "passe",
+   "start": 28.569,
+   "end": 28.81
+  },
+  {
+   "i": 99,
+   "word": "sur",
+   "start": 28.81,
+   "end": 28.938
+  },
+  {
+   "i": 100,
+   "word": "un",
+   "start": 28.986,
+   "end": 29.05
+  },
+  {
+   "i": 101,
+   "word": "support",
+   "start": 29.05,
+   "end": 29.355
+  },
+  {
+   "i": 102,
+   "word": "stable,",
+   "start": 29.371,
+   "end": 29.724
+  },
+  {
+   "i": 103,
+   "word": "comme",
+   "start": 30.093,
+   "end": 30.237
+  },
+  {
+   "i": 104,
+   "word": "un",
+   "start": 30.27,
+   "end": 30.334
+  },
+  {
+   "i": 105,
+   "word": "plan",
+   "start": 30.414,
+   "end": 30.574
+  },
+  {
+   "i": 106,
+   "word": "de",
+   "start": 30.574,
+   "end": 30.655
+  },
+  {
+   "i": 107,
+   "word": "travail",
+   "start": 30.655,
+   "end": 30.975
+  },
+  {
+   "i": 108,
+   "word": "solide.",
+   "start": 30.975,
+   "end": 31.344
+  },
+  {
+   "i": 109,
+   "word": "Plus",
+   "start": 31.858,
+   "end": 32.018
+  },
+  {
+   "i": 110,
+   "word": "le",
+   "start": 32.018,
+   "end": 32.098
+  },
+  {
+   "i": 111,
+   "word": "support",
+   "start": 32.098,
+   "end": 32.435
+  },
+  {
+   "i": 112,
+   "word": "est",
+   "start": 32.435,
+   "end": 32.5
+  },
+  {
+   "i": 113,
+   "word": "bas,",
+   "start": 32.58,
+   "end": 32.708
+  },
+  {
+   "i": 114,
+   "word": "plus",
+   "start": 33.061,
+   "end": 33.205
+  },
+  {
+   "i": 115,
+   "word": "l'exercice",
+   "start": 33.205,
+   "end": 33.783
+  },
+  {
+   "i": 116,
+   "word": "devient",
+   "start": 33.783,
+   "end": 34.024
+  },
+  {
+   "i": 117,
+   "word": "difficile.",
+   "start": 34.024,
+   "end": 34.473
+  },
+  {
+   "i": 118,
+   "word": "Troisièmement,",
+   "start": 35.227,
+   "end": 35.756
+  },
+  {
+   "i": 119,
+   "word": "quand",
+   "start": 36.35,
+   "end": 36.43
+  },
+  {
+   "i": 120,
+   "word": "tu",
+   "start": 36.51,
+   "end": 36.591
+  },
+  {
+   "i": 121,
+   "word": "maîtrises",
+   "start": 36.591,
+   "end": 36.911
+  },
+  {
+   "i": 122,
+   "word": "cette",
+   "start": 36.911,
+   "end": 37.168
+  },
+  {
+   "i": 123,
+   "word": "étape,",
+   "start": 37.168,
+   "end": 37.521
+  },
+  {
+   "i": 124,
+   "word": "essaie",
+   "start": 37.73,
+   "end": 38.034
+  },
+  {
+   "i": 125,
+   "word": "les",
+   "start": 38.034,
+   "end": 38.195
+  },
+  {
+   "i": 126,
+   "word": "pompes",
+   "start": 38.195,
+   "end": 38.452
+  },
+  {
+   "i": 127,
+   "word": "au",
+   "start": 38.452,
+   "end": 38.516
+  },
+  {
+   "i": 128,
+   "word": "sol.",
+   "start": 38.516,
+   "end": 38.708
+  },
+  {
+   "i": 129,
+   "word": "Commence",
+   "start": 39.238,
+   "end": 39.575
+  },
+  {
+   "i": 130,
+   "word": "avec",
+   "start": 39.575,
+   "end": 39.799
+  },
+  {
+   "i": 131,
+   "word": "quelques",
+   "start": 39.799,
+   "end": 40.12
+  },
+  {
+   "i": 132,
+   "word": "répétitions",
+   "start": 40.12,
+   "end": 40.682
+  },
+  {
+   "i": 133,
+   "word": "propres,",
+   "start": 40.682,
+   "end": 40.97
+  },
+  {
+   "i": 134,
+   "word": "sans",
+   "start": 41.243,
+   "end": 41.403
+  },
+  {
+   "i": 135,
+   "word": "chercher",
+   "start": 41.403,
+   "end": 41.676
+  },
+  {
+   "i": 136,
+   "word": "à",
+   "start": 41.676,
+   "end": 41.708
+  },
+  {
+   "i": 137,
+   "word": "en",
+   "start": 41.74,
+   "end": 41.805
+  },
+  {
+   "i": 138,
+   "word": "faire",
+   "start": 41.885,
+   "end": 42.045
+  },
+  {
+   "i": 139,
+   "word": "vingt",
+   "start": 42.045,
+   "end": 42.19
+  },
+  {
+   "i": 140,
+   "word": "d'un",
+   "start": 42.19,
+   "end": 42.366
+  },
+  {
+   "i": 141,
+   "word": "coup.",
+   "start": 42.366,
+   "end": 42.478
+  },
+  {
+   "i": 142,
+   "word": "Et",
+   "start": 43.264,
+   "end": 43.329
+  },
+  {
+   "i": 143,
+   "word": "surtout,",
+   "start": 43.329,
+   "end": 43.698
+  },
+  {
+   "i": 144,
+   "word": "ne",
+   "start": 44.211,
+   "end": 44.371
+  },
+  {
+   "i": 145,
+   "word": "brûle",
+   "start": 44.371,
+   "end": 44.564
+  },
+  {
+   "i": 146,
+   "word": "pas",
+   "start": 44.612,
+   "end": 44.772
+  },
+  {
+   "i": 147,
+   "word": "les",
+   "start": 44.772,
+   "end": 44.949
+  },
+  {
+   "i": 148,
+   "word": "étapes.",
+   "start": 44.949,
+   "end": 45.302
+  },
+  {
+   "i": 149,
+   "word": "C'est",
+   "start": 45.896,
+   "end": 46.072
+  },
+  {
+   "i": 150,
+   "word": "en",
+   "start": 46.072,
+   "end": 46.152
+  },
+  {
+   "i": 151,
+   "word": "adaptant",
+   "start": 46.152,
+   "end": 46.537
+  },
+  {
+   "i": 152,
+   "word": "la",
+   "start": 46.537,
+   "end": 46.617
+  },
+  {
+   "i": 153,
+   "word": "difficulté",
+   "start": 46.617,
+   "end": 47.275
+  },
+  {
+   "i": 154,
+   "word": "à",
+   "start": 47.275,
+   "end": 47.339
+  },
+  {
+   "i": 155,
+   "word": "ton",
+   "start": 47.339,
+   "end": 47.452
+  },
+  {
+   "i": 156,
+   "word": "niveau",
+   "start": 47.452,
+   "end": 47.821
+  },
+  {
+   "i": 157,
+   "word": "que",
+   "start": 47.821,
+   "end": 47.933
+  },
+  {
+   "i": 158,
+   "word": "tu",
+   "start": 47.933,
+   "end": 48.061
+  },
+  {
+   "i": 159,
+   "word": "vas",
+   "start": 48.061,
+   "end": 48.222
+  },
+  {
+   "i": 160,
+   "word": "construire",
+   "start": 48.222,
+   "end": 48.607
+  },
+  {
+   "i": 161,
+   "word": "ta",
+   "start": 48.623,
+   "end": 48.783
+  },
+  {
+   "i": 162,
+   "word": "force.",
+   "start": 48.783,
+   "end": 49.072
+  },
+  {
+   "i": 163,
+   "word": "Retiens",
+   "start": 49.938,
+   "end": 50.307
+  },
+  {
+   "i": 164,
+   "word": "bien :",
+   "start": 50.307,
+   "end": 50.516
+  },
+  {
+   "i": 165,
+   "word": "ta",
+   "start": 50.789,
+   "end": 50.949
+  },
+  {
+   "i": 166,
+   "word": "première",
+   "start": 50.949,
+   "end": 51.334
+  },
+  {
+   "i": 167,
+   "word": "pompe",
+   "start": 51.35,
+   "end": 51.591
+  },
+  {
+   "i": 168,
+   "word": "ne",
+   "start": 51.607,
+   "end": 51.751
+  },
+  {
+   "i": 169,
+   "word": "commence",
+   "start": 51.751,
+   "end": 52.072
+  },
+  {
+   "i": 170,
+   "word": "pas",
+   "start": 52.072,
+   "end": 52.233
+  },
+  {
+   "i": 171,
+   "word": "forcément",
+   "start": 52.233,
+   "end": 52.569
+  },
+  {
+   "i": 172,
+   "word": "au",
+   "start": 52.569,
+   "end": 52.634
+  },
+  {
+   "i": 173,
+   "word": "sol !",
+   "start": 52.714,
+   "end": 52.987
+  },
+  {
+   "i": 174,
+   "word": "Abonne-toi",
+   "start": 53.774,
+   "end": 54.241
+  },
+  {
+   "i": 175,
+   "word": "pour",
+   "start": 54.241,
+   "end": 54.402
+  },
+  {
+   "i": 176,
+   "word": "progresser",
+   "start": 54.402,
+   "end": 54.821
+  },
+  {
+   "i": 177,
+   "word": "avec",
+   "start": 54.821,
+   "end": 55.127
+  },
+  {
+   "i": 178,
+   "word": "nous,",
+   "start": 55.127,
+   "end": 55.256
+  },
+  {
+   "i": 179,
+   "word": "même",
+   "start": 55.61,
+   "end": 55.771
+  },
+  {
+   "i": 180,
+   "word": "si",
+   "start": 55.771,
+   "end": 55.933
+  },
+  {
+   "i": 181,
+   "word": "tu",
+   "start": 55.933,
+   "end": 56.094
+  },
+  {
+   "i": 182,
+   "word": "pars",
+   "start": 56.094,
+   "end": 56.255
+  },
+  {
+   "i": 183,
+   "word": "de",
+   "start": 56.255,
+   "end": 56.367
+  },
+  {
+   "i": 184,
+   "word": "zéro.",
+   "start": 56.367,
+   "end": 56.625
+  },
+  {
+   "i": 185,
+   "word": "Allez,",
+   "start": 57.157,
+   "end": 57.35
+  },
+  {
+   "i": 186,
+   "word": "ciao !",
+   "start": 57.382,
+   "end": 57.752
+  },
+  {
+   "i": 187,
+   "word": "Retrouve-nous",
+   "start": 58.509,
+   "end": 59.025
+  },
+  {
+   "i": 188,
+   "word": "sur",
+   "start": 59.025,
+   "end": 59.17
+  },
+  {
+   "i": 189,
+   "word": "calibodi.com !",
+   "start": 59.202,
+   "end": 60.168
+  }
+ ]
+}
