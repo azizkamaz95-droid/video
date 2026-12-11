@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "historyId": "07dc1f9d-6533-46f9-8fa5-2544034bf27e",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/brand/icon-512.png": {
+      "hash": "1944b8525c899450deff18a23cba1c90734b2d008ea0455f5095532986b17f22",
+      "content": "/root/.cache/hyperframes/history/07dc1f9d-6533-46f9-8fa5-2544034bf27e/blobs/19/1944b8525c899450deff18a23cba1c90734b2d008ea0455f5095532986b17f22"
+    },
+    "assets/fonts/Caveat-700-latin-ext.woff2": {
+      "hash": "f97b55783e417e37fce40600ad946b11eb63741a1cfdb2cd3907febc3cd8927f",
+      "content": "/root/.cache/hyperframes/history/07dc1f9d-6533-46f9-8fa5-2544034bf27e/blobs/f9/f97b55783e417e37fce40600ad946b11eb63741a1cfdb2cd3907febc3cd8927f"
+    },
+    "assets/fonts/Caveat-700-latin.woff2": {
+      "hash": "15f9638095ad5ec9816f93d66805ca1a87e71dc5a76b596bfce1c78d4704c405",
+      "content": "/root/.cache/hyperframes/history/07dc1f9d-6533-46f9-8fa5-2544034bf27e/blobs/15/15f9638095ad5ec9816f93d66805ca1a87e71dc5a76b596bfce1c78d4704c405"
+    },
+    "assets/fonts/Montserrat-500-latin-ext.woff2": {
+      "hash": "54d9a78b7ff60b689ad9f3017ffac8547b5d871afec733f6c1c3ae36577ee504",
+      "content": "/root/.cache/hyperframes/history/07dc1f9d-6533-46f9-8fa5-2544034bf27e/blobs/54/54d9a78b7ff60b689ad9f3017ffac8547b5d871afec733f6c1c3ae36577ee504"
+    },
+    "assets/fonts/Montserrat-500-latin.woff2": {
+      "hash": "06b16db7a969135d48d38c49183be7fb88d4452e2a3011957c7851941f4e4879",
+      "content": "/root/.cache/hyperframes/history/07dc1f9d-6533-46f9-8fa5-2544034bf27e/blobs/06/06b16db7a969135d48d38c49183be7fb88d4452e2a3011957c7851941f4e4879"
+    },
+    "assets/fonts/Montserrat-600-latin-ext.woff2": {
+      "hash": "54d9a78b7ff60b689ad9f3017ffac8547b5d871afec733f6c1c3ae36577ee504",
+      "content": "/root/.cache/hyperframes/history/07dc1f9d-6533-46f9-8fa5-2544034bf27e/blobs/54/54d9a78b7ff60b689ad9f3017ffac8547b5d871afec733f6c1c3ae36577ee504"
+    },
+    "assets/fonts/Montserrat-600-latin.woff2": {
+      "hash": "06b16db7a969135d48d38c49183be7fb88d4452e2a3011957c7851941f4e4879",
+      "content": "/root/.cache/hyperframes/history/07dc1f9d-6533-46f9-8fa5-2544034bf27e/blobs/06/06b16db7a969135d48d38c49183be7fb88d4452e2a3011957c7851941f4e4879"
+    },
+    "assets/fonts/Montserrat-800-latin-ext.woff2": {
+      "hash": "54d9a78b7ff60b689ad9f3017ffac8547b5d871afec733f6c1c3ae36577ee504",
+      "content": "/root/.cache/hyperframes/history/07dc1f9d-6533-46f9-8fa5-2544034bf27e/blobs/54/54d9a78b7ff60b689ad9f3017ffac8547b5d871afec733f6c1c3ae36577ee504"
+    },
+    "assets/fonts/Montserrat-800-latin.woff2": {
+      "hash": "06b16db7a969135d48d38c49183be7fb88d4452e2a3011957c7851941f4e4879",
+      "content": "/root/.cache/hyperframes/history/07dc1f9d-6533-46f9-8fa5-2544034bf27e/blobs/06/06b16db7a969135d48d38c49183be7fb88d4452e2a3011957c7851941f4e4879"
+    },
+    "assets/fonts/Montserrat-900-latin-ext.woff2": {
+      "hash": "f4fcedc59ae41e24d67bcbd406c7a5f0b6e21ab57d2f4c198e1b1486f3832330",
+      "content": "/root/.cache/hyperframes/history/07dc1f9d-6533-46f9-8fa5-2544034bf27e/blobs/f4/f4fcedc59ae41e24d67bcbd406c7a5f0b6e21ab57d2f4c198e1b1486f3832330"
+    },
+    "assets/fonts/Montserrat-900-latin.woff2": {
+      "hash": "5b6958520638bb8609f9eacb17c4d189563efeae96d5da49f7c2043988697205",
+      "content": "/root/.cache/hyperframes/history/07dc1f9d-6533-46f9-8fa5-2544034bf27e/blobs/5b/5b6958520638bb8609f9eacb17c4d189563efeae96d5da49f7c2043988697205"
+    },
+    "assets/fx/grain.png": {
+      "hash": "f31725459f1e6ed1268a65f9e7080751ad0519767014bf4d76c951a6d1b16bce",
+      "content": "/root/.cache/hyperframes/history/07dc1f9d-6533-46f9-8fa5-2544034bf27e/blobs/f3/f31725459f1e6ed1268a65f9e7080751ad0519767014bf4d76c951a6d1b16bce"
+    },
+    "assets/vendor/gsap.min.js": {
+      "hash": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+      "content": "/root/.cache/hyperframes/history/07dc1f9d-6533-46f9-8fa5-2544034bf27e/blobs/92/92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+    },
+    "hyperframes.json": {
+      "hash": "59f217caa367f193d879fd3e5b84dee5b0793b5a617094711df1f4d4de5b30bc",
+      "content": "/root/.cache/hyperframes/history/07dc1f9d-6533-46f9-8fa5-2544034bf27e/blobs/59/59f217caa367f193d879fd3e5b84dee5b0793b5a617094711df1f4d4de5b30bc"
+    },
+    "img/calix-choc.png": {
+      "hash": "60761d980aa3b15277d9a8b1a7c2a097f73c94989c14abe546a3cafac285bb24",
+      "content": "/root/.cache/hyperframes/history/07dc1f9d-6533-46f9-8fa5-2544034bf27e/blobs/60/60761d980aa3b15277d9a8b1a7c2a097f73c94989c14abe546a3cafac285bb24"
+    },
+    "img/fond.jpg": {
+      "hash": "0f5fa7af6fc244e60218dc214e63b2be6588d82df22b445e662a4d3a0e63b921",
+      "content": "/root/.cache/hyperframes/history/07dc1f9d-6533-46f9-8fa5-2544034bf27e/blobs/0f/0f5fa7af6fc244e60218dc214e63b2be6588d82df22b445e662a4d3a0e63b921"
+    },
+    "index.html": {
+      "hash": "f08b102a5e20ed1c07b347be6280985112a6807b075d7ded796089215d0c6dae",
+      "content": "/root/.cache/hyperframes/history/07dc1f9d-6533-46f9-8fa5-2544034bf27e/blobs/f0/f08b102a5e20ed1c07b347be6280985112a6807b075d7ded796089215d0c6dae"
+    },
+    "meta.json": {
+      "hash": "1f875f3c9012f8e2048025f3a1602a94310752d3777931ac5959ca867b8f8db8",
+      "content": "/root/.cache/hyperframes/history/07dc1f9d-6533-46f9-8fa5-2544034bf27e/blobs/1f/1f875f3c9012f8e2048025f3a1602a94310752d3777931ac5959ca867b8f8db8"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "0f816c92-126c-405f-9de0-b1d8376913be-1"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "0f816c92-126c-405f-9de0-b1d8376913be-0",
+        "image": "/home/user/video/shorts/episodes/2026-12-11-pompes-progression/thumbnail/.hyperframes/artifacts/snapshots/24337d44-64a2-48d2-adf2-c8bd38a69700/frame-00-at-0.5s.png",
+        "time": 0.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797011317319,
+        "contentHash": "22f5893e5144f379abf1fe6342c338261ebc08acafa926410dae32cf5ee1463b",
+        "revision": null,
+        "inputFingerprint": "05546b46045cd642ba7015161298fc7afd92634da8852e656c28642b12239bde",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "0f816c92-126c-405f-9de0-b1d8376913be-1",
+        "image": "/home/user/video/shorts/episodes/2026-12-11-pompes-progression/thumbnail/.hyperframes/artifacts/snapshots/24337d44-64a2-48d2-adf2-c8bd38a69700/frame-01-at-0.95s.png",
+        "time": 0.95,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797011317319,
+        "contentHash": "22f5893e5144f379abf1fe6342c338261ebc08acafa926410dae32cf5ee1463b",
+        "revision": null,
+        "inputFingerprint": "05546b46045cd642ba7015161298fc7afd92634da8852e656c28642b12239bde",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  }
+}
