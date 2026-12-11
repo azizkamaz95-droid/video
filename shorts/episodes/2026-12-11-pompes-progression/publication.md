@@ -28,5 +28,5 @@ Vidéo générée par IA.
 - Musique : corporate-motivation (énergie 4, Freesound 720615, audiocoffee, licence à confirmer)
 - Miniature : collée sur la 1re image (0,1 s) ; homme en pompes sur la plage, « POMPES : TU BLOQUES ? COMMENCE PAR LE MUR », Calix choqué
 - Accent couleur utilisé : orange #FF6B35
-- Images : vraie vidéo d'un homme qui fait des pompes (Pixabay 30418, visage flouté), photos d'hommes en pompes / planche (visages floutés), mur, plan de travail ; aucune femme, aucun logo
+- Images : vraie vidéo d'un homme qui fait des pompes (Pixabay 30418), photos d'hommes en pompes / planche ; visages NON floutés (demande de l'utilisateur), mur, plan de travail ; aucune femme, aucun logo
 - Limite : aucune photo gratuite de pompes contre un mur n'existe ; le mur est montré en photo de mur, la planche inclinée sur un muret illustre l'étape « support »
