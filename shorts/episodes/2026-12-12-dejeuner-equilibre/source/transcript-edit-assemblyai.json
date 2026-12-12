@@ -1,0 +1,956 @@
+{
+ "duration": 67.473,
+ "words": [
+  {
+   "word": "Il",
+   "start": 0.272,
+   "end": 0.352
+  },
+  {
+   "word": "est",
+   "start": 0.352,
+   "end": 0.368
+  },
+  {
+   "word": "midi,",
+   "start": 0.368,
+   "end": 0.657
+  },
+  {
+   "word": "t'as",
+   "start": 0.897,
+   "end": 1.041
+  },
+  {
+   "word": "encore",
+   "start": 1.041,
+   "end": 1.297
+  },
+  {
+   "word": "plein",
+   "start": 1.297,
+   "end": 1.49
+  },
+  {
+   "word": "de",
+   "start": 1.49,
+   "end": 1.538
+  },
+  {
+   "word": "choses",
+   "start": 1.538,
+   "end": 1.682
+  },
+  {
+   "word": "à",
+   "start": 1.714,
+   "end": 1.778
+  },
+  {
+   "word": "terminer,",
+   "start": 1.778,
+   "end": 2.259
+  },
+  {
+   "word": "alors",
+   "start": 2.676,
+   "end": 2.804
+  },
+  {
+   "word": "tu",
+   "start": 2.82,
+   "end": 2.9
+  },
+  {
+   "word": "prends",
+   "start": 2.9,
+   "end": 3.092
+  },
+  {
+   "word": "rapidement",
+   "start": 3.092,
+   "end": 3.541
+  },
+  {
+   "word": "quelque",
+   "start": 3.541,
+   "end": 3.813
+  },
+  {
+   "word": "chose",
+   "start": 3.813,
+   "end": 4.038
+  },
+  {
+   "word": "à",
+   "start": 4.038,
+   "end": 4.102
+  },
+  {
+   "word": "manger",
+   "start": 4.102,
+   "end": 4.39
+  },
+  {
+   "word": "et",
+   "start": 4.839,
+   "end": 4.903
+  },
+  {
+   "word": "tu",
+   "start": 4.903,
+   "end": 5.015
+  },
+  {
+   "word": "retournes",
+   "start": 5.015,
+   "end": 5.352
+  },
+  {
+   "word": "directement",
+   "start": 5.384,
+   "end": 5.945
+  },
+  {
+   "word": "devant",
+   "start": 5.945,
+   "end": 6.185
+  },
+  {
+   "word": "ton",
+   "start": 6.185,
+   "end": 6.361
+  },
+  {
+   "word": "ordinateur.",
+   "start": 6.361,
+   "end": 6.794
+  },
+  {
+   "word": "Tu",
+   "start": 7.691,
+   "end": 7.739
+  },
+  {
+   "word": "manges",
+   "start": 7.739,
+   "end": 8.124
+  },
+  {
+   "word": "tout",
+   "start": 8.509,
+   "end": 8.685
+  },
+  {
+   "word": "en",
+   "start": 8.685,
+   "end": 8.749
+  },
+  {
+   "word": "répondant",
+   "start": 8.749,
+   "end": 9.166
+  },
+  {
+   "word": "à",
+   "start": 9.166,
+   "end": 9.23
+  },
+  {
+   "word": "tes",
+   "start": 9.23,
+   "end": 9.342
+  },
+  {
+   "word": "messages,",
+   "start": 9.342,
+   "end": 9.839
+  },
+  {
+   "word": "en",
+   "start": 9.967,
+   "end": 10.031
+  },
+  {
+   "word": "regardant",
+   "start": 10.031,
+   "end": 10.432
+  },
+  {
+   "word": "tes",
+   "start": 10.432,
+   "end": 10.544
+  },
+  {
+   "word": "mails",
+   "start": 10.544,
+   "end": 11.217
+  },
+  {
+   "word": "et",
+   "start": 11.249,
+   "end": 11.313
+  },
+  {
+   "word": "en",
+   "start": 11.329,
+   "end": 11.393
+  },
+  {
+   "word": "pensant",
+   "start": 11.393,
+   "end": 11.713
+  },
+  {
+   "word": "déjà",
+   "start": 11.713,
+   "end": 12.002
+  },
+  {
+   "word": "à",
+   "start": 12.002,
+   "end": 12.034
+  },
+  {
+   "word": "la",
+   "start": 12.034,
+   "end": 12.146
+  },
+  {
+   "word": "suite",
+   "start": 12.146,
+   "end": 12.338
+  },
+  {
+   "word": "de",
+   "start": 12.354,
+   "end": 12.515
+  },
+  {
+   "word": "ta",
+   "start": 12.515,
+   "end": 12.627
+  },
+  {
+   "word": "journée.",
+   "start": 12.627,
+   "end": 12.883
+  },
+  {
+   "word": "Mais",
+   "start": 13.636,
+   "end": 13.813
+  },
+  {
+   "word": "est-ce",
+   "start": 13.813,
+   "end": 13.957
+  },
+  {
+   "word": "que",
+   "start": 13.957,
+   "end": 14.037
+  },
+  {
+   "word": "tu",
+   "start": 14.037,
+   "end": 14.149
+  },
+  {
+   "word": "sais",
+   "start": 14.197,
+   "end": 14.358
+  },
+  {
+   "word": "vraiment",
+   "start": 14.358,
+   "end": 14.758
+  },
+  {
+   "word": "si",
+   "start": 14.758,
+   "end": 14.918
+  },
+  {
+   "word": "ton",
+   "start": 14.918,
+   "end": 15.079
+  },
+  {
+   "word": "déjeuner",
+   "start": 15.159,
+   "end": 15.559
+  },
+  {
+   "word": "est",
+   "start": 15.575,
+   "end": 15.64
+  },
+  {
+   "word": "suffisamment",
+   "start": 15.64,
+   "end": 16.216
+  },
+  {
+   "word": "équilibré?",
+   "start": 16.216,
+   "end": 16.649
+  },
+  {
+   "word": "Voici",
+   "start": 17.482,
+   "end": 17.723
+  },
+  {
+   "word": "3",
+   "start": 17.723,
+   "end": 17.979
+  },
+  {
+   "word": "astuces",
+   "start": 17.979,
+   "end": 18.444
+  },
+  {
+   "word": "pour",
+   "start": 18.444,
+   "end": 18.62
+  },
+  {
+   "word": "améliorer",
+   "start": 18.62,
+   "end": 19.005
+  },
+  {
+   "word": "tes",
+   "start": 19.005,
+   "end": 19.165
+  },
+  {
+   "word": "repas,",
+   "start": 19.165,
+   "end": 19.373
+  },
+  {
+   "word": "même",
+   "start": 19.726,
+   "end": 19.918
+  },
+  {
+   "word": "quand",
+   "start": 20.046,
+   "end": 20.207
+  },
+  {
+   "word": "tu",
+   "start": 20.207,
+   "end": 20.367
+  },
+  {
+   "word": "manques",
+   "start": 20.367,
+   "end": 20.543
+  },
+  {
+   "word": "de",
+   "start": 20.607,
+   "end": 20.687
+  },
+  {
+   "word": "temps.",
+   "start": 20.767,
+   "end": 20.815
+  },
+  {
+   "word": "Premièrement,",
+   "start": 21.569,
+   "end": 22.017
+  },
+  {
+   "word": "pense",
+   "start": 22.45,
+   "end": 22.706
+  },
+  {
+   "word": "à",
+   "start": 22.706,
+   "end": 22.787
+  },
+  {
+   "word": "associer",
+   "start": 22.787,
+   "end": 23.251
+  },
+  {
+   "word": "une",
+   "start": 23.267,
+   "end": 23.411
+  },
+  {
+   "word": "source",
+   "start": 23.411,
+   "end": 23.652
+  },
+  {
+   "word": "de",
+   "start": 23.652,
+   "end": 23.732
+  },
+  {
+   "word": "protéines,",
+   "start": 23.732,
+   "end": 24.261
+  },
+  {
+   "word": "des",
+   "start": 24.693,
+   "end": 24.854
+  },
+  {
+   "word": "légumes",
+   "start": 24.854,
+   "end": 25.19
+  },
+  {
+   "word": "et",
+   "start": 25.19,
+   "end": 25.254
+  },
+  {
+   "word": "des",
+   "start": 25.254,
+   "end": 25.334
+  },
+  {
+   "word": "féculents.",
+   "start": 25.334,
+   "end": 25.703
+  },
+  {
+   "word": "Par",
+   "start": 26.216,
+   "end": 26.361
+  },
+  {
+   "word": "exemple,",
+   "start": 26.393,
+   "end": 26.746
+  },
+  {
+   "word": "du",
+   "start": 27.18,
+   "end": 27.34
+  },
+  {
+   "word": "riz,",
+   "start": 27.34,
+   "end": 27.469
+  },
+  {
+   "word": "des",
+   "start": 28.063,
+   "end": 28.143
+  },
+  {
+   "word": "œufs",
+   "start": 28.32,
+   "end": 28.352
+  },
+  {
+   "word": "et",
+   "start": 28.882,
+   "end": 28.946
+  },
+  {
+   "word": "des",
+   "start": 28.946,
+   "end": 29.106
+  },
+  {
+   "word": "légumes",
+   "start": 29.106,
+   "end": 29.427
+  },
+  {
+   "word": "cuits.",
+   "start": 29.427,
+   "end": 29.716
+  },
+  {
+   "word": "Simple,",
+   "start": 30.23,
+   "end": 30.584
+  },
+  {
+   "word": "rapide",
+   "start": 30.953,
+   "end": 31.418
+  },
+  {
+   "word": "et",
+   "start": 31.691,
+   "end": 31.74
+  },
+  {
+   "word": "complet.",
+   "start": 31.74,
+   "end": 32.045
+  },
+  {
+   "word": "Deuxièmement,",
+   "start": 32.88,
+   "end": 33.409
+  },
+  {
+   "word": "prépare",
+   "start": 33.843,
+   "end": 34.18
+  },
+  {
+   "word": "une",
+   "start": 34.18,
+   "end": 34.325
+  },
+  {
+   "word": "portion",
+   "start": 34.325,
+   "end": 34.726
+  },
+  {
+   "word": "supplémentaire",
+   "start": 34.726,
+   "end": 35.465
+  },
+  {
+   "word": "au",
+   "start": 35.465,
+   "end": 35.529
+  },
+  {
+   "word": "dîner",
+   "start": 35.529,
+   "end": 35.834
+  },
+  {
+   "word": "pour",
+   "start": 36.252,
+   "end": 36.428
+  },
+  {
+   "word": "avoir",
+   "start": 36.428,
+   "end": 36.733
+  },
+  {
+   "word": "ton",
+   "start": 36.733,
+   "end": 36.894
+  },
+  {
+   "word": "déjeuner",
+   "start": 36.894,
+   "end": 37.295
+  },
+  {
+   "word": "du",
+   "start": 37.295,
+   "end": 37.408
+  },
+  {
+   "word": "lendemain",
+   "start": 37.408,
+   "end": 37.777
+  },
+  {
+   "word": "déjà",
+   "start": 37.857,
+   "end": 38.178
+  },
+  {
+   "word": "prêt.",
+   "start": 38.178,
+   "end": 38.307
+  },
+  {
+   "word": "Tu",
+   "start": 38.901,
+   "end": 39.061
+  },
+  {
+   "word": "gagneras",
+   "start": 39.061,
+   "end": 39.463
+  },
+  {
+   "word": "du",
+   "start": 39.463,
+   "end": 39.623
+  },
+  {
+   "word": "temps",
+   "start": 39.623,
+   "end": 39.784
+  },
+  {
+   "word": "et",
+   "start": 40.201,
+   "end": 40.266
+  },
+  {
+   "word": "tu",
+   "start": 40.266,
+   "end": 40.442
+  },
+  {
+   "word": "éviteras",
+   "start": 40.442,
+   "end": 40.828
+  },
+  {
+   "word": "de",
+   "start": 40.828,
+   "end": 40.988
+  },
+  {
+   "word": "choisir",
+   "start": 40.988,
+   "end": 41.486
+  },
+  {
+   "word": "au",
+   "start": 41.486,
+   "end": 41.55
+  },
+  {
+   "word": "dernier",
+   "start": 41.55,
+   "end": 41.903
+  },
+  {
+   "word": "moment.",
+   "start": 41.903,
+   "end": 42.16
+  },
+  {
+   "word": "Troisièmement,",
+   "start": 42.915,
+   "end": 43.445
+  },
+  {
+   "word": "essaye",
+   "start": 43.975,
+   "end": 44.2
+  },
+  {
+   "word": "de",
+   "start": 44.2,
+   "end": 44.36
+  },
+  {
+   "word": "faire",
+   "start": 44.36,
+   "end": 44.505
+  },
+  {
+   "word": "une",
+   "start": 44.537,
+   "end": 44.762
+  },
+  {
+   "word": "vraie",
+   "start": 44.762,
+   "end": 45.002
+  },
+  {
+   "word": "pause,",
+   "start": 45.002,
+   "end": 45.211
+  },
+  {
+   "word": "même",
+   "start": 45.645,
+   "end": 45.789
+  },
+  {
+   "word": "courte.",
+   "start": 45.885,
+   "end": 46.319
+  },
+  {
+   "word": "Éloigne-toi",
+   "start": 46.865,
+   "end": 47.443
+  },
+  {
+   "word": "de",
+   "start": 47.443,
+   "end": 47.571
+  },
+  {
+   "word": "ton",
+   "start": 47.571,
+   "end": 47.748
+  },
+  {
+   "word": "écran",
+   "start": 47.748,
+   "end": 48.133
+  },
+  {
+   "word": "et",
+   "start": 48.471,
+   "end": 48.535
+  },
+  {
+   "word": "prends",
+   "start": 48.535,
+   "end": 48.776
+  },
+  {
+   "word": "le",
+   "start": 48.776,
+   "end": 48.856
+  },
+  {
+   "word": "temps",
+   "start": 48.856,
+   "end": 49.049
+  },
+  {
+   "word": "de",
+   "start": 49.049,
+   "end": 49.177
+  },
+  {
+   "word": "manger.",
+   "start": 49.177,
+   "end": 49.386
+  },
+  {
+   "word": "Et",
+   "start": 50.237,
+   "end": 50.301
+  },
+  {
+   "word": "retiens",
+   "start": 50.333,
+   "end": 50.574
+  },
+  {
+   "word": "bien",
+   "start": 50.574,
+   "end": 50.799
+  },
+  {
+   "word": "une",
+   "start": 50.799,
+   "end": 50.863
+  },
+  {
+   "word": "chose:",
+   "start": 50.863,
+   "end": 51.152
+  },
+  {
+   "word": "Bien",
+   "start": 51.666,
+   "end": 51.827
+  },
+  {
+   "word": "manger",
+   "start": 51.827,
+   "end": 52.148
+  },
+  {
+   "word": "ne",
+   "start": 52.148,
+   "end": 52.308
+  },
+  {
+   "word": "demande",
+   "start": 52.308,
+   "end": 52.549
+  },
+  {
+   "word": "pas",
+   "start": 52.63,
+   "end": 52.71
+  },
+  {
+   "word": "forcément",
+   "start": 52.742,
+   "end": 53.192
+  },
+  {
+   "word": "de",
+   "start": 53.192,
+   "end": 53.272
+  },
+  {
+   "word": "cuisiner",
+   "start": 53.353,
+   "end": 53.754
+  },
+  {
+   "word": "pendant",
+   "start": 53.754,
+   "end": 53.995
+  },
+  {
+   "word": "une",
+   "start": 54.091,
+   "end": 54.172
+  },
+  {
+   "word": "heure.",
+   "start": 54.172,
+   "end": 54.284
+  },
+  {
+   "word": "Ce",
+   "start": 55.12,
+   "end": 55.28
+  },
+  {
+   "word": "sont",
+   "start": 55.28,
+   "end": 55.441
+  },
+  {
+   "word": "les",
+   "start": 55.441,
+   "end": 55.521
+  },
+  {
+   "word": "petites",
+   "start": 55.601,
+   "end": 56.019
+  },
+  {
+   "word": "habitudes",
+   "start": 56.019,
+   "end": 56.485
+  },
+  {
+   "word": "répétées",
+   "start": 56.485,
+   "end": 56.967
+  },
+  {
+   "word": "qui",
+   "start": 56.967,
+   "end": 57.127
+  },
+  {
+   "word": "font",
+   "start": 57.127,
+   "end": 57.288
+  },
+  {
+   "word": "la",
+   "start": 57.288,
+   "end": 57.449
+  },
+  {
+   "word": "différence.",
+   "start": 57.449,
+   "end": 57.899
+  },
+  {
+   "word": "Abonne-toi",
+   "start": 59.071,
+   "end": 59.457
+  },
+  {
+   "word": "pour",
+   "start": 59.457,
+   "end": 59.537
+  },
+  {
+   "word": "découvrir",
+   "start": 59.537,
+   "end": 59.955
+  },
+  {
+   "word": "d'autres",
+   "start": 60.019,
+   "end": 60.324
+  },
+  {
+   "word": "conseils",
+   "start": 60.34,
+   "end": 60.661
+  },
+  {
+   "word": "simples",
+   "start": 60.661,
+   "end": 60.935
+  },
+  {
+   "word": "pour",
+   "start": 60.983,
+   "end": 61.143
+  },
+  {
+   "word": "prendre",
+   "start": 61.143,
+   "end": 61.449
+  },
+  {
+   "word": "soin",
+   "start": 61.465,
+   "end": 61.706
+  },
+  {
+   "word": "de",
+   "start": 61.706,
+   "end": 61.786
+  },
+  {
+   "word": "ta",
+   "start": 61.866,
+   "end": 61.947
+  },
+  {
+   "word": "santé",
+   "start": 61.947,
+   "end": 62.3
+  },
+  {
+   "word": "au",
+   "start": 62.3,
+   "end": 62.348
+  },
+  {
+   "word": "quotidien.",
+   "start": 62.428,
+   "end": 62.718
+  },
+  {
+   "word": "Allez,",
+   "start": 63.328,
+   "end": 63.44
+  },
+  {
+   "word": "ciao!",
+   "start": 63.714,
+   "end": 64.083
+  },
+  {
+   "word": "Retrouve-nous",
+   "start": 64.838,
+   "end": 65.32
+  },
+  {
+   "word": "sur",
+   "start": 65.32,
+   "end": 65.529
+  },
+  {
+   "word": "Calibody.com.",
+   "start": 65.529,
+   "end": 66.412
+  }
+ ],
+ "text": "Il est midi, t'as encore plein de choses à terminer, alors tu prends rapidement quelque chose à manger et tu retournes directement devant ton ordinateur. Tu manges tout en répondant à tes messages, en regardant tes mails et en pensant déjà à la suite de ta journée. Mais est-ce que tu sais vraiment si ton déjeuner est suffisamment équilibré? Voici 3 astuces pour améliorer tes repas, même quand tu manques de temps. Premièrement, pense à associer une source de protéines, des légumes et des féculents. Par exemple, du riz, des œufs et des légumes cuits. Simple, rapide et complet. Deuxièmement, prépare une portion supplémentaire au dîner pour avoir ton déjeuner du lendemain déjà prêt. Tu gagneras du temps et tu éviteras de choisir au dernier moment. Troisièmement, essaye de faire une vraie pause, même courte. Éloigne-toi de ton écran et prends le temps de manger. Et retiens bien une chose: Bien manger ne demande pas forcément de cuisiner pendant une heure. Ce sont les petites habitudes répétées qui font la différence. Abonne-toi pour découvrir d'autres conseils simples pour prendre soin de ta santé au quotidien. Allez, ciao! Retrouve-nous sur Calibody.com."
+}

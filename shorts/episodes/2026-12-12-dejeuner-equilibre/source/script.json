@@ -1,0 +1,66 @@
+{
+ "voice": "fr-FR-Chirp3-HD-Iapetus",
+ "rate": 1.0,
+ "lead": 0.15,
+ "max_gap": 0.5,
+ "sentences": [
+  {
+   "id": "s01",
+   "text": "Il est midi, tu as encore plein de choses à terminer, alors tu prends rapidement quelque chose à manger et tu retournes directement devant ton ordinateur.",
+   "pause": 0.6
+  },
+  {
+   "id": "s02",
+   "text": "Tu manges tout en répondant à tes messages, en regardant tes mails et en pensant déjà à la suite de ta journée.",
+   "pause": 0.6
+  },
+  {
+   "id": "s03",
+   "text": "Mais est-ce que tu sais vraiment si ton déjeuner est suffisamment équilibré ?",
+   "pause": 0.6
+  },
+  {
+   "id": "s04",
+   "text": "Voici trois astuces pour améliorer tes repas, même quand tu manques de temps.",
+   "pause": 0.6
+  },
+  {
+   "id": "s05",
+   "text": "Premièrement, pense à associer une source de protéines, des légumes et des féculents. Par exemple, du riz, des œufs et des légumes cuits. Simple, rapide et complet.",
+   "pause": 0.6,
+   "take": 1
+  },
+  {
+   "id": "s06",
+   "text": "Deuxièmement, prépare une portion supplémentaire au dîner pour avoir ton déjeuner du lendemain déjà prêt. Tu gagneras du temps et tu éviteras de choisir au dernier moment.",
+   "pause": 0.6
+  },
+  {
+   "id": "s07",
+   "text": "Troisièmement, essaie de faire une vraie pause, même courte. Éloigne-toi de ton écran et prends le temps de manger.",
+   "pause": 0.6,
+   "take": 1
+  },
+  {
+   "id": "s08",
+   "text": "Et retiens bien une chose : bien manger ne demande pas forcément de cuisiner pendant une heure.",
+   "pause": 0.6
+  },
+  {
+   "id": "s09",
+   "text": "Ce sont les petites habitudes répétées qui font la différence.",
+   "pause": 0.6
+  },
+  {
+   "id": "s10",
+   "text": "Abonne-toi pour découvrir d'autres conseils simples pour prendre soin de ta santé au quotidien. Allez, ciao !",
+   "pause": 0.6
+  },
+  {
+   "id": "s11",
+   "text": "Retrouve-nous sur calibodi.com !",
+   "pause": 0.6,
+   "say": "Retrouve-nous sur CaliBodi point com !"
+  }
+ ]
+}

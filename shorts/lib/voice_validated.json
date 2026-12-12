@@ -414,6 +414,10 @@
    "value": "dorange",
    "auto": true,
    "tested": "collé 3/3"
+  },
+  "éloigne-toi": {
+   "mode": "raw",
+   "auto": true
   }
  }
 }
