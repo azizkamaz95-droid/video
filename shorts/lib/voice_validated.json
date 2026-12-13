@@ -418,6 +418,31 @@
   "éloigne-toi": {
    "mode": "raw",
    "auto": true
+  },
+  "n'y": {
+   "mode": "ipa",
+   "value": "ni",
+   "auto": true
+  },
+  "d'intégrer": {
+   "mode": "ipa",
+   "value": "dɛ̃teɡʁe",
+   "auto": true
+  },
+  "l'hydratation": {
+   "mode": "ipa",
+   "value": "lidʁatasjɔ̃",
+   "auto": true
+  },
+  "l'oublier": {
+   "mode": "ipa",
+   "value": "lublie",
+   "auto": true
+  },
+  "d'hydratation": {
+   "mode": "ipa",
+   "value": "didʁatasjɔ̃",
+   "auto": true
   }
  }
 }

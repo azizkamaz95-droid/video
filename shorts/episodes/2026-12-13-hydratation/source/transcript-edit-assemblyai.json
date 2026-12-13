@@ -1,0 +1,956 @@
+{
+ "duration": 62.731,
+ "words": [
+  {
+   "word": "Tu",
+   "start": 0.176,
+   "end": 0.336
+  },
+  {
+   "word": "pars",
+   "start": 0.336,
+   "end": 0.448
+  },
+  {
+   "word": "le",
+   "start": 0.448,
+   "end": 0.529
+  },
+  {
+   "word": "matin",
+   "start": 0.529,
+   "end": 0.801
+  },
+  {
+   "word": "avec",
+   "start": 0.801,
+   "end": 0.977
+  },
+  {
+   "word": "ta",
+   "start": 0.977,
+   "end": 1.058
+  },
+  {
+   "word": "bouteille",
+   "start": 1.138,
+   "end": 1.378
+  },
+  {
+   "word": "d'eau",
+   "start": 1.378,
+   "end": 1.458
+  },
+  {
+   "word": "pleine,",
+   "start": 1.458,
+   "end": 1.683
+  },
+  {
+   "word": "tu",
+   "start": 2.019,
+   "end": 2.099
+  },
+  {
+   "word": "travailles,",
+   "start": 2.099,
+   "end": 2.468
+  },
+  {
+   "word": "tu",
+   "start": 2.661,
+   "end": 2.757
+  },
+  {
+   "word": "enchaînes",
+   "start": 2.757,
+   "end": 3.061
+  },
+  {
+   "word": "les",
+   "start": 3.061,
+   "end": 3.174
+  },
+  {
+   "word": "rendez-vous,",
+   "start": 3.174,
+   "end": 3.59
+  },
+  {
+   "word": "tu",
+   "start": 3.863,
+   "end": 4.023
+  },
+  {
+   "word": "cours",
+   "start": 4.023,
+   "end": 4.167
+  },
+  {
+   "word": "partout,",
+   "start": 4.183,
+   "end": 4.504
+  },
+  {
+   "word": "et",
+   "start": 4.905,
+   "end": 4.921
+  },
+  {
+   "word": "à",
+   "start": 4.921,
+   "end": 5.017
+  },
+  {
+   "word": "17h,",
+   "start": 5.049,
+   "end": 5.674
+  },
+  {
+   "word": "tu",
+   "start": 5.947,
+   "end": 6.027
+  },
+  {
+   "word": "te",
+   "start": 6.027,
+   "end": 6.139
+  },
+  {
+   "word": "rends",
+   "start": 6.139,
+   "end": 6.267
+  },
+  {
+   "word": "compte",
+   "start": 6.267,
+   "end": 6.508
+  },
+  {
+   "word": "que",
+   "start": 6.508,
+   "end": 6.588
+  },
+  {
+   "word": "tu",
+   "start": 6.588,
+   "end": 6.684
+  },
+  {
+   "word": "n'y",
+   "start": 6.684,
+   "end": 6.812
+  },
+  {
+   "word": "as",
+   "start": 6.812,
+   "end": 6.844
+  },
+  {
+   "word": "presque",
+   "start": 6.844,
+   "end": 7.149
+  },
+  {
+   "word": "pas",
+   "start": 7.149,
+   "end": 7.309
+  },
+  {
+   "word": "touché.",
+   "start": 7.309,
+   "end": 7.518
+  },
+  {
+   "word": "Et",
+   "start": 8.367,
+   "end": 8.431
+  },
+  {
+   "word": "tu",
+   "start": 8.464,
+   "end": 8.592
+  },
+  {
+   "word": "te",
+   "start": 8.592,
+   "end": 8.752
+  },
+  {
+   "word": "dis",
+   "start": 8.752,
+   "end": 8.912
+  },
+  {
+   "word": "que",
+   "start": 8.912,
+   "end": 8.993
+  },
+  {
+   "word": "tu",
+   "start": 8.993,
+   "end": 9.105
+  },
+  {
+   "word": "boiras",
+   "start": 9.153,
+   "end": 9.393
+  },
+  {
+   "word": "davantage",
+   "start": 9.393,
+   "end": 9.938
+  },
+  {
+   "word": "ce",
+   "start": 9.954,
+   "end": 10.035
+  },
+  {
+   "word": "soir.",
+   "start": 10.035,
+   "end": 10.243
+  },
+  {
+   "word": "Mais",
+   "start": 11.077,
+   "end": 11.189
+  },
+  {
+   "word": "le",
+   "start": 11.189,
+   "end": 11.269
+  },
+  {
+   "word": "problème,",
+   "start": 11.269,
+   "end": 11.622
+  },
+  {
+   "word": "c'est",
+   "start": 12.118,
+   "end": 12.199
+  },
+  {
+   "word": "que",
+   "start": 12.199,
+   "end": 12.311
+  },
+  {
+   "word": "tu",
+   "start": 12.311,
+   "end": 12.455
+  },
+  {
+   "word": "as",
+   "start": 12.455,
+   "end": 12.519
+  },
+  {
+   "word": "complètement",
+   "start": 12.519,
+   "end": 12.936
+  },
+  {
+   "word": "oublié",
+   "start": 12.936,
+   "end": 13.241
+  },
+  {
+   "word": "d'intégrer",
+   "start": 13.241,
+   "end": 13.705
+  },
+  {
+   "word": "l'hydratation",
+   "start": 13.705,
+   "end": 14.315
+  },
+  {
+   "word": "dans",
+   "start": 14.315,
+   "end": 14.443
+  },
+  {
+   "word": "ta",
+   "start": 14.443,
+   "end": 14.555
+  },
+  {
+   "word": "journée.",
+   "start": 14.555,
+   "end": 14.812
+  },
+  {
+   "word": "Voici",
+   "start": 15.084,
+   "end": 15.886
+  },
+  {
+   "word": "3",
+   "start": 15.886,
+   "end": 16.03
+  },
+  {
+   "word": "astuces",
+   "start": 16.142,
+   "end": 16.431
+  },
+  {
+   "word": "toutes",
+   "start": 16.527,
+   "end": 16.687
+  },
+  {
+   "word": "simples",
+   "start": 16.687,
+   "end": 17.088
+  },
+  {
+   "word": "pour",
+   "start": 17.088,
+   "end": 17.232
+  },
+  {
+   "word": "changer",
+   "start": 17.248,
+   "end": 17.569
+  },
+  {
+   "word": "ça.",
+   "start": 17.569,
+   "end": 17.697
+  },
+  {
+   "word": "Premièrement,",
+   "start": 18.45,
+   "end": 18.979
+  },
+  {
+   "word": "associe",
+   "start": 19.428,
+   "end": 19.765
+  },
+  {
+   "word": "l'eau",
+   "start": 19.765,
+   "end": 19.909
+  },
+  {
+   "word": "à",
+   "start": 19.909,
+   "end": 19.973
+  },
+  {
+   "word": "des",
+   "start": 19.973,
+   "end": 20.15
+  },
+  {
+   "word": "habitudes",
+   "start": 20.15,
+   "end": 20.534
+  },
+  {
+   "word": "que",
+   "start": 20.534,
+   "end": 20.695
+  },
+  {
+   "word": "tu",
+   "start": 20.695,
+   "end": 20.791
+  },
+  {
+   "word": "as",
+   "start": 20.791,
+   "end": 20.855
+  },
+  {
+   "word": "déjà.",
+   "start": 20.855,
+   "end": 21.144
+  },
+  {
+   "word": "Un",
+   "start": 21.753,
+   "end": 21.817
+  },
+  {
+   "word": "verre",
+   "start": 21.849,
+   "end": 22.073
+  },
+  {
+   "word": "au",
+   "start": 22.073,
+   "end": 22.137
+  },
+  {
+   "word": "réveil,",
+   "start": 22.137,
+   "end": 22.554
+  },
+  {
+   "word": "un",
+   "start": 23.115,
+   "end": 23.195
+  },
+  {
+   "word": "autre",
+   "start": 23.195,
+   "end": 23.404
+  },
+  {
+   "word": "au",
+   "start": 23.436,
+   "end": 23.452
+  },
+  {
+   "word": "début",
+   "start": 23.452,
+   "end": 23.692
+  },
+  {
+   "word": "de",
+   "start": 23.692,
+   "end": 23.821
+  },
+  {
+   "word": "ta",
+   "start": 23.821,
+   "end": 23.981
+  },
+  {
+   "word": "journée",
+   "start": 23.981,
+   "end": 24.173
+  },
+  {
+   "word": "de",
+   "start": 24.173,
+   "end": 24.302
+  },
+  {
+   "word": "travail,",
+   "start": 24.302,
+   "end": 24.75
+  },
+  {
+   "word": "et",
+   "start": 25.119,
+   "end": 25.183
+  },
+  {
+   "word": "un",
+   "start": 25.199,
+   "end": 25.344
+  },
+  {
+   "word": "verre",
+   "start": 25.344,
+   "end": 25.52
+  },
+  {
+   "word": "à",
+   "start": 25.52,
+   "end": 25.568
+  },
+  {
+   "word": "chaque",
+   "start": 25.616,
+   "end": 25.905
+  },
+  {
+   "word": "repas.",
+   "start": 25.905,
+   "end": 26.113
+  },
+  {
+   "word": "Deuxièmement,",
+   "start": 26.867,
+   "end": 27.397
+  },
+  {
+   "word": "garde",
+   "start": 27.991,
+   "end": 28.312
+  },
+  {
+   "word": "ta",
+   "start": 28.312,
+   "end": 28.473
+  },
+  {
+   "word": "bouteille",
+   "start": 28.473,
+   "end": 28.762
+  },
+  {
+   "word": "dans",
+   "start": 28.794,
+   "end": 28.954
+  },
+  {
+   "word": "ton",
+   "start": 28.954,
+   "end": 29.035
+  },
+  {
+   "word": "champ",
+   "start": 29.067,
+   "end": 29.211
+  },
+  {
+   "word": "de",
+   "start": 29.211,
+   "end": 29.276
+  },
+  {
+   "word": "vision.",
+   "start": 29.276,
+   "end": 29.565
+  },
+  {
+   "word": "Si",
+   "start": 30.159,
+   "end": 30.335
+  },
+  {
+   "word": "elle",
+   "start": 30.335,
+   "end": 30.432
+  },
+  {
+   "word": "reste",
+   "start": 30.432,
+   "end": 30.801
+  },
+  {
+   "word": "dans",
+   "start": 30.801,
+   "end": 30.961
+  },
+  {
+   "word": "ton",
+   "start": 30.961,
+   "end": 31.122
+  },
+  {
+   "word": "sac",
+   "start": 31.122,
+   "end": 31.459
+  },
+  {
+   "word": "ou",
+   "start": 31.459,
+   "end": 31.523
+  },
+  {
+   "word": "dans",
+   "start": 31.523,
+   "end": 31.652
+  },
+  {
+   "word": "un",
+   "start": 31.7,
+   "end": 31.764
+  },
+  {
+   "word": "tiroir,",
+   "start": 31.764,
+   "end": 32.214
+  },
+  {
+   "word": "tu",
+   "start": 32.647,
+   "end": 32.76
+  },
+  {
+   "word": "risques",
+   "start": 32.76,
+   "end": 33.049
+  },
+  {
+   "word": "tout",
+   "start": 33.049,
+   "end": 33.209
+  },
+  {
+   "word": "simplement",
+   "start": 33.209,
+   "end": 33.611
+  },
+  {
+   "word": "de",
+   "start": 33.611,
+   "end": 33.755
+  },
+  {
+   "word": "l'oublier.",
+   "start": 33.755,
+   "end": 34.06
+  },
+  {
+   "word": "Troisièmement,",
+   "start": 34.895,
+   "end": 35.409
+  },
+  {
+   "word": "bois",
+   "start": 36.099,
+   "end": 36.26
+  },
+  {
+   "word": "régulièrement",
+   "start": 36.26,
+   "end": 36.822
+  },
+  {
+   "word": "par",
+   "start": 36.822,
+   "end": 36.998
+  },
+  {
+   "word": "petites",
+   "start": 37.063,
+   "end": 37.384
+  },
+  {
+   "word": "quantités,",
+   "start": 37.384,
+   "end": 37.833
+  },
+  {
+   "word": "sans",
+   "start": 38.427,
+   "end": 38.684
+  },
+  {
+   "word": "attendre",
+   "start": 38.684,
+   "end": 38.989
+  },
+  {
+   "word": "d'avoir",
+   "start": 38.989,
+   "end": 39.31
+  },
+  {
+   "word": "très",
+   "start": 39.31,
+   "end": 39.471
+  },
+  {
+   "word": "soif.",
+   "start": 39.471,
+   "end": 39.824
+  },
+  {
+   "word": "Et",
+   "start": 40.37,
+   "end": 40.434
+  },
+  {
+   "word": "surveille",
+   "start": 40.434,
+   "end": 40.787
+  },
+  {
+   "word": "aussi",
+   "start": 40.852,
+   "end": 41.076
+  },
+  {
+   "word": "la",
+   "start": 41.076,
+   "end": 41.157
+  },
+  {
+   "word": "couleur",
+   "start": 41.157,
+   "end": 41.43
+  },
+  {
+   "word": "de",
+   "start": 41.43,
+   "end": 41.558
+  },
+  {
+   "word": "tes",
+   "start": 41.558,
+   "end": 41.735
+  },
+  {
+   "word": "urines.",
+   "start": 41.735,
+   "end": 41.927
+  },
+  {
+   "word": "Une",
+   "start": 42.537,
+   "end": 42.634
+  },
+  {
+   "word": "couleur",
+   "start": 42.682,
+   "end": 42.955
+  },
+  {
+   "word": "jaune",
+   "start": 43.003,
+   "end": 43.148
+  },
+  {
+   "word": "pâle",
+   "start": 43.244,
+   "end": 43.453
+  },
+  {
+   "word": "est",
+   "start": 43.501,
+   "end": 43.565
+  },
+  {
+   "word": "généralement",
+   "start": 43.565,
+   "end": 44.143
+  },
+  {
+   "word": "un",
+   "start": 44.143,
+   "end": 44.207
+  },
+  {
+   "word": "bon",
+   "start": 44.207,
+   "end": 44.32
+  },
+  {
+   "word": "repère",
+   "start": 44.32,
+   "end": 44.609
+  },
+  {
+   "word": "d'hydratation.",
+   "start": 44.609,
+   "end": 45.138
+  },
+  {
+   "word": "Et",
+   "start": 45.989,
+   "end": 46.054
+  },
+  {
+   "word": "retiens",
+   "start": 46.054,
+   "end": 46.375
+  },
+  {
+   "word": "bien,",
+   "start": 46.407,
+   "end": 46.583
+  },
+  {
+   "word": "tu",
+   "start": 47.097,
+   "end": 47.21
+  },
+  {
+   "word": "n'as",
+   "start": 47.21,
+   "end": 47.418
+  },
+  {
+   "word": "pas",
+   "start": 47.418,
+   "end": 47.499
+  },
+  {
+   "word": "besoin",
+   "start": 47.499,
+   "end": 47.9
+  },
+  {
+   "word": "de",
+   "start": 47.9,
+   "end": 47.98
+  },
+  {
+   "word": "boire",
+   "start": 48.061,
+   "end": 48.317
+  },
+  {
+   "word": "1",
+   "start": 48.317,
+   "end": 48.382
+  },
+  {
+   "word": "litre",
+   "start": 48.382,
+   "end": 48.703
+  },
+  {
+   "word": "d'un",
+   "start": 48.703,
+   "end": 48.863
+  },
+  {
+   "word": "seul",
+   "start": 48.863,
+   "end": 49.104
+  },
+  {
+   "word": "coup",
+   "start": 49.104,
+   "end": 49.265
+  },
+  {
+   "word": "le",
+   "start": 49.265,
+   "end": 49.425
+  },
+  {
+   "word": "soir",
+   "start": 49.425,
+   "end": 49.827
+  },
+  {
+   "word": "pour",
+   "start": 49.827,
+   "end": 49.923
+  },
+  {
+   "word": "compenser",
+   "start": 49.987,
+   "end": 50.469
+  },
+  {
+   "word": "ta",
+   "start": 50.469,
+   "end": 50.629
+  },
+  {
+   "word": "journée.",
+   "start": 50.629,
+   "end": 50.838
+  },
+  {
+   "word": "Le",
+   "start": 51.673,
+   "end": 51.753
+  },
+  {
+   "word": "secret?",
+   "start": 51.753,
+   "end": 52.123
+  },
+  {
+   "word": "C'est",
+   "start": 52.557,
+   "end": 52.671
+  },
+  {
+   "word": "la",
+   "start": 52.671,
+   "end": 52.8
+  },
+  {
+   "word": "régularité.",
+   "start": 52.8,
+   "end": 53.415
+  },
+  {
+   "word": "Abonne-toi",
+   "start": 54.353,
+   "end": 54.822
+  },
+  {
+   "word": "pour",
+   "start": 54.903,
+   "end": 55.08
+  },
+  {
+   "word": "apprendre",
+   "start": 55.08,
+   "end": 55.485
+  },
+  {
+   "word": "à",
+   "start": 55.485,
+   "end": 55.549
+  },
+  {
+   "word": "prendre",
+   "start": 55.549,
+   "end": 55.857
+  },
+  {
+   "word": "soin",
+   "start": 55.873,
+   "end": 56.116
+  },
+  {
+   "word": "de",
+   "start": 56.116,
+   "end": 56.196
+  },
+  {
+   "word": "ton",
+   "start": 56.196,
+   "end": 56.358
+  },
+  {
+   "word": "corps",
+   "start": 56.358,
+   "end": 56.649
+  },
+  {
+   "word": "avec",
+   "start": 56.698,
+   "end": 56.924
+  },
+  {
+   "word": "des",
+   "start": 56.924,
+   "end": 57.102
+  },
+  {
+   "word": "habitudes",
+   "start": 57.102,
+   "end": 57.409
+  },
+  {
+   "word": "simples.",
+   "start": 57.409,
+   "end": 57.765
+  },
+  {
+   "word": "Allez,",
+   "start": 58.315,
+   "end": 58.428
+  },
+  {
+   "word": "ciao!",
+   "start": 58.703,
+   "end": 59.237
+  },
+  {
+   "word": "Retrouve-nous",
+   "start": 59.997,
+   "end": 60.401
+  },
+  {
+   "word": "sur",
+   "start": 60.434,
+   "end": 60.596
+  },
+  {
+   "word": "Calibody.com.",
+   "start": 60.612,
+   "end": 61.744
+  }
+ ],
+ "text": "Tu pars le matin avec ta bouteille d'eau pleine, tu travailles, tu enchaînes les rendez-vous, tu cours partout, et à 17h, tu te rends compte que tu n'y as presque pas touché. Et tu te dis que tu boiras davantage ce soir. Mais le problème, c'est que tu as complètement oublié d'intégrer l'hydratation dans ta journée. Voici 3 astuces toutes simples pour changer ça. Premièrement, associe l'eau à des habitudes que tu as déjà. Un verre au réveil, un autre au début de ta journée de travail, et un verre à chaque repas. Deuxièmement, garde ta bouteille dans ton champ de vision. Si elle reste dans ton sac ou dans un tiroir, tu risques tout simplement de l'oublier. Troisièmement, bois régulièrement par petites quantités, sans attendre d'avoir très soif. Et surveille aussi la couleur de tes urines. Une couleur jaune pâle est généralement un bon repère d'hydratation. Et retiens bien, tu n'as pas besoin de boire 1 litre d'un seul coup le soir pour compenser ta journée. Le secret? C'est la régularité. Abonne-toi pour apprendre à prendre soin de ton corps avec des habitudes simples. Allez, ciao! Retrouve-nous sur Calibody.com."
+}
