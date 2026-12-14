@@ -1,0 +1,77 @@
+duration 68.12s · bpm 90 · 59 kicks
+  sfx whoosh_in    0.10 ->   0.00   -6.0 dB vs voice · in a breath · own file
+  sfx tick         0.58 ->   0.73  -20.0 dB vs voice (lowered -10.0 dB) · own file
+  sfx whoosh       1.22 ->   1.12  -10.0 dB vs voice (lowered -4.0 dB, word attack) · in a breath · own file
+  sfx tick         1.89 ->   1.80  dropped (would mask a word) · own file
+  sfx pop          2.66 ->   2.58   -8.0 dB vs voice · in a breath · own file
+  sfx tick         2.82 ->   2.81  -23.8 dB vs voice (lowered -13.8 dB, word attack) · own file
+  sfx click        3.54 ->   3.45  dropped (would mask a word) · own file
+  sfx tick         3.54 ->   3.50  -22.7 dB vs voice (lowered -12.7 dB) · own file
+  sfx whoosh       4.44 ->   4.34  dropped (would mask a word) · in a breath · own file
+  sfx tick         4.58 ->   4.48  -23.1 dB vs voice (lowered -13.1 dB, word attack) · own file
+  sfx pop          5.74 ->   5.77   -8.0 dB vs voice · in a breath · own file
+  sfx tick         5.74 ->   5.64  dropped (would mask a word) · own file
+  sfx thump        5.74 ->   5.64  -10.0 dB vs voice (lowered -8.0 dB, word attack) · own file
+  sfx click        7.05 ->   7.20  dropped (would mask a word) · own file
+  sfx tick         7.05 ->   7.20  dropped (would mask a word) · own file
+  sfx whoosh       8.51 ->   8.42  -10.0 dB vs voice (lowered -4.0 dB, word attack) · in a breath · own file
+  sfx tick         9.15 ->   9.16  -19.1 dB vs voice (lowered -9.1 dB) · own file
+  sfx pop         10.11 ->  10.06   -8.0 dB vs voice · in a breath · own file
+  sfx tick        10.36 ->  10.43  -24.1 dB vs voice (lowered -14.1 dB, word attack) · own file
+  sfx click       11.01 ->  11.16  dropped (would mask a word) · own file
+  sfx tick        11.35 ->  11.50  -20.9 dB vs voice (lowered -10.9 dB) · own file
+  sfx whoosh      12.44 ->  12.34  dropped (would mask a word) · in a breath · own file
+  sfx tick        12.66 ->  12.60  -18.6 dB vs voice (lowered -8.6 dB) · own file
+  sfx notification  12.66 ->  12.61  -18.6 dB vs voice (lowered -10.6 dB) · own file
+  sfx pop         13.58 ->  13.48   -8.0 dB vs voice · in a breath · own file
+  sfx tick        14.04 ->  14.19  -20.9 dB vs voice (lowered -10.9 dB) · own file
+  sfx click       14.88 ->  15.03  dropped (would mask a word) · own file
+  sfx tick        15.20 ->  15.35  dropped (would mask a word) · own file
+  sfx whoosh      17.57 ->  17.47  -18.8 dB vs voice (lowered -12.8 dB, word attack) · own file
+  sfx tick        17.89 ->  17.79  -20.4 dB vs voice (lowered -10.4 dB, word attack) · own file
+  sfx thump       17.89 ->  17.83  -11.0 dB vs voice (lowered -9.0 dB, word attack) · own file
+  sfx pop         20.21 ->  20.12   -8.0 dB vs voice · in a breath · own file
+  sfx tick        20.89 ->  20.79  -22.4 dB vs voice (lowered -12.4 dB) · own file
+  sfx click       22.46 ->  22.61  -20.8 dB vs voice (lowered -12.8 dB) · own file
+  sfx tick        22.46 ->  22.36  -20.2 dB vs voice (lowered -10.2 dB) · own file
+  sfx whoosh      23.50 ->  23.51  dropped (would mask a word) · own file
+  sfx tick        25.18 ->  25.08  dropped (would mask a word) · own file
+  sfx pop         27.35 ->  27.25   -8.0 dB vs voice · in a breath · own file
+  sfx tick        28.47 ->  28.37  -18.8 dB vs voice (lowered -8.8 dB) · own file
+  sfx click       28.95 ->  28.90  -15.4 dB vs voice (lowered -7.4 dB) · own file
+  sfx tick        28.95 ->  29.04  -19.6 dB vs voice (lowered -9.6 dB) · own file
+  sfx whoosh      29.99 ->  30.14  -20.3 dB vs voice (lowered -14.3 dB) · own file
+  sfx tick        29.99 ->  30.12  -21.7 dB vs voice (lowered -11.7 dB) · own file
+  sfx pop         30.91 ->  31.01  -17.9 dB vs voice (lowered -9.9 dB) · own file
+  sfx tick        30.91 ->  31.01  dropped (would mask a word) · own file
+  sfx click       32.00 ->  31.90  dropped (would mask a word) · own file
+  sfx tick        32.00 ->  31.90  -19.6 dB vs voice (lowered -9.6 dB) · own file
+  sfx whoosh      34.96 ->  34.87   -6.0 dB vs voice · in a breath · own file
+  sfx check       34.96 ->  34.86  -13.4 dB vs voice (lowered -5.4 dB) · own file
+  sfx tick        36.02 ->  36.10  -21.9 dB vs voice (lowered -11.9 dB, word attack) · own file
+  sfx pop         36.58 ->  36.49  -17.4 dB vs voice (lowered -9.4 dB) · own file
+  sfx tick        36.58 ->  36.73  -24.8 dB vs voice (lowered -14.8 dB) · own file
+  sfx click       40.09 ->  39.99  -22.2 dB vs voice (lowered -14.2 dB, word attack) · own file
+  sfx tick        41.14 ->  41.14  -10.0 dB vs voice · own file
+  sfx whoosh      43.32 ->  43.47  dropped (would mask a word) · own file
+  sfx tick        43.70 ->  43.81  -24.2 dB vs voice (lowered -14.2 dB) · own file
+  sfx pop         46.35 ->  46.25   -8.0 dB vs voice · in a breath · own file
+  sfx tick        46.51 ->  46.66  -17.8 dB vs voice (lowered -7.8 dB) · own file
+  sfx click       47.15 ->  47.30  -20.2 dB vs voice (lowered -12.2 dB) · own file
+  sfx tick        47.23 ->  47.31  -20.2 dB vs voice (lowered -10.2 dB) · own file
+  sfx whoosh      48.19 ->  48.24  -10.8 dB vs voice (lowered -4.8 dB) · own file
+  sfx tick        48.51 ->  48.66  -10.0 dB vs voice · own file
+  sfx pop         49.07 ->  49.11  -15.1 dB vs voice (lowered -7.1 dB) · own file
+  sfx tick        49.51 ->  49.48  -23.7 dB vs voice (lowered -13.7 dB, word attack) · own file
+  sfx click       50.92 ->  50.82  -22.0 dB vs voice (lowered -14.0 dB) · own file
+  sfx tick        51.35 ->  51.47  -20.9 dB vs voice (lowered -10.9 dB) · own file
+  sfx whoosh      53.80 ->  53.70  dropped (would mask a word) · in a breath · own file
+  sfx tick        53.96 ->  54.11  -24.4 dB vs voice (lowered -14.4 dB) · own file
+  sfx pop         55.18 ->  55.08   -8.0 dB vs voice · in a breath · own file
+  sfx tick        55.57 ->  55.71  -24.5 dB vs voice (lowered -14.5 dB) · own file
+  sfx click       57.02 ->  56.92  -20.1 dB vs voice (lowered -12.1 dB, word attack) · own file
+  sfx tick        57.50 ->  57.50  -25.0 dB vs voice (lowered -15.0 dB) · own file
+  sfx shimmer     64.83 ->  64.73  dropped (would mask a word) · own file
+voice -13.5 LUFS · music -25.0 LUFS · sfx -34.1 LUFS · mix -13.8 LUFS
+speech band (300-3400 Hz) while talking: voice is 16.9 dB above the music
+music in pauses: -25.0 dBFS · voice while talking: -15.1 dBFS
