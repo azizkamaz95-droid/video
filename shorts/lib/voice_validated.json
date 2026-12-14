@@ -443,6 +443,21 @@
    "mode": "ipa",
    "value": "didʁatasjɔ̃",
    "auto": true
+  },
+  "l'emballage": {
+   "mode": "ipa",
+   "value": "lɑ̃balaʒ",
+   "auto": true
+  },
+  "l'acheter": {
+   "mode": "ipa",
+   "value": "laʃte",
+   "auto": true
+  },
+  "d'acheter": {
+   "mode": "ipa",
+   "value": "daʃte",
+   "auto": true
   }
  }
 }

@@ -1,0 +1,2067 @@
+{
+ "mots": [
+  {
+   "i": 0,
+   "word": "Tu",
+   "t": 0.18,
+   "aai": "Tu fais",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 1,
+   "word": "fais",
+   "t": 0.34,
+   "aai": "fait des courses.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 2,
+   "word": "tes",
+   "t": 0.42,
+   "aai": "des courses?",
+   "google": "on fait des courses",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 3,
+   "word": "courses,",
+   "t": 0.58,
+   "aai": "Tu pars",
+   "google": "faire des courses tu",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 4,
+   "word": "tu",
+   "t": 1.22,
+   "aai": "Tu passes",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 5,
+   "word": "passes",
+   "t": 1.38,
+   "aai": "passe devant lui.",
+   "google": "ce qui se passe",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 6,
+   "word": "devant",
+   "t": 1.54,
+   "aai": "devant les yeux.",
+   "google": "se passe devant",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 7,
+   "word": "les",
+   "t": 1.79,
+   "aai": "les yaourts.",
+   "google": "dans les yaourt",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 8,
+   "word": "yaourts,",
+   "t": 1.89,
+   "aai": "Les yaourts, les",
+   "google": "des yaourts",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 9,
+   "word": "les",
+   "t": 2.66,
+   "aai": "Les desserts et",
+   "google": "les",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 10,
+   "word": "desserts",
+   "t": 2.82,
+   "aai": "desserts.",
+   "google": "les",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 11,
+   "word": "et",
+   "t": 3.16,
+   "aai": "Elle est",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 12,
+   "word": "les",
+   "t": 3.22,
+   "aai": "les barreaux.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 13,
+   "word": "barres",
+   "t": 3.3,
+   "aai": "des barres protéinées.",
+   "google": "des barres prot",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 14,
+   "word": "protéinées…",
+   "t": 3.54,
+   "aai": "protéinée est une",
+   "google": "de protéinée",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 15,
+   "word": "et",
+   "t": 4.44,
+   "aai": "Et tu",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 16,
+   "word": "tu",
+   "t": 4.5,
+   "aai": "Et tu choisis",
+   "google": "et tu",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 17,
+   "word": "choisis",
+   "t": 4.58,
+   "aai": "choisis celui qui",
+   "google": "que tu choisis celui",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 18,
+   "word": "celui",
+   "t": 4.91,
+   "aai": "celui qui a.",
+   "google": "dit celui",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 19,
+   "word": "qui",
+   "t": 5.22,
+   "aai": "qui affiche",
+   "google": "celui qui",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 20,
+   "word": "affiche",
+   "t": 5.4,
+   "aai": "qui affiche Aïe!",
+   "google": "qui affiche",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 21,
+   "word": "« HIGH",
+   "t": 5.74,
+   "aai": "protéines.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 22,
+   "word": "PROTEIN »",
+   "t": 5.95,
+   "aai": "protéines.",
+   "google": "protéines",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 23,
+   "word": "en",
+   "t": 6.6,
+   "aai": "En gros, sur",
+   "google": "en",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 24,
+   "word": "gros",
+   "t": 6.67,
+   "aai": "gros sur l'ensemble.",
+   "google": "en gros",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 25,
+   "word": "sur",
+   "t": 6.91,
+   "aai": "sur l'emballage.",
+   "google": "sur l'emballage",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 26,
+   "word": "l'emballage.",
+   "t": 7.05,
+   "aai": "l'emballage.",
+   "google": "sur l'emballage",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 27,
+   "word": "Tu",
+   "t": 8.51,
+   "aai": "Tu te dis",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 28,
+   "word": "te",
+   "t": 8.67,
+   "aai": "Je te dis que",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 29,
+   "word": "dis",
+   "t": 8.75,
+   "aai": "que ce soit.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 30,
+   "word": "que",
+   "t": 8.91,
+   "aai": "que c'est faux.",
+   "google": "ainsi",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 31,
+   "word": "c'est",
+   "t": 9.02,
+   "aai": "c'est forcément mieux.",
+   "google": "que c'est forcément",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 32,
+   "word": "forcément",
+   "t": 9.15,
+   "aai": "forcément meilleur.",
+   "google": "c'est forcément meilleur",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 33,
+   "word": "meilleur",
+   "t": 9.63,
+   "aai": "meilleur pour",
+   "google": "meilleur",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 34,
+   "word": "pour",
+   "t": 10.11,
+   "aai": "pour ta santé.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 35,
+   "word": "ta",
+   "t": 10.28,
+   "aai": "ta santé.",
+   "google": "de ta",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 36,
+   "word": "santé",
+   "t": 10.36,
+   "aai": "santé et",
+   "google": "de la santé",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 37,
+   "word": "et",
+   "t": 11.01,
+   "aai": "Et pourtant...",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 38,
+   "word": "pour",
+   "t": 11.08,
+   "aai": "pour tes mains.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 39,
+   "word": "tes",
+   "t": 11.24,
+   "aai": "tes muscles.",
+   "google": "pour tes",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 40,
+   "word": "muscles.",
+   "t": 11.35,
+   "aai": "muscles.",
+   "google": "ses muscles",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 41,
+   "word": "Mais",
+   "t": 12.44,
+   "aai": "Mais attention!",
+   "google": "mais attention",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 42,
+   "word": "attention :",
+   "t": 12.66,
+   "aai": "Attention!",
+   "google": "attention",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 43,
+   "word": "un",
+   "t": 13.58,
+   "aai": "Un produit",
+   "google": "un",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 44,
+   "word": "produit",
+   "t": 13.64,
+   "aai": "produit riche en",
+   "google": "un produit",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 45,
+   "word": "riche",
+   "t": 14.04,
+   "aai": "riches en",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 46,
+   "word": "en",
+   "t": 14.3,
+   "aai": "protéines.",
+   "google": "riche en prot",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 47,
+   "word": "protéines",
+   "t": 14.36,
+   "aai": "protéines n'est pas",
+   "google": "en protéines",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 48,
+   "word": "n'est",
+   "t": 14.88,
+   "aai": "n'est pas automatique.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 49,
+   "word": "pas",
+   "t": 15.08,
+   "aai": "pas automatiquement.",
+   "google": "pas automatiquement",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 50,
+   "word": "automatiquement",
+   "t": 15.2,
+   "aai": "automatiquement un problème.",
+   "google": "automatiquement",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 51,
+   "word": "un",
+   "t": 15.9,
+   "aai": "produit équilibré.",
+   "google": "un",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 52,
+   "word": "produit",
+   "t": 15.96,
+   "aai": "produit équilibré.",
+   "google": "des produits équilibré",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 53,
+   "word": "équilibré.",
+   "t": 16.3,
+   "aai": "équilibré. Voici tout.",
+   "google": "équilibré voici",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 54,
+   "word": "Voici",
+   "t": 17.57,
+   "aai": "Voici 3 choses",
+   "google": "voici",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 55,
+   "word": "trois",
+   "t": 17.89,
+   "aai": "3 choses à",
+   "google": "les trois choses",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 56,
+   "word": "choses",
+   "t": 18.13,
+   "aai": "chose avec.",
+   "google": "première",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 57,
+   "word": "à",
+   "t": 18.39,
+   "aai": "à vérifier avant",
+   "google": "choses à vérifier",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 58,
+   "word": "vérifier",
+   "t": 18.45,
+   "aai": "vérifier avant de",
+   "google": "à vérifier",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 59,
+   "word": "avant",
+   "t": 18.95,
+   "aai": "de la vidéo.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 60,
+   "word": "de",
+   "t": 19.09,
+   "aai": "de lâcheté.",
+   "google": "de",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 61,
+   "word": "l'acheter.",
+   "t": 19.16,
+   "aai": "Premièrement,",
+   "google": "de l'acheter premièrement",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 62,
+   "word": "Premièrement,",
+   "t": 20.21,
+   "aai": "Premièrement, regarde la",
+   "google": "premièrement regarde",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 63,
+   "word": "regarde",
+   "t": 20.89,
+   "aai": "Regarde la",
+   "google": "regarde",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 64,
+   "word": "la",
+   "t": 21.25,
+   "aai": "la quantité de",
+   "google": "de la quantité",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 65,
+   "word": "quantité",
+   "t": 21.34,
+   "aai": "quantité de produits.",
+   "google": "la quantité",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 66,
+   "word": "de",
+   "t": 21.77,
+   "aai": "de protéines.",
+   "google": "de protéines",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 67,
+   "word": "protéines",
+   "t": 21.9,
+   "aai": "protéines pour",
+   "google": "des protéines",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 68,
+   "word": "pour",
+   "t": 22.3,
+   "aai": "pour 100 grammes.",
+   "google": "30",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 69,
+   "word": "100",
+   "t": 22.46,
+   "aai": "100 grammes.",
+   "google": "pour",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 70,
+   "word": "grammes.",
+   "t": 22.7,
+   "aai": "Ne te",
+   "google": "100 grammes",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 71,
+   "word": "Ne",
+   "t": 23.5,
+   "aai": "Ne te laisse",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 72,
+   "word": "te",
+   "t": 23.58,
+   "aai": "te laisse pas.",
+   "google": "ne",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 73,
+   "word": "laisse",
+   "t": 23.69,
+   "aai": "laisse pas un peu.",
+   "google": "ne te laisse",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 74,
+   "word": "pas",
+   "t": 23.9,
+   "aai": "pas impressionné.",
+   "google": "pas impression",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 75,
+   "word": "impressionner",
+   "t": 24.08,
+   "aai": "impressionné uniquement par",
+   "google": "impressionné uniquement",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 76,
+   "word": "uniquement",
+   "t": 24.56,
+   "aai": "uniquement par les",
+   "google": "uniquement",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 77,
+   "word": "par",
+   "t": 24.94,
+   "aai": "par les groupes.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 78,
+   "word": "les",
+   "t": 25.1,
+   "aai": "les gros chiffres.",
+   "google": "par",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 79,
+   "word": "gros",
+   "t": 25.18,
+   "aai": "gros chiffres.",
+   "google": "des gros",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 80,
+   "word": "chiffres",
+   "t": 25.42,
+   "aai": "chiffres affichés sur",
+   "google": "vos chiffres aff",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 81,
+   "word": "affichés",
+   "t": 25.68,
+   "aai": "affiché sur le",
+   "google": "peut être affichée sur",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 82,
+   "word": "sur",
+   "t": 26.06,
+   "aai": "sur le dos.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 83,
+   "word": "le",
+   "t": 26.22,
+   "aai": "le devant.",
+   "google": "sur le",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 84,
+   "word": "devant.",
+   "t": 26.3,
+   "aai": "Deuxièmement,",
+   "google": "le devant deuxième",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 85,
+   "word": "Deuxièmement,",
+   "t": 27.35,
+   "aai": "Deuxièmement, regarde les",
+   "google": "deuxièmement",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 86,
+   "word": "regarde",
+   "t": 28.47,
+   "aai": "Regarde les",
+   "google": "regarde",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 87,
+   "word": "les",
+   "t": 28.81,
+   "aai": "les sucres.",
+   "google": "regarde",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 88,
+   "word": "sucres",
+   "t": 28.95,
+   "aai": "sucres et les graisses.",
+   "google": "les",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 89,
+   "word": "et",
+   "t": 29.29,
+   "aai": "les astres.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 90,
+   "word": "les",
+   "t": 29.3,
+   "aai": "les acides gras.",
+   "google": "monter les",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 91,
+   "word": "acides",
+   "t": 29.53,
+   "aai": "acides gras.",
+   "google": "des acides",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 92,
+   "word": "gras",
+   "t": 29.83,
+   "aai": "gras saturés.",
+   "google": "grâce à",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 93,
+   "word": "saturés",
+   "t": 29.99,
+   "aai": "saturé dans le",
+   "google": "pas saturée",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 94,
+   "word": "dans",
+   "t": 30.39,
+   "aai": "dans le temps.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 95,
+   "word": "le",
+   "t": 30.55,
+   "aai": "le tableau.",
+   "google": "dans le tableau",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 96,
+   "word": "tableau",
+   "t": 30.63,
+   "aai": "tableau nutritionnel.",
+   "google": "le tableau nutritionnel",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 97,
+   "word": "nutritionnel.",
+   "t": 30.91,
+   "aai": "nutritionnel.",
+   "google": "nutritionnelle comp",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 98,
+   "word": "Compare",
+   "t": 32.0,
+   "aai": "Compare avec la",
+   "google": "compare avec",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 99,
+   "word": "avec",
+   "t": 32.41,
+   "aai": "avec la vidéo.",
+   "google": "avec",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 100,
+   "word": "la",
+   "t": 32.65,
+   "aai": "la version.",
+   "google": "avec la version",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 101,
+   "word": "version",
+   "t": 32.72,
+   "aai": "version classique du",
+   "google": "la version classique",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 102,
+   "word": "classique",
+   "t": 33.12,
+   "aai": "classique du",
+   "google": "classique",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 103,
+   "word": "du",
+   "t": 33.6,
+   "aai": "du même prix.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 104,
+   "word": "même",
+   "t": 33.68,
+   "aai": "du même produit.",
+   "google": "du même produit",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 105,
+   "word": "produit.",
+   "t": 33.92,
+   "aai": "Troisièmement,",
+   "google": "un produit troisièmement",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 106,
+   "word": "Troisièmement,",
+   "t": 34.96,
+   "aai": "Troisièmement, l'île",
+   "google": "troisièmement",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 107,
+   "word": "lis",
+   "t": 35.77,
+   "aai": "Lila.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 108,
+   "word": "la",
+   "t": 35.92,
+   "aai": "la liste des",
+   "google": "la liste",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 109,
+   "word": "liste",
+   "t": 36.01,
+   "aai": "liste des ingrédients.",
+   "google": "spécialistes",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 110,
+   "word": "des",
+   "t": 36.41,
+   "aai": "des ingrédients.",
+   "google": "des ingrédients",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 111,
+   "word": "ingrédients.",
+   "t": 36.58,
+   "aai": "ingrédients.",
+   "google": "les ingrédients",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 112,
+   "word": "Elle",
+   "t": 37.55,
+   "aai": "Elle est",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 113,
+   "word": "est",
+   "t": 37.62,
+   "aai": "classés par.",
+   "google": "il est class",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 114,
+   "word": "classée",
+   "t": 37.69,
+   "aai": "classés par ordre.",
+   "google": "est classé",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 115,
+   "word": "par",
+   "t": 38.09,
+   "aai": "par ordre",
+   "google": "par",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 116,
+   "word": "ordre",
+   "t": 38.27,
+   "aai": "décroissant de",
+   "google": "ordre décroissant",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 117,
+   "word": "décroissant",
+   "t": 38.49,
+   "aai": "décroissant de",
+   "google": "décroissant",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 118,
+   "word": "de",
+   "t": 39.05,
+   "aai": "de quantité.",
+   "google": "de quantité",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 119,
+   "word": "quantité.",
+   "t": 39.13,
+   "aai": "quantité.",
+   "google": "de quantité",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 120,
+   "word": "Tu",
+   "t": 40.09,
+   "aai": "Tu peux ainsi",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 121,
+   "word": "peux",
+   "t": 40.25,
+   "aai": "Il peut ainsi vous",
+   "google": "un petit peu",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 122,
+   "word": "ainsi",
+   "t": 40.43,
+   "aai": "voir ce",
+   "google": "ainsi",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 123,
+   "word": "voir",
+   "t": 40.66,
+   "aai": "voir ce qui",
+   "google": "allez voir",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 124,
+   "word": "ce",
+   "t": 40.9,
+   "aai": "ce qui compte.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 125,
+   "word": "qui",
+   "t": 41.06,
+   "aai": "qui composent",
+   "google": "qui",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 126,
+   "word": "compose",
+   "t": 41.14,
+   "aai": "qui composent réellement ton",
+   "google": "qui composent réellement",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 127,
+   "word": "réellement",
+   "t": 41.57,
+   "aai": "réellement ton problème.",
+   "google": "propose réellement",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 128,
+   "word": "ton",
+   "t": 42.02,
+   "aai": "ton produit.",
+   "google": "sur ton",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 129,
+   "word": "produit.",
+   "t": 42.18,
+   "aai": "Et",
+   "google": "produit",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 130,
+   "word": "Et",
+   "t": 43.32,
+   "aai": "surtout.",
+   "google": "et",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 131,
+   "word": "surtout,",
+   "t": 43.33,
+   "aai": "Et surtout, rappelle-toi que",
+   "google": "et surtout rappelle-toi",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 132,
+   "word": "rappelle-toi",
+   "t": 43.7,
+   "aai": "Rappelle-toi que les",
+   "google": "je vous rappelle toi",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 133,
+   "word": "que",
+   "t": 44.18,
+   "aai": "que les",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 134,
+   "word": "les",
+   "t": 44.34,
+   "aai": "Les protéines sont",
+   "google": "les prot",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 135,
+   "word": "protéines",
+   "t": 44.42,
+   "aai": "protéines se trouvent.",
+   "google": "des protéines",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 136,
+   "word": "se",
+   "t": 44.82,
+   "aai": "se trouve.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 137,
+   "word": "trouvent",
+   "t": 44.9,
+   "aai": "trouve aussi dans",
+   "google": "qui se trouve aussi",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 138,
+   "word": "aussi",
+   "t": 45.16,
+   "aai": "aussi dans les",
+   "google": "retrouve",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 139,
+   "word": "dans",
+   "t": 45.38,
+   "aai": "dans les œufs.",
+   "google": "dans",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 140,
+   "word": "les",
+   "t": 45.5,
+   "aai": "les œufs.",
+   "google": "dans",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 141,
+   "word": "œufs,",
+   "t": 45.72,
+   "aai": "Le poids",
+   "google": "chez eux",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 142,
+   "word": "le",
+   "t": 46.35,
+   "aai": "Le poisson?",
+   "google": "le poisson",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 143,
+   "word": "poisson,",
+   "t": 46.51,
+   "aai": "Les poissons?",
+   "google": "un poisson",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 144,
+   "word": "les",
+   "t": 47.15,
+   "aai": "Les lentilles.",
+   "google": "les lent",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 145,
+   "word": "lentilles,",
+   "t": 47.23,
+   "aai": "Les lentilles, les",
+   "google": "les lentilles",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 146,
+   "word": "les",
+   "t": 48.19,
+   "aai": "Les pois chiches",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 147,
+   "word": "pois",
+   "t": 48.27,
+   "aai": "pois chiches.",
+   "google": "de poids",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 148,
+   "word": "chiches",
+   "t": 48.51,
+   "aai": "chiche et les",
+   "google": "pois chiche",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 149,
+   "word": "et",
+   "t": 49.01,
+   "aai": "Et les",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 150,
+   "word": "les",
+   "t": 49.07,
+   "aai": "produits laitiers.",
+   "google": "il est",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 151,
+   "word": "produits",
+   "t": 49.15,
+   "aai": "produits laitiers naturels.",
+   "google": "les produits",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 152,
+   "word": "laitiers",
+   "t": 49.51,
+   "aai": "laitier nature.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 153,
+   "word": "nature.",
+   "t": 49.8,
+   "aai": "natures.",
+   "google": "des natures",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 154,
+   "word": "Tu",
+   "t": 50.92,
+   "aai": "Tu n'as pas",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 155,
+   "word": "n'as",
+   "t": 51.06,
+   "aai": "n'a pas besoin.",
+   "google": "tu",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "ERREUR"
+  },
+  {
+   "i": 156,
+   "word": "pas",
+   "t": 51.24,
+   "aai": "pas besoin d'aller.",
+   "google": "pas besoin",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 157,
+   "word": "besoin",
+   "t": 51.35,
+   "aai": "besoin d'acheter.",
+   "google": "pas besoin d'A",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 158,
+   "word": "d'acheter",
+   "t": 51.72,
+   "aai": "d'acheter tout ça.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 159,
+   "word": "tout",
+   "t": 52.12,
+   "aai": "tout ce qui",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 160,
+   "word": "ce",
+   "t": 52.2,
+   "aai": "ceux qui portent",
+   "google": "tout",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 161,
+   "word": "qui",
+   "t": 52.36,
+   "aai": "qui porte une",
+   "google": "qui",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 162,
+   "word": "porte",
+   "t": 52.52,
+   "aai": "opportunité.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 163,
+   "word": "une",
+   "t": 52.78,
+   "aai": "une étiquette spéciale.",
+   "google": "est une ét",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 164,
+   "word": "étiquette",
+   "t": 52.86,
+   "aai": "étiquette sportive pour",
+   "google": "une étiquette sportive",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 165,
+   "word": "sportive",
+   "t": 53.26,
+   "aai": "sportive pour",
+   "google": "coachs sportifs pour",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 166,
+   "word": "pour",
+   "t": 53.8,
+   "aai": "pour bien manger.",
+   "google": "pour",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 167,
+   "word": "bien",
+   "t": 53.96,
+   "aai": "bien manger.",
+   "google": "bien",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 168,
+   "word": "manger.",
+   "t": 54.16,
+   "aai": "Apprends à",
+   "google": "manger APRR",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 169,
+   "word": "Apprends",
+   "t": 55.19,
+   "aai": "Apprends à lire",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 170,
+   "word": "à",
+   "t": 55.51,
+   "aai": "lire.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 171,
+   "word": "lire",
+   "t": 55.52,
+   "aai": "lire ce que",
+   "google": "à",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 172,
+   "word": "ce",
+   "t": 55.65,
+   "aai": "ce que tu veux.",
+   "google": "veut dire ce",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 173,
+   "word": "que",
+   "t": 55.81,
+   "aai": "que tu as.",
+   "google": "ce que",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 174,
+   "word": "tu",
+   "t": 55.98,
+   "aai": "tu achètes.",
+   "google": "que tu achètes",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 175,
+   "word": "achètes,",
+   "t": 56.15,
+   "aai": "gâchette.",
+   "google": "que tu achètes",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 176,
+   "word": "pas",
+   "t": 56.94,
+   "aai": "Pas seulement",
+   "google": "pas seulement",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 177,
+   "word": "seulement",
+   "t": 57.06,
+   "aai": "seulement ce que",
+   "google": "pas seulement",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 178,
+   "word": "ce",
+   "t": 57.38,
+   "aai": "ce qu'on te",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 179,
+   "word": "qu'on",
+   "t": 57.51,
+   "aai": "compte pas.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 180,
+   "word": "te",
+   "t": 57.67,
+   "aai": "te promets.",
+   "google": "on te",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 181,
+   "word": "promet",
+   "t": 57.75,
+   "aai": "promet sur la",
+   "google": "on se Prom",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 182,
+   "word": "sur",
+   "t": 58.07,
+   "aai": "sur l'emballage.",
+   "google": "sur l'EM",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 183,
+   "word": "l'emballage.",
+   "t": 58.2,
+   "aai": "l'emballage. Abonne-toi pour",
+   "google": "sur l'emballage abonne-toi",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 184,
+   "word": "Abonne-toi",
+   "t": 59.46,
+   "aai": "Abonne-toi pour apprendre",
+   "google": "abonne-toi pour",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 185,
+   "word": "pour",
+   "t": 59.93,
+   "aai": "pour apprendre à",
+   "google": "pour apprendre",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 186,
+   "word": "apprendre",
+   "t": 60.11,
+   "aai": "apprendre à m'aimer.",
+   "google": "pour",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 187,
+   "word": "à",
+   "t": 60.43,
+   "aai": "mémorable.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 188,
+   "word": "mieux",
+   "t": 60.45,
+   "aai": "mieux manger.",
+   "google": "pourra mieux",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 189,
+   "word": "manger",
+   "t": 60.66,
+   "aai": "manger et à",
+   "google": "de manger",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 190,
+   "word": "et",
+   "t": 61.16,
+   "aai": "Il a fait",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 191,
+   "word": "à",
+   "t": 61.24,
+   "aai": "faire les choses.",
+   "google": "et",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 192,
+   "word": "faire",
+   "t": 61.3,
+   "aai": "faire les bons choix.",
+   "google": "à",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 193,
+   "word": "les",
+   "t": 61.54,
+   "aai": "bons choix.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 194,
+   "word": "bons",
+   "t": 61.62,
+   "aai": "Bon choix ou quoi?",
+   "google": "bon choix",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 195,
+   "word": "choix",
+   "t": 61.79,
+   "aai": "soi ou que.",
+   "google": "pas trop",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 196,
+   "word": "au",
+   "t": 62.05,
+   "aai": "quotidien.",
+   "google": "au quotidien",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 197,
+   "word": "quotidien.",
+   "t": 62.11,
+   "aai": "Allez!",
+   "google": "quotidien allez",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 198,
+   "word": "Allez,",
+   "t": 63.09,
+   "aai": "Allez, ciao!",
+   "google": "allez ciao",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 199,
+   "word": "ciao !",
+   "t": 63.48,
+   "aai": "Ciao, retrouve-nous sur",
+   "google": "ciao retrouve",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 200,
+   "word": "Retrouve-nous",
+   "t": 64.69,
+   "aai": "Retrouve-nous sur",
+   "google": "retrouve nous",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 201,
+   "word": "sur",
+   "t": 65.09,
+   "aai": "sur Calibody.com.",
+   "google": "sur khalib body.com",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 202,
+   "word": "calibodi.com !",
+   "t": 65.31,
+   "aai": "calibody.com.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  }
+ ],
+ "phrases": [
+  {
+   "phrase": 1,
+   "par": "Google",
+   "attendu": "tes",
+   "entendu": "des"
+  },
+  {
+   "phrase": 1,
+   "par": "Google",
+   "attendu": "high protein",
+   "entendu": "hype proteines"
+  },
+  {
+   "phrase": 4,
+   "par": "AssemblyAI",
+   "attendu": "trois",
+   "entendu": "3"
+  },
+  {
+   "phrase": 5,
+   "par": "AssemblyAI",
+   "attendu": "cent",
+   "entendu": "100"
+  },
+  {
+   "phrase": 5,
+   "par": "Google",
+   "attendu": "cent grammes",
+   "entendu": "100 g"
+  }
+ ],
+ "anomalies": []
+}

@@ -1,0 +1,1223 @@
+{
+ "duration": 67.524,
+ "words": [
+  {
+   "i": 0,
+   "word": "Tu",
+   "start": 0.176,
+   "end": 0.336
+  },
+  {
+   "i": 1,
+   "word": "fais",
+   "start": 0.336,
+   "end": 0.416
+  },
+  {
+   "i": 2,
+   "word": "tes",
+   "start": 0.416,
+   "end": 0.577
+  },
+  {
+   "i": 3,
+   "word": "courses,",
+   "start": 0.577,
+   "end": 0.929
+  },
+  {
+   "i": 4,
+   "word": "tu",
+   "start": 1.218,
+   "end": 1.378
+  },
+  {
+   "i": 5,
+   "word": "passes",
+   "start": 1.378,
+   "end": 1.522
+  },
+  {
+   "i": 6,
+   "word": "devant",
+   "start": 1.538,
+   "end": 1.795
+  },
+  {
+   "i": 7,
+   "word": "les",
+   "start": 1.795,
+   "end": 1.891
+  },
+  {
+   "i": 8,
+   "word": "yaourts,",
+   "start": 1.891,
+   "end": 2.372
+  },
+  {
+   "i": 9,
+   "word": "les",
+   "start": 2.66,
+   "end": 2.821
+  },
+  {
+   "i": 10,
+   "word": "desserts",
+   "start": 2.821,
+   "end": 3.157
+  },
+  {
+   "i": 11,
+   "word": "et",
+   "start": 3.157,
+   "end": 3.222
+  },
+  {
+   "i": 12,
+   "word": "les",
+   "start": 3.222,
+   "end": 3.302
+  },
+  {
+   "i": 13,
+   "word": "barres",
+   "start": 3.302,
+   "end": 3.478
+  },
+  {
+   "i": 14,
+   "word": "protéinées…",
+   "start": 3.542,
+   "end": 3.991
+  },
+  {
+   "i": 15,
+   "word": "et",
+   "start": 4.44,
+   "end": 4.504
+  },
+  {
+   "i": 16,
+   "word": "tu",
+   "start": 4.504,
+   "end": 4.584
+  },
+  {
+   "i": 17,
+   "word": "choisis",
+   "start": 4.584,
+   "end": 4.905
+  },
+  {
+   "i": 18,
+   "word": "celui",
+   "start": 4.905,
+   "end": 5.225
+  },
+  {
+   "i": 19,
+   "word": "qui",
+   "start": 5.225,
+   "end": 5.402
+  },
+  {
+   "i": 20,
+   "word": "affiche",
+   "start": 5.402,
+   "end": 5.738
+  },
+  {
+   "i": 21,
+   "word": "« HIGH",
+   "start": 5.738,
+   "end": 5.931
+  },
+  {
+   "i": 22,
+   "word": "PROTEIN »",
+   "start": 5.947,
+   "end": 6.267
+  },
+  {
+   "i": 23,
+   "word": "en",
+   "start": 6.604,
+   "end": 6.668
+  },
+  {
+   "i": 24,
+   "word": "gros",
+   "start": 6.668,
+   "end": 6.908
+  },
+  {
+   "i": 25,
+   "word": "sur",
+   "start": 6.908,
+   "end": 7.053
+  },
+  {
+   "i": 26,
+   "word": "l'emballage.",
+   "start": 7.053,
+   "end": 7.437
+  },
+  {
+   "i": 27,
+   "word": "Tu",
+   "start": 8.511,
+   "end": 8.624
+  },
+  {
+   "i": 28,
+   "word": "te",
+   "start": 8.672,
+   "end": 8.752
+  },
+  {
+   "i": 29,
+   "word": "dis",
+   "start": 8.752,
+   "end": 8.912
+  },
+  {
+   "i": 30,
+   "word": "que",
+   "start": 8.912,
+   "end": 9.024
+  },
+  {
+   "i": 31,
+   "word": "c'est",
+   "start": 9.024,
+   "end": 9.153
+  },
+  {
+   "i": 32,
+   "word": "forcément",
+   "start": 9.153,
+   "end": 9.633
+  },
+  {
+   "i": 33,
+   "word": "meilleur",
+   "start": 9.633,
+   "end": 10.082
+  },
+  {
+   "i": 34,
+   "word": "pour",
+   "start": 10.114,
+   "end": 10.211
+  },
+  {
+   "i": 35,
+   "word": "ta",
+   "start": 10.275,
+   "end": 10.355
+  },
+  {
+   "i": 36,
+   "word": "santé",
+   "start": 10.355,
+   "end": 10.756
+  },
+  {
+   "i": 37,
+   "word": "et",
+   "start": 11.012,
+   "end": 11.076
+  },
+  {
+   "i": 38,
+   "word": "pour",
+   "start": 11.076,
+   "end": 11.236
+  },
+  {
+   "i": 39,
+   "word": "tes",
+   "start": 11.236,
+   "end": 11.349
+  },
+  {
+   "i": 40,
+   "word": "muscles.",
+   "start": 11.349,
+   "end": 11.685
+  },
+  {
+   "i": 41,
+   "word": "Mais",
+   "start": 12.439,
+   "end": 12.599
+  },
+  {
+   "i": 42,
+   "word": "attention :",
+   "start": 12.663,
+   "end": 12.968
+  },
+  {
+   "i": 43,
+   "word": "un",
+   "start": 13.577,
+   "end": 13.593
+  },
+  {
+   "i": 44,
+   "word": "produit",
+   "start": 13.641,
+   "end": 14.042
+  },
+  {
+   "i": 45,
+   "word": "riche",
+   "start": 14.042,
+   "end": 14.298
+  },
+  {
+   "i": 46,
+   "word": "en",
+   "start": 14.298,
+   "end": 14.362
+  },
+  {
+   "i": 47,
+   "word": "protéines",
+   "start": 14.362,
+   "end": 14.875
+  },
+  {
+   "i": 48,
+   "word": "n'est",
+   "start": 14.875,
+   "end": 15.084
+  },
+  {
+   "i": 49,
+   "word": "pas",
+   "start": 15.084,
+   "end": 15.196
+  },
+  {
+   "i": 50,
+   "word": "automatiquement",
+   "start": 15.196,
+   "end": 15.853
+  },
+  {
+   "i": 51,
+   "word": "un",
+   "start": 15.901,
+   "end": 15.965
+  },
+  {
+   "i": 52,
+   "word": "produit",
+   "start": 15.965,
+   "end": 16.302
+  },
+  {
+   "i": 53,
+   "word": "équilibré.",
+   "start": 16.302,
+   "end": 16.735
+  },
+  {
+   "i": 54,
+   "word": "Voici",
+   "start": 17.568,
+   "end": 17.889
+  },
+  {
+   "i": 55,
+   "word": "trois",
+   "start": 17.889,
+   "end": 18.129
+  },
+  {
+   "i": 56,
+   "word": "choses",
+   "start": 18.129,
+   "end": 18.322
+  },
+  {
+   "i": 57,
+   "word": "à",
+   "start": 18.386,
+   "end": 18.45
+  },
+  {
+   "i": 58,
+   "word": "vérifier",
+   "start": 18.45,
+   "end": 18.947
+  },
+  {
+   "i": 59,
+   "word": "avant",
+   "start": 18.947,
+   "end": 19.091
+  },
+  {
+   "i": 60,
+   "word": "de",
+   "start": 19.091,
+   "end": 19.155
+  },
+  {
+   "i": 61,
+   "word": "l'acheter.",
+   "start": 19.155,
+   "end": 19.46
+  },
+  {
+   "i": 62,
+   "word": "Premièrement,",
+   "start": 20.213,
+   "end": 20.774
+  },
+  {
+   "i": 63,
+   "word": "regarde",
+   "start": 20.886,
+   "end": 21.255
+  },
+  {
+   "i": 64,
+   "word": "la",
+   "start": 21.255,
+   "end": 21.335
+  },
+  {
+   "i": 65,
+   "word": "quantité",
+   "start": 21.335,
+   "end": 21.768
+  },
+  {
+   "i": 66,
+   "word": "de",
+   "start": 21.768,
+   "end": 21.896
+  },
+  {
+   "i": 67,
+   "word": "protéines",
+   "start": 21.896,
+   "end": 22.297
+  },
+  {
+   "i": 68,
+   "word": "pour",
+   "start": 22.297,
+   "end": 22.457
+  },
+  {
+   "i": 69,
+   "word": "100",
+   "start": 22.457,
+   "end": 22.698
+  },
+  {
+   "i": 70,
+   "word": "grammes.",
+   "start": 22.698,
+   "end": 22.826
+  },
+  {
+   "i": 71,
+   "word": "Ne",
+   "start": 23.499,
+   "end": 23.579
+  },
+  {
+   "i": 72,
+   "word": "te",
+   "start": 23.579,
+   "end": 23.692
+  },
+  {
+   "i": 73,
+   "word": "laisse",
+   "start": 23.692,
+   "end": 23.9
+  },
+  {
+   "i": 74,
+   "word": "pas",
+   "start": 23.9,
+   "end": 24.06
+  },
+  {
+   "i": 75,
+   "word": "impressionner",
+   "start": 24.076,
+   "end": 24.493
+  },
+  {
+   "i": 76,
+   "word": "uniquement",
+   "start": 24.557,
+   "end": 24.942
+  },
+  {
+   "i": 77,
+   "word": "par",
+   "start": 24.942,
+   "end": 25.102
+  },
+  {
+   "i": 78,
+   "word": "les",
+   "start": 25.102,
+   "end": 25.182
+  },
+  {
+   "i": 79,
+   "word": "gros",
+   "start": 25.182,
+   "end": 25.391
+  },
+  {
+   "i": 80,
+   "word": "chiffres",
+   "start": 25.423,
+   "end": 25.679
+  },
+  {
+   "i": 81,
+   "word": "affichés",
+   "start": 25.679,
+   "end": 26.064
+  },
+  {
+   "i": 82,
+   "word": "sur",
+   "start": 26.064,
+   "end": 26.224
+  },
+  {
+   "i": 83,
+   "word": "le",
+   "start": 26.224,
+   "end": 26.304
+  },
+  {
+   "i": 84,
+   "word": "devant.",
+   "start": 26.304,
+   "end": 26.513
+  },
+  {
+   "i": 85,
+   "word": "Deuxièmement,",
+   "start": 27.347,
+   "end": 27.876
+  },
+  {
+   "i": 86,
+   "word": "regarde",
+   "start": 28.469,
+   "end": 28.806
+  },
+  {
+   "i": 87,
+   "word": "les",
+   "start": 28.806,
+   "end": 28.95
+  },
+  {
+   "i": 88,
+   "word": "sucres",
+   "start": 28.95,
+   "end": 29.239
+  },
+  {
+   "i": 89,
+   "word": "et",
+   "start": 29.287,
+   "end": 29.303
+  },
+  {
+   "i": 90,
+   "word": "les",
+   "start": 29.303,
+   "end": 29.527
+  },
+  {
+   "i": 91,
+   "word": "acides",
+   "start": 29.527,
+   "end": 29.832
+  },
+  {
+   "i": 92,
+   "word": "gras",
+   "start": 29.832,
+   "end": 29.992
+  },
+  {
+   "i": 93,
+   "word": "saturés",
+   "start": 29.992,
+   "end": 30.393
+  },
+  {
+   "i": 94,
+   "word": "dans",
+   "start": 30.393,
+   "end": 30.553
+  },
+  {
+   "i": 95,
+   "word": "le",
+   "start": 30.553,
+   "end": 30.634
+  },
+  {
+   "i": 96,
+   "word": "tableau",
+   "start": 30.634,
+   "end": 30.906
+  },
+  {
+   "i": 97,
+   "word": "nutritionnel.",
+   "start": 30.906,
+   "end": 31.483
+  },
+  {
+   "i": 98,
+   "word": "Compare",
+   "start": 31.997,
+   "end": 32.413
+  },
+  {
+   "i": 99,
+   "word": "avec",
+   "start": 32.413,
+   "end": 32.654
+  },
+  {
+   "i": 100,
+   "word": "la",
+   "start": 32.654,
+   "end": 32.718
+  },
+  {
+   "i": 101,
+   "word": "version",
+   "start": 32.718,
+   "end": 33.119
+  },
+  {
+   "i": 102,
+   "word": "classique",
+   "start": 33.119,
+   "end": 33.6
+  },
+  {
+   "i": 103,
+   "word": "du",
+   "start": 33.6,
+   "end": 33.68
+  },
+  {
+   "i": 104,
+   "word": "même",
+   "start": 33.68,
+   "end": 33.921
+  },
+  {
+   "i": 105,
+   "word": "produit.",
+   "start": 33.921,
+   "end": 34.209
+  },
+  {
+   "i": 106,
+   "word": "Troisièmement,",
+   "start": 34.963,
+   "end": 35.604
+  },
+  {
+   "i": 107,
+   "word": "lis",
+   "start": 35.765,
+   "end": 35.925
+  },
+  {
+   "i": 108,
+   "word": "la",
+   "start": 35.925,
+   "end": 35.973
+  },
+  {
+   "i": 109,
+   "word": "liste",
+   "start": 36.021,
+   "end": 36.406
+  },
+  {
+   "i": 110,
+   "word": "des",
+   "start": 36.406,
+   "end": 36.582
+  },
+  {
+   "i": 111,
+   "word": "ingrédients.",
+   "start": 36.582,
+   "end": 36.935
+  },
+  {
+   "i": 112,
+   "word": "Elle",
+   "start": 37.545,
+   "end": 37.625
+  },
+  {
+   "i": 113,
+   "word": "est",
+   "start": 37.625,
+   "end": 37.689
+  },
+  {
+   "i": 114,
+   "word": "classée",
+   "start": 37.689,
+   "end": 38.09
+  },
+  {
+   "i": 115,
+   "word": "par",
+   "start": 38.09,
+   "end": 38.234
+  },
+  {
+   "i": 116,
+   "word": "ordre",
+   "start": 38.266,
+   "end": 38.475
+  },
+  {
+   "i": 117,
+   "word": "décroissant",
+   "start": 38.491,
+   "end": 39.052
+  },
+  {
+   "i": 118,
+   "word": "de",
+   "start": 39.052,
+   "end": 39.132
+  },
+  {
+   "i": 119,
+   "word": "quantité.",
+   "start": 39.132,
+   "end": 39.581
+  },
+  {
+   "i": 120,
+   "word": "Tu",
+   "start": 40.094,
+   "end": 40.254
+  },
+  {
+   "i": 121,
+   "word": "peux",
+   "start": 40.254,
+   "end": 40.415
+  },
+  {
+   "i": 122,
+   "word": "ainsi",
+   "start": 40.431,
+   "end": 40.655
+  },
+  {
+   "i": 123,
+   "word": "voir",
+   "start": 40.655,
+   "end": 40.896
+  },
+  {
+   "i": 124,
+   "word": "ce",
+   "start": 40.896,
+   "end": 41.056
+  },
+  {
+   "i": 125,
+   "word": "qui",
+   "start": 41.056,
+   "end": 41.136
+  },
+  {
+   "i": 126,
+   "word": "compose",
+   "start": 41.136,
+   "end": 41.505
+  },
+  {
+   "i": 127,
+   "word": "réellement",
+   "start": 41.569,
+   "end": 42.018
+  },
+  {
+   "i": 128,
+   "word": "ton",
+   "start": 42.018,
+   "end": 42.178
+  },
+  {
+   "i": 129,
+   "word": "produit.",
+   "start": 42.178,
+   "end": 42.467
+  },
+  {
+   "i": 130,
+   "word": "Et",
+   "start": 43.317,
+   "end": 43.333
+  },
+  {
+   "i": 131,
+   "word": "surtout,",
+   "start": 43.333,
+   "end": 43.67
+  },
+  {
+   "i": 132,
+   "word": "rappelle-toi",
+   "start": 43.702,
+   "end": 44.183
+  },
+  {
+   "i": 133,
+   "word": "que",
+   "start": 44.183,
+   "end": 44.343
+  },
+  {
+   "i": 134,
+   "word": "les",
+   "start": 44.343,
+   "end": 44.423
+  },
+  {
+   "i": 135,
+   "word": "protéines",
+   "start": 44.423,
+   "end": 44.824
+  },
+  {
+   "i": 136,
+   "word": "se",
+   "start": 44.824,
+   "end": 44.904
+  },
+  {
+   "i": 137,
+   "word": "trouvent",
+   "start": 44.904,
+   "end": 45.113
+  },
+  {
+   "i": 138,
+   "word": "aussi",
+   "start": 45.161,
+   "end": 45.385
+  },
+  {
+   "i": 139,
+   "word": "dans",
+   "start": 45.385,
+   "end": 45.498
+  },
+  {
+   "i": 140,
+   "word": "les",
+   "start": 45.498,
+   "end": 45.706
+  },
+  {
+   "i": 141,
+   "word": "œufs,",
+   "start": 45.722,
+   "end": 45.754
+  },
+  {
+   "i": 142,
+   "word": "le",
+   "start": 46.347,
+   "end": 46.508
+  },
+  {
+   "i": 143,
+   "word": "poisson,",
+   "start": 46.508,
+   "end": 46.796
+  },
+  {
+   "i": 144,
+   "word": "les",
+   "start": 47.149,
+   "end": 47.229
+  },
+  {
+   "i": 145,
+   "word": "lentilles,",
+   "start": 47.229,
+   "end": 47.742
+  },
+  {
+   "i": 146,
+   "word": "les",
+   "start": 48.191,
+   "end": 48.272
+  },
+  {
+   "i": 147,
+   "word": "pois",
+   "start": 48.272,
+   "end": 48.512
+  },
+  {
+   "i": 148,
+   "word": "chiches",
+   "start": 48.512,
+   "end": 48.849
+  },
+  {
+   "i": 149,
+   "word": "et",
+   "start": 49.009,
+   "end": 49.073
+  },
+  {
+   "i": 150,
+   "word": "les",
+   "start": 49.073,
+   "end": 49.153
+  },
+  {
+   "i": 151,
+   "word": "produits",
+   "start": 49.153,
+   "end": 49.506
+  },
+  {
+   "i": 152,
+   "word": "laitiers",
+   "start": 49.506,
+   "end": 49.795
+  },
+  {
+   "i": 153,
+   "word": "nature.",
+   "start": 49.795,
+   "end": 50.164
+  },
+  {
+   "i": 154,
+   "word": "Tu",
+   "start": 50.917,
+   "end": 51.062
+  },
+  {
+   "i": 155,
+   "word": "n'as",
+   "start": 51.062,
+   "end": 51.238
+  },
+  {
+   "i": 156,
+   "word": "pas",
+   "start": 51.238,
+   "end": 51.35
+  },
+  {
+   "i": 157,
+   "word": "besoin",
+   "start": 51.35,
+   "end": 51.719
+  },
+  {
+   "i": 158,
+   "word": "d'acheter",
+   "start": 51.719,
+   "end": 52.04
+  },
+  {
+   "i": 159,
+   "word": "tout",
+   "start": 52.12,
+   "end": 52.2
+  },
+  {
+   "i": 160,
+   "word": "ce",
+   "start": 52.2,
+   "end": 52.36
+  },
+  {
+   "i": 161,
+   "word": "qui",
+   "start": 52.36,
+   "end": 52.521
+  },
+  {
+   "i": 162,
+   "word": "porte",
+   "start": 52.521,
+   "end": 52.777
+  },
+  {
+   "i": 163,
+   "word": "une",
+   "start": 52.777,
+   "end": 52.825
+  },
+  {
+   "i": 164,
+   "word": "étiquette",
+   "start": 52.857,
+   "end": 53.258
+  },
+  {
+   "i": 165,
+   "word": "sportive",
+   "start": 53.258,
+   "end": 53.803
+  },
+  {
+   "i": 166,
+   "word": "pour",
+   "start": 53.803,
+   "end": 53.916
+  },
+  {
+   "i": 167,
+   "word": "bien",
+   "start": 53.964,
+   "end": 54.156
+  },
+  {
+   "i": 168,
+   "word": "manger.",
+   "start": 54.156,
+   "end": 54.413
+  },
+  {
+   "i": 169,
+   "word": "Apprends",
+   "start": 55.183,
+   "end": 55.505
+  },
+  {
+   "i": 170,
+   "word": "à",
+   "start": 55.505,
+   "end": 55.569
+  },
+  {
+   "i": 171,
+   "word": "lire",
+   "start": 55.569,
+   "end": 55.81
+  },
+  {
+   "i": 172,
+   "word": "ce",
+   "start": 55.81,
+   "end": 55.971
+  },
+  {
+   "i": 173,
+   "word": "que",
+   "start": 55.971,
+   "end": 56.051
+  },
+  {
+   "i": 174,
+   "word": "tu",
+   "start": 56.083,
+   "end": 56.228
+  },
+  {
+   "i": 175,
+   "word": "achètes,",
+   "start": 56.228,
+   "end": 56.726
+  },
+  {
+   "i": 176,
+   "word": "pas",
+   "start": 57.015,
+   "end": 57.128
+  },
+  {
+   "i": 177,
+   "word": "seulement",
+   "start": 57.128,
+   "end": 57.497
+  },
+  {
+   "i": 178,
+   "word": "ce",
+   "start": 57.497,
+   "end": 57.658
+  },
+  {
+   "i": 179,
+   "word": "qu'on",
+   "start": 57.658,
+   "end": 57.818
+  },
+  {
+   "i": 180,
+   "word": "te",
+   "start": 57.818,
+   "end": 57.899
+  },
+  {
+   "i": 181,
+   "word": "promet",
+   "start": 57.899,
+   "end": 58.22
+  },
+  {
+   "i": 182,
+   "word": "sur",
+   "start": 58.22,
+   "end": 58.365
+  },
+  {
+   "i": 183,
+   "word": "l'emballage.",
+   "start": 58.365,
+   "end": 58.831
+  },
+  {
+   "i": 184,
+   "word": "Abonne-toi",
+   "start": 59.763,
+   "end": 60.148
+  },
+  {
+   "i": 185,
+   "word": "pour",
+   "start": 60.148,
+   "end": 60.325
+  },
+  {
+   "i": 186,
+   "word": "apprendre",
+   "start": 60.325,
+   "end": 60.646
+  },
+  {
+   "i": 187,
+   "word": "à",
+   "start": 60.646,
+   "end": 60.743
+  },
+  {
+   "i": 188,
+   "word": "mieux",
+   "start": 60.743,
+   "end": 60.904
+  },
+  {
+   "i": 189,
+   "word": "manger",
+   "start": 60.904,
+   "end": 61.386
+  },
+  {
+   "i": 190,
+   "word": "et",
+   "start": 61.434,
+   "end": 61.45
+  },
+  {
+   "i": 191,
+   "word": "à",
+   "start": 61.45,
+   "end": 61.594
+  },
+  {
+   "i": 192,
+   "word": "faire",
+   "start": 61.594,
+   "end": 61.739
+  },
+  {
+   "i": 193,
+   "word": "les",
+   "start": 61.755,
+   "end": 61.916
+  },
+  {
+   "i": 194,
+   "word": "bons",
+   "start": 61.916,
+   "end": 62.077
+  },
+  {
+   "i": 195,
+   "word": "choix",
+   "start": 62.077,
+   "end": 62.205
+  },
+  {
+   "i": 196,
+   "word": "au",
+   "start": 62.253,
+   "end": 62.318
+  },
+  {
+   "i": 197,
+   "word": "quotidien.",
+   "start": 62.318,
+   "end": 62.687
+  },
+  {
+   "i": 198,
+   "word": "Allez,",
+   "start": 63.298,
+   "end": 63.523
+  },
+  {
+   "i": 199,
+   "word": "ciao !",
+   "start": 63.603,
+   "end": 64.053
+  },
+  {
+   "i": 200,
+   "word": "Retrouve-nous",
+   "start": 64.888,
+   "end": 65.37
+  },
+  {
+   "i": 201,
+   "word": "sur",
+   "start": 65.37,
+   "end": 65.499
+  },
+  {
+   "i": 202,
+   "word": "calibodi.com !",
+   "start": 65.499,
+   "end": 66.463
+  }
+ ]
+}
