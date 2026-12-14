@@ -143,8 +143,8 @@
   "word": "choisis",
   "t": 4.58,
   "dur": 0.32,
-  "heard": "choisis celui qui",
-  "ratio": 0.89
+  "heard": "tu choisis celui qui",
+  "ratio": 0.83
  },
  {
   "i": 18,
@@ -449,14 +449,14 @@
   "word": "trois",
   "t": 17.89,
   "dur": 0.24,
-  "heard": "3 choses à",
-  "ratio": 0.63
+  "heard": "3 choses",
+  "ratio": 0.67
  },
  {
   "i": 56,
   "word": "choses",
   "t": 18.13,
-  "dur": 0.26,
+  "dur": 0.19,
   "heard": "chose avec.",
   "ratio": 0.75
  },
@@ -769,8 +769,8 @@
   "word": "dans",
   "t": 30.39,
   "dur": 0.16,
-  "heard": "dans le tas.",
-  "ratio": 0.8
+  "heard": "dans le temps.",
+  "ratio": 0.71
  },
  {
   "i": 95,
@@ -887,8 +887,8 @@
  {
   "i": 109,
   "word": "liste",
-  "t": 36.01,
-  "dur": 0.4,
+  "t": 36.02,
+  "dur": 0.38,
   "heard": "liste des ingrédients.",
   "ratio": 0.59
  },
@@ -937,7 +937,7 @@
   "i": 115,
   "word": "par",
   "t": 38.09,
-  "dur": 0.13,
+  "dur": 0.14,
   "heard": "par ordre",
   "ratio": 1.0
  },
@@ -1012,8 +1012,8 @@
   "word": "ce",
   "t": 40.9,
   "dur": 0.16,
-  "heard": "ce qui compte.",
-  "ratio": 0.62
+  "heard": "ce qui",
+  "ratio": 1.0
  },
  {
   "i": 125,
@@ -1331,8 +1331,8 @@
   "word": "une",
   "t": 52.78,
   "dur": 0.05,
-  "heard": "une étiquette spécifique.",
-  "ratio": 0.71
+  "heard": "une étiquette spéciale.",
+  "ratio": 0.75
  },
  {
   "i": 164,
@@ -1377,31 +1377,31 @@
  {
   "i": 169,
   "word": "Apprends",
-  "t": 55.19,
+  "t": 55.18,
   "dur": 0.32,
-  "heard": "Apprends à lire",
-  "ratio": 0.82
+  "heard": "Apprends à",
+  "ratio": 1.0
  },
  {
   "i": 170,
   "word": "à",
   "t": 55.51,
-  "dur": 0.02,
-  "heard": "lire.",
-  "ratio": 0.89
+  "dur": 0.06,
+  "heard": "à lire.",
+  "ratio": 1.0
  },
  {
   "i": 171,
   "word": "lire",
-  "t": 55.52,
-  "dur": 0.13,
-  "heard": "lire ce que",
-  "ratio": 0.8
+  "t": 55.57,
+  "dur": 0.24,
+  "heard": "à lire ce que",
+  "ratio": 0.75
  },
  {
   "i": 172,
   "word": "ce",
-  "t": 55.65,
+  "t": 55.81,
   "dur": 0.16,
   "heard": "ce que tu veux.",
   "ratio": 0.62
@@ -1409,31 +1409,31 @@
  {
   "i": 173,
   "word": "que",
-  "t": 55.81,
-  "dur": 0.16,
+  "t": 55.97,
+  "dur": 0.08,
   "heard": "que tu as.",
   "ratio": 0.83
  },
  {
   "i": 174,
   "word": "tu",
-  "t": 55.98,
-  "dur": 0.11,
+  "t": 56.08,
+  "dur": 0.15,
   "heard": "tu achètes.",
   "ratio": 1.0
  },
  {
   "i": 175,
   "word": "achètes,",
-  "t": 56.15,
-  "dur": 0.35,
-  "heard": "gâchette.",
-  "ratio": 0.67
+  "t": 56.23,
+  "dur": 0.5,
+  "heard": "achètes.",
+  "ratio": 0.82
  },
  {
   "i": 176,
   "word": "pas",
-  "t": 56.94,
+  "t": 57.02,
   "dur": 0.11,
   "heard": "Pas seulement",
   "ratio": 1.0
@@ -1441,34 +1441,34 @@
  {
   "i": 177,
   "word": "seulement",
-  "t": 57.06,
-  "dur": 0.32,
-  "heard": "seulement ce",
-  "ratio": 1.0
+  "t": 57.13,
+  "dur": 0.37,
+  "heard": "pas seulement ce",
+  "ratio": 0.88
  },
  {
   "i": 178,
   "word": "ce",
-  "t": 57.38,
-  "dur": 0.13,
-  "heard": "ce qu'on te",
-  "ratio": 0.86
+  "t": 57.5,
+  "dur": 0.16,
+  "heard": "ce compteur.",
+  "ratio": 0.38
  },
  {
   "i": 179,
   "word": "qu'on",
-  "t": 57.51,
+  "t": 57.66,
   "dur": 0.16,
-  "heard": "compte pas.",
-  "ratio": 0.4,
+  "heard": "compte.",
+  "ratio": 0.5,
   "flag": "ECART",
   "eli": true,
-  "heard_wide": "ce qu'on te parle."
+  "heard_wide": "ce qu'on te"
  },
  {
   "i": 180,
   "word": "te",
-  "t": 57.67,
+  "t": 57.82,
   "dur": 0.08,
   "heard": "te promets.",
   "ratio": 0.94
@@ -1476,7 +1476,7 @@
  {
   "i": 181,
   "word": "promet",
-  "t": 57.75,
+  "t": 57.9,
   "dur": 0.32,
   "heard": "promet sur le",
   "ratio": 0.9
@@ -1484,72 +1484,72 @@
  {
   "i": 182,
   "word": "sur",
-  "t": 58.07,
-  "dur": 0.13,
+  "t": 58.22,
+  "dur": 0.15,
   "heard": "sur l'emballage.",
   "ratio": 1.0
  },
  {
   "i": 183,
   "word": "l'emballage.",
-  "t": 58.2,
-  "dur": 0.39,
+  "t": 58.37,
+  "dur": 0.47,
   "heard": "l'emballage. Abonne-toi pour",
   "ratio": 0.9
  },
  {
   "i": 184,
   "word": "Abonne-toi",
-  "t": 59.46,
-  "dur": 0.47,
+  "t": 59.76,
+  "dur": 0.39,
   "heard": "Abonne-toi pour apprendre",
   "ratio": 0.74
  },
  {
   "i": 185,
   "word": "pour",
-  "t": 59.93,
+  "t": 60.15,
   "dur": 0.18,
-  "heard": "pour apprendre à",
-  "ratio": 0.96
+  "heard": "pour apprendre.",
+  "ratio": 1.0
  },
  {
   "i": 186,
   "word": "apprendre",
-  "t": 60.11,
+  "t": 60.33,
   "dur": 0.32,
-  "heard": "prendre un bain.",
-  "ratio": 0.7
+  "heard": "apprendre à mieux",
+  "ratio": 0.8
  },
  {
   "i": 187,
   "word": "à",
-  "t": 60.43,
-  "dur": 0.02,
-  "heard": "mémorable.",
-  "ratio": 0.27
+  "t": 60.65,
+  "dur": 0.1,
+  "heard": "mieux.",
+  "ratio": 0.91
  },
  {
   "i": 188,
   "word": "mieux",
-  "t": 60.45,
-  "dur": 0.21,
+  "t": 60.74,
+  "dur": 0.16,
   "heard": "mieux manger.",
   "ratio": 1.0
  },
  {
   "i": 189,
   "word": "manger",
-  "t": 60.66,
-  "dur": 0.29,
-  "heard": "manger et à",
-  "ratio": 0.94
+  "t": 60.9,
+  "dur": 0.48,
+  "heard": "manger et à boire.",
+  "ratio": 0.73
  },
  {
   "i": 190,
   "word": "et",
-  "t": 61.16,
-  "dur": 0.08,
+  "t": 61.43,
+  "dur": 0.02,
   "heard": "Il a fait",
   "ratio": 0.2,
   "flag": "COURT"
@@ -1557,101 +1557,100 @@
  {
   "i": 191,
   "word": "à",
-  "t": 61.24,
-  "dur": 0.06,
-  "heard": "faire les choses.",
-  "ratio": 0.5
+  "t": 61.45,
+  "dur": 0.14,
+  "heard": "faire le.",
+  "ratio": 0.77
  },
  {
   "i": 192,
   "word": "faire",
-  "t": 61.3,
-  "dur": 0.23,
-  "heard": "faire les bons choix.",
-  "ratio": 0.64
+  "t": 61.59,
+  "dur": 0.14,
+  "heard": "faire les bons.",
+  "ratio": 0.8
  },
  {
   "i": 193,
   "word": "les",
-  "t": 61.54,
-  "dur": 0.08,
-  "heard": "bons choix.",
-  "ratio": 0.5,
-  "flag": "COURT"
+  "t": 61.76,
+  "dur": 0.16,
+  "heard": "les bons choix.",
+  "ratio": 0.74
  },
  {
   "i": 194,
   "word": "bons",
-  "t": 61.62,
+  "t": 61.92,
   "dur": 0.16,
-  "heard": "Bon choix ou quoi?",
-  "ratio": 0.7
+  "heard": "bon choix.",
+  "ratio": 0.94
  },
  {
   "i": 195,
   "word": "choix",
-  "t": 61.79,
-  "dur": 0.26,
-  "heard": "soi ou que.",
-  "ratio": 0.4,
+  "t": 62.08,
+  "dur": 0.13,
+  "heard": "chauffe-eau.",
+  "ratio": 0.47,
   "flag": null,
-  "heard_wide": "Bon choix ou que"
+  "heard_wide": "bon choix ou quoi."
  },
  {
   "i": 196,
   "word": "au",
-  "t": 62.05,
+  "t": 62.25,
   "dur": 0.06,
-  "heard": "quotidien.",
-  "ratio": 0.9
+  "heard": "au quotidien.",
+  "ratio": 1.0
  },
  {
   "i": 197,
   "word": "quotidien.",
-  "t": 62.11,
+  "t": 62.32,
   "dur": 0.37,
   "heard": "Allez!",
   "ratio": 0.53,
-  "flag": "ECART",
-  "heard_wide": "Allez!"
+  "flag": null,
+  "heard_wide": "au quotidien. Allez"
  },
  {
   "i": 198,
   "word": "Allez,",
-  "t": 63.09,
-  "dur": 0.14,
+  "t": 63.3,
+  "dur": 0.23,
   "heard": "Allez, ciao!",
   "ratio": 1.0
  },
  {
   "i": 199,
   "word": "ciao !",
-  "t": 63.48,
-  "dur": 0.37,
-  "heard": "Ciao, retrouve-nous sur",
+  "t": 63.6,
+  "dur": 0.45,
+  "heard": "Ciao Retrouve-nous sur",
   "ratio": 0.91
  },
  {
   "i": 200,
   "word": "Retrouve-nous",
-  "t": 64.69,
-  "dur": 0.4,
+  "t": 64.89,
+  "dur": 0.48,
   "heard": "Retrouve-nous sur",
   "ratio": 1.0
  },
  {
   "i": 201,
   "word": "sur",
-  "t": 65.09,
-  "dur": 0.14,
+  "t": 65.37,
+  "dur": 0.13,
   "heard": "sur Calibody.com.",
   "ratio": 0.93
  },
  {
   "i": 202,
   "word": "calibodi.com !",
-  "t": 65.31,
-  "dur": 0.97,
+  "t": 65.5,
+  "dur": 0.96,
   "heard": "calibody.com.",
   "ratio": 0.91
  }
