@@ -1,0 +1,69 @@
+{
+ "voice": "fr-FR-Chirp3-HD-Iapetus",
+ "rate": 1.0,
+ "lead": 0.15,
+ "max_gap": 0.5,
+ "sentences": [
+  {
+   "id": "s01",
+   "text": "Tu as commencé à reprendre le sport, tu fais tes séances régulièrement et puis arrive un jour où tu es fatigué, tu as beaucoup de choses à faire et tu décides de ne pas t'entraîner.",
+   "pause": 0.6
+  },
+  {
+   "id": "s02",
+   "text": "Mais toute la journée, tu culpabilises.",
+   "pause": 0.6
+  },
+  {
+   "id": "s03",
+   "text": "Tu te dis que tu vas perdre tes progrès, que tu n'es pas assez motivé et que tu aurais dû trouver le temps.",
+   "pause": 0.6
+  },
+  {
+   "id": "s04",
+   "text": "Mais tu sais quoi ? Tu fais fausse route.",
+   "pause": 0.6
+  },
+  {
+   "id": "s05",
+   "text": "Voici trois choses à comprendre.",
+   "pause": 0.6
+  },
+  {
+   "id": "s06",
+   "text": "Premièrement, tes muscles ne se développent pas uniquement pendant tes séances. Ton corps a aussi besoin de temps pour récupérer et s'adapter à l'entraînement.",
+   "pause": 0.6
+  },
+  {
+   "id": "s07",
+   "text": "Deuxièmement, ne confonds pas repos et immobilité. Si tu en as envie et que tu te sens bien, une petite marche ou quelques mouvements doux peuvent suffire.",
+   "pause": 0.6
+  },
+  {
+   "id": "s08",
+   "text": "Troisièmement, organise tes séances à l'avance avec des jours sans renforcement musculaire. Tu peux ainsi éviter de solliciter intensément les mêmes muscles tous les jours.",
+   "pause": 0.6
+  },
+  {
+   "id": "s09",
+   "text": "Et retiens bien : manquer une séance ne signifie pas manquer ton objectif.",
+   "pause": 0.6
+  },
+  {
+   "id": "s10",
+   "text": "La régularité, ce n'est pas s'entraîner tous les jours. C'est savoir continuer sur la durée sans épuiser son corps.",
+   "pause": 0.6
+  },
+  {
+   "id": "s11",
+   "text": "Abonne-toi pour progresser intelligemment, sans te détruire à l'entraînement. Allez, ciao !",
+   "pause": 0.6
+  },
+  {
+   "id": "s12",
+   "text": "Retrouve-nous sur calibodi.com !",
+   "pause": 0.6,
+   "say": "Retrouve-nous sur CaliBodi point com !"
+  }
+ ]
+}

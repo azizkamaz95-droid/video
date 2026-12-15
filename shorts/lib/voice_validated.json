@@ -458,6 +458,11 @@
    "mode": "ipa",
    "value": "daʃte",
    "auto": true
+  },
+  "l'avance": {
+   "mode": "ipa",
+   "value": "lavɑ̃s",
+   "auto": true
   }
  }
 }
