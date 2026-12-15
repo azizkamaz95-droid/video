@@ -1,981 +1,976 @@
 {
- "duration": 64.182,
+ "duration": 65.702,
  "words": [
   {
    "word": "T'as",
-   "start": 0.176,
-   "end": 0.256
+   "start": 0.096,
+   "end": 0.224
   },
   {
    "word": "commencé",
    "start": 0.256,
-   "end": 0.674
-  },
-  {
-   "word": "à",
-   "start": 0.674,
    "end": 0.738
   },
   {
+   "word": "à",
+   "start": 0.754,
+   "end": 0.77
+  },
+  {
    "word": "reprendre",
-   "start": 0.738,
-   "end": 1.059
+   "start": 0.77,
+   "end": 1.156
   },
   {
    "word": "le",
-   "start": 1.059,
-   "end": 1.172
+   "start": 1.156,
+   "end": 1.3
   },
   {
    "word": "sport,",
-   "start": 1.172,
-   "end": 1.429
+   "start": 1.3,
+   "end": 1.59
   },
   {
    "word": "tu",
-   "start": 1.541,
-   "end": 1.67
+   "start": 2.023,
+   "end": 2.184
   },
   {
    "word": "fais",
-   "start": 1.702,
-   "end": 1.782
+   "start": 2.184,
+   "end": 2.344
   },
   {
    "word": "tes",
-   "start": 1.862,
-   "end": 1.943
+   "start": 2.344,
+   "end": 2.457
   },
   {
    "word": "séances",
-   "start": 1.943,
-   "end": 2.264
+   "start": 2.457,
+   "end": 2.826
   },
   {
    "word": "régulièrement,",
-   "start": 2.264,
-   "end": 2.794
+   "start": 2.826,
+   "end": 3.469
   },
   {
    "word": "et",
-   "start": 3.163,
-   "end": 3.227
+   "start": 3.806,
+   "end": 3.87
   },
   {
    "word": "puis",
-   "start": 3.227,
-   "end": 3.404
+   "start": 3.87,
+   "end": 3.999
   },
   {
    "word": "arrive",
-   "start": 3.404,
-   "end": 3.597
+   "start": 4.047,
+   "end": 4.288
   },
   {
    "word": "un",
-   "start": 3.645,
-   "end": 3.709
+   "start": 4.288,
+   "end": 4.432
   },
   {
    "word": "jour",
-   "start": 3.709,
-   "end": 3.934
+   "start": 4.432,
+   "end": 4.577
   },
   {
    "word": "où",
-   "start": 3.966,
-   "end": 4.03
+   "start": 4.85,
+   "end": 4.914
   },
   {
    "word": "t'es",
-   "start": 4.11,
-   "end": 4.191
+   "start": 4.914,
+   "end": 5.075
   },
   {
    "word": "fatigué,",
-   "start": 4.191,
-   "end": 4.64
+   "start": 5.075,
+   "end": 5.524
   },
   {
-   "word": "tu",
-   "start": 4.672,
-   "end": 4.849
-  },
-  {
-   "word": "as",
-   "start": 4.849,
-   "end": 4.913
+   "word": "t'as",
+   "start": 5.797,
+   "end": 5.926
   },
   {
    "word": "beaucoup",
-   "start": 4.913,
-   "end": 5.154
+   "start": 5.958,
+   "end": 6.199
   },
   {
    "word": "de",
-   "start": 5.154,
-   "end": 5.235
+   "start": 6.199,
+   "end": 6.279
   },
   {
    "word": "choses",
-   "start": 5.235,
-   "end": 5.331
+   "start": 6.279,
+   "end": 6.456
   },
   {
    "word": "à",
-   "start": 5.331,
-   "end": 5.395
+   "start": 6.456,
+   "end": 6.52
   },
   {
-   "word": "faire",
-   "start": 5.475,
-   "end": 5.7
+   "word": "faire,",
+   "start": 6.52,
+   "end": 6.729
   },
   {
    "word": "et",
-   "start": 5.813,
-   "end": 5.877
+   "start": 7.179,
+   "end": 7.243
   },
   {
    "word": "tu",
-   "start": 5.877,
-   "end": 6.037
+   "start": 7.323,
+   "end": 7.404
   },
   {
    "word": "décides",
-   "start": 6.037,
-   "end": 6.359
+   "start": 7.404,
+   "end": 7.805
   },
   {
    "word": "de",
-   "start": 6.359,
-   "end": 6.439
+   "start": 7.805,
+   "end": 7.885
   },
   {
    "word": "ne",
-   "start": 6.439,
-   "end": 6.519
+   "start": 7.885,
+   "end": 7.966
   },
   {
    "word": "pas",
-   "start": 6.519,
-   "end": 6.68
+   "start": 7.966,
+   "end": 8.126
   },
   {
    "word": "t'entraîner.",
-   "start": 6.68,
-   "end": 7.049
+   "start": 8.126,
+   "end": 8.496
   },
   {
    "word": "Mais",
-   "start": 7.804,
-   "end": 7.884
+   "start": 9.331,
+   "end": 9.411
   },
   {
    "word": "toute",
-   "start": 7.884,
-   "end": 8.125
+   "start": 9.411,
+   "end": 9.652
   },
   {
    "word": "la",
-   "start": 8.125,
-   "end": 8.205
+   "start": 9.652,
+   "end": 9.732
   },
   {
    "word": "journée",
-   "start": 8.205,
-   "end": 8.446
+   "start": 9.732,
+   "end": 9.973
   },
   {
    "word": "tu",
-   "start": 8.478,
-   "end": 8.607
+   "start": 10.005,
+   "end": 10.134
   },
   {
    "word": "culpabilises.",
-   "start": 8.607,
-   "end": 9.201
+   "start": 10.134,
+   "end": 10.728
   },
   {
    "word": "Tu",
-   "start": 9.891,
-   "end": 10.052
+   "start": 11.419,
+   "end": 11.579
   },
   {
    "word": "te",
-   "start": 10.052,
-   "end": 10.132
+   "start": 11.579,
+   "end": 11.66
   },
   {
    "word": "dis",
-   "start": 10.132,
-   "end": 10.293
+   "start": 11.66,
+   "end": 11.82
   },
   {
    "word": "que",
-   "start": 10.293,
-   "end": 10.373
+   "start": 11.82,
+   "end": 11.901
   },
   {
    "word": "tu",
-   "start": 10.373,
-   "end": 10.486
+   "start": 11.901,
+   "end": 12.013
   },
   {
    "word": "vas",
-   "start": 10.486,
-   "end": 10.694
+   "start": 12.013,
+   "end": 12.222
   },
   {
    "word": "perdre",
-   "start": 10.694,
-   "end": 10.999
+   "start": 12.222,
+   "end": 12.527
   },
   {
    "word": "tes",
-   "start": 11.015,
-   "end": 11.176
+   "start": 12.543,
+   "end": 12.704
   },
   {
    "word": "progrès,",
-   "start": 11.176,
-   "end": 11.465
+   "start": 12.704,
+   "end": 12.993
   },
   {
    "word": "que",
-   "start": 11.818,
-   "end": 11.899
+   "start": 13.346,
+   "end": 13.426
   },
   {
    "word": "tu",
-   "start": 11.899,
-   "end": 11.995
+   "start": 13.426,
+   "end": 13.523
   },
   {
    "word": "n'es",
-   "start": 11.995,
-   "end": 12.14
+   "start": 13.523,
+   "end": 13.667
   },
   {
    "word": "pas",
-   "start": 12.14,
-   "end": 12.236
+   "start": 13.667,
+   "end": 13.764
   },
   {
    "word": "assez",
-   "start": 12.236,
-   "end": 12.493
+   "start": 13.764,
+   "end": 14.021
   },
   {
-   "word": "motivé",
-   "start": 12.493,
-   "end": 12.942
+   "word": "motivé,",
+   "start": 14.021,
+   "end": 14.438
   },
   {
    "word": "et",
-   "start": 13.36,
-   "end": 13.392
+   "start": 14.888,
+   "end": 14.92
   },
   {
    "word": "que",
-   "start": 13.424,
-   "end": 13.505
+   "start": 14.952,
+   "end": 15.032
   },
   {
    "word": "t'aurais",
-   "start": 13.505,
-   "end": 13.697
+   "start": 15.032,
+   "end": 15.225
   },
   {
    "word": "dû",
-   "start": 13.697,
-   "end": 13.826
+   "start": 15.225,
+   "end": 15.354
   },
   {
    "word": "trouver",
-   "start": 13.826,
-   "end": 14.147
+   "start": 15.354,
+   "end": 15.675
   },
   {
    "word": "le",
-   "start": 14.147,
-   "end": 14.307
+   "start": 15.675,
+   "end": 15.835
   },
   {
    "word": "temps.",
-   "start": 14.307,
-   "end": 14.356
+   "start": 15.835,
+   "end": 15.884
   },
   {
    "word": "Mais",
-   "start": 15.191,
-   "end": 15.351
+   "start": 16.719,
+   "end": 16.879
   },
   {
    "word": "tu",
-   "start": 15.351,
-   "end": 15.432
+   "start": 16.879,
+   "end": 16.96
   },
   {
    "word": "sais",
-   "start": 15.432,
-   "end": 15.592
+   "start": 16.96,
+   "end": 17.12
   },
   {
    "word": "quoi?",
-   "start": 15.592,
-   "end": 15.801
+   "start": 17.12,
+   "end": 17.329
   },
   {
    "word": "Tu",
-   "start": 16.395,
-   "end": 16.475
+   "start": 17.923,
+   "end": 18.004
   },
   {
    "word": "fais",
-   "start": 16.475,
-   "end": 16.636
+   "start": 18.004,
+   "end": 18.164
   },
   {
    "word": "fausse",
-   "start": 16.636,
-   "end": 16.909
+   "start": 18.164,
+   "end": 18.437
   },
   {
    "word": "route!",
-   "start": 16.909,
-   "end": 17.166
+   "start": 18.437,
+   "end": 18.694
   },
   {
    "word": "Voici",
-   "start": 18.001,
-   "end": 18.322
+   "start": 19.529,
+   "end": 19.851
   },
   {
    "word": "3",
-   "start": 18.322,
-   "end": 18.515
+   "start": 19.851,
+   "end": 20.043
   },
   {
    "word": "choses",
-   "start": 18.515,
-   "end": 18.82
+   "start": 20.043,
+   "end": 20.348
   },
   {
    "word": "à",
-   "start": 18.82,
-   "end": 18.884
+   "start": 20.348,
+   "end": 20.413
   },
   {
    "word": "comprendre.",
-   "start": 18.884,
-   "end": 19.253
+   "start": 20.413,
+   "end": 20.782
   },
   {
    "word": "Premièrement,",
-   "start": 20.088,
-   "end": 20.618
+   "start": 21.617,
+   "end": 22.147
   },
   {
    "word": "tes",
-   "start": 20.65,
-   "end": 20.811
+   "start": 22.179,
+   "end": 22.34
   },
   {
    "word": "muscles",
-   "start": 20.811,
-   "end": 21.148
+   "start": 22.34,
+   "end": 22.677
   },
   {
    "word": "ne",
-   "start": 21.148,
-   "end": 21.293
+   "start": 22.677,
+   "end": 22.822
   },
   {
    "word": "se",
-   "start": 21.293,
-   "end": 21.453
+   "start": 22.822,
+   "end": 22.982
   },
   {
    "word": "développent",
-   "start": 21.453,
-   "end": 21.791
+   "start": 22.982,
+   "end": 23.32
   },
   {
    "word": "pas",
-   "start": 21.855,
-   "end": 22.031
+   "start": 23.384,
+   "end": 23.561
   },
   {
    "word": "uniquement",
-   "start": 22.031,
-   "end": 22.417
+   "start": 23.561,
+   "end": 23.946
   },
   {
    "word": "pendant",
-   "start": 22.417,
-   "end": 22.738
+   "start": 23.946,
+   "end": 24.267
   },
   {
    "word": "tes",
-   "start": 22.738,
-   "end": 22.818
+   "start": 24.267,
+   "end": 24.348
   },
   {
    "word": "séances.",
-   "start": 22.818,
-   "end": 23.268
+   "start": 24.348,
+   "end": 24.797
   },
   {
    "word": "Ton",
-   "start": 23.782,
-   "end": 23.942
+   "start": 25.311,
+   "end": 25.472
   },
   {
    "word": "corps",
-   "start": 23.942,
-   "end": 24.151
+   "start": 25.472,
+   "end": 25.681
   },
   {
    "word": "a",
-   "start": 24.199,
-   "end": 24.36
+   "start": 25.729,
+   "end": 25.889
   },
   {
    "word": "aussi",
-   "start": 24.36,
-   "end": 24.585
+   "start": 25.889,
+   "end": 26.114
   },
   {
    "word": "besoin",
-   "start": 24.585,
-   "end": 24.906
+   "start": 26.114,
+   "end": 26.436
   },
   {
    "word": "de",
-   "start": 24.906,
-   "end": 25.067
+   "start": 26.436,
+   "end": 26.596
   },
   {
    "word": "temps",
-   "start": 25.067,
-   "end": 25.307
+   "start": 26.596,
+   "end": 26.837
   },
   {
    "word": "pour",
-   "start": 25.307,
-   "end": 25.468
+   "start": 26.837,
+   "end": 26.998
   },
   {
    "word": "récupérer",
-   "start": 25.468,
-   "end": 26.03
+   "start": 26.998,
+   "end": 27.56
   },
   {
    "word": "et",
-   "start": 26.207,
-   "end": 26.223
+   "start": 27.736,
+   "end": 27.753
   },
   {
    "word": "s'adapter",
-   "start": 26.223,
-   "end": 26.849
+   "start": 27.753,
+   "end": 28.379
   },
   {
    "word": "à",
-   "start": 26.849,
-   "end": 26.865
+   "start": 28.379,
+   "end": 28.395
   },
   {
    "word": "l'entraînement.",
-   "start": 26.865,
-   "end": 27.347
+   "start": 28.395,
+   "end": 28.877
   },
   {
    "word": "Deuxièmement,",
-   "start": 27.957,
-   "end": 28.406
+   "start": 29.487,
+   "end": 29.936
   },
   {
    "word": "ne",
-   "start": 28.839,
-   "end": 28.919
+   "start": 30.369,
+   "end": 30.449
   },
   {
    "word": "confonds",
-   "start": 28.919,
-   "end": 29.24
+   "start": 30.449,
+   "end": 30.77
   },
   {
    "word": "pas",
-   "start": 29.32,
-   "end": 29.481
+   "start": 30.85,
+   "end": 31.011
   },
   {
    "word": "repos",
-   "start": 29.481,
-   "end": 29.834
+   "start": 31.011,
+   "end": 31.348
   },
   {
    "word": "et",
-   "start": 29.834,
-   "end": 29.898
+   "start": 31.348,
+   "end": 31.38
   },
   {
    "word": "immobilité.",
-   "start": 29.898,
-   "end": 30.492
+   "start": 31.428,
+   "end": 32.022
   },
   {
    "word": "Si",
-   "start": 31.166,
-   "end": 31.326
+   "start": 32.696,
+   "end": 32.776
   },
   {
    "word": "tu",
-   "start": 31.326,
-   "end": 31.519
+   "start": 32.856,
+   "end": 33.049
   },
   {
    "word": "en",
-   "start": 31.519,
-   "end": 31.551
+   "start": 33.049,
+   "end": 33.113
   },
   {
    "word": "as",
-   "start": 31.583,
-   "end": 31.663
+   "start": 33.113,
+   "end": 33.193
   },
   {
    "word": "envie",
-   "start": 31.663,
-   "end": 31.904
+   "start": 33.193,
+   "end": 33.45
   },
   {
    "word": "et",
-   "start": 31.904,
-   "end": 32.0
+   "start": 33.45,
+   "end": 33.498
   },
   {
    "word": "que",
-   "start": 32.048,
-   "end": 32.128
+   "start": 33.498,
+   "end": 33.658
   },
   {
    "word": "tu",
-   "start": 32.128,
-   "end": 32.209
+   "start": 33.658,
+   "end": 33.739
   },
   {
    "word": "te",
-   "start": 32.289,
-   "end": 32.369
+   "start": 33.739,
+   "end": 33.899
   },
   {
    "word": "sens",
-   "start": 32.369,
-   "end": 32.546
+   "start": 33.899,
+   "end": 34.059
   },
   {
    "word": "bien,",
-   "start": 32.61,
-   "end": 32.738
+   "start": 34.059,
+   "end": 34.268
   },
   {
    "word": "une",
-   "start": 33.107,
-   "end": 33.155
+   "start": 34.637,
+   "end": 34.685
   },
   {
    "word": "petite",
-   "start": 33.251,
-   "end": 33.572
+   "start": 34.781,
+   "end": 35.102
   },
   {
    "word": "marche",
-   "start": 33.572,
-   "end": 33.829
+   "start": 35.102,
+   "end": 35.359
   },
   {
    "word": "ou",
-   "start": 33.829,
-   "end": 33.974
+   "start": 35.359,
+   "end": 35.423
   },
   {
    "word": "quelques",
-   "start": 33.974,
-   "end": 34.246
+   "start": 35.504,
+   "end": 35.776
   },
   {
    "word": "mouvements",
-   "start": 34.246,
-   "end": 34.615
+   "start": 35.776,
+   "end": 36.145
   },
   {
    "word": "doux",
-   "start": 34.696,
-   "end": 34.856
+   "start": 36.226,
+   "end": 36.386
   },
   {
    "word": "peuvent",
-   "start": 34.856,
-   "end": 35.016
+   "start": 36.386,
+   "end": 36.546
   },
   {
    "word": "suffire.",
-   "start": 35.016,
-   "end": 35.385
+   "start": 36.546,
+   "end": 36.915
   },
   {
    "word": "Troisièmement,",
-   "start": 36.14,
-   "end": 36.669
+   "start": 37.67,
+   "end": 38.199
   },
   {
    "word": "organise",
-   "start": 37.199,
-   "end": 37.728
+   "start": 38.729,
+   "end": 39.194
   },
   {
    "word": "tes",
-   "start": 37.744,
-   "end": 37.824
+   "start": 39.194,
+   "end": 39.354
   },
   {
    "word": "séances",
-   "start": 37.824,
-   "end": 38.225
+   "start": 39.354,
+   "end": 39.755
   },
   {
    "word": "à",
-   "start": 38.225,
-   "end": 38.241
+   "start": 39.755,
+   "end": 39.771
   },
   {
    "word": "l'avance",
-   "start": 38.241,
-   "end": 38.643
+   "start": 39.771,
+   "end": 40.173
   },
   {
    "word": "avec",
-   "start": 38.643,
-   "end": 38.867
+   "start": 40.173,
+   "end": 40.333
   },
   {
    "word": "des",
-   "start": 38.867,
-   "end": 39.028
+   "start": 40.397,
+   "end": 40.558
   },
   {
    "word": "jours",
-   "start": 39.028,
-   "end": 39.22
+   "start": 40.558,
+   "end": 40.782
   },
   {
    "word": "sans",
-   "start": 39.268,
-   "end": 39.381
+   "start": 40.798,
+   "end": 40.911
   },
   {
    "word": "renforcement",
-   "start": 39.381,
-   "end": 39.91
+   "start": 40.911,
+   "end": 41.392
   },
   {
    "word": "musculaire.",
-   "start": 39.91,
-   "end": 40.359
+   "start": 41.392,
+   "end": 41.889
   },
   {
    "word": "Tu",
-   "start": 40.873,
-   "end": 41.033
+   "start": 42.403,
+   "end": 42.563
   },
   {
    "word": "peux",
-   "start": 41.033,
-   "end": 41.13
+   "start": 42.563,
+   "end": 42.66
   },
   {
    "word": "ainsi",
-   "start": 41.13,
-   "end": 41.45
+   "start": 42.66,
+   "end": 42.98
   },
   {
    "word": "éviter",
-   "start": 41.45,
-   "end": 41.755
+   "start": 42.98,
+   "end": 43.285
   },
   {
    "word": "de",
-   "start": 41.755,
-   "end": 41.868
+   "start": 43.285,
+   "end": 43.446
   },
   {
    "word": "solliciter",
-   "start": 41.916,
-   "end": 42.445
+   "start": 43.446,
+   "end": 43.975
   },
   {
    "word": "intensément",
-   "start": 42.493,
-   "end": 43.039
+   "start": 44.023,
+   "end": 44.569
   },
   {
    "word": "les",
-   "start": 43.039,
-   "end": 43.151
+   "start": 44.569,
+   "end": 44.649
   },
   {
    "word": "mêmes",
-   "start": 43.151,
-   "end": 43.344
+   "start": 44.649,
+   "end": 44.874
   },
   {
    "word": "muscles",
-   "start": 43.44,
-   "end": 43.729
+   "start": 44.97,
+   "end": 45.291
   },
   {
    "word": "tous",
-   "start": 43.761,
-   "end": 43.873
+   "start": 45.291,
+   "end": 45.371
   },
   {
    "word": "les",
-   "start": 43.873,
-   "end": 44.002
+   "start": 45.371,
+   "end": 45.532
   },
   {
    "word": "jours.",
-   "start": 44.002,
-   "end": 44.21
+   "start": 45.532,
+   "end": 45.66
   },
   {
    "word": "Et",
-   "start": 44.98,
-   "end": 45.045
+   "start": 46.43,
+   "end": 46.494
   },
   {
    "word": "retiens",
-   "start": 45.045,
-   "end": 45.365
+   "start": 46.526,
+   "end": 46.895
   },
   {
    "word": "bien:",
-   "start": 45.365,
-   "end": 45.574
+   "start": 46.895,
+   "end": 47.104
   },
   {
    "word": "manquer",
-   "start": 46.168,
-   "end": 46.505
+   "start": 47.698,
+   "end": 48.035
   },
   {
    "word": "une",
-   "start": 46.505,
-   "end": 46.649
+   "start": 48.035,
+   "end": 48.179
   },
   {
    "word": "séance",
-   "start": 46.649,
-   "end": 47.146
+   "start": 48.179,
+   "end": 48.676
   },
   {
    "word": "ne",
-   "start": 47.371,
-   "end": 47.483
+   "start": 48.901,
+   "end": 48.981
   },
   {
    "word": "signifie",
-   "start": 47.483,
-   "end": 47.933
+   "start": 49.013,
+   "end": 49.463
   },
   {
    "word": "pas",
-   "start": 47.933,
-   "end": 48.093
+   "start": 49.463,
+   "end": 49.623
   },
   {
    "word": "manquer",
-   "start": 48.093,
-   "end": 48.414
+   "start": 49.623,
+   "end": 49.944
   },
   {
    "word": "ton",
-   "start": 48.414,
-   "end": 48.59
+   "start": 49.944,
+   "end": 50.104
   },
   {
    "word": "objectif.",
-   "start": 48.59,
-   "end": 49.168
+   "start": 50.12,
+   "end": 50.634
   },
   {
    "word": "La",
-   "start": 50.018,
-   "end": 50.131
+   "start": 51.484,
+   "end": 51.629
   },
   {
    "word": "régularité,",
-   "start": 50.131,
-   "end": 50.885
+   "start": 51.629,
+   "end": 52.351
   },
   {
    "word": "ce",
-   "start": 51.302,
-   "end": 51.398
+   "start": 52.832,
+   "end": 52.928
   },
   {
    "word": "n'est",
-   "start": 51.398,
-   "end": 51.543
+   "start": 52.928,
+   "end": 53.073
   },
   {
    "word": "pas",
-   "start": 51.543,
-   "end": 51.623
+   "start": 53.073,
+   "end": 53.137
   },
   {
    "word": "s'entraîner",
-   "start": 51.639,
-   "end": 52.024
+   "start": 53.137,
+   "end": 53.554
   },
   {
    "word": "tous",
-   "start": 52.104,
-   "end": 52.201
+   "start": 53.634,
+   "end": 53.715
   },
   {
    "word": "les",
-   "start": 52.201,
-   "end": 52.345
+   "start": 53.715,
+   "end": 53.875
   },
   {
    "word": "jours.",
-   "start": 52.345,
-   "end": 52.473
+   "start": 53.875,
+   "end": 54.003
   },
   {
    "word": "C'est",
-   "start": 53.067,
-   "end": 53.179
+   "start": 54.597,
+   "end": 54.709
   },
   {
    "word": "savoir",
-   "start": 53.179,
-   "end": 53.532
+   "start": 54.709,
+   "end": 55.062
   },
   {
    "word": "continuer",
-   "start": 53.548,
-   "end": 54.03
+   "start": 55.078,
+   "end": 55.56
   },
   {
    "word": "sur",
-   "start": 54.03,
-   "end": 54.206
+   "start": 55.56,
+   "end": 55.72
   },
   {
    "word": "la",
-   "start": 54.206,
-   "end": 54.351
+   "start": 55.72,
+   "end": 55.881
   },
   {
    "word": "durée",
-   "start": 54.351,
-   "end": 54.704
+   "start": 55.881,
+   "end": 56.201
   },
   {
    "word": "sans",
-   "start": 54.704,
-   "end": 55.008
+   "start": 56.201,
+   "end": 56.522
   },
   {
    "word": "épuiser",
-   "start": 55.008,
-   "end": 55.394
+   "start": 56.538,
+   "end": 56.924
   },
   {
    "word": "son",
-   "start": 55.394,
-   "end": 55.554
+   "start": 56.924,
+   "end": 57.084
   },
   {
    "word": "corps.",
-   "start": 55.634,
-   "end": 55.763
+   "start": 57.084,
+   "end": 57.212
   },
   {
    "word": "Abonne-toi",
-   "start": 56.698,
-   "end": 57.166
+   "start": 58.227,
+   "end": 58.695
   },
   {
    "word": "pour",
-   "start": 57.166,
-   "end": 57.312
+   "start": 58.695,
+   "end": 58.84
   },
   {
    "word": "progresser",
-   "start": 57.328,
-   "end": 57.894
+   "start": 58.856,
+   "end": 59.421
   },
   {
    "word": "intelligemment",
-   "start": 57.91,
-   "end": 58.54
+   "start": 59.438,
+   "end": 60.067
   },
   {
    "word": "sans",
-   "start": 58.702,
-   "end": 58.944
+   "start": 60.229,
+   "end": 60.471
   },
   {
    "word": "te",
-   "start": 58.944,
-   "end": 59.025
+   "start": 60.471,
+   "end": 60.551
   },
   {
    "word": "détruire",
-   "start": 59.025,
-   "end": 59.364
+   "start": 60.551,
+   "end": 60.89
   },
   {
    "word": "à",
-   "start": 59.364,
-   "end": 59.413
+   "start": 60.89,
+   "end": 60.939
   },
   {
    "word": "l'entraînement.",
-   "start": 59.413,
-   "end": 59.801
+   "start": 60.939,
+   "end": 61.326
   },
   {
    "word": "Allez,",
-   "start": 60.334,
-   "end": 60.447
+   "start": 61.859,
+   "end": 61.972
   },
   {
    "word": "ciao!",
-   "start": 60.512,
-   "end": 60.69
+   "start": 62.037,
+   "end": 62.214
   },
   {
    "word": "Retrouve-nous",
-   "start": 61.45,
-   "end": 61.854
+   "start": 62.973,
+   "end": 63.376
   },
   {
    "word": "sur",
-   "start": 61.854,
-   "end": 61.999
+   "start": 63.376,
+   "end": 63.522
   },
   {
    "word": "kalibody.com.",
-   "start": 62.064,
-   "end": 63.195
+   "start": 63.586,
+   "end": 64.716
   }
  ],
- "text": "T'as commencé à reprendre le sport, tu fais tes séances régulièrement, et puis arrive un jour où t'es fatigué, tu as beaucoup de choses à faire et tu décides de ne pas t'entraîner. Mais toute la journée tu culpabilises. Tu te dis que tu vas perdre tes progrès, que tu n'es pas assez motivé et que t'aurais dû trouver le temps. Mais tu sais quoi? Tu fais fausse route! Voici 3 choses à comprendre. Premièrement, tes muscles ne se développent pas uniquement pendant tes séances. Ton corps a aussi besoin de temps pour récupérer et s'adapter à l'entraînement. Deuxièmement, ne confonds pas repos et immobilité. Si tu en as envie et que tu te sens bien, une petite marche ou quelques mouvements doux peuvent suffire. Troisièmement, organise tes séances à l'avance avec des jours sans renforcement musculaire. Tu peux ainsi éviter de solliciter intensément les mêmes muscles tous les jours. Et retiens bien: manquer une séance ne signifie pas manquer ton objectif. La régularité, ce n'est pas s'entraîner tous les jours. C'est savoir continuer sur la durée sans épuiser son corps. Abonne-toi pour progresser intelligemment sans te détruire à l'entraînement. Allez, ciao! Retrouve-nous sur kalibody.com."
+ "text": "T'as commencé à reprendre le sport, tu fais tes séances régulièrement, et puis arrive un jour où t'es fatigué, t'as beaucoup de choses à faire, et tu décides de ne pas t'entraîner. Mais toute la journée tu culpabilises. Tu te dis que tu vas perdre tes progrès, que tu n'es pas assez motivé, et que t'aurais dû trouver le temps. Mais tu sais quoi? Tu fais fausse route! Voici 3 choses à comprendre. Premièrement, tes muscles ne se développent pas uniquement pendant tes séances. Ton corps a aussi besoin de temps pour récupérer et s'adapter à l'entraînement. Deuxièmement, ne confonds pas repos et immobilité. Si tu en as envie et que tu te sens bien, une petite marche ou quelques mouvements doux peuvent suffire. Troisièmement, organise tes séances à l'avance avec des jours sans renforcement musculaire. Tu peux ainsi éviter de solliciter intensément les mêmes muscles tous les jours. Et retiens bien: manquer une séance ne signifie pas manquer ton objectif. La régularité, ce n'est pas s'entraîner tous les jours. C'est savoir continuer sur la durée sans épuiser son corps. Abonne-toi pour progresser intelligemment sans te détruire à l'entraînement. Allez, ciao! Retrouve-nous sur kalibody.com."
 }
