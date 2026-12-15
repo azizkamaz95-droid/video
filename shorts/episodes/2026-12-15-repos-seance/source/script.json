@@ -7,7 +7,8 @@
   {
    "id": "s01",
    "text": "Tu as commencé à reprendre le sport, tu fais tes séances régulièrement et puis arrive un jour où tu es fatigué, tu as beaucoup de choses à faire et tu décides de ne pas t'entraîner.",
-   "pause": 0.6
+   "pause": 0.6,
+   "take": 1
   },
   {
    "id": "s02",

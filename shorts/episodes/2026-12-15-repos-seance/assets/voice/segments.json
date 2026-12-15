@@ -1,77 +1,77 @@
 {
- "duration": 64.182,
+ "duration": 65.702,
  "segments": [
   {
    "id": "s01",
    "text": "Tu as commencé à reprendre le sport, tu fais tes séances régulièrement et puis arrive un jour où tu es fatigué, tu as beaucoup de choses à faire et tu décides de ne pas t'entraîner.",
    "start": 0.15,
-   "end": 7.07
+   "end": 8.59
   },
   {
    "id": "s02",
    "text": "Mais toute la journée, tu culpabilises.",
-   "start": 7.67,
-   "end": 9.254
+   "start": 9.19,
+   "end": 10.774
   },
   {
    "id": "s03",
    "text": "Tu te dis que tu vas perdre tes progrès, que tu n'es pas assez motivé et que tu aurais dû trouver le temps.",
-   "start": 9.854,
-   "end": 14.49
+   "start": 11.374,
+   "end": 16.01
   },
   {
    "id": "s04",
    "text": "Mais tu sais quoi ? Tu fais fausse route.",
-   "start": 15.09,
-   "end": 17.204
+   "start": 16.61,
+   "end": 18.724
   },
   {
    "id": "s05",
    "text": "Voici trois choses à comprendre.",
-   "start": 17.804,
-   "end": 19.42
+   "start": 19.324,
+   "end": 20.94
   },
   {
    "id": "s06",
    "text": "Premièrement, tes muscles ne se développent pas uniquement pendant tes séances. Ton corps a aussi besoin de temps pour récupérer et s'adapter à l'entraînement.",
-   "start": 20.02,
-   "end": 27.296
+   "start": 21.54,
+   "end": 28.816
   },
   {
    "id": "s07",
    "text": "Deuxièmement, ne confonds pas repos et immobilité. Si tu en as envie et que tu te sens bien, une petite marche ou quelques mouvements doux peuvent suffire.",
-   "start": 27.896,
-   "end": 35.531
+   "start": 29.416,
+   "end": 37.051
   },
   {
    "id": "s08",
    "text": "Troisièmement, organise tes séances à l'avance avec des jours sans renforcement musculaire. Tu peux ainsi éviter de solliciter intensément les mêmes muscles tous les jours.",
-   "start": 36.131,
-   "end": 44.244
+   "start": 37.651,
+   "end": 45.764
   },
   {
    "id": "s09",
    "text": "Et retiens bien : manquer une séance ne signifie pas manquer ton objectif.",
-   "start": 44.844,
-   "end": 49.226
+   "start": 46.364,
+   "end": 50.746
   },
   {
    "id": "s10",
    "text": "La régularité, ce n'est pas s'entraîner tous les jours. C'est savoir continuer sur la durée sans épuiser son corps.",
-   "start": 49.826,
-   "end": 55.86
+   "start": 51.346,
+   "end": 57.38
   },
   {
    "id": "s11",
    "text": "Abonne-toi pour progresser intelligemment, sans te détruire à l'entraînement. Allez, ciao !",
-   "start": 56.46,
-   "end": 60.733
+   "start": 57.98,
+   "end": 62.253
   },
   {
    "id": "s12",
    "text": "Retrouve-nous sur calibodi.com !",
-   "start": 61.333,
-   "end": 63.282
+   "start": 62.853,
+   "end": 64.802
   }
  ]
 }
