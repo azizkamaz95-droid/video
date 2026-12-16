@@ -463,6 +463,21 @@
    "mode": "ipa",
    "value": "lavɑ̃s",
    "auto": true
+  },
+  "n'avances": {
+   "mode": "ipa",
+   "value": "navɑ̃s",
+   "auto": true
+  },
+  "l'impression": {
+   "mode": "ipa",
+   "value": "lɛ̃pʁɛsjɔ̃",
+   "auto": true
+  },
+  "d'autre": {
+   "mode": "ipa",
+   "value": "dotʁ",
+   "auto": true
   }
  }
 }

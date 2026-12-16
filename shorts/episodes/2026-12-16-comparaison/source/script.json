@@ -1,0 +1,70 @@
+{
+ "voice": "fr-FR-Chirp3-HD-Iapetus",
+ "rate": 1.0,
+ "lead": 0.15,
+ "max_gap": 0.5,
+ "sentences": [
+  {
+   "id": "s01",
+   "text": "Tu ouvres TikTok ou Instagram et tu tombes sur quelqu'un qui a perdu 15 kilos, qui affiche des abdos et qui semble avoir une discipline incroyable.",
+   "pause": 0.6,
+   "say": "Tu ouvres TikTok ou Instagram et tu tombes sur quelqu'un qui a perdu quinze kilos, qui affiche des abdos et qui semble avoir une discipline incroyable."
+  },
+  {
+   "id": "s02",
+   "text": "Et toi, tu regardes ton reflet et tu te demandes pourquoi tu n'avances pas aussi vite.",
+   "pause": 0.6
+  },
+  {
+   "id": "s03",
+   "text": "Mais tu sais ce que tu oublies ? Tu compares tes journées entières aux meilleurs moments que les autres choisissent de publier.",
+   "pause": 0.6
+  },
+  {
+   "id": "s04",
+   "text": "Et cette comparaison peut complètement fausser ta perception de tes propres progrès.",
+   "pause": 0.6
+  },
+  {
+   "id": "s05",
+   "text": "Alors voici trois choses à faire.",
+   "pause": 0.6
+  },
+  {
+   "id": "s06",
+   "text": "Premièrement, fais le tri dans les comptes que tu suis. Si certains contenus te donnent systématiquement l'impression de ne pas être à la hauteur, masque-les ou désabonne-toi.",
+   "pause": 0.6
+  },
+  {
+   "id": "s07",
+   "text": "Deuxièmement, arrête de mesurer tes progrès uniquement avec le physique des autres. Regarde plutôt ce que tu arrives à faire aujourd'hui par rapport à il y a un mois.",
+   "pause": 0.6
+  },
+  {
+   "id": "s08",
+   "text": "Troisièmement, note tes petites victoires : une séance terminée, un exercice mieux maîtrisé, une habitude que tu arrives enfin à tenir.",
+   "pause": 0.6
+  },
+  {
+   "id": "s09",
+   "text": "Rappelle-toi : tu n'as pas besoin d'avoir le même résultat que quelqu'un d'autre pour être fier de ton parcours.",
+   "pause": 0.6
+  },
+  {
+   "id": "s10",
+   "text": "Ta seule vraie comparaison, c'est avec la personne que tu étais hier.",
+   "pause": 0.6
+  },
+  {
+   "id": "s11",
+   "text": "Abonne-toi pour avancer à ton rythme, sans te comparer aux autres. Allez, ciao !",
+   "pause": 0.6
+  },
+  {
+   "id": "s12",
+   "text": "Retrouve-nous sur calibodi.com !",
+   "pause": 0.6,
+   "say": "Retrouve-nous sur CaliBodi point com !"
+  }
+ ]
+}
