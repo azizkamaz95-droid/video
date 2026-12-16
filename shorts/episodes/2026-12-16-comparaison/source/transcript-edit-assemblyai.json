@@ -1,5 +1,5 @@
 {
- "duration": 68.223,
+ "duration": 68.259,
  "words": [
   {
    "word": "Tu",
@@ -214,96 +214,91 @@
   {
    "word": "Mais",
    "start": 13.583,
-   "end": 13.744
+   "end": 13.648
   },
   {
    "word": "tu",
-   "start": 13.744,
-   "end": 13.856
+   "start": 13.648,
+   "end": 13.824
   },
   {
    "word": "sais",
-   "start": 13.905,
+   "start": 13.824,
    "end": 13.985
   },
   {
    "word": "ce",
-   "start": 14.017,
+   "start": 13.985,
    "end": 14.065
   },
   {
    "word": "que",
    "start": 14.065,
-   "end": 14.226
+   "end": 14.145
   },
   {
-   "word": "tu",
-   "start": 14.226,
-   "end": 14.322
-  },
-  {
-   "word": "oublies?",
-   "start": 14.322,
-   "end": 14.595
+   "word": "t'oublies?",
+   "start": 14.145,
+   "end": 14.434
   },
   {
    "word": "Tu",
-   "start": 15.109,
-   "end": 15.269
+   "start": 14.868,
+   "end": 15.028
   },
   {
    "word": "compares",
-   "start": 15.269,
-   "end": 15.558
+   "start": 15.028,
+   "end": 15.51
   },
   {
    "word": "tes",
-   "start": 15.59,
-   "end": 15.751
+   "start": 15.51,
+   "end": 15.671
   },
   {
    "word": "journées",
-   "start": 15.751,
-   "end": 16.072
+   "start": 15.671,
+   "end": 16.008
   },
   {
    "word": "entières",
-   "start": 16.169,
-   "end": 16.57
+   "start": 16.008,
+   "end": 16.409
   },
   {
    "word": "aux",
-   "start": 16.57,
-   "end": 16.634
+   "start": 16.409,
+   "end": 16.474
   },
   {
    "word": "meilleurs",
-   "start": 16.666,
-   "end": 16.955
+   "start": 16.474,
+   "end": 16.827
   },
   {
    "word": "moments",
-   "start": 16.955,
-   "end": 17.276
+   "start": 16.827,
+   "end": 17.116
   },
   {
    "word": "que",
-   "start": 17.276,
-   "end": 17.389
+   "start": 17.196,
+   "end": 17.276
   },
   {
    "word": "les",
-   "start": 17.389,
-   "end": 17.565
+   "start": 17.276,
+   "end": 17.485
   },
   {
    "word": "autres",
-   "start": 17.614,
-   "end": 17.822
+   "start": 17.533,
+   "end": 17.742
   },
   {
    "word": "choisissent",
-   "start": 17.838,
+   "start": 17.758,
    "end": 18.192
   },
   {
@@ -324,21 +319,21 @@
   {
    "word": "cette",
    "start": 19.605,
-   "end": 19.765
+   "end": 19.845
   },
   {
    "word": "comparaison",
-   "start": 19.765,
-   "end": 20.327
+   "start": 19.845,
+   "end": 20.407
   },
   {
    "word": "peut",
    "start": 20.407,
-   "end": 20.488
+   "end": 20.616
   },
   {
    "word": "complètement",
-   "start": 20.568,
+   "start": 20.648,
    "end": 21.21
   },
   {
@@ -354,46 +349,46 @@
   {
    "word": "perception",
    "start": 21.692,
-   "end": 22.126
+   "end": 22.174
   },
   {
    "word": "de",
-   "start": 22.126,
+   "start": 22.174,
    "end": 22.254
   },
   {
    "word": "tes",
-   "start": 22.254,
+   "start": 22.286,
    "end": 22.415
   },
   {
    "word": "propres",
    "start": 22.415,
-   "end": 22.72
+   "end": 22.8
   },
   {
    "word": "progrès.",
-   "start": 22.736,
+   "start": 22.816,
    "end": 23.105
   },
   {
    "word": "Alors",
-   "start": 23.876,
+   "start": 23.956,
    "end": 24.084
   },
   {
    "word": "voici",
    "start": 24.1,
-   "end": 24.341
+   "end": 24.422
   },
   {
    "word": "3",
    "start": 24.422,
-   "end": 24.582
+   "end": 24.614
   },
   {
    "word": "choses",
-   "start": 24.582,
+   "start": 24.614,
    "end": 24.839
   },
   {
@@ -403,127 +398,127 @@
   },
   {
    "word": "faire:",
-   "start": 24.903,
-   "end": 25.128
+   "start": 24.984,
+   "end": 25.192
   },
   {
    "word": "Premièrement,",
    "start": 25.867,
-   "end": 26.348
+   "end": 26.397
   },
   {
    "word": "fais",
-   "start": 26.91,
+   "start": 26.991,
    "end": 27.071
   },
   {
    "word": "le",
-   "start": 27.071,
-   "end": 27.151
+   "start": 27.103,
+   "end": 27.232
   },
   {
    "word": "tri",
    "start": 27.232,
-   "end": 27.392
+   "end": 27.424
   },
   {
    "word": "dans",
-   "start": 27.392,
-   "end": 27.504
+   "start": 27.424,
+   "end": 27.553
   },
   {
    "word": "les",
-   "start": 27.504,
-   "end": 27.633
+   "start": 27.553,
+   "end": 27.713
   },
   {
    "word": "comptes",
-   "start": 27.633,
-   "end": 27.874
-  },
-  {
-   "word": "que",
-   "start": 27.874,
+   "start": 27.713,
    "end": 27.954
   },
   {
+   "word": "que",
+   "start": 27.954,
+   "end": 28.034
+  },
+  {
    "word": "tu",
-   "start": 27.986,
-   "end": 28.115
+   "start": 28.034,
+   "end": 28.195
   },
   {
    "word": "suis.",
-   "start": 28.115,
-   "end": 28.323
+   "start": 28.195,
+   "end": 28.404
   },
   {
    "word": "Si",
    "start": 28.917,
-   "end": 28.998
+   "end": 29.078
   },
   {
    "word": "certains",
-   "start": 28.998,
+   "start": 29.078,
    "end": 29.399
   },
   {
    "word": "contenus",
-   "start": 29.399,
-   "end": 29.801
+   "start": 29.479,
+   "end": 29.881
   },
   {
    "word": "te",
-   "start": 29.801,
+   "start": 29.881,
    "end": 29.961
   },
   {
    "word": "donnent",
    "start": 29.961,
-   "end": 30.202
+   "end": 30.106
   },
   {
    "word": "systématiquement",
    "start": 30.202,
-   "end": 30.989
+   "end": 31.069
   },
   {
    "word": "l'impression",
-   "start": 30.989,
+   "start": 31.069,
    "end": 31.567
   },
   {
    "word": "de",
    "start": 31.567,
-   "end": 31.599
-  },
-  {
-   "word": "ne",
-   "start": 31.599,
    "end": 31.647
   },
   {
+   "word": "ne",
+   "start": 31.663,
+   "end": 31.727
+  },
+  {
    "word": "pas",
-   "start": 31.727,
-   "end": 31.904
+   "start": 31.808,
+   "end": 31.984
   },
   {
    "word": "être",
-   "start": 31.904,
-   "end": 32.065
+   "start": 31.984,
+   "end": 32.145
   },
   {
    "word": "à",
-   "start": 32.065,
-   "end": 32.113
-  },
-  {
-   "word": "la",
-   "start": 32.129,
+   "start": 32.145,
    "end": 32.209
   },
   {
+   "word": "la",
+   "start": 32.209,
+   "end": 32.305
+  },
+  {
    "word": "hauteur,",
-   "start": 32.225,
+   "start": 32.305,
    "end": 32.578
   },
   {
@@ -554,11 +549,11 @@
   {
    "word": "de",
    "start": 36.303,
-   "end": 36.384
+   "end": 36.416
   },
   {
    "word": "mesurer",
-   "start": 36.384,
+   "start": 36.416,
    "end": 36.865
   },
   {
@@ -568,8 +563,8 @@
   },
   {
    "word": "progrès",
-   "start": 36.946,
-   "end": 37.347
+   "start": 37.026,
+   "end": 37.524
   },
   {
    "word": "uniquement",
@@ -579,16 +574,16 @@
   {
    "word": "avec",
    "start": 37.925,
-   "end": 38.102
-  },
-  {
-   "word": "le",
-   "start": 38.102,
    "end": 38.23
   },
   {
-   "word": "physique",
+   "word": "le",
    "start": 38.23,
+   "end": 38.311
+  },
+  {
+   "word": "physique",
+   "start": 38.311,
    "end": 38.632
   },
   {
@@ -599,52 +594,52 @@
   {
    "word": "autres.",
    "start": 38.808,
-   "end": 38.985
+   "end": 39.065
   },
   {
    "word": "Regarde",
-   "start": 39.467,
-   "end": 39.756
+   "start": 39.515,
+   "end": 39.82
   },
   {
    "word": "plutôt",
-   "start": 39.756,
-   "end": 39.948
+   "start": 39.836,
+   "end": 40.045
   },
   {
    "word": "ce",
-   "start": 40.029,
-   "end": 40.077
+   "start": 40.077,
+   "end": 40.157
   },
   {
    "word": "que",
-   "start": 40.077,
+   "start": 40.157,
    "end": 40.237
   },
   {
    "word": "tu",
    "start": 40.237,
-   "end": 40.334
+   "end": 40.414
   },
   {
    "word": "arrives",
-   "start": 40.334,
-   "end": 40.575
+   "start": 40.414,
+   "end": 40.655
   },
   {
    "word": "à",
-   "start": 40.575,
-   "end": 40.639
+   "start": 40.655,
+   "end": 40.719
   },
   {
    "word": "faire",
-   "start": 40.639,
+   "start": 40.719,
    "end": 40.896
   },
   {
    "word": "aujourd'hui",
    "start": 40.896,
-   "end": 41.281
+   "end": 41.249
   },
   {
    "word": "par",
@@ -669,27 +664,27 @@
   {
    "word": "y",
    "start": 41.859,
-   "end": 42.02
+   "end": 42.052
   },
   {
    "word": "a",
-   "start": 42.02,
-   "end": 42.1
+   "start": 42.1,
+   "end": 42.148
   },
   {
    "word": "un",
-   "start": 42.1,
-   "end": 42.116
+   "start": 42.148,
+   "end": 42.18
   },
   {
    "word": "mois.",
-   "start": 42.116,
-   "end": 42.293
+   "start": 42.18,
+   "end": 42.373
   },
   {
    "word": "Troisièmement,",
-   "start": 42.967,
-   "end": 43.529
+   "start": 43.047,
+   "end": 43.657
   },
   {
    "word": "note",
@@ -699,7 +694,7 @@
   {
    "word": "tes",
    "start": 44.171,
-   "end": 44.252
+   "end": 44.332
   },
   {
    "word": "petites",
@@ -709,51 +704,51 @@
   {
    "word": "victoires.",
    "start": 44.573,
-   "end": 44.942
+   "end": 45.006
   },
   {
    "word": "Une",
-   "start": 45.552,
-   "end": 45.648
+   "start": 45.632,
+   "end": 45.777
   },
   {
    "word": "séance",
-   "start": 45.697,
-   "end": 46.018
+   "start": 45.777,
+   "end": 46.098
   },
   {
    "word": "terminée,",
-   "start": 46.018,
-   "end": 46.419
+   "start": 46.098,
+   "end": 46.499
   },
   {
    "word": "un",
    "start": 46.756,
-   "end": 46.837
+   "end": 46.821
   },
   {
    "word": "exercice",
-   "start": 46.837,
-   "end": 47.383
+   "start": 46.917,
+   "end": 47.463
   },
   {
    "word": "mieux",
-   "start": 47.383,
+   "start": 47.463,
    "end": 47.543
   },
   {
    "word": "maîtrisé,",
-   "start": 47.543,
+   "start": 47.575,
    "end": 47.993
   },
   {
    "word": "une",
-   "start": 48.523,
-   "end": 48.635
+   "start": 48.603,
+   "end": 48.651
   },
   {
    "word": "habitude",
-   "start": 48.683,
+   "start": 48.763,
    "end": 49.229
   },
   {
@@ -763,18 +758,18 @@
   },
   {
    "word": "tu",
-   "start": 49.309,
-   "end": 49.486
+   "start": 49.341,
+   "end": 49.566
   },
   {
    "word": "arrives",
-   "start": 49.486,
-   "end": 49.727
+   "start": 49.566,
+   "end": 49.807
   },
   {
    "word": "enfin",
-   "start": 49.727,
-   "end": 49.968
+   "start": 49.807,
+   "end": 49.952
   },
   {
    "word": "à",
@@ -783,239 +778,239 @@
   },
   {
    "word": "tenir.",
-   "start": 50.112,
-   "end": 50.465
+   "start": 50.192,
+   "end": 50.481
   },
   {
    "word": "Rappelle-toi,",
-   "start": 51.188,
-   "end": 51.685
+   "start": 51.236,
+   "end": 51.686
   },
   {
    "word": "tu",
-   "start": 52.198,
-   "end": 52.262
+   "start": 52.201,
+   "end": 52.313
   },
   {
    "word": "n'as",
-   "start": 52.262,
-   "end": 52.439
+   "start": 52.313,
+   "end": 52.442
   },
   {
    "word": "pas",
-   "start": 52.439,
-   "end": 52.599
+   "start": 52.442,
+   "end": 52.603
   },
   {
    "word": "besoin",
-   "start": 52.599,
-   "end": 52.84
+   "start": 52.603,
+   "end": 52.876
   },
   {
    "word": "d'avoir",
-   "start": 52.84,
-   "end": 53.097
+   "start": 52.876,
+   "end": 53.165
   },
   {
    "word": "le",
-   "start": 53.097,
-   "end": 53.193
+   "start": 53.165,
+   "end": 53.197
   },
   {
    "word": "même",
-   "start": 53.193,
-   "end": 53.305
+   "start": 53.197,
+   "end": 53.39
   },
   {
    "word": "résultat",
-   "start": 53.401,
-   "end": 53.802
+   "start": 53.438,
+   "end": 53.808
   },
   {
    "word": "que",
-   "start": 53.802,
-   "end": 53.963
+   "start": 53.872,
+   "end": 53.969
   },
   {
    "word": "quelqu'un",
-   "start": 53.963,
-   "end": 54.283
+   "start": 53.969,
+   "end": 54.355
   },
   {
    "word": "d'autre",
-   "start": 54.283,
-   "end": 54.604
+   "start": 54.355,
+   "end": 54.596
   },
   {
    "word": "pour",
-   "start": 54.604,
-   "end": 54.701
+   "start": 54.612,
+   "end": 54.789
   },
   {
    "word": "être",
-   "start": 54.701,
-   "end": 54.909
+   "start": 54.789,
+   "end": 54.949
   },
   {
    "word": "fier",
-   "start": 54.925,
-   "end": 55.198
+   "start": 55.014,
+   "end": 55.255
   },
   {
    "word": "de",
-   "start": 55.198,
-   "end": 55.326
+   "start": 55.255,
+   "end": 55.335
   },
   {
    "word": "ton",
-   "start": 55.326,
-   "end": 55.486
+   "start": 55.335,
+   "end": 55.496
   },
   {
    "word": "parcours.",
-   "start": 55.486,
-   "end": 55.775
+   "start": 55.496,
+   "end": 55.865
   },
   {
    "word": "Ta",
-   "start": 56.609,
-   "end": 56.77
+   "start": 56.621,
+   "end": 56.782
   },
   {
    "word": "seule",
-   "start": 56.77,
-   "end": 57.01
+   "start": 56.782,
+   "end": 57.055
   },
   {
    "word": "vraie",
-   "start": 57.01,
-   "end": 57.171
+   "start": 57.055,
+   "end": 57.264
   },
   {
    "word": "comparaison,",
-   "start": 57.171,
-   "end": 57.78
+   "start": 57.264,
+   "end": 57.794
   },
   {
    "word": "c'est",
-   "start": 58.293,
-   "end": 58.406
+   "start": 58.389,
+   "end": 58.485
   },
   {
    "word": "avec",
-   "start": 58.406,
-   "end": 58.614
+   "start": 58.485,
+   "end": 58.71
   },
   {
    "word": "la",
-   "start": 58.614,
-   "end": 58.775
+   "start": 58.71,
+   "end": 58.791
   },
   {
    "word": "personne",
-   "start": 58.775,
-   "end": 59.063
+   "start": 58.791,
+   "end": 59.193
   },
   {
    "word": "que",
-   "start": 59.095,
-   "end": 59.176
+   "start": 59.193,
+   "end": 59.273
   },
   {
    "word": "tu",
-   "start": 59.208,
-   "end": 59.352
+   "start": 59.273,
+   "end": 59.369
   },
   {
    "word": "étais",
-   "start": 59.352,
-   "end": 59.593
+   "start": 59.369,
+   "end": 59.594
   },
   {
    "word": "hier.",
-   "start": 59.593,
-   "end": 59.705
+   "start": 59.675,
+   "end": 59.884
   },
   {
    "word": "Abonne-toi",
-   "start": 60.555,
-   "end": 61.02
+   "start": 60.655,
+   "end": 61.121
   },
   {
    "word": "pour",
-   "start": 61.1,
-   "end": 61.277
+   "start": 61.121,
+   "end": 61.298
   },
   {
    "word": "avancer",
-   "start": 61.277,
-   "end": 61.598
+   "start": 61.298,
+   "end": 61.636
   },
   {
    "word": "à",
-   "start": 61.598,
-   "end": 61.662
+   "start": 61.636,
+   "end": 61.764
   },
   {
    "word": "ton",
-   "start": 61.662,
-   "end": 61.79
+   "start": 61.764,
+   "end": 61.813
   },
   {
    "word": "rythme,",
-   "start": 61.79,
-   "end": 62.207
+   "start": 61.813,
+   "end": 62.23
   },
   {
    "word": "sans",
-   "start": 62.544,
-   "end": 62.704
+   "start": 62.648,
+   "end": 62.809
   },
   {
    "word": "te",
-   "start": 62.785,
-   "end": 62.865
+   "start": 62.809,
+   "end": 62.97
   },
   {
    "word": "comparer",
-   "start": 62.945,
-   "end": 63.362
+   "start": 62.97,
+   "end": 63.452
   },
   {
    "word": "aux",
-   "start": 63.362,
-   "end": 63.522
+   "start": 63.484,
+   "end": 63.549
   },
   {
    "word": "autres.",
-   "start": 63.522,
-   "end": 63.699
+   "start": 63.549,
+   "end": 63.806
   },
   {
    "word": "Allez,",
-   "start": 64.164,
-   "end": 64.356
+   "start": 64.272,
+   "end": 64.384
   },
   {
    "word": "ciao!",
-   "start": 64.389,
-   "end": 64.677
+   "start": 64.416,
+   "end": 64.706
   },
   {
    "word": "Retrouve-nous",
-   "start": 65.511,
-   "end": 65.992
+   "start": 65.542,
+   "end": 66.104
   },
   {
    "word": "sur",
-   "start": 65.992,
-   "end": 66.137
+   "start": 66.104,
+   "end": 66.233
   },
   {
    "word": "kalibody.com.",
-   "start": 66.201,
-   "end": 67.163
+   "start": 66.233,
+   "end": 67.197
   }
  ],
- "text": "Tu ouvres TikTok ou Instagram et tu tombes sur quelqu'un qui a perdu 15 kilos, qui affiche des abdos et qui semble avoir une discipline incroyable. Et toi, tu regardes ton reflet et tu te demandes pourquoi tu n'avances pas aussi vite. Mais tu sais ce que tu oublies? Tu compares tes journées entières aux meilleurs moments que les autres choisissent de publier. Et cette comparaison peut complètement fausser ta perception de tes propres progrès. Alors voici 3 choses à faire: Premièrement, fais le tri dans les comptes que tu suis. Si certains contenus te donnent systématiquement l'impression de ne pas être à la hauteur, masque-les ou désabonne-toi. Deuxièmement, arrête de mesurer tes progrès uniquement avec le physique des autres. Regarde plutôt ce que tu arrives à faire aujourd'hui par rapport à il y a un mois. Troisièmement, note tes petites victoires. Une séance terminée, un exercice mieux maîtrisé, une habitude que tu arrives enfin à tenir. Rappelle-toi, tu n'as pas besoin d'avoir le même résultat que quelqu'un d'autre pour être fier de ton parcours. Ta seule vraie comparaison, c'est avec la personne que tu étais hier. Abonne-toi pour avancer à ton rythme, sans te comparer aux autres. Allez, ciao! Retrouve-nous sur kalibody.com."
+ "text": "Tu ouvres TikTok ou Instagram et tu tombes sur quelqu'un qui a perdu 15 kilos, qui affiche des abdos et qui semble avoir une discipline incroyable. Et toi, tu regardes ton reflet et tu te demandes pourquoi tu n'avances pas aussi vite. Mais tu sais ce que t'oublies? Tu compares tes journées entières aux meilleurs moments que les autres choisissent de publier. Et cette comparaison peut complètement fausser ta perception de tes propres progrès. Alors voici 3 choses à faire: Premièrement, fais le tri dans les comptes que tu suis. Si certains contenus te donnent systématiquement l'impression de ne pas être à la hauteur, masque-les ou désabonne-toi. Deuxièmement, arrête de mesurer tes progrès uniquement avec le physique des autres. Regarde plutôt ce que tu arrives à faire aujourd'hui par rapport à il y a un mois. Troisièmement, note tes petites victoires. Une séance terminée, un exercice mieux maîtrisé, une habitude que tu arrives enfin à tenir. Rappelle-toi, tu n'as pas besoin d'avoir le même résultat que quelqu'un d'autre pour être fier de ton parcours. Ta seule vraie comparaison, c'est avec la personne que tu étais hier. Abonne-toi pour avancer à ton rythme, sans te comparer aux autres. Allez, ciao! Retrouve-nous sur kalibody.com."
 }
