@@ -353,8 +353,8 @@
   "word": "d'olive",
   "t": 12.62,
   "dur": 0.4,
-  "heard": "L'huile d'olive contient",
-  "ratio": 0.82
+  "heard": "d'olive contient",
+  "ratio": 1.0
  },
  {
   "i": 44,
@@ -393,7 +393,7 @@
   "word": "insaturées,",
   "t": 14.48,
   "dur": 0.43,
-  "heard": "Intéressante pour",
+  "heard": "intéressante pour",
   "ratio": 0.62,
   "flag": null,
   "heard_wide": "graisses insaturées, intéressantes pour"
@@ -461,8 +461,8 @@
   "word": "bonne",
   "t": 19.2,
   "dur": 0.24,
-  "heard": "bonne pour la",
-  "ratio": 0.9
+  "heard": "bonne pour la suite.",
+  "ratio": 0.72
  },
  {
   "i": 57,
@@ -591,16 +591,16 @@
   "word": "cuillère",
   "t": 24.9,
   "dur": 0.3,
-  "heard": "pour d'autres.",
-  "ratio": 0.35,
+  "heard": "pour doser.",
+  "ratio": 0.38,
   "flag": null,
-  "heard_wide": "cuillère pour 2."
+  "heard_wide": "cuillère pour doser."
  },
  {
   "i": 73,
   "word": "pour",
   "t": 25.3,
-  "dur": 0.15,
+  "dur": 0.16,
   "heard": "doser ton",
   "ratio": 0.59,
   "flag": null,
@@ -649,8 +649,8 @@
   "word": "lieu",
   "t": 26.35,
   "dur": 0.08,
-  "heard": "de verser.",
-  "ratio": 0.29,
+  "heard": "de vers.",
+  "ratio": 0.33,
   "flag": "COURT"
  },
  {
@@ -716,7 +716,7 @@
   "i": 86,
   "word": "éviteras",
   "t": 28.61,
-  "dur": 0.39,
+  "dur": 0.38,
   "heard": "Tu éviteras d'en",
   "ratio": 0.92
  },
@@ -731,7 +731,7 @@
  {
   "i": 88,
   "word": "mettre",
-  "t": 29.13,
+  "t": 29.12,
   "dur": 0.34,
   "heard": "mettre beaucoup.",
   "ratio": 1.0
@@ -771,7 +771,7 @@
  {
   "i": 93,
   "word": "Deuxièmement,",
-  "t": 31.25,
+  "t": 31.24,
   "dur": 0.53,
   "heard": "Deuxièmement, pense à",
   "ratio": 0.97
@@ -779,7 +779,7 @@
  {
   "i": 94,
   "word": "pense",
-  "t": 31.81,
+  "t": 31.8,
   "dur": 0.26,
   "heard": "pense à vous.",
   "ratio": 0.75
@@ -787,7 +787,7 @@
  {
   "i": 95,
   "word": "à",
-  "t": 32.07,
+  "t": 32.06,
   "dur": 0.06,
   "heard": "varier.",
   "ratio": 0.92
@@ -795,7 +795,7 @@
  {
   "i": 96,
   "word": "varier",
-  "t": 32.13,
+  "t": 32.12,
   "dur": 0.32,
   "heard": "varier les huiles.",
   "ratio": 0.75
@@ -803,7 +803,7 @@
  {
   "i": 97,
   "word": "les",
-  "t": 32.45,
+  "t": 32.44,
   "dur": 0.26,
   "heard": "les huiles.",
   "ratio": 1.0
@@ -811,7 +811,7 @@
  {
   "i": 98,
   "word": "huiles.",
-  "t": 32.71,
+  "t": 32.7,
   "dur": 0.18,
   "heard": "L'huile de",
   "ratio": 0.6
@@ -819,15 +819,15 @@
  {
   "i": 99,
   "word": "L'huile",
-  "t": 33.29,
+  "t": 33.28,
   "dur": 0.53,
-  "heard": "L'huile d'olive est",
-  "ratio": 0.89
+  "heard": "L'huile d'olive",
+  "ratio": 1.0
  },
  {
   "i": 100,
   "word": "d'olive",
-  "t": 33.82,
+  "t": 33.8,
   "dur": 0.26,
   "heard": "d'olive est un",
   "ratio": 0.9
@@ -835,7 +835,7 @@
  {
   "i": 101,
   "word": "est",
-  "t": 34.07,
+  "t": 34.06,
   "dur": 0.16,
   "heard": "est intéressante.",
   "ratio": 1.0
@@ -843,15 +843,15 @@
  {
   "i": 102,
   "word": "intéressante,",
-  "t": 34.23,
+  "t": 34.22,
   "dur": 0.67,
-  "heard": "intéressante, mais lui",
-  "ratio": 0.91
+  "heard": "intéressante, mais",
+  "ratio": 1.0
  },
  {
   "i": 103,
   "word": "mais",
-  "t": 35.1,
+  "t": 35.09,
   "dur": 0.08,
   "heard": "Mais l'huile de",
   "ratio": 0.91
@@ -859,15 +859,15 @@
  {
   "i": 104,
   "word": "l'huile",
-  "t": 35.2,
-  "dur": 0.23,
+  "t": 35.18,
+  "dur": 0.22,
   "heard": "l'huile de coco.",
   "ratio": 0.8
  },
  {
   "i": 105,
   "word": "de",
-  "t": 35.42,
+  "t": 35.41,
   "dur": 0.08,
   "heard": "de colza.",
   "ratio": 1.0
@@ -875,18 +875,16 @@
  {
   "i": 106,
   "word": "colza",
-  "t": 35.5,
-  "dur": 0.35,
-  "heard": "que les aides.",
-  "ratio": 0.33,
-  "flag": null,
-  "heard_wide": "de colza et d'eau."
+  "t": 35.49,
+  "dur": 0.34,
+  "heard": "de colza.",
+  "ratio": 0.71
  },
  {
   "i": 107,
   "word": "et",
-  "t": 35.86,
-  "dur": 0.05,
+  "t": 35.83,
+  "dur": 0.06,
   "heard": "de nous.",
   "ratio": 0.4,
   "flag": "COURT"
@@ -894,7 +892,7 @@
  {
   "i": 108,
   "word": "de",
-  "t": 35.91,
+  "t": 35.89,
   "dur": 0.11,
   "heard": "de noix.",
   "ratio": 1.0
@@ -902,7 +900,7 @@
  {
   "i": 109,
   "word": "noix",
-  "t": 36.02,
+  "t": 36.0,
   "dur": 0.4,
   "heard": "apporte",
   "ratio": 0.7
@@ -910,7 +908,7 @@
  {
   "i": 110,
   "word": "apportent",
-  "t": 36.48,
+  "t": 36.47,
   "dur": 0.24,
   "heard": "apporte aussi des",
   "ratio": 0.83
@@ -918,7 +916,7 @@
  {
   "i": 111,
   "word": "aussi",
-  "t": 36.73,
+  "t": 36.71,
   "dur": 0.3,
   "heard": "aussi des hommes.",
   "ratio": 0.73
@@ -926,15 +924,15 @@
  {
   "i": 112,
   "word": "des",
-  "t": 37.03,
+  "t": 37.01,
   "dur": 0.18,
-  "heard": "des oméga-3 essentiels.",
-  "ratio": 0.64
+  "heard": "des oméga-3.",
+  "ratio": 1.0
  },
  {
   "i": 113,
   "word": "oméga-3",
-  "t": 37.21,
+  "t": 37.19,
   "dur": 0.56,
   "heard": "oméga-3 essentiels.",
   "ratio": 1.0
@@ -942,15 +940,15 @@
  {
   "i": 114,
   "word": "essentiels.",
-  "t": 37.77,
+  "t": 37.75,
   "dur": 0.51,
-  "heard": "essentielles Troisièmement,",
-  "ratio": 0.96
+  "heard": "essentiel. Troisièmement,",
+  "ratio": 0.98
  },
  {
   "i": 115,
   "word": "Troisièmement,",
-  "t": 39.04,
+  "t": 39.02,
   "dur": 0.72,
   "heard": "Troisièmement, fais attention",
   "ratio": 0.79
@@ -958,32 +956,31 @@
  {
   "i": 116,
   "word": "fais",
-  "t": 40.32,
+  "t": 40.3,
   "dur": 0.18,
-  "heard": "Fais attention aux",
-  "ratio": 0.9
+  "heard": "Fais attention au",
+  "ratio": 0.93
  },
  {
   "i": 117,
   "word": "attention",
-  "t": 40.5,
+  "t": 40.47,
   "dur": 0.47,
-  "heard": "attention aux",
-  "ratio": 1.0
+  "heard": "attention au",
+  "ratio": 0.96
  },
  {
   "i": 118,
   "word": "aux",
-  "t": 40.98,
+  "t": 40.95,
   "dur": 0.06,
-  "heard": "quantité cumulée.",
-  "ratio": 0.59,
-  "flag": "COURT"
+  "heard": "quantité que.",
+  "ratio": 0.7
  },
  {
   "i": 119,
   "word": "quantités",
-  "t": 41.05,
+  "t": 41.02,
   "dur": 0.4,
   "heard": "quantité cumulée.",
   "ratio": 0.94
@@ -991,25 +988,25 @@
  {
   "i": 120,
   "word": "cumulées.",
-  "t": 41.45,
+  "t": 41.42,
   "dur": 0.37,
   "heard": "Entre la",
   "ratio": 0.5,
   "flag": null,
-  "heard_wide": "Quantité cumulée entre la"
+  "heard_wide": "quantité cumulée."
  },
  {
   "i": 121,
   "word": "Entre",
-  "t": 42.35,
+  "t": 42.32,
   "dur": 0.21,
-  "heard": "entre la queue.",
-  "ratio": 0.74
+  "heard": "Entre la",
+  "ratio": 1.0
  },
  {
   "i": 122,
   "word": "la",
-  "t": 42.57,
+  "t": 42.54,
   "dur": 0.08,
   "heard": "la cuisson.",
   "ratio": 1.0
@@ -1017,7 +1014,7 @@
  {
   "i": 123,
   "word": "cuisson,",
-  "t": 42.65,
+  "t": 42.62,
   "dur": 0.45,
   "heard": "La cuisson, l'assaisonnement et les",
   "ratio": 0.86
@@ -1025,7 +1022,7 @@
  {
   "i": 124,
   "word": "l'assaisonnement",
-  "t": 43.33,
+  "t": 43.3,
   "dur": 0.85,
   "heard": "L'assaisonnement et les",
   "ratio": 0.92
@@ -1033,7 +1030,7 @@
  {
   "i": 125,
   "word": "et",
-  "t": 44.2,
+  "t": 44.16,
   "dur": 0.02,
   "heard": "les sons.",
   "ratio": 0.5,
@@ -1042,7 +1039,7 @@
  {
   "i": 126,
   "word": "les",
-  "t": 44.21,
+  "t": 44.18,
   "dur": 0.13,
   "heard": "les sauces.",
   "ratio": 1.0
@@ -1050,17 +1047,17 @@
  {
   "i": 127,
   "word": "sauces,",
-  "t": 44.34,
+  "t": 44.3,
   "dur": 0.42,
   "heard": "Tu peux",
   "ratio": 0.29,
   "flag": null,
-  "heard_wide": "Les sauces, tu peux"
+  "heard_wide": "les sauces, tu peux"
  },
  {
   "i": 128,
   "word": "tu",
-  "t": 45.06,
+  "t": 45.03,
   "dur": 0.16,
   "heard": "Tu peux faire",
   "ratio": 0.71
@@ -1068,39 +1065,39 @@
  {
   "i": 129,
   "word": "peux",
-  "t": 45.22,
+  "t": 45.19,
   "dur": 0.08,
-  "heard": "facilement.",
-  "ratio": 0.83
+  "heard": "peut facilement",
+  "ratio": 0.93
  },
  {
   "i": 130,
   "word": "facilement",
-  "t": 45.3,
+  "t": 45.27,
   "dur": 0.42,
-  "heard": "facilement ajouter de",
-  "ratio": 0.94
+  "heard": "facilement ajouter",
+  "ratio": 1.0
  },
  {
   "i": 131,
   "word": "ajouter",
-  "t": 45.72,
-  "dur": 0.39,
+  "t": 45.68,
+  "dur": 0.38,
   "heard": "ajouter de l'huile.",
   "ratio": 0.75
  },
  {
   "i": 132,
   "word": "de",
-  "t": 46.19,
+  "t": 46.15,
   "dur": 0.06,
-  "heard": "l'huile.",
-  "ratio": 0.86
+  "heard": "de l'huile.",
+  "ratio": 1.0
  },
  {
   "i": 133,
   "word": "l'huile",
-  "t": 46.25,
+  "t": 46.21,
   "dur": 0.29,
   "heard": "l'huile plusieurs fois.",
   "ratio": 0.88
@@ -1108,41 +1105,41 @@
  {
   "i": 134,
   "word": "plusieurs",
-  "t": 46.59,
-  "dur": 0.39,
-  "heard": "plusieurs fois dans le",
-  "ratio": 0.81
+  "t": 46.55,
+  "dur": 0.38,
+  "heard": "plusieurs fois dans",
+  "ratio": 0.87
  },
  {
   "i": 135,
   "word": "fois",
-  "t": 46.99,
+  "t": 46.95,
   "dur": 0.16,
-  "heard": "dans le mur.",
-  "ratio": 0.47,
+  "heard": "dans le...",
+  "ratio": 0.57,
   "flag": null,
   "heard_wide": "plusieurs fois dans le"
  },
  {
   "i": 136,
   "word": "dans",
-  "t": 47.15,
+  "t": 47.11,
   "dur": 0.08,
-  "heard": "dans le même",
-  "ratio": 0.75
+  "heard": "dans le mur.",
+  "ratio": 0.8
  },
  {
   "i": 137,
   "word": "le",
-  "t": 47.23,
+  "t": 47.19,
   "dur": 0.11,
-  "heard": "le même rôle.",
-  "ratio": 0.75
+  "heard": "le même.",
+  "ratio": 1.0
  },
  {
   "i": 138,
   "word": "même",
-  "t": 47.34,
+  "t": 47.3,
   "dur": 0.11,
   "heard": "même repas.",
   "ratio": 1.0
@@ -1150,295 +1147,284 @@
  {
   "i": 139,
   "word": "repas.",
-  "t": 47.55,
+  "t": 47.51,
   "dur": 0.21,
-  "heard": "Et retenez",
-  "ratio": 0.38,
-  "flag": null,
-  "heard_wide": "même repas."
+  "heard": "repas.",
+  "ratio": 0.83
  },
  {
   "i": 140,
   "word": "Et",
-  "t": 48.61,
+  "t": 48.57,
   "dur": 0.06,
-  "heard": "retiens bien.",
-  "ratio": 0.7
+  "heard": "Et retiens bien",
+  "ratio": 0.82
  },
  {
   "i": 141,
   "word": "retiens",
-  "t": 48.68,
+  "t": 48.63,
   "dur": 0.32,
-  "heard": "Retiens bien.",
-  "ratio": 1.0
+  "heard": "Et retiens bien,",
+  "ratio": 0.92
  },
  {
   "i": 142,
   "word": "bien :",
-  "t": 49.0,
+  "t": 49.03,
   "dur": 0.13,
-  "heard": "Le but",
-  "ratio": 0.36,
+  "heard": "Le",
+  "ratio": 0.5,
   "flag": null,
-  "heard_wide": "Retiens bien, le but"
+  "heard_wide": "Et retiens bien, le but"
  },
  {
   "i": 143,
   "word": "le",
-  "t": 49.72,
-  "dur": 0.24,
-  "heard": "Le but n'est",
-  "ratio": 0.71
+  "t": 49.75,
+  "dur": 0.08,
+  "heard": "Le but",
+  "ratio": 1.0
  },
  {
   "i": 144,
   "word": "but",
-  "t": 49.96,
-  "dur": 0.18,
-  "heard": "n'est pas.",
+  "t": 49.91,
+  "dur": 0.1,
+  "heard": "n'est pas",
   "ratio": 0.57,
   "flag": "COURT"
  },
  {
   "i": 145,
   "word": "n'est",
-  "t": 50.14,
-  "dur": 0.18,
+  "t": 50.01,
+  "dur": 0.22,
   "heard": "n'est pas de",
   "ratio": 0.88
  },
  {
   "i": 146,
   "word": "pas",
-  "t": 50.36,
-  "dur": 0.16,
-  "heard": "pas de support.",
-  "ratio": 0.59
+  "t": 50.23,
+  "dur": 0.08,
+  "heard": "pas de souci.",
+  "ratio": 0.67
  },
  {
   "i": 147,
   "word": "de",
-  "t": 50.52,
-  "dur": 0.16,
+  "t": 50.31,
+  "dur": 0.08,
   "heard": "de supprimer les",
   "ratio": 0.88
  },
  {
   "i": 148,
   "word": "supprimer",
-  "t": 50.69,
-  "dur": 0.4,
-  "heard": "supprimer les masques.",
-  "ratio": 0.77
+  "t": 50.43,
+  "dur": 0.45,
+  "heard": "supprimer les",
+  "ratio": 1.0
  },
  {
   "i": 149,
   "word": "les",
-  "t": 51.09,
+  "t": 50.88,
   "dur": 0.03,
-  "heard": "matières grasses.",
-  "ratio": 0.62,
-  "flag": "COURT"
+  "heard": "les matières grasses.",
+  "ratio": 0.76
  },
  {
   "i": 150,
   "word": "matières",
-  "t": 51.12,
-  "dur": 0.32,
-  "heard": "matières grasses.",
-  "ratio": 1.0
+  "t": 50.91,
+  "dur": 0.4,
+  "heard": "les matières grasses.",
+  "ratio": 0.91
  },
  {
   "i": 151,
   "word": "grasses,",
-  "t": 51.49,
-  "dur": 0.21,
-  "heard": "Ton corps",
-  "ratio": 0.33,
+  "t": 51.31,
+  "dur": 0.4,
+  "heard": "grâce.",
+  "ratio": 0.53,
   "flag": null,
-  "heard_wide": "matières grasses. Ton corps"
+  "heard_wide": "matières grasses, ton"
  },
  {
   "i": 152,
   "word": "ton",
-  "t": 52.21,
-  "dur": 0.16,
-  "heard": "coronary.",
-  "ratio": 0.38,
-  "flag": "COURT"
+  "t": 52.08,
+  "dur": 0.08,
+  "heard": "ton corps en avant.",
+  "ratio": 0.7
  },
  {
   "i": 153,
   "word": "corps",
-  "t": 52.37,
+  "t": 52.24,
   "dur": 0.18,
-  "heard": "on a besoin.",
-  "ratio": 0.38,
+  "heard": "encore en ab.",
+  "ratio": 0.59,
   "flag": null,
-  "heard_wide": "ton corps en abondance."
+  "heard_wide": "ton corps en abyme."
  },
  {
   "i": 154,
   "word": "en",
-  "t": 52.55,
-  "dur": 0.16,
-  "heard": "on a besoin.",
+  "t": 52.41,
+  "dur": 0.08,
+  "heard": "On a besoin",
   "ratio": 0.33,
   "flag": "COURT"
  },
  {
   "i": 155,
   "word": "a",
-  "t": 52.71,
-  "dur": 0.06,
+  "t": 52.49,
+  "dur": 0.07,
   "heard": "besoin.",
   "ratio": 0.92
  },
  {
   "i": 156,
   "word": "besoin.",
-  "t": 52.77,
+  "t": 52.56,
   "dur": 0.29,
-  "heard": "C'est de choisir.",
-  "ratio": 0.35,
+  "heard": "C'est de",
+  "ratio": 0.5,
   "flag": "ECART",
-  "heard_wide": "C'est de choisir."
+  "heard_wide": "C'est de"
  },
  {
   "i": 157,
   "word": "C'est",
-  "t": 53.42,
-  "dur": 0.16,
-  "heard": "de choix.",
-  "ratio": 0.31,
-  "flag": "ECART",
-  "eli": true,
-  "heard_wide": "C'est de choisir."
+  "t": 53.44,
+  "dur": 0.11,
+  "heard": "C'est de choisir",
+  "ratio": 0.63
  },
  {
   "i": 158,
   "word": "de",
-  "t": 53.58,
-  "dur": 0.08,
-  "heard": "choisir les bonnes.",
-  "ratio": 0.56,
-  "flag": "COURT"
+  "t": 53.55,
+  "dur": 0.13,
+  "heard": "de choisir les",
+  "ratio": 0.86
  },
  {
   "i": 159,
   "word": "choisir",
-  "t": 53.66,
-  "dur": 0.4,
-  "heard": "choisir les bonnes.",
-  "ratio": 0.77
+  "t": 53.68,
+  "dur": 0.32,
+  "heard": "choisir les",
+  "ratio": 1.0
  },
  {
   "i": 160,
   "word": "les",
-  "t": 54.06,
-  "dur": 0.16,
-  "heard": "bonne.",
-  "ratio": 0.71
+  "t": 54.0,
+  "dur": 0.08,
+  "heard": "les bonnes.",
+  "ratio": 1.0
  },
  {
   "i": 161,
   "word": "bonnes",
-  "t": 54.22,
-  "dur": 0.14,
-  "heard": "et de...",
-  "ratio": 0.33,
-  "flag": null,
-  "heard_wide": "bonne et de"
+  "t": 54.16,
+  "dur": 0.23,
+  "heard": "bonne et de",
+  "ratio": 0.82
  },
  {
   "i": 162,
   "word": "et",
-  "t": 54.56,
+  "t": 54.42,
   "dur": 0.06,
-  "heard": "de mettre.",
-  "ratio": 0.5
+  "heard": "de mes.",
+  "ratio": 0.44,
+  "flag": "COURT"
  },
  {
   "i": 163,
   "word": "de",
-  "t": 54.62,
+  "t": 54.48,
   "dur": 0.11,
-  "heard": "maîtriser les coûts.",
-  "ratio": 0.64
+  "heard": "de maîtriser les",
+  "ratio": 0.88
  },
  {
   "i": 164,
   "word": "maîtriser",
-  "t": 54.73,
+  "t": 54.59,
   "dur": 0.4,
-  "heard": "maîtriser les quantités.",
-  "ratio": 0.73
+  "heard": "maîtriser les coûts.",
+  "ratio": 0.83
  },
  {
   "i": 165,
   "word": "les",
-  "t": 55.13,
+  "t": 55.0,
   "dur": 0.13,
-  "heard": "quantités.",
-  "ratio": 0.86
+  "heard": "les quantités.",
+  "ratio": 1.0
  },
  {
   "i": 166,
   "word": "quantités.",
-  "t": 55.26,
-  "dur": 0.37,
-  "heard": "Abonnez-vous.",
-  "ratio": 0.18,
-  "flag": null,
-  "heard_wide": "quantités."
+  "t": 55.12,
+  "dur": 0.45,
+  "heard": "quantité.",
+  "ratio": 0.84
  },
  {
   "i": 167,
   "word": "Un",
-  "t": 56.33,
+  "t": 56.34,
   "dur": 0.06,
-  "heard": "Abonnez-vous",
+  "heard": "Abonnez-vous.",
   "ratio": 0.38,
   "flag": "COURT"
  },
  {
   "i": 168,
   "word": "bon",
-  "t": 56.39,
+  "t": 56.41,
   "dur": 0.16,
-  "heard": "Un bon aliment",
-  "ratio": 0.91
+  "heard": "bon aliment.",
+  "ratio": 1.0
  },
  {
   "i": 169,
   "word": "aliment",
-  "t": 56.57,
-  "dur": 0.39,
-  "heard": "aliment reste.",
-  "ratio": 1.0
+  "t": 56.59,
+  "dur": 0.34,
+  "heard": "aliment reste un",
+  "ratio": 0.92
  },
  {
   "i": 170,
   "word": "reste",
-  "t": 56.95,
-  "dur": 0.21,
-  "heard": "reste un",
-  "ratio": 1.0
+  "t": 56.92,
+  "dur": 0.31,
+  "heard": "reste un mot.",
+  "ratio": 0.82
  },
  {
   "i": 171,
   "word": "un",
-  "t": 57.21,
+  "t": 57.23,
   "dur": 0.06,
-  "heard": "bon avis.",
+  "heard": "bonheur.",
   "ratio": 0.5,
   "flag": "COURT"
  },
  {
   "i": 172,
   "word": "bon",
-  "t": 57.36,
+  "t": 57.3,
   "dur": 0.16,
   "heard": "bon aliment.",
   "ratio": 1.0
@@ -1446,8 +1432,8 @@
  {
   "i": 173,
   "word": "aliment,",
-  "t": 57.54,
-  "dur": 0.27,
+  "t": 57.47,
+  "dur": 0.35,
   "heard": "Même quand",
   "ratio": 0.4,
   "flag": null,
@@ -1456,47 +1442,48 @@
  {
   "i": 174,
   "word": "même",
-  "t": 58.25,
-  "dur": 0.24,
-  "heard": "Même quand",
-  "ratio": 1.0
+  "t": 58.26,
+  "dur": 0.16,
+  "heard": "Même quand tu",
+  "ratio": 0.9
  },
  {
   "i": 175,
   "word": "quand",
-  "t": 58.49,
-  "dur": 0.08,
+  "t": 58.42,
+  "dur": 0.16,
   "heard": "quand tu as",
   "ratio": 0.88
  },
  {
   "i": 176,
   "word": "tu",
-  "t": 58.57,
+  "t": 58.58,
   "dur": 0.18,
-  "heard": "tu apprends à",
-  "ratio": 0.95
+  "heard": "tu apprends.",
+  "ratio": 1.0
  },
  {
   "i": 177,
   "word": "apprends",
-  "t": 58.75,
-  "dur": 0.29,
-  "heard": "apprendre.",
-  "ratio": 0.78
+  "t": 58.76,
+  "dur": 0.24,
+  "heard": "prendre.",
+  "ratio": 0.62
  },
  {
   "i": 178,
   "word": "à",
-  "t": 59.04,
-  "dur": 0.02,
-  "heard": "malheureusement.",
-  "ratio": 0.33
+  "t": 59.0,
+  "dur": 0.06,
+  "heard": "deux.",
+  "ratio": 0.29,
+  "flag": "COURT"
  },
  {
   "i": 179,
   "word": "le",
-  "t": 59.05,
+  "t": 59.07,
   "dur": 0.08,
   "heard": "mal dosé.",
   "ratio": 0.71
@@ -1504,31 +1491,31 @@
  {
   "i": 180,
   "word": "doser !",
-  "t": 59.14,
+  "t": 59.15,
   "dur": 0.29,
-  "heard": "Abonne-toi",
-  "ratio": 0.78
+  "heard": "Abonne-toi pour",
+  "ratio": 0.67
  },
  {
   "i": 181,
   "word": "Abonne-toi",
-  "t": 60.28,
-  "dur": 0.36,
-  "heard": "Abonne-toi pour des",
-  "ratio": 0.9
+  "t": 60.21,
+  "dur": 0.47,
+  "heard": "Abonne-toi pour découvrir",
+  "ratio": 0.74
  },
  {
   "i": 182,
   "word": "pour",
-  "t": 60.67,
+  "t": 60.68,
   "dur": 0.16,
-  "heard": "pour découvrir.",
-  "ratio": 1.0
+  "heard": "pour découvrir d'autres.",
+  "ratio": 0.79
  },
  {
   "i": 183,
   "word": "découvrir",
-  "t": 60.83,
+  "t": 60.84,
   "dur": 0.47,
   "heard": "découvrir d'autres contenus.",
   "ratio": 0.8
@@ -1536,8 +1523,8 @@
  {
   "i": 184,
   "word": "d'autres",
-  "t": 61.4,
-  "dur": 0.23,
+  "t": 61.32,
+  "dur": 0.31,
   "heard": "d'autres conseils.",
   "ratio": 1.0
  },
@@ -1552,7 +1539,7 @@
  {
   "i": 186,
   "word": "simples",
-  "t": 61.96,
+  "t": 61.97,
   "dur": 0.4,
   "heard": "simple pour mieux",
   "ratio": 0.77
@@ -1561,14 +1548,14 @@
   "i": 187,
   "word": "pour",
   "t": 62.37,
-  "dur": 0.16,
+  "dur": 0.11,
   "heard": "pour mieux manger.",
   "ratio": 0.75
  },
  {
   "i": 188,
   "word": "mieux",
-  "t": 62.53,
+  "t": 62.48,
   "dur": 0.16,
   "heard": "mieux manger.",
   "ratio": 1.0
@@ -1576,18 +1563,16 @@
  {
   "i": 189,
   "word": "manger.",
-  "t": 62.69,
-  "dur": 0.29,
-  "heard": "Allez, tu",
-  "ratio": 0.56,
-  "flag": "ECART",
-  "heard_wide": "Allez, ciao"
+  "t": 62.64,
+  "dur": 0.26,
+  "heard": "Allez.",
+  "ratio": 0.62
  },
  {
   "i": 190,
   "word": "Allez,",
   "t": 63.51,
-  "dur": 0.19,
+  "dur": 0.11,
   "heard": "Allez, ciao!",
   "ratio": 1.0
  },
@@ -1595,30 +1580,30 @@
   "i": 191,
   "word": "ciao !",
   "t": 63.74,
-  "dur": 0.29,
+  "dur": 0.61,
   "heard": "Ciao, retrouve-nous sur",
   "ratio": 0.91
  },
  {
   "i": 192,
   "word": "Retrouve-nous",
-  "t": 64.87,
-  "dur": 0.4,
+  "t": 64.78,
+  "dur": 0.48,
   "heard": "Retrouve-nous sur",
   "ratio": 1.0
  },
  {
   "i": 193,
   "word": "sur",
-  "t": 65.31,
-  "dur": 0.26,
-  "heard": "sur kalibodi.com.",
+  "t": 65.27,
+  "dur": 0.21,
+  "heard": "sur Calibody.com.",
   "ratio": 0.93
  },
  {
   "i": 194,
   "word": "calibodi.com !",
-  "t": 65.56,
+  "t": 65.48,
   "dur": 0.97,
   "heard": "calibody.com.",
   "ratio": 0.91
