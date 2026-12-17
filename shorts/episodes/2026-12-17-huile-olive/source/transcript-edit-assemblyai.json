@@ -1,0 +1,981 @@
+{
+ "duration": 67.518,
+ "words": [
+  {
+   "word": "Tu",
+   "start": 0.176,
+   "end": 0.289
+  },
+  {
+   "word": "prépares",
+   "start": 0.289,
+   "end": 0.594
+  },
+  {
+   "word": "tes",
+   "start": 0.658,
+   "end": 0.738
+  },
+  {
+   "word": "repas,",
+   "start": 0.738,
+   "end": 1.027
+  },
+  {
+   "word": "tu",
+   "start": 1.541,
+   "end": 1.637
+  },
+  {
+   "word": "ajoutes",
+   "start": 1.637,
+   "end": 1.942
+  },
+  {
+   "word": "de",
+   "start": 1.942,
+   "end": 2.087
+  },
+  {
+   "word": "l'huile",
+   "start": 2.087,
+   "end": 2.376
+  },
+  {
+   "word": "d'olive",
+   "start": 2.424,
+   "end": 2.713
+  },
+  {
+   "word": "dans",
+   "start": 2.745,
+   "end": 2.906
+  },
+  {
+   "word": "ta",
+   "start": 2.906,
+   "end": 3.066
+  },
+  {
+   "word": "poêle,",
+   "start": 3.066,
+   "end": 3.355
+  },
+  {
+   "word": "sur",
+   "start": 3.628,
+   "end": 3.773
+  },
+  {
+   "word": "tes",
+   "start": 3.789,
+   "end": 3.869
+  },
+  {
+   "word": "légumes,",
+   "start": 3.869,
+   "end": 4.174
+  },
+  {
+   "word": "dans",
+   "start": 4.592,
+   "end": 4.752
+  },
+  {
+   "word": "ta",
+   "start": 4.752,
+   "end": 4.832
+  },
+  {
+   "word": "salade,",
+   "start": 4.832,
+   "end": 5.25
+  },
+  {
+   "word": "et",
+   "start": 5.732,
+   "end": 5.796
+  },
+  {
+   "word": "parfois",
+   "start": 5.876,
+   "end": 6.197
+  },
+  {
+   "word": "même",
+   "start": 6.197,
+   "end": 6.374
+  },
+  {
+   "word": "un",
+   "start": 6.374,
+   "end": 6.518
+  },
+  {
+   "word": "petit",
+   "start": 6.518,
+   "end": 6.759
+  },
+  {
+   "word": "filet",
+   "start": 6.759,
+   "end": 7.0
+  },
+  {
+   "word": "supplémentaire",
+   "start": 7.0,
+   "end": 7.707
+  },
+  {
+   "word": "parce",
+   "start": 7.803,
+   "end": 7.996
+  },
+  {
+   "word": "que",
+   "start": 7.996,
+   "end": 8.124
+  },
+  {
+   "word": "tu",
+   "start": 8.124,
+   "end": 8.204
+  },
+  {
+   "word": "te",
+   "start": 8.204,
+   "end": 8.365
+  },
+  {
+   "word": "dis",
+   "start": 8.365,
+   "end": 8.445
+  },
+  {
+   "word": "que",
+   "start": 8.445,
+   "end": 8.606
+  },
+  {
+   "word": "c'est",
+   "start": 8.606,
+   "end": 8.847
+  },
+  {
+   "word": "bon",
+   "start": 8.847,
+   "end": 9.007
+  },
+  {
+   "word": "pour",
+   "start": 9.007,
+   "end": 9.168
+  },
+  {
+   "word": "la",
+   "start": 9.168,
+   "end": 9.248
+  },
+  {
+   "word": "santé.",
+   "start": 9.248,
+   "end": 9.537
+  },
+  {
+   "word": "Et",
+   "start": 10.308,
+   "end": 10.372
+  },
+  {
+   "word": "tu",
+   "start": 10.372,
+   "end": 10.516
+  },
+  {
+   "word": "n'as",
+   "start": 10.516,
+   "end": 10.677
+  },
+  {
+   "word": "pas",
+   "start": 10.693,
+   "end": 10.854
+  },
+  {
+   "word": "complètement",
+   "start": 10.854,
+   "end": 11.255
+  },
+  {
+   "word": "tort!",
+   "start": 11.255,
+   "end": 11.544
+  },
+  {
+   "word": "L'huile",
+   "start": 12.25,
+   "end": 12.572
+  },
+  {
+   "word": "d'olive",
+   "start": 12.62,
+   "end": 13.021
+  },
+  {
+   "word": "contient",
+   "start": 13.021,
+   "end": 13.342
+  },
+  {
+   "word": "principalement",
+   "start": 13.342,
+   "end": 13.985
+  },
+  {
+   "word": "des",
+   "start": 13.985,
+   "end": 14.145
+  },
+  {
+   "word": "graisses",
+   "start": 14.145,
+   "end": 14.482
+  },
+  {
+   "word": "insaturées,",
+   "start": 14.482,
+   "end": 14.916
+  },
+  {
+   "word": "intéressantes",
+   "start": 15.365,
+   "end": 15.992
+  },
+  {
+   "word": "pour",
+   "start": 15.992,
+   "end": 16.072
+  },
+  {
+   "word": "la",
+   "start": 16.072,
+   "end": 16.232
+  },
+  {
+   "word": "santé",
+   "start": 16.232,
+   "end": 16.554
+  },
+  {
+   "word": "cardiovasculaire.",
+   "start": 16.554,
+   "end": 17.244
+  },
+  {
+   "word": "Mais",
+   "start": 18.079,
+   "end": 18.223
+  },
+  {
+   "word": "attention,",
+   "start": 18.223,
+   "end": 18.609
+  },
+  {
+   "word": "bonne",
+   "start": 19.203,
+   "end": 19.444
+  },
+  {
+   "word": "pour",
+   "start": 19.444,
+   "end": 19.556
+  },
+  {
+   "word": "la",
+   "start": 19.556,
+   "end": 19.685
+  },
+  {
+   "word": "santé",
+   "start": 19.685,
+   "end": 19.958
+  },
+  {
+   "word": "ne",
+   "start": 19.958,
+   "end": 20.086
+  },
+  {
+   "word": "veut",
+   "start": 20.086,
+   "end": 20.118
+  },
+  {
+   "word": "pas",
+   "start": 20.247,
+   "end": 20.407
+  },
+  {
+   "word": "dire",
+   "start": 20.407,
+   "end": 20.632
+  },
+  {
+   "word": "sans",
+   "start": 20.648,
+   "end": 20.841
+  },
+  {
+   "word": "limites.",
+   "start": 20.841,
+   "end": 21.258
+  },
+  {
+   "word": "Voici",
+   "start": 22.013,
+   "end": 22.254
+  },
+  {
+   "word": "3",
+   "start": 22.286,
+   "end": 22.494
+  },
+  {
+   "word": "conseils.",
+   "start": 22.494,
+   "end": 22.928
+  },
+  {
+   "word": "Premièrement,",
+   "start": 23.699,
+   "end": 24.229
+  },
+  {
+   "word": "utilise",
+   "start": 24.357,
+   "end": 24.758
+  },
+  {
+   "word": "une",
+   "start": 24.758,
+   "end": 24.903
+  },
+  {
+   "word": "cuillère",
+   "start": 24.903,
+   "end": 25.208
+  },
+  {
+   "word": "pour",
+   "start": 25.304,
+   "end": 25.449
+  },
+  {
+   "word": "doser",
+   "start": 25.465,
+   "end": 25.706
+  },
+  {
+   "word": "ton",
+   "start": 25.786,
+   "end": 25.947
+  },
+  {
+   "word": "huile",
+   "start": 25.963,
+   "end": 26.284
+  },
+  {
+   "word": "au",
+   "start": 26.284,
+   "end": 26.348
+  },
+  {
+   "word": "lieu",
+   "start": 26.348,
+   "end": 26.428
+  },
+  {
+   "word": "de",
+   "start": 26.509,
+   "end": 26.589
+  },
+  {
+   "word": "verser",
+   "start": 26.589,
+   "end": 26.91
+  },
+  {
+   "word": "directement",
+   "start": 26.91,
+   "end": 27.472
+  },
+  {
+   "word": "depuis",
+   "start": 27.472,
+   "end": 27.713
+  },
+  {
+   "word": "la",
+   "start": 27.713,
+   "end": 27.873
+  },
+  {
+   "word": "bouteille.",
+   "start": 27.873,
+   "end": 28.162
+  },
+  {
+   "word": "Tu",
+   "start": 28.516,
+   "end": 28.612
+  },
+  {
+   "word": "éviteras",
+   "start": 28.612,
+   "end": 28.998
+  },
+  {
+   "word": "d'en",
+   "start": 28.998,
+   "end": 29.126
+  },
+  {
+   "word": "mettre",
+   "start": 29.126,
+   "end": 29.463
+  },
+  {
+   "word": "beaucoup",
+   "start": 29.479,
+   "end": 29.72
+  },
+  {
+   "word": "plus",
+   "start": 29.801,
+   "end": 29.929
+  },
+  {
+   "word": "que",
+   "start": 29.961,
+   "end": 30.122
+  },
+  {
+   "word": "prévu.",
+   "start": 30.122,
+   "end": 30.411
+  },
+  {
+   "word": "Deuxièmement,",
+   "start": 31.247,
+   "end": 31.777
+  },
+  {
+   "word": "pense",
+   "start": 31.809,
+   "end": 32.066
+  },
+  {
+   "word": "à",
+   "start": 32.066,
+   "end": 32.13
+  },
+  {
+   "word": "varier",
+   "start": 32.13,
+   "end": 32.451
+  },
+  {
+   "word": "les",
+   "start": 32.451,
+   "end": 32.708
+  },
+  {
+   "word": "huiles.",
+   "start": 32.708,
+   "end": 32.885
+  },
+  {
+   "word": "L'huile",
+   "start": 33.287,
+   "end": 33.817
+  },
+  {
+   "word": "d'olive",
+   "start": 33.817,
+   "end": 34.074
+  },
+  {
+   "word": "est",
+   "start": 34.074,
+   "end": 34.235
+  },
+  {
+   "word": "intéressante,",
+   "start": 34.235,
+   "end": 34.909
+  },
+  {
+   "word": "mais",
+   "start": 35.102,
+   "end": 35.182
+  },
+  {
+   "word": "l'huile",
+   "start": 35.198,
+   "end": 35.423
+  },
+  {
+   "word": "de",
+   "start": 35.423,
+   "end": 35.504
+  },
+  {
+   "word": "colza",
+   "start": 35.504,
+   "end": 35.857
+  },
+  {
+   "word": "et",
+   "start": 35.857,
+   "end": 35.905
+  },
+  {
+   "word": "de",
+   "start": 35.905,
+   "end": 36.018
+  },
+  {
+   "word": "noix",
+   "start": 36.018,
+   "end": 36.419
+  },
+  {
+   "word": "apportent",
+   "start": 36.484,
+   "end": 36.725
+  },
+  {
+   "word": "aussi",
+   "start": 36.725,
+   "end": 37.03
+  },
+  {
+   "word": "des",
+   "start": 37.03,
+   "end": 37.206
+  },
+  {
+   "word": "oméga-3",
+   "start": 37.206,
+   "end": 37.769
+  },
+  {
+   "word": "essentiels.",
+   "start": 37.769,
+   "end": 38.283
+  },
+  {
+   "word": "Troisièmement,",
+   "start": 39.038,
+   "end": 39.761
+  },
+  {
+   "word": "fais",
+   "start": 40.323,
+   "end": 40.5
+  },
+  {
+   "word": "attention",
+   "start": 40.5,
+   "end": 40.966
+  },
+  {
+   "word": "aux",
+   "start": 40.982,
+   "end": 41.046
+  },
+  {
+   "word": "quantités",
+   "start": 41.046,
+   "end": 41.448
+  },
+  {
+   "word": "cumulées.",
+   "start": 41.448,
+   "end": 41.817
+  },
+  {
+   "word": "Entre",
+   "start": 42.347,
+   "end": 42.556
+  },
+  {
+   "word": "la",
+   "start": 42.572,
+   "end": 42.652
+  },
+  {
+   "word": "cuisson,",
+   "start": 42.652,
+   "end": 43.102
+  },
+  {
+   "word": "l'assaisonnement",
+   "start": 43.327,
+   "end": 44.178
+  },
+  {
+   "word": "et",
+   "start": 44.195,
+   "end": 44.211
+  },
+  {
+   "word": "les",
+   "start": 44.211,
+   "end": 44.339
+  },
+  {
+   "word": "sauces,",
+   "start": 44.339,
+   "end": 44.757
+  },
+  {
+   "word": "tu",
+   "start": 45.062,
+   "end": 45.223
+  },
+  {
+   "word": "peux",
+   "start": 45.223,
+   "end": 45.303
+  },
+  {
+   "word": "facilement",
+   "start": 45.303,
+   "end": 45.721
+  },
+  {
+   "word": "ajouter",
+   "start": 45.721,
+   "end": 46.106
+  },
+  {
+   "word": "de",
+   "start": 46.187,
+   "end": 46.251
+  },
+  {
+   "word": "l'huile",
+   "start": 46.251,
+   "end": 46.54
+  },
+  {
+   "word": "plusieurs",
+   "start": 46.588,
+   "end": 46.974
+  },
+  {
+   "word": "fois",
+   "start": 46.99,
+   "end": 47.15
+  },
+  {
+   "word": "dans",
+   "start": 47.15,
+   "end": 47.231
+  },
+  {
+   "word": "le",
+   "start": 47.231,
+   "end": 47.343
+  },
+  {
+   "word": "même",
+   "start": 47.343,
+   "end": 47.456
+  },
+  {
+   "word": "repas.",
+   "start": 47.552,
+   "end": 47.761
+  },
+  {
+   "word": "Et",
+   "start": 48.612,
+   "end": 48.677
+  },
+  {
+   "word": "retiens",
+   "start": 48.677,
+   "end": 48.998
+  },
+  {
+   "word": "bien:",
+   "start": 48.998,
+   "end": 49.126
+  },
+  {
+   "word": "le",
+   "start": 49.721,
+   "end": 49.962
+  },
+  {
+   "word": "but",
+   "start": 49.962,
+   "end": 50.138
+  },
+  {
+   "word": "n'est",
+   "start": 50.138,
+   "end": 50.315
+  },
+  {
+   "word": "pas",
+   "start": 50.363,
+   "end": 50.524
+  },
+  {
+   "word": "de",
+   "start": 50.524,
+   "end": 50.685
+  },
+  {
+   "word": "supprimer",
+   "start": 50.685,
+   "end": 51.086
+  },
+  {
+   "word": "les",
+   "start": 51.086,
+   "end": 51.118
+  },
+  {
+   "word": "matières",
+   "start": 51.118,
+   "end": 51.44
+  },
+  {
+   "word": "grasses,",
+   "start": 51.488,
+   "end": 51.697
+  },
+  {
+   "word": "ton",
+   "start": 52.211,
+   "end": 52.371
+  },
+  {
+   "word": "corps",
+   "start": 52.371,
+   "end": 52.548
+  },
+  {
+   "word": "en",
+   "start": 52.548,
+   "end": 52.709
+  },
+  {
+   "word": "a",
+   "start": 52.709,
+   "end": 52.773
+  },
+  {
+   "word": "besoin.",
+   "start": 52.773,
+   "end": 53.062
+  },
+  {
+   "word": "C'est",
+   "start": 53.416,
+   "end": 53.576
+  },
+  {
+   "word": "de",
+   "start": 53.576,
+   "end": 53.657
+  },
+  {
+   "word": "choisir",
+   "start": 53.657,
+   "end": 54.058
+  },
+  {
+   "word": "les",
+   "start": 54.058,
+   "end": 54.219
+  },
+  {
+   "word": "bonnes",
+   "start": 54.219,
+   "end": 54.363
+  },
+  {
+   "word": "et",
+   "start": 54.556,
+   "end": 54.62
+  },
+  {
+   "word": "de",
+   "start": 54.62,
+   "end": 54.733
+  },
+  {
+   "word": "maîtriser",
+   "start": 54.733,
+   "end": 55.134
+  },
+  {
+   "word": "les",
+   "start": 55.134,
+   "end": 55.263
+  },
+  {
+   "word": "quantités.",
+   "start": 55.263,
+   "end": 55.632
+  },
+  {
+   "word": "Un",
+   "start": 56.326,
+   "end": 56.39
+  },
+  {
+   "word": "bon",
+   "start": 56.39,
+   "end": 56.552
+  },
+  {
+   "word": "aliment",
+   "start": 56.568,
+   "end": 56.955
+  },
+  {
+   "word": "reste",
+   "start": 56.955,
+   "end": 57.165
+  },
+  {
+   "word": "un",
+   "start": 57.214,
+   "end": 57.278
+  },
+  {
+   "word": "bon",
+   "start": 57.359,
+   "end": 57.521
+  },
+  {
+   "word": "aliment,",
+   "start": 57.537,
+   "end": 57.811
+  },
+  {
+   "word": "même",
+   "start": 58.247,
+   "end": 58.49
+  },
+  {
+   "word": "quand",
+   "start": 58.49,
+   "end": 58.57
+  },
+  {
+   "word": "tu",
+   "start": 58.57,
+   "end": 58.748
+  },
+  {
+   "word": "apprends",
+   "start": 58.748,
+   "end": 59.039
+  },
+  {
+   "word": "à",
+   "start": 59.039,
+   "end": 59.055
+  },
+  {
+   "word": "le",
+   "start": 59.055,
+   "end": 59.136
+  },
+  {
+   "word": "doser.",
+   "start": 59.136,
+   "end": 59.426
+  },
+  {
+   "word": "Abonne-toi",
+   "start": 60.282,
+   "end": 60.638
+  },
+  {
+   "word": "pour",
+   "start": 60.67,
+   "end": 60.831
+  },
+  {
+   "word": "découvrir",
+   "start": 60.831,
+   "end": 61.3
+  },
+  {
+   "word": "d'autres",
+   "start": 61.397,
+   "end": 61.623
+  },
+  {
+   "word": "conseils",
+   "start": 61.639,
+   "end": 61.962
+  },
+  {
+   "word": "simples",
+   "start": 61.962,
+   "end": 62.366
+  },
+  {
+   "word": "pour",
+   "start": 62.366,
+   "end": 62.527
+  },
+  {
+   "word": "mieux",
+   "start": 62.527,
+   "end": 62.689
+  },
+  {
+   "word": "manger.",
+   "start": 62.689,
+   "end": 62.979
+  },
+  {
+   "word": "Allez,",
+   "start": 63.512,
+   "end": 63.706
+  },
+  {
+   "word": "ciao!",
+   "start": 63.738,
+   "end": 64.029
+  },
+  {
+   "word": "Retrouve-nous",
+   "start": 64.869,
+   "end": 65.273
+  },
+  {
+   "word": "sur",
+   "start": 65.305,
+   "end": 65.563
+  },
+  {
+   "word": "Calibody.com.",
+   "start": 65.563,
+   "end": 66.532
+  }
+ ],
+ "text": "Tu prépares tes repas, tu ajoutes de l'huile d'olive dans ta poêle, sur tes légumes, dans ta salade, et parfois même un petit filet supplémentaire parce que tu te dis que c'est bon pour la santé. Et tu n'as pas complètement tort! L'huile d'olive contient principalement des graisses insaturées, intéressantes pour la santé cardiovasculaire. Mais attention, bonne pour la santé ne veut pas dire sans limites. Voici 3 conseils. Premièrement, utilise une cuillère pour doser ton huile au lieu de verser directement depuis la bouteille. Tu éviteras d'en mettre beaucoup plus que prévu. Deuxièmement, pense à varier les huiles. L'huile d'olive est intéressante, mais l'huile de colza et de noix apportent aussi des oméga-3 essentiels. Troisièmement, fais attention aux quantités cumulées. Entre la cuisson, l'assaisonnement et les sauces, tu peux facilement ajouter de l'huile plusieurs fois dans le même repas. Et retiens bien: le but n'est pas de supprimer les matières grasses, ton corps en a besoin. C'est de choisir les bonnes et de maîtriser les quantités. Un bon aliment reste un bon aliment, même quand tu apprends à le doser. Abonne-toi pour découvrir d'autres conseils simples pour mieux manger. Allez, ciao! Retrouve-nous sur Calibody.com."
+}

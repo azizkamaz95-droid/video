@@ -48,7 +48,8 @@
   {
    "id": "s09",
    "text": "Et retiens bien : le but n'est pas de supprimer les matières grasses, ton corps en a besoin. C'est de choisir les bonnes et de maîtriser les quantités.",
-   "pause": 0.6
+   "pause": 0.6,
+   "take": 1
   },
   {
    "id": "s10",
