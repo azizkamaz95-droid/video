@@ -1,0 +1,165 @@
+{
+ "title": "Abdos 100",
+ "sfx": [
+  [
+   "whoosh_in",
+   0.1
+  ],
+  [
+   "whoosh",
+   1.94
+  ],
+  [
+   "tick",
+   2.27
+  ],
+  [
+   "pop",
+   4.92
+  ],
+  [
+   "tick",
+   5.38
+  ],
+  [
+   "click",
+   6.42
+  ],
+  [
+   "whoosh",
+   9.95
+  ],
+  [
+   "pop",
+   16.84
+  ],
+  [
+   "notification",
+   17.4
+  ],
+  [
+   "thump",
+   21.25
+  ],
+  [
+   "click",
+   22.62
+  ],
+  [
+   "whoosh",
+   29.18
+  ],
+  [
+   "check",
+   29.9
+  ],
+  [
+   "pop",
+   35.11
+  ],
+  [
+   "click",
+   39.45
+  ],
+  [
+   "tick",
+   40.8
+  ],
+  [
+   "whoosh",
+   46.01
+  ],
+  [
+   "thump",
+   46.33
+  ],
+  [
+   "tick",
+   46.57
+  ],
+  [
+   "pop",
+   48.01
+  ],
+  [
+   "tick",
+   48.97
+  ],
+  [
+   "click",
+   53.3
+  ],
+  [
+   "tick",
+   54.12
+  ],
+  [
+   "whoosh",
+   58.11
+  ],
+  [
+   "tick",
+   58.11
+  ],
+  [
+   "pop",
+   60.91
+  ],
+  [
+   "tick",
+   61.23
+  ],
+  [
+   "click",
+   63.8
+  ],
+  [
+   "thump",
+   65.9
+  ],
+  [
+   "whoosh",
+   66.7
+  ],
+  [
+   "pop",
+   69.33
+  ],
+  [
+   "tick",
+   69.48
+  ],
+  [
+   "shimmer",
+   76.09
+  ]
+ ],
+ "hits": [
+  21.25,
+  46.33,
+  65.9
+ ],
+ "blocks": [
+  {
+   "type": "myth",
+   "start": 0.0,
+   "end": 22.62
+  },
+  {
+   "type": "body",
+   "start": 22.62,
+   "end": 71.0
+  },
+  {
+   "type": "outro",
+   "start": 71.0,
+   "end": 79.4
+  }
+ ],
+ "music_file": "assets/music/corporate-motivation.mp3",
+ "music_loop": [
+  0.0,
+  75.0
+ ],
+ "music_lufs": -25.0
+}

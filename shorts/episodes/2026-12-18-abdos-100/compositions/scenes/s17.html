@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family:"Caveat"; src:url("assets/fonts/Caveat-700-latin-ext.woff2") format("woff2"); font-weight:700; font-style:normal; font-display:block; unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family:"Caveat"; src:url("assets/fonts/Caveat-700-latin.woff2") format("woff2"); font-weight:700; font-style:normal; font-display:block; unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-500-latin-ext.woff2") format("woff2"); font-weight:500; font-style:normal; font-display:block; unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-500-latin.woff2") format("woff2"); font-weight:500; font-style:normal; font-display:block; unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-600-latin-ext.woff2") format("woff2"); font-weight:600; font-style:normal; font-display:block; unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-600-latin.woff2") format("woff2"); font-weight:600; font-style:normal; font-display:block; unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-800-latin-ext.woff2") format("woff2"); font-weight:800; font-style:normal; font-display:block; unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-800-latin.woff2") format("woff2"); font-weight:800; font-style:normal; font-display:block; unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-900-latin-ext.woff2") format("woff2"); font-weight:900; font-style:normal; font-display:block; unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-900-latin.woff2") format("woff2"); font-weight:900; font-style:normal; font-display:block; unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+        #root { position: absolute; inset: 0; overflow: hidden; }
+        .big, .tag, .lab { position: absolute; font-family: "Montserrat", sans-serif; font-weight: 900; letter-spacing: -.04em; line-height: .9; white-space: nowrap; }
+        .tag { text-shadow: 0 8px 30px rgba(0,0,0,.7); }
+        .lab { display: inline-block; padding: .06em .22em .1em; border-radius: .1em; background: #35C7FF; color: #141414; box-shadow: 0 18px 40px rgba(0,0,0,.45); }
+        .shot { position: absolute; inset: 0; overflow: hidden; background: #000; }
+        .kb { position: absolute; inset: 0; }
+        .kb video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+        .lab.white { background: #fff; }
+        .src { position: absolute; left: 40px; right: 40px; top: 76px; font-family: "Montserrat", sans-serif; font-weight: 600; font-size: 26px; color: rgba(255,255,255,.85); text-shadow: 0 2px 8px rgba(0,0,0,.8); opacity: 0; }
+        .row { position: absolute; left: 0; width: 1080px; overflow: visible; }
+        .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.35) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 55%, rgba(0,0,0,.55) 100%); }
+        .mgbg { position: absolute; inset: 0; background: radial-gradient(circle at 50% 28%, #16405e 0%, #0a1620 62%, #05090d 100%); }
+        .mgbg::after { content: ""; position: absolute; inset: 0; opacity: .5; background-image: linear-gradient(rgba(53,199,255,.10) 2px, transparent 2px), linear-gradient(90deg, rgba(53,199,255,.10) 2px, transparent 2px); background-size: 90px 90px; }
+        .mgt { position: absolute; font-family: "Montserrat", sans-serif; font-weight: 900; color: #fff; letter-spacing: -.03em; line-height: 1; white-space: nowrap; text-shadow: 0 10px 30px rgba(0,0,0,.6); }
+        .mgc { position: absolute; border-radius: 40px; background: rgba(255,255,255,.08); border: 5px solid rgba(255,255,255,.28); font-family: "Montserrat", sans-serif; font-weight: 900; color: #fff; text-align: center; }
+        #s17-v { left: 0; width: 1080px; text-align: center; top: 220px; font-size: 100px; }
+        #s17-s { left: 0; width: 1080px; text-align: center; top: 380px; font-size: 170px; color: #35C7FF; }
+        
+      </style>
+      <div id="root" data-composition-id="s17" data-width="1080" data-height="1920" data-duration="2.75">
+        <div class="shot" id="s17"><div class="kb" id="s17-kb"></div><div class="shade"></div><div class="mgbg" id="s17-bg"></div><div id="s17-v" class="mgt">UN VÉRITABLE</div><div id="s17-s" class="mgt">STIMULUS</div><div class="mgc" id="s17-bx" style="left:90px;top:640px;width:900px;height:90px;border-radius:45px"></div><div id="s17-fl" style="position:absolute;left:100px;top:650px;width:880px;height:70px;border-radius:35px;background:#35C7FF;transform-origin:0 50%"></div></div>
+      </div>
+      <script>
+        (function () {
+          const build = () => {
+            const tl = gsap.timeline({ paused: true });
+            const at=(t)=>+Math.max(0,t-66.64).toFixed(3);
+            tl.fromTo("#s17-kb",{scale:1.0},{scale:1.12,duration:2.75,ease:"none"},0);
+            tl.fromTo("#s17",{x:520,filter:"blur(22px)"},{x:0,filter:"blur(0px)",duration:.24,ease:"power3.out"},0);
+            tl.fromTo("#s17",{scale:1,filter:"blur(0px)"},{scale:1.8,filter:"blur(18px)",duration:.12,ease:"power3.in",immediateRender:false},2.63);
+            tl.fromTo("#s17-v",{scale:.4,opacity:0,y:0},{scale:1,opacity:1,y:0,duration:.34,ease:"back.out(2.2)"},at(67.41));
+tl.fromTo("#s17-s",{scale:.4,opacity:0,y:0},{scale:1,opacity:1,y:0,duration:.34,ease:"back.out(2.2)"},at(67.97));
+tl.fromTo("#s17-fl",{scaleX:0},{scaleX:1,duration:1.2,ease:"power2.inOut"},at(67.97));
+
+            window.__timelines["s17"] = tl;
+          };
+          document.fonts.ready.then(build);
+        })();
+      </script>
+    </template>
+  </body>
+</html>
