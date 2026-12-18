@@ -35,3 +35,6 @@ Plus : renvoi à un épisode précédent (« dans l'épisode sur les bras ») = 
 - Gabarit de script ci-dessus, 2 à 4 min pour les premiers (puis plus long si la rétention suit), un thème utile + un test à faire + un barème.
 - Voix : Chirp3-HD actuelle, réglée sur ~148 mots/min, phrases courtes, pauses plus nombreuses ; tests de voix avant production.
 - Chiffres sourcés uniquement (règle du projet) ; mentions santé ; pas de promesse médicale.
+
+## 5. Précision de l'utilisateur (2026-12-18)
+Le personnage de la référence n'est PAS animé : ce sont des images fixes qui se succèdent, il ne bouge jamais. L'utilisateur veut la même chose : une succession d'images fixes dans le même style (pas d'animation du personnage). Le montage actuel (zoom lent, transitions, chiffres/légendes animés) suffit.
