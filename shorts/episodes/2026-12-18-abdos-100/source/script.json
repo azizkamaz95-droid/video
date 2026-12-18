@@ -29,7 +29,8 @@
   {
    "id": "s05",
    "text": "Pour développer le grand droit, le muscle qui dessine les fameuses tablettes, travaille la flexion contrôlée du tronc. Pour les obliques, ajoute des mouvements de rotation ou de flexion latérale. Et pour renforcer la fonction de stabilisation, travaille contre les mouvements qui cherchent à faire bouger ton bassin ou ta colonne.",
-   "pause": 0.6
+   "pause": 0.6,
+   "take": 1
   },
   {
    "id": "s06",
@@ -49,7 +50,8 @@
   {
    "id": "s09",
    "text": "Troisièmement, ne travaille pas uniquement en gainage : combine flexion, rotation et stabilisation.",
-   "pause": 0.6
+   "pause": 0.6,
+   "take": 1
   },
   {
    "id": "s10",

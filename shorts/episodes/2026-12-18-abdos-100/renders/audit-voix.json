@@ -1,0 +1,1705 @@
+[
+ {
+  "i": 0,
+  "word": "Tu",
+  "t": 0.18,
+  "dur": 0.16,
+  "heard": "Tu fais ça.",
+  "ratio": 0.86
+ },
+ {
+  "i": 1,
+  "word": "fais",
+  "t": 0.34,
+  "dur": 0.11,
+  "heard": "fais sans t'abonner.",
+  "ratio": 0.35
+ },
+ {
+  "i": 2,
+  "word": "100",
+  "t": 0.45,
+  "dur": 0.3,
+  "heard": "sans table d'opération.",
+  "ratio": 0.3,
+  "flag": "COURT"
+ },
+ {
+  "i": 3,
+  "word": "abdos",
+  "t": 0.75,
+  "dur": 0.22,
+  "heard": "dos par jour.",
+  "ratio": 0.67
+ },
+ {
+  "i": 4,
+  "word": "par",
+  "t": 0.98,
+  "dur": 0.24,
+  "heard": "par jour.",
+  "ratio": 1.0
+ },
+ {
+  "i": 5,
+  "word": "jour,",
+  "t": 1.22,
+  "dur": 0.23,
+  "heard": "Mettez",
+  "ratio": 0.14,
+  "flag": null,
+  "heard_wide": "par jour, mettez"
+ },
+ {
+  "i": 6,
+  "word": "mais",
+  "t": 1.94,
+  "dur": 0.16,
+  "heard": "Mettez un",
+  "ratio": 0.4,
+  "flag": "ECART",
+  "heard_wide": "Mettez un"
+ },
+ {
+  "i": 7,
+  "word": "tes",
+  "t": 2.1,
+  "dur": 0.18,
+  "heard": "tes abdominaux.",
+  "ratio": 1.0
+ },
+ {
+  "i": 8,
+  "word": "abdominaux",
+  "t": 2.28,
+  "dur": 0.46,
+  "heard": "abdominaux.",
+  "ratio": 0.91
+ },
+ {
+  "i": 9,
+  "word": "ne",
+  "t": 2.74,
+  "dur": 0.08,
+  "heard": "ne deviennent",
+  "ratio": 1.0
+ },
+ {
+  "i": 10,
+  "word": "deviennent",
+  "t": 2.85,
+  "dur": 0.27,
+  "heard": "ne deviennent pas.",
+  "ratio": 0.93
+ },
+ {
+  "i": 11,
+  "word": "pas",
+  "t": 3.22,
+  "dur": 0.08,
+  "heard": "pas forcément.",
+  "ratio": 1.0
+ },
+ {
+  "i": 12,
+  "word": "forcément",
+  "t": 3.3,
+  "dur": 0.48,
+  "heard": "pas forcément plus détaillé.",
+  "ratio": 0.7
+ },
+ {
+  "i": 13,
+  "word": "plus",
+  "t": 3.79,
+  "dur": 0.16,
+  "heard": "plus développé.",
+  "ratio": 0.96
+ },
+ {
+  "i": 14,
+  "word": "développés.",
+  "t": 3.94,
+  "dur": 0.45,
+  "heard": "développé.",
+  "ratio": 0.86
+ },
+ {
+  "i": 15,
+  "word": "Et",
+  "t": 4.92,
+  "dur": 0.06,
+  "heard": "Et voici",
+  "ratio": 1.0
+ },
+ {
+  "i": 16,
+  "word": "voici",
+  "t": 4.99,
+  "dur": 0.4,
+  "heard": "Et voici pourquoi.",
+  "ratio": 0.93
+ },
+ {
+  "i": 17,
+  "word": "pourquoi.",
+  "t": 5.39,
+  "dur": 0.29,
+  "heard": "pourquoi.",
+  "ratio": 0.84
+ },
+ {
+  "i": 18,
+  "word": "Tes",
+  "t": 6.43,
+  "dur": 0.26,
+  "heard": "Tes abdos sont",
+  "ratio": 0.8
+ },
+ {
+  "i": 19,
+  "word": "abdos",
+  "t": 6.69,
+  "dur": 0.31,
+  "heard": "abdos sont des",
+  "ratio": 0.86
+ },
+ {
+  "i": 20,
+  "word": "sont",
+  "t": 6.99,
+  "dur": 0.16,
+  "heard": "sont des",
+  "ratio": 1.0
+ },
+ {
+  "i": 21,
+  "word": "des",
+  "t": 7.15,
+  "dur": 0.11,
+  "heard": "des muscles.",
+  "ratio": 1.0
+ },
+ {
+  "i": 22,
+  "word": "muscles",
+  "t": 7.26,
+  "dur": 0.37,
+  "heard": "muscles comme",
+  "ratio": 1.0
+ },
+ {
+  "i": 23,
+  "word": "comme",
+  "t": 7.63,
+  "dur": 0.14,
+  "heard": "comme TP.",
+  "ratio": 0.8
+ },
+ {
+  "i": 24,
+  "word": "tes",
+  "t": 7.88,
+  "dur": 0.16,
+  "heard": "pectoraux.",
+  "ratio": 0.86
+ },
+ {
+  "i": 25,
+  "word": "pectoraux",
+  "t": 8.04,
+  "dur": 0.32,
+  "heard": "pectoraux.",
+  "ratio": 0.9
+ },
+ {
+  "i": 26,
+  "word": "ou",
+  "t": 8.37,
+  "dur": 0.03,
+  "heard": "ou des couleurs.",
+  "ratio": 0.44
+ },
+ {
+  "i": 27,
+  "word": "tes",
+  "t": 8.6,
+  "dur": 0.08,
+  "heard": "tes quadriceps.",
+  "ratio": 1.0
+ },
+ {
+  "i": 28,
+  "word": "quadriceps.",
+  "t": 8.68,
+  "dur": 0.61,
+  "heard": "quadriceps.",
+  "ratio": 0.83
+ },
+ {
+  "i": 29,
+  "word": "Pour",
+  "t": 9.96,
+  "dur": 0.14,
+  "heard": "Pour provoquer la",
+  "ratio": 0.93
+ },
+ {
+  "i": 30,
+  "word": "provoquer",
+  "t": 10.12,
+  "dur": 0.43,
+  "heard": "provoquer leur irruption.",
+  "ratio": 0.74
+ },
+ {
+  "i": 31,
+  "word": "leur",
+  "t": 10.55,
+  "dur": 0.14,
+  "heard": "leur hypertrophie.",
+  "ratio": 1.0
+ },
+ {
+  "i": 32,
+  "word": "hypertrophie,",
+  "t": 10.7,
+  "dur": 0.59,
+  "heard": "hypertrophie, tu dois",
+  "ratio": 0.88
+ },
+ {
+  "i": 33,
+  "word": "tu",
+  "t": 11.64,
+  "dur": 0.08,
+  "heard": "Tu dois leur",
+  "ratio": 0.75
+ },
+ {
+  "i": 34,
+  "word": "dois",
+  "t": 11.72,
+  "dur": 0.18,
+  "heard": "Tu dois leur",
+  "ratio": 0.89
+ },
+ {
+  "i": 35,
+  "word": "leur",
+  "t": 11.9,
+  "dur": 0.16,
+  "heard": "leur imposer une",
+  "ratio": 0.88
+ },
+ {
+  "i": 36,
+  "word": "imposer",
+  "t": 12.06,
+  "dur": 0.4,
+  "heard": "imposer une tension.",
+  "ratio": 0.74
+ },
+ {
+  "i": 37,
+  "word": "une",
+  "t": 12.46,
+  "dur": 0.14,
+  "heard": "une tension mécanique.",
+  "ratio": 0.69
+ },
+ {
+  "i": 38,
+  "word": "tension",
+  "t": 12.61,
+  "dur": 0.32,
+  "heard": "tension mécanique sur",
+  "ratio": 0.91
+ },
+ {
+  "i": 39,
+  "word": "mécanique",
+  "t": 12.93,
+  "dur": 0.48,
+  "heard": "mécanique suffisante.",
+  "ratio": 1.0
+ },
+ {
+  "i": 40,
+  "word": "suffisante,",
+  "t": 13.41,
+  "dur": 0.59,
+  "heard": "puis augmenter.",
+  "ratio": 0.3,
+  "flag": null,
+  "heard_wide": "mécanique suffisante, puis augmenter"
+ },
+ {
+  "i": 41,
+  "word": "puis",
+  "t": 14.11,
+  "dur": 0.19,
+  "heard": "Puis augmentez.",
+  "ratio": 0.92
+ },
+ {
+  "i": 42,
+  "word": "augmenter",
+  "t": 14.31,
+  "dur": 0.47,
+  "heard": "augmenter progressivement la",
+  "ratio": 0.96
+ },
+ {
+  "i": 43,
+  "word": "progressivement",
+  "t": 14.77,
+  "dur": 0.64,
+  "heard": "progressivement la distance.",
+  "ratio": 0.81
+ },
+ {
+  "i": 44,
+  "word": "la",
+  "t": 15.41,
+  "dur": 0.08,
+  "heard": "la difficulté.",
+  "ratio": 1.0
+ },
+ {
+  "i": 45,
+  "word": "difficulté.",
+  "t": 15.49,
+  "dur": 0.53,
+  "heard": "difficulté.",
+  "ratio": 0.8
+ },
+ {
+  "i": 46,
+  "word": "Faire",
+  "t": 16.86,
+  "dur": 0.14,
+  "heard": "faire toujours ça.",
+  "ratio": 0.93
+ },
+ {
+  "i": 47,
+  "word": "toujours",
+  "t": 17.02,
+  "dur": 0.39,
+  "heard": "toujours sans",
+  "ratio": 0.7
+ },
+ {
+  "i": 48,
+  "word": "100",
+  "t": 17.42,
+  "dur": 0.27,
+  "heard": "sans répétition du",
+  "ratio": 0.67
+ },
+ {
+  "i": 49,
+  "word": "répétitions",
+  "t": 17.69,
+  "dur": 0.77,
+  "heard": "répétition du même",
+  "ratio": 0.83
+ },
+ {
+  "i": 50,
+  "word": "du",
+  "t": 18.46,
+  "dur": 0.11,
+  "heard": "du même.",
+  "ratio": 1.0
+ },
+ {
+  "i": 51,
+  "word": "même",
+  "t": 18.57,
+  "dur": 0.19,
+  "heard": "même mouvement.",
+  "ratio": 1.0
+ },
+ {
+  "i": 52,
+  "word": "mouvement",
+  "t": 18.86,
+  "dur": 0.48,
+  "heard": "mouvement.",
+  "ratio": 0.9
+ },
+ {
+  "i": 53,
+  "word": "ne",
+  "t": 19.82,
+  "dur": 0.08,
+  "heard": "ne garantit",
+  "ratio": 1.0
+ },
+ {
+  "i": 54,
+  "word": "garantit",
+  "t": 19.98,
+  "dur": 0.4,
+  "heard": "garantit absolument pas.",
+  "ratio": 0.92
+ },
+ {
+  "i": 55,
+  "word": "absolument",
+  "t": 20.56,
+  "dur": 0.46,
+  "heard": "absolument pas.",
+  "ratio": 1.0
+ },
+ {
+  "i": 56,
+  "word": "pas",
+  "t": 21.11,
+  "dur": 0.08,
+  "heard": "pas cette",
+  "ratio": 1.0
+ },
+ {
+  "i": 57,
+  "word": "cette",
+  "t": 21.22,
+  "dur": 0.13,
+  "heard": "cette progression.",
+  "ratio": 1.0
+ },
+ {
+  "i": 58,
+  "word": "progression.",
+  "t": 21.35,
+  "dur": 0.45,
+  "heard": "progression.",
+  "ratio": 0.92
+ },
+ {
+  "i": 59,
+  "word": "Il",
+  "t": 22.65,
+  "dur": 0.08,
+  "heard": "Il y a même",
+  "ratio": 0.55
+ },
+ {
+  "i": 60,
+  "word": "y",
+  "t": 22.73,
+  "dur": 0.13,
+  "heard": "même.",
+  "ratio": 0.0,
+  "flag": "COURT"
+ },
+ {
+  "i": 61,
+  "word": "a",
+  "t": 22.86,
+  "dur": 0.02,
+  "heard": "même une.",
+  "ratio": 0.67
+ },
+ {
+  "i": 62,
+  "word": "même",
+  "t": 22.87,
+  "dur": 0.13,
+  "heard": "même une",
+  "ratio": 1.0
+ },
+ {
+  "i": 63,
+  "word": "une",
+  "t": 23.05,
+  "dur": 0.06,
+  "heard": "une différence fondamentale.",
+  "ratio": 0.68
+ },
+ {
+  "i": 64,
+  "word": "différence",
+  "t": 23.11,
+  "dur": 0.48,
+  "heard": "différence fondamentale entre",
+  "ratio": 0.9
+ },
+ {
+  "i": 65,
+  "word": "fondamentale",
+  "t": 23.59,
+  "dur": 0.61,
+  "heard": "fondamentale entre deux",
+  "ratio": 0.89
+ },
+ {
+  "i": 66,
+  "word": "entre",
+  "t": 24.22,
+  "dur": 0.18,
+  "heard": "entre deux",
+  "ratio": 1.0
+ },
+ {
+  "i": 67,
+  "word": "deux",
+  "t": 24.39,
+  "dur": 0.11,
+  "heard": "2 objectifs.",
+  "ratio": 0.78
+ },
+ {
+  "i": 68,
+  "word": "objectifs :",
+  "t": 24.65,
+  "dur": 0.42,
+  "heard": "Développer tes",
+  "ratio": 0.62
+ },
+ {
+  "i": 69,
+  "word": "développer",
+  "t": 25.52,
+  "dur": 0.48,
+  "heard": "Développer tes",
+  "ratio": 1.0
+ },
+ {
+  "i": 70,
+  "word": "tes",
+  "t": 26.0,
+  "dur": 0.08,
+  "heard": "tes abdominaux.",
+  "ratio": 1.0
+ },
+ {
+  "i": 71,
+  "word": "abdominaux",
+  "t": 26.18,
+  "dur": 0.5,
+  "heard": "domino et à",
+  "ratio": 0.67
+ },
+ {
+  "i": 72,
+  "word": "et",
+  "t": 26.82,
+  "dur": 0.08,
+  "heard": "et améliorer leur",
+  "ratio": 0.85
+ },
+ {
+  "i": 73,
+  "word": "améliorer",
+  "t": 26.9,
+  "dur": 0.46,
+  "heard": "améliorer leurs fonctions.",
+  "ratio": 0.72
+ },
+ {
+  "i": 74,
+  "word": "leur",
+  "t": 27.36,
+  "dur": 0.08,
+  "heard": "fonction de santé.",
+  "ratio": 0.59,
+  "flag": "COURT"
+ },
+ {
+  "i": 75,
+  "word": "fonction",
+  "t": 27.44,
+  "dur": 0.32,
+  "heard": "fonction de statut.",
+  "ratio": 0.77
+ },
+ {
+  "i": 76,
+  "word": "de",
+  "t": 27.76,
+  "dur": 0.08,
+  "heard": "de stabilisation.",
+  "ratio": 1.0
+ },
+ {
+  "i": 77,
+  "word": "stabilisation.",
+  "t": 27.84,
+  "dur": 0.61,
+  "heard": "stabilisation.",
+  "ratio": 0.87
+ },
+ {
+  "i": 78,
+  "word": "Pour",
+  "t": 29.13,
+  "dur": 0.19,
+  "heard": "Pour développer le",
+  "ratio": 0.93
+ },
+ {
+  "i": 79,
+  "word": "développer",
+  "t": 29.32,
+  "dur": 0.45,
+  "heard": "développer le",
+  "ratio": 1.0
+ },
+ {
+  "i": 80,
+  "word": "le",
+  "t": 29.77,
+  "dur": 0.08,
+  "heard": "le grand.",
+  "ratio": 1.0
+ },
+ {
+  "i": 81,
+  "word": "grand",
+  "t": 29.85,
+  "dur": 0.19,
+  "heard": "grand droit.",
+  "ratio": 1.0
+ },
+ {
+  "i": 82,
+  "word": "droit,",
+  "t": 30.04,
+  "dur": 0.29,
+  "heard": "Le",
+  "ratio": 0.44,
+  "flag": null,
+  "heard_wide": "Le grand droit."
+ },
+ {
+  "i": 83,
+  "word": "le",
+  "t": 30.89,
+  "dur": 0.11,
+  "heard": "Le muscle",
+  "ratio": 1.0
+ },
+ {
+  "i": 84,
+  "word": "muscle",
+  "t": 31.0,
+  "dur": 0.42,
+  "heard": "Le muscle qui",
+  "ratio": 0.9
+ },
+ {
+  "i": 85,
+  "word": "qui",
+  "t": 31.45,
+  "dur": 0.08,
+  "heard": "qui dessine.",
+  "ratio": 1.0
+ },
+ {
+  "i": 86,
+  "word": "dessine",
+  "t": 31.54,
+  "dur": 0.32,
+  "heard": "dessine les feuilles.",
+  "ratio": 0.71
+ },
+ {
+  "i": 87,
+  "word": "les",
+  "t": 31.86,
+  "dur": 0.16,
+  "heard": "les fameuses",
+  "ratio": 1.0
+ },
+ {
+  "i": 88,
+  "word": "fameuses",
+  "t": 32.02,
+  "dur": 0.32,
+  "heard": "fameuses tablettes.",
+  "ratio": 1.0
+ },
+ {
+  "i": 89,
+  "word": "tablettes,",
+  "t": 32.34,
+  "dur": 0.45,
+  "heard": "Tablette travaille la",
+  "ratio": 0.92
+ },
+ {
+  "i": 90,
+  "word": "travaille",
+  "t": 32.9,
+  "dur": 0.4,
+  "heard": "Travail la fleur",
+  "ratio": 0.72
+ },
+ {
+  "i": 91,
+  "word": "la",
+  "t": 33.3,
+  "dur": 0.16,
+  "heard": "la flexion.",
+  "ratio": 1.0
+ },
+ {
+  "i": 92,
+  "word": "flexion",
+  "t": 33.46,
+  "dur": 0.29,
+  "heard": "flexion contrôlée du",
+  "ratio": 0.94
+ },
+ {
+  "i": 93,
+  "word": "contrôlée",
+  "t": 33.86,
+  "dur": 0.4,
+  "heard": "contrôler du tout.",
+  "ratio": 0.77
+ },
+ {
+  "i": 94,
+  "word": "du",
+  "t": 34.27,
+  "dur": 0.11,
+  "heard": "du tronc.",
+  "ratio": 1.0
+ },
+ {
+  "i": 95,
+  "word": "tronc.",
+  "t": 34.38,
+  "dur": 0.18,
+  "heard": "Pour les",
+  "ratio": 0.5,
+  "flag": "ECART",
+  "heard_wide": "Pour les"
+ },
+ {
+  "i": 96,
+  "word": "Pour",
+  "t": 35.07,
+  "dur": 0.19,
+  "heard": "Pour les hommes,",
+  "ratio": 0.7
+ },
+ {
+  "i": 97,
+  "word": "les",
+  "t": 35.26,
+  "dur": 0.15,
+  "heard": "les obliques.",
+  "ratio": 1.0
+ },
+ {
+  "i": 98,
+  "word": "obliques,",
+  "t": 35.41,
+  "dur": 0.43,
+  "heard": "Ajoute des",
+  "ratio": 0.52,
+  "flag": null,
+  "heard_wide": "Pour les obliques, ajoute des"
+ },
+ {
+  "i": 99,
+  "word": "ajoute",
+  "t": 36.37,
+  "dur": 0.3,
+  "heard": "Ajoute des",
+  "ratio": 1.0
+ },
+ {
+  "i": 100,
+  "word": "des",
+  "t": 36.67,
+  "dur": 0.11,
+  "heard": "Des mouvements de",
+  "ratio": 0.93
+ },
+ {
+  "i": 101,
+  "word": "mouvements",
+  "t": 36.78,
+  "dur": 0.37,
+  "heard": "mouvements de ronde.",
+  "ratio": 0.83
+ },
+ {
+  "i": 102,
+  "word": "de",
+  "t": 37.16,
+  "dur": 0.11,
+  "heard": "de rotation ou de",
+  "ratio": 0.83
+ },
+ {
+  "i": 103,
+  "word": "rotation",
+  "t": 37.27,
+  "dur": 0.63,
+  "heard": "rotation ou de",
+  "ratio": 0.91
+ },
+ {
+  "i": 104,
+  "word": "ou",
+  "t": 37.89,
+  "dur": 0.06,
+  "heard": "de feu.",
+  "ratio": 0.44,
+  "flag": "COURT"
+ },
+ {
+  "i": 105,
+  "word": "de",
+  "t": 37.96,
+  "dur": 0.08,
+  "heard": "de flexion.",
+  "ratio": 1.0
+ },
+ {
+  "i": 106,
+  "word": "flexion",
+  "t": 38.04,
+  "dur": 0.4,
+  "heard": "flexion latérale.",
+  "ratio": 1.0
+ },
+ {
+  "i": 107,
+  "word": "latérale.",
+  "t": 38.44,
+  "dur": 0.45,
+  "heard": "latéral.",
+  "ratio": 0.82
+ },
+ {
+  "i": 108,
+  "word": "Et",
+  "t": 39.5,
+  "dur": 0.06,
+  "heard": "pour eux.",
+  "ratio": 0.62,
+  "flag": "COURT"
+ },
+ {
+  "i": 109,
+  "word": "pour",
+  "t": 39.56,
+  "dur": 0.16,
+  "heard": "Pour renforcer la",
+  "ratio": 0.93
+ },
+ {
+  "i": 110,
+  "word": "renforcer",
+  "t": 39.72,
+  "dur": 0.51,
+  "heard": "renforcer la fonction",
+  "ratio": 0.73
+ },
+ {
+  "i": 111,
+  "word": "la",
+  "t": 40.24,
+  "dur": 0.13,
+  "heard": "la fonction de",
+  "ratio": 0.91
+ },
+ {
+  "i": 112,
+  "word": "fonction",
+  "t": 40.37,
+  "dur": 0.32,
+  "heard": "fonction de sa",
+  "ratio": 0.91
+ },
+ {
+  "i": 113,
+  "word": "de",
+  "t": 40.69,
+  "dur": 0.08,
+  "heard": "de stabilisation.",
+  "ratio": 1.0
+ },
+ {
+  "i": 114,
+  "word": "stabilisation,",
+  "t": 40.8,
+  "dur": 0.82,
+  "heard": "Travail",
+  "ratio": 0.48,
+  "flag": null,
+  "heard_wide": "de stabilisation, travail"
+ },
+ {
+  "i": 115,
+  "word": "travaille",
+  "t": 41.89,
+  "dur": 0.34,
+  "heard": "Travail contre les",
+  "ratio": 0.84
+ },
+ {
+  "i": 116,
+  "word": "contre",
+  "t": 42.29,
+  "dur": 0.23,
+  "heard": "contre les",
+  "ratio": 1.0
+ },
+ {
+  "i": 117,
+  "word": "les",
+  "t": 42.56,
+  "dur": 0.08,
+  "heard": "les mouvements.",
+  "ratio": 1.0
+ },
+ {
+  "i": 118,
+  "word": "mouvements",
+  "t": 42.65,
+  "dur": 0.37,
+  "heard": "mouvements qui changent.",
+  "ratio": 0.76
+ },
+ {
+  "i": 119,
+  "word": "qui",
+  "t": 43.02,
+  "dur": 0.16,
+  "heard": "qui cherchent à",
+  "ratio": 0.96
+ },
+ {
+  "i": 120,
+  "word": "cherchent",
+  "t": 43.17,
+  "dur": 0.42,
+  "heard": "cherchent à faire.",
+  "ratio": 0.8
+ },
+ {
+  "i": 121,
+  "word": "à",
+  "t": 43.59,
+  "dur": 0.06,
+  "heard": "faire bouger.",
+  "ratio": 0.59
+ },
+ {
+  "i": 122,
+  "word": "faire",
+  "t": 43.66,
+  "dur": 0.23,
+  "heard": "faire bouger ton",
+  "ratio": 0.88
+ },
+ {
+  "i": 123,
+  "word": "bouger",
+  "t": 43.9,
+  "dur": 0.24,
+  "heard": "ton bassin.",
+  "ratio": 0.33,
+  "flag": null,
+  "heard_wide": "faire bouger ton bassin."
+ },
+ {
+  "i": 124,
+  "word": "ton",
+  "t": 44.14,
+  "dur": 0.16,
+  "heard": "ton bassin ou",
+  "ratio": 0.9
+ },
+ {
+  "i": 125,
+  "word": "bassin",
+  "t": 44.3,
+  "dur": 0.34,
+  "heard": "santé.",
+  "ratio": 0.31,
+  "flag": null,
+  "heard_wide": "ton bassin ou ta"
+ },
+ {
+  "i": 126,
+  "word": "ou",
+  "t": 44.64,
+  "dur": 0.06,
+  "heard": "d'accord.",
+  "ratio": 0.18,
+  "flag": "COURT"
+ },
+ {
+  "i": 127,
+  "word": "ta",
+  "t": 44.7,
+  "dur": 0.08,
+  "heard": "ta colonne.",
+  "ratio": 1.0
+ },
+ {
+  "i": 128,
+  "word": "colonne.",
+  "t": 44.86,
+  "dur": 0.29,
+  "heard": "Voici",
+  "ratio": 0.59,
+  "flag": "ECART",
+  "heard_wide": "Voici"
+ },
+ {
+  "i": 129,
+  "word": "Voici",
+  "t": 46.06,
+  "dur": 0.24,
+  "heard": "Voici 3",
+  "ratio": 0.62
+ },
+ {
+  "i": 130,
+  "word": "trois",
+  "t": 46.39,
+  "dur": 0.24,
+  "heard": "3 changements concrets.",
+  "ratio": 0.61,
+  "flag": "ECART",
+  "heard_wide": "Voici 3 changements concrets."
+ },
+ {
+  "i": 131,
+  "word": "changements",
+  "t": 46.63,
+  "dur": 0.4,
+  "heard": "changement concret.",
+  "ratio": 0.94
+ },
+ {
+  "i": 132,
+  "word": "concrets.",
+  "t": 47.03,
+  "dur": 0.29,
+  "heard": "Premièrement,",
+  "ratio": 0.75
+ },
+ {
+  "i": 133,
+  "word": "Premièrement,",
+  "t": 48.07,
+  "dur": 0.45,
+  "heard": "Premièrement, remplace les",
+  "ratio": 0.93
+ },
+ {
+  "i": 134,
+  "word": "remplace",
+  "t": 48.89,
+  "dur": 0.55,
+  "heard": "Remplace les",
+  "ratio": 1.0
+ },
+ {
+  "i": 135,
+  "word": "les",
+  "t": 49.44,
+  "dur": 0.03,
+  "heard": "répétitions.",
+  "ratio": 0.88
+ },
+ {
+  "i": 136,
+  "word": "répétitions",
+  "t": 49.47,
+  "dur": 0.71,
+  "heard": "répétitions interminables.",
+  "ratio": 1.0
+ },
+ {
+  "i": 137,
+  "word": "interminables",
+  "t": 50.18,
+  "dur": 0.66,
+  "heard": "interminable par des",
+  "ratio": 0.88
+ },
+ {
+  "i": 138,
+  "word": "par",
+  "t": 50.88,
+  "dur": 0.16,
+  "heard": "par des",
+  "ratio": 1.0
+ },
+ {
+  "i": 139,
+  "word": "des",
+  "t": 51.04,
+  "dur": 0.11,
+  "heard": "des séries diffusées.",
+  "ratio": 0.67
+ },
+ {
+  "i": 140,
+  "word": "séries",
+  "t": 51.16,
+  "dur": 0.37,
+  "heard": "série difficile et",
+  "ratio": 0.88
+ },
+ {
+  "i": 141,
+  "word": "difficiles",
+  "t": 51.52,
+  "dur": 0.5,
+  "heard": "difficile et con-",
+  "ratio": 0.85
+ },
+ {
+  "i": 142,
+  "word": "et",
+  "t": 52.02,
+  "dur": 0.06,
+  "heard": "contrôlée.",
+  "ratio": 0.86
+ },
+ {
+  "i": 143,
+  "word": "contrôlées.",
+  "t": 52.09,
+  "dur": 0.37,
+  "heard": "Deuxièmement,",
+  "ratio": 0.71
+ },
+ {
+  "i": 144,
+  "word": "Deuxièmement,",
+  "t": 53.29,
+  "dur": 0.56,
+  "heard": "Deuxièmement, augmente",
+  "ratio": 1.0
+ },
+ {
+  "i": 145,
+  "word": "augmente",
+  "t": 54.19,
+  "dur": 0.3,
+  "heard": "augmente progressivement la",
+  "ratio": 0.96
+ },
+ {
+  "i": 146,
+  "word": "progressivement",
+  "t": 54.49,
+  "dur": 0.66,
+  "heard": "Progressivement, la résistance",
+  "ratio": 0.77
+ },
+ {
+  "i": 147,
+  "word": "la",
+  "t": 55.15,
+  "dur": 0.1,
+  "heard": "résistance.",
+  "ratio": 0.91
+ },
+ {
+  "i": 148,
+  "word": "résistance",
+  "t": 55.25,
+  "dur": 0.63,
+  "heard": "résistance ou choix.",
+  "ratio": 0.83
+ },
+ {
+  "i": 149,
+  "word": "ou",
+  "t": 55.88,
+  "dur": 0.06,
+  "heard": "choisie une voie.",
+  "ratio": 0.52,
+  "flag": "COURT"
+ },
+ {
+  "i": 150,
+  "word": "choisis",
+  "t": 55.97,
+  "dur": 0.3,
+  "heard": "choisi une variante.",
+  "ratio": 0.67
+ },
+ {
+  "i": 151,
+  "word": "une",
+  "t": 56.28,
+  "dur": 0.14,
+  "heard": "variante plus",
+  "ratio": 0.7
+ },
+ {
+  "i": 152,
+  "word": "variante",
+  "t": 56.42,
+  "dur": 0.4,
+  "heard": "plus exacte.",
+  "ratio": 0.36,
+  "flag": null,
+  "heard_wide": "variante plus exacte."
+ },
+ {
+  "i": 153,
+  "word": "plus",
+  "t": 56.82,
+  "dur": 0.16,
+  "heard": "plus exigeante.",
+  "ratio": 1.0
+ },
+ {
+  "i": 154,
+  "word": "exigeante.",
+  "t": 57.0,
+  "dur": 0.51,
+  "heard": "Troisièmement,",
+  "ratio": 0.74
+ },
+ {
+  "i": 155,
+  "word": "Troisièmement,",
+  "t": 58.11,
+  "dur": 0.6,
+  "heard": "Troisièmement, ne",
+  "ratio": 1.0
+ },
+ {
+  "i": 156,
+  "word": "ne",
+  "t": 59.07,
+  "dur": 0.16,
+  "heard": "Ne travaille",
+  "ratio": 1.0
+ },
+ {
+  "i": 157,
+  "word": "travaille",
+  "t": 59.23,
+  "dur": 0.3,
+  "heard": "travaille pas une",
+  "ratio": 0.89
+ },
+ {
+  "i": 158,
+  "word": "pas",
+  "t": 59.56,
+  "dur": 0.18,
+  "heard": "pas uniquement.",
+  "ratio": 1.0
+ },
+ {
+  "i": 159,
+  "word": "uniquement",
+  "t": 59.73,
+  "dur": 0.27,
+  "heard": "uniquement.",
+  "ratio": 0.91
+ },
+ {
+  "i": 160,
+  "word": "en",
+  "t": 60.05,
+  "dur": 0.06,
+  "heard": "engainage.",
+  "ratio": 1.0
+ },
+ {
+  "i": 161,
+  "word": "gainage :",
+  "t": 60.2,
+  "dur": 0.37,
+  "heard": "Combien de",
+  "ratio": 0.61,
+  "flag": "ECART",
+  "heard_wide": "Combien de fois"
+ },
+ {
+  "i": 162,
+  "word": "combine",
+  "t": 60.92,
+  "dur": 0.32,
+  "heard": "Combien de flexions?",
+  "ratio": 0.9
+ },
+ {
+  "i": 163,
+  "word": "flexion,",
+  "t": 61.24,
+  "dur": 0.37,
+  "heard": "Inflexion, rotation et",
+  "ratio": 0.88
+ },
+ {
+  "i": 164,
+  "word": "rotation",
+  "t": 62.13,
+  "dur": 0.48,
+  "heard": "rotation est",
+  "ratio": 0.95
+ },
+ {
+  "i": 165,
+  "word": "et",
+  "t": 62.71,
+  "dur": 0.06,
+  "heard": "et stabilisation.",
+  "ratio": 1.0
+ },
+ {
+  "i": 166,
+  "word": "stabilisation.",
+  "t": 62.77,
+  "dur": 0.69,
+  "heard": "stabilisation.",
+  "ratio": 0.9
+ },
+ {
+  "i": 167,
+  "word": "Tes",
+  "t": 64.22,
+  "dur": 0.18,
+  "heard": "abdominaux.",
+  "ratio": 0.87
+ },
+ {
+  "i": 168,
+  "word": "abdominaux",
+  "t": 64.4,
+  "dur": 0.5,
+  "heard": "abdominaux n'ont pas",
+  "ratio": 0.9
+ },
+ {
+  "i": 169,
+  "word": "n'ont",
+  "t": 64.9,
+  "dur": 0.21,
+  "heard": "n'ont pas besoin.",
+  "ratio": 0.7
+ },
+ {
+  "i": 170,
+  "word": "pas",
+  "t": 65.11,
+  "dur": 0.08,
+  "heard": "pas besoin de.",
+  "ratio": 0.9
+ },
+ {
+  "i": 171,
+  "word": "besoin",
+  "t": 65.19,
+  "dur": 0.32,
+  "heard": "besoin de ça.",
+  "ratio": 0.89
+ },
+ {
+  "i": 172,
+  "word": "de",
+  "t": 65.51,
+  "dur": 0.16,
+  "heard": "500 récents.",
+  "ratio": 0.4,
+  "flag": "COURT"
+ },
+ {
+  "i": 173,
+  "word": "500",
+  "t": 65.67,
+  "dur": 0.35,
+  "heard": "500 répétitions.",
+  "ratio": 1.0
+ },
+ {
+  "i": 174,
+  "word": "répétitions.",
+  "t": 66.02,
+  "dur": 0.58,
+  "heard": "Ils ont",
+  "ratio": 0.3,
+  "flag": null,
+  "heard_wide": "500 répétitions. Ils ont"
+ },
+ {
+  "i": 175,
+  "word": "Ils",
+  "t": 67.13,
+  "dur": 0.16,
+  "heard": "Ils ont beau",
+  "ratio": 0.75
+ },
+ {
+  "i": 176,
+  "word": "ont",
+  "t": 67.29,
+  "dur": 0.06,
+  "heard": "besoin d'argent.",
+  "ratio": 0.55,
+  "flag": "COURT"
+ },
+ {
+  "i": 177,
+  "word": "besoin",
+  "t": 67.36,
+  "dur": 0.32,
+  "heard": "besoin d'un véhicule.",
+  "ratio": 0.69
+ },
+ {
+  "i": 178,
+  "word": "d'un",
+  "t": 67.68,
+  "dur": 0.16,
+  "heard": "d'un véritable stade.",
+  "ratio": 0.83
+ },
+ {
+  "i": 179,
+  "word": "véritable",
+  "t": 67.84,
+  "dur": 0.56,
+  "heard": "véritable stimulus.",
+  "ratio": 1.0
+ },
+ {
+  "i": 180,
+  "word": "stimulus",
+  "t": 68.4,
+  "dur": 0.48,
+  "heard": "stimulus d'entraînement.",
+  "ratio": 1.0
+ },
+ {
+  "i": 181,
+  "word": "d'entraînement,",
+  "t": 68.89,
+  "dur": 0.64,
+  "heard": "d'entraînement comme",
+  "ratio": 1.0
+ },
+ {
+  "i": 182,
+  "word": "comme",
+  "t": 69.77,
+  "dur": 0.1,
+  "heard": "comme n'importe quel",
+  "ratio": 0.87
+ },
+ {
+  "i": 183,
+  "word": "n'importe",
+  "t": 69.87,
+  "dur": 0.47,
+  "heard": "n'importe quel autre.",
+  "ratio": 0.83
+ },
+ {
+  "i": 184,
+  "word": "quel",
+  "t": 70.33,
+  "dur": 0.18,
+  "heard": "quel autre groupe.",
+  "ratio": 0.75
+ },
+ {
+  "i": 185,
+  "word": "autre",
+  "t": 70.51,
+  "dur": 0.21,
+  "heard": "autre groupe musical.",
+  "ratio": 0.76
+ },
+ {
+  "i": 186,
+  "word": "groupe",
+  "t": 70.74,
+  "dur": 0.24,
+  "heard": "musculaire.",
+  "ratio": 0.77
+ },
+ {
+  "i": 187,
+  "word": "musculaire.",
+  "t": 70.98,
+  "dur": 0.29,
+  "heard": "Abonne-toi si",
+  "ratio": 0.6,
+  "flag": "ECART",
+  "heard_wide": "Abonne-toi si"
+ },
+ {
+  "i": 188,
+  "word": "Abonne-toi",
+  "t": 72.2,
+  "dur": 0.42,
+  "heard": "Abonne-toi si tu",
+  "ratio": 0.92
+ },
+ {
+  "i": 189,
+  "word": "si",
+  "t": 72.62,
+  "dur": 0.13,
+  "heard": "si tu veux.",
+  "ratio": 0.67
+ },
+ {
+  "i": 190,
+  "word": "tu",
+  "t": 72.75,
+  "dur": 0.16,
+  "heard": "Tu veux quoi?",
+  "ratio": 0.75
+ },
+ {
+  "i": 191,
+  "word": "veux",
+  "t": 72.91,
+  "dur": 0.11,
+  "heard": "veut comprendre ce",
+  "ratio": 0.87
+ },
+ {
+  "i": 192,
+  "word": "comprendre",
+  "t": 73.07,
+  "dur": 0.47,
+  "heard": "comprendre ce qui se passe.",
+  "ratio": 0.71
+ },
+ {
+  "i": 193,
+  "word": "ce",
+  "t": 73.55,
+  "dur": 0.16,
+  "heard": "qui se passe.",
+  "ratio": 0.4,
+  "flag": "COURT"
+ },
+ {
+  "i": 194,
+  "word": "qui",
+  "t": 73.71,
+  "dur": 0.08,
+  "heard": "qui se passe.",
+  "ratio": 0.67
+ },
+ {
+  "i": 195,
+  "word": "se",
+  "t": 73.79,
+  "dur": 0.16,
+  "heard": "se passerait.",
+  "ratio": 0.78
+ },
+ {
+  "i": 196,
+  "word": "passe",
+  "t": 73.95,
+  "dur": 0.24,
+  "heard": "passe réellement dans",
+  "ratio": 0.88
+ },
+ {
+  "i": 197,
+  "word": "réellement",
+  "t": 74.19,
+  "dur": 0.32,
+  "heard": "réellement dans ton",
+  "ratio": 0.9
+ },
+ {
+  "i": 198,
+  "word": "dans",
+  "t": 74.52,
+  "dur": 0.13,
+  "heard": "ton corps.",
+  "ratio": 0.4,
+  "flag": null,
+  "heard_wide": "réellement dans ton corps."
+ },
+ {
+  "i": 199,
+  "word": "ton",
+  "t": 74.68,
+  "dur": 0.16,
+  "heard": "corps.",
+  "ratio": 0.77
+ },
+ {
+  "i": 200,
+  "word": "corps",
+  "t": 74.84,
+  "dur": 0.16,
+  "heard": "Quand tu",
+  "ratio": 0.59,
+  "flag": null,
+  "heard_wide": "corps quand tu dors."
+ },
+ {
+  "i": 201,
+  "word": "quand",
+  "t": 75.08,
+  "dur": 0.16,
+  "heard": "Quand tu t'en",
+  "ratio": 0.82
+ },
+ {
+  "i": 202,
+  "word": "tu",
+  "t": 75.24,
+  "dur": 0.11,
+  "heard": "Tu t'entraînes.",
+  "ratio": 1.0
+ },
+ {
+  "i": 203,
+  "word": "t'entraînes.",
+  "t": 75.4,
+  "dur": 0.37,
+  "heard": "Retrouve-nous sur",
+  "ratio": 0.65,
+  "flag": "ECART",
+  "eli": true,
+  "heard_wide": "Retrouve-nous sur"
+ },
+ {
+  "i": 204,
+  "word": "Retrouve-nous",
+  "t": 76.61,
+  "dur": 0.4,
+  "heard": "Retrouve-nous sur",
+  "ratio": 1.0
+ },
+ {
+  "i": 205,
+  "word": "sur",
+  "t": 77.04,
+  "dur": 0.14,
+  "heard": "sur Calibody.com.",
+  "ratio": 0.93
+ },
+ {
+  "i": 206,
+  "word": "calibodi.com !",
+  "t": 77.22,
+  "dur": 0.89,
+  "heard": "calibody.com.",
+  "ratio": 0.91
+ }
+]
