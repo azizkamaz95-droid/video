@@ -1,0 +1,6517 @@
+{
+ "mots": [
+  {
+   "i": 0,
+   "word": "Tu",
+   "t": 0.18,
+   "aai": "Tu as des",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 1,
+   "word": "as",
+   "t": 0.35,
+   "aai": "les gens.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 2,
+   "word": "les",
+   "t": 0.42,
+   "aai": "les jambes.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 3,
+   "word": "jambes",
+   "t": 0.5,
+   "aai": "jambes fortes.",
+   "google": "les jambes fortes",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 4,
+   "word": "fortes.",
+   "t": 0.74,
+   "aai": "Tu",
+   "google": "plus fort",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 5,
+   "word": "Tu",
+   "t": 1.62,
+   "aai": "Tu fais du",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 6,
+   "word": "fais",
+   "t": 1.7,
+   "aai": "Tu fais du sport?",
+   "google": "tu",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 7,
+   "word": "du",
+   "t": 1.86,
+   "aai": "du sport.",
+   "google": "fait du",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 8,
+   "word": "sport",
+   "t": 1.97,
+   "aai": "du sport depuis des années.",
+   "google": "du sport depuis",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 9,
+   "word": "depuis",
+   "t": 2.26,
+   "aai": "depuis des mois.",
+   "google": "depuis",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 10,
+   "word": "des",
+   "t": 2.5,
+   "aai": "des mois.",
+   "google": "depuis",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 11,
+   "word": "mois.",
+   "t": 2.61,
+   "aai": "Et puis...",
+   "google": "excusez-moi",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 12,
+   "word": "Et",
+   "t": 3.4,
+   "aai": "Et pourtant,",
+   "google": "et pour",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 13,
+   "word": "pourtant,",
+   "t": 3.46,
+   "aai": "Et pourtant, tu",
+   "google": "et pourtant",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 14,
+   "word": "tu",
+   "t": 4.19,
+   "aai": "Tu n'arrives pas",
+   "google": "tu n'arrives",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 15,
+   "word": "n'arrives",
+   "t": 4.3,
+   "aai": "Tu n'arrives pas à",
+   "google": "tu n'arrives",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 16,
+   "word": "pas",
+   "t": 4.67,
+   "aai": "pas.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 17,
+   "word": "à",
+   "t": 4.76,
+   "aai": "à t'accroupir.",
+   "google": "pas à tacro",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 18,
+   "word": "t'accroupir",
+   "t": 4.83,
+   "aai": "t'accroupir tout en haut.",
+   "google": "accroupir tout",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 19,
+   "word": "tout",
+   "t": 5.31,
+   "aai": "tout en bas.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 20,
+   "word": "en",
+   "t": 5.49,
+   "aai": "bas.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 21,
+   "word": "bas,",
+   "t": 5.58,
+   "aai": "Talons hauts.",
+   "google": "en bas",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 22,
+   "word": "talons",
+   "t": 6.27,
+   "aai": "talons roses.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 23,
+   "word": "au",
+   "t": 6.61,
+   "aai": "au sol.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 24,
+   "word": "sol.",
+   "t": 6.62,
+   "aai": "Ce",
+   "google": "au sol",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 25,
+   "word": "Ce",
+   "t": 7.32,
+   "aai": "Ce n'est",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 26,
+   "word": "n'est",
+   "t": 7.41,
+   "aai": "Ce n'est pas un",
+   "google": "ce",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 27,
+   "word": "pas",
+   "t": 7.55,
+   "aai": "pas important.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 28,
+   "word": "un",
+   "t": 7.73,
+   "aai": "un problème.",
+   "google": "n'est pas un problème",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 29,
+   "word": "problème",
+   "t": 7.8,
+   "aai": "problème de fond.",
+   "google": "c'est un problème de",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 30,
+   "word": "de",
+   "t": 8.12,
+   "aai": "de force.",
+   "google": "maximum de force",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 31,
+   "word": "force.",
+   "t": 8.28,
+   "aai": "C'est un",
+   "google": "de force",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 32,
+   "word": "C'est",
+   "t": 9.32,
+   "aai": "C'est important.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 33,
+   "word": "un",
+   "t": 9.5,
+   "aai": "problème d'éthique.",
+   "google": "un problème",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 34,
+   "word": "problème",
+   "t": 9.56,
+   "aai": "problème d'espace.",
+   "google": "le problème d'ESP",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 35,
+   "word": "d'espace.",
+   "t": 9.88,
+   "aai": "d'espace.",
+   "google": "d'espace",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 36,
+   "word": "Dans",
+   "t": 11.49,
+   "aai": "Dans cette vidéo,",
+   "google": "dans",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 37,
+   "word": "cette",
+   "t": 11.57,
+   "aai": "cette vidéo.",
+   "google": "dans cette vidéo",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 38,
+   "word": "vidéo,",
+   "t": 11.81,
+   "aai": "vidéo, tu vas",
+   "google": "cette vidéo tu",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 39,
+   "word": "tu",
+   "t": 12.13,
+   "aai": "Tu vas voir.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 40,
+   "word": "vas",
+   "t": 12.29,
+   "aai": "va voir ça.",
+   "google": "tu vas",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 41,
+   "word": "voir",
+   "t": 12.37,
+   "aai": "avoir 5 mots.",
+   "google": "on va voir",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 42,
+   "word": "5",
+   "t": 12.61,
+   "aai": "5 mouvements qui",
+   "google": "5 mouvements",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 43,
+   "word": "mouvements",
+   "t": 12.93,
+   "aai": "mouvement qu'il y a.",
+   "google": "le mouvement",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 44,
+   "word": "qui",
+   "t": 13.33,
+   "aai": "qui libère",
+   "google": "qui",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 45,
+   "word": "libèrent",
+   "t": 13.44,
+   "aai": "libère tes chemins.",
+   "google": "qui lib",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 46,
+   "word": "tes",
+   "t": 13.81,
+   "aai": "chevilles.",
+   "google": "tes",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 47,
+   "word": "chevilles",
+   "t": 13.89,
+   "aai": "chevilles étaient.",
+   "google": "des",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 48,
+   "word": "et",
+   "t": 14.23,
+   "aai": "terrain.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 49,
+   "word": "tes",
+   "t": 14.29,
+   "aai": "tes hanches.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 50,
+   "word": "hanches.",
+   "t": 14.47,
+   "aai": "Puis la",
+   "google": "étanche",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "ERREUR"
+  },
+  {
+   "i": 51,
+   "word": "Puis",
+   "t": 15.18,
+   "aai": "Puis là.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 52,
+   "word": "la",
+   "t": 15.42,
+   "aai": "la règle.",
+   "google": "aussi là",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 53,
+   "word": "règle",
+   "t": 15.45,
+   "aai": "règle qui dit.",
+   "google": "la règle",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 54,
+   "word": "qui",
+   "t": 15.88,
+   "aai": "qui décide si",
+   "google": "qui",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 55,
+   "word": "décide",
+   "t": 15.98,
+   "aai": "décide si ça",
+   "google": "qui décide",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 56,
+   "word": "si",
+   "t": 16.31,
+   "aai": "si ça marche.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 57,
+   "word": "ça",
+   "t": 16.46,
+   "aai": "ça marche.",
+   "google": "si ça marche",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 58,
+   "word": "marche.",
+   "t": 16.57,
+   "aai": "Et un",
+   "google": "ça marche",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 59,
+   "word": "Et",
+   "t": 17.44,
+   "aai": "bientôt.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 60,
+   "word": "un",
+   "t": 17.52,
+   "aai": "un test.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 61,
+   "word": "test",
+   "t": 17.66,
+   "aai": "test que tu",
+   "google": "un test",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 62,
+   "word": "que",
+   "t": 17.9,
+   "aai": "que tu vas.",
+   "google": "tout ce",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 63,
+   "word": "tu",
+   "t": 18.06,
+   "aai": "Tu vas faire",
+   "google": "que tu",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 64,
+   "word": "vas",
+   "t": 18.14,
+   "aai": "tu vas faire tout.",
+   "google": "qui va faire",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 65,
+   "word": "faire",
+   "t": 18.3,
+   "aai": "faire tout de suite.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 66,
+   "word": "tout",
+   "t": 18.46,
+   "aai": "tout de suite.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 67,
+   "word": "de",
+   "t": 18.58,
+   "aai": "suite.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 68,
+   "word": "suite.",
+   "t": 18.62,
+   "aai": "Le",
+   "google": "tout de suite",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 69,
+   "word": "Le",
+   "t": 19.59,
+   "aai": "le matériel?",
+   "google": "le matériel",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 70,
+   "word": "matériel?",
+   "t": 19.62,
+   "aai": "Le matériel?",
+   "google": "le matériel le",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 71,
+   "word": "Le",
+   "t": 20.79,
+   "aai": "le sol.",
+   "google": "le sol",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 72,
+   "word": "sol,",
+   "t": 20.87,
+   "aai": "Un",
+   "google": "le sol",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 73,
+   "word": "un",
+   "t": 21.85,
+   "aai": "mûr et...",
+   "google": "un",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 74,
+   "word": "mur",
+   "t": 21.86,
+   "aai": "mûre et une",
+   "google": "un",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 75,
+   "word": "et",
+   "t": 22.17,
+   "aai": "ainsi.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 76,
+   "word": "une",
+   "t": 22.25,
+   "aai": "serviette.",
+   "google": "une servent",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 77,
+   "word": "serviette.",
+   "t": 22.31,
+   "aai": "serviette. Avant de",
+   "google": "une serviette avant",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 78,
+   "word": "Avant",
+   "t": 23.85,
+   "aai": "Avant de",
+   "google": "avant",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 79,
+   "word": "de",
+   "t": 24.08,
+   "aai": "de commencer.",
+   "google": "avant de commencer",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 80,
+   "word": "commencer :",
+   "t": 24.24,
+   "aai": "Une blessure",
+   "google": "commencer une",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 81,
+   "word": "une",
+   "t": 25.14,
+   "aai": "une blessure récente.",
+   "google": "une",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 82,
+   "word": "blessure",
+   "t": 25.2,
+   "aai": "sur récente à la",
+   "google": "une blessures",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 83,
+   "word": "récente",
+   "t": 25.55,
+   "aai": "récent à la",
+   "google": "récente",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 84,
+   "word": "à",
+   "t": 26.02,
+   "aai": "la chaîne.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 85,
+   "word": "la",
+   "t": 26.08,
+   "aai": "cheville.",
+   "google": "la",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 86,
+   "word": "cheville,",
+   "t": 26.16,
+   "aai": "Aujourd'hui,",
+   "google": "cheville",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 87,
+   "word": "au",
+   "t": 26.9,
+   "aai": "Au genou.",
+   "google": "au Jane",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 88,
+   "word": "genou",
+   "t": 27.0,
+   "aai": "genoux ou à",
+   "google": "au genou",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 89,
+   "word": "ou",
+   "t": 27.7,
+   "aai": "Voilà.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 90,
+   "word": "à",
+   "t": 27.79,
+   "aai": "Voilà.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 91,
+   "word": "la",
+   "t": 27.85,
+   "aai": "à la hanche.",
+   "google": "voilà",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 92,
+   "word": "hanche?",
+   "t": 27.95,
+   "aai": "demanda",
+   "google": "la hanche",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 93,
+   "word": "Demande",
+   "t": 28.89,
+   "aai": "Demande d'abord à",
+   "google": "demande",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 94,
+   "word": "d'abord",
+   "t": 29.21,
+   "aai": "d'abord à toi.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 95,
+   "word": "à",
+   "t": 29.47,
+   "aai": "à tomber.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 96,
+   "word": "ton",
+   "t": 29.54,
+   "aai": "ton médecin.",
+   "google": "pas ton",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 97,
+   "word": "médecin.",
+   "t": 29.65,
+   "aai": "médecin.",
+   "google": "son médecin",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 98,
+   "word": "Le",
+   "t": 31.06,
+   "aai": "Le test d'un",
+   "google": "le test",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 99,
+   "word": "test",
+   "t": 31.22,
+   "aai": "test d'abord.",
+   "google": "les tests d'abord",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 100,
+   "word": "d'abord.",
+   "t": 31.54,
+   "aai": "C'est aussi",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 101,
+   "word": "C'est",
+   "t": 32.42,
+   "aai": "C'est aussi tout",
+   "google": "c'est",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 102,
+   "word": "aussi",
+   "t": 32.6,
+   "aai": "aussi ton poids.",
+   "google": "mais aussi",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 103,
+   "word": "ton",
+   "t": 32.83,
+   "aai": "ton point de vue.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 104,
+   "word": "point",
+   "t": 32.99,
+   "aai": "point de départ.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 105,
+   "word": "de",
+   "t": 33.18,
+   "aai": "de départ.",
+   "google": "point",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 106,
+   "word": "départ.",
+   "t": 33.31,
+   "aai": "Écarte les",
+   "google": "au départ euh",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 107,
+   "word": "Écarte",
+   "t": 34.29,
+   "aai": "Écarte les pieds.",
+   "google": "Eckhart",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 108,
+   "word": "les",
+   "t": 34.62,
+   "aai": "des pieds.",
+   "google": "toutes les",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 109,
+   "word": "pieds",
+   "t": 34.75,
+   "aai": "pieds à la terre.",
+   "google": "les",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 110,
+   "word": "à",
+   "t": 35.01,
+   "aai": "à la large.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 111,
+   "word": "la",
+   "t": 35.08,
+   "aai": "largeur du",
+   "google": "de la",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 112,
+   "word": "largeur",
+   "t": 35.16,
+   "aai": "largeur des épaules.",
+   "google": "la largeur",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 113,
+   "word": "des",
+   "t": 35.48,
+   "aai": "des épaules.",
+   "google": "des épaules",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 114,
+   "word": "épaules.",
+   "t": 35.65,
+   "aai": "Descends",
+   "google": "les épaules",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 115,
+   "word": "Descends",
+   "t": 36.52,
+   "aai": "Descends en",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 116,
+   "word": "en",
+   "t": 36.78,
+   "aai": "en squat.",
+   "google": "puissance",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 117,
+   "word": "squat",
+   "t": 37.0,
+   "aai": "quoi que le",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 118,
+   "word": "le",
+   "t": 37.27,
+   "aai": "le plus bas.",
+   "google": "en fait",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 119,
+   "word": "plus",
+   "t": 37.48,
+   "aai": "plus bas possible.",
+   "google": "plus",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 120,
+   "word": "bas",
+   "t": 37.56,
+   "aai": "bas possible.",
+   "google": "le plus bas possible",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 121,
+   "word": "possible,",
+   "t": 37.72,
+   "aai": "Talon au",
+   "google": "impossible",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 122,
+   "word": "talons",
+   "t": 38.77,
+   "aai": "talons au sol.",
+   "google": "le tal",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 123,
+   "word": "au",
+   "t": 39.02,
+   "aai": "au sol.",
+   "google": "au",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 124,
+   "word": "sol,",
+   "t": 39.12,
+   "aai": "D'autres",
+   "google": "au sol",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 125,
+   "word": "dos",
+   "t": 39.86,
+   "aai": "Dos droit.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 126,
+   "word": "droit.",
+   "t": 40.21,
+   "aai": "Joins les",
+   "google": "endroit",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 127,
+   "word": "Joins",
+   "t": 41.18,
+   "aai": "joins les mains.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 128,
+   "word": "les",
+   "t": 41.34,
+   "aai": "les membres.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 129,
+   "word": "mains",
+   "t": 41.45,
+   "aai": "devant ta porte.",
+   "google": "les mains",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 130,
+   "word": "devant",
+   "t": 41.59,
+   "aai": "devant ta porte.",
+   "google": "devant",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 131,
+   "word": "ta",
+   "t": 41.82,
+   "aai": "ta poitrine.",
+   "google": "sur ta poitrine",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 132,
+   "word": "poitrine.",
+   "t": 41.9,
+   "aai": "Lance le",
+   "google": "de la poitrine",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 133,
+   "word": "Lance",
+   "t": 43.02,
+   "aai": "lance le chrono.",
+   "google": "lance",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 134,
+   "word": "le",
+   "t": 43.26,
+   "aai": "chrono.",
+   "google": "le",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 135,
+   "word": "chrono,",
+   "t": 43.34,
+   "aai": "Respire.",
+   "google": "chrono RESPE",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 136,
+   "word": "respire",
+   "t": 44.16,
+   "aai": "Respire, étire",
+   "google": "respire",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 137,
+   "word": "et",
+   "t": 45.29,
+   "aai": "tient.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 138,
+   "word": "tiens.",
+   "t": 45.35,
+   "aai": "Si t'es",
+   "google": "chrétien",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 139,
+   "word": "Si",
+   "t": 46.07,
+   "aai": "Si t'es",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 140,
+   "word": "tes",
+   "t": 46.23,
+   "aai": "talons des",
+   "google": "tes",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 141,
+   "word": "talons",
+   "t": 46.4,
+   "aai": "talons décollent.",
+   "google": "talon d'école",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 142,
+   "word": "décollent,",
+   "t": 46.63,
+   "aai": "Tu as",
+   "google": "on décolle tu",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 143,
+   "word": "tu",
+   "t": 47.52,
+   "aai": "Tu arrêtes le",
+   "google": "tu arrêtes",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 144,
+   "word": "arrêtes",
+   "t": 47.7,
+   "aai": "le chrono.",
+   "google": "apparaître",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "ERREUR"
+  },
+  {
+   "i": 145,
+   "word": "le",
+   "t": 48.0,
+   "aai": "chrono.",
+   "google": "le",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 146,
+   "word": "chrono.",
+   "t": 48.08,
+   "aai": "Une",
+   "google": "chrono",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 147,
+   "word": "Une",
+   "t": 48.9,
+   "aai": "une douleur vive.",
+   "google": "une douleur",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 148,
+   "word": "douleur",
+   "t": 49.04,
+   "aai": "douleur vive.",
+   "google": "d'où leur",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 149,
+   "word": "vive?",
+   "t": 49.27,
+   "aai": "Tu as raison.",
+   "google": "vivent tu",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 150,
+   "word": "Tu",
+   "t": 50.01,
+   "aai": "Tu arrêtes tout.",
+   "google": "tu arrêtes",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 151,
+   "word": "arrêtes",
+   "t": 50.18,
+   "aai": "tout.",
+   "google": "disparaître",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "ERREUR"
+  },
+  {
+   "i": 152,
+   "word": "tout.",
+   "t": 50.49,
+   "aai": "Notre",
+   "google": "tout",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 153,
+   "word": "Note",
+   "t": 51.21,
+   "aai": "Note ton temps.",
+   "google": "note",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 154,
+   "word": "ton",
+   "t": 51.37,
+   "aai": "ton temps.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 155,
+   "word": "temps.",
+   "t": 51.61,
+   "aai": "Ce",
+   "google": "pourtant",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 156,
+   "word": "Ce",
+   "t": 52.34,
+   "aai": "Ce qu'il",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 157,
+   "word": "qu'il",
+   "t": 52.5,
+   "aai": "qu'il veut dire.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 158,
+   "word": "veut",
+   "t": 52.61,
+   "aai": "veut dire.",
+   "google": "ce qu'il",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 159,
+   "word": "dire,",
+   "t": 52.74,
+   "aai": "dire tu le",
+   "google": "ça veut dire",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 160,
+   "word": "tu",
+   "t": 52.91,
+   "aai": "tu le souhaites.",
+   "google": "pire",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 161,
+   "word": "le",
+   "t": 53.06,
+   "aai": "tu le sauras.",
+   "google": "tu",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 162,
+   "word": "sauras",
+   "t": 53.14,
+   "aai": "saura la",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 163,
+   "word": "à",
+   "t": 53.44,
+   "aai": "la fin.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 164,
+   "word": "la",
+   "t": 53.46,
+   "aai": "la fin.",
+   "google": "à la fin",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 165,
+   "word": "fin.",
+   "t": 53.62,
+   "aai": "Premier",
+   "google": "enfin",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 166,
+   "word": "Premier",
+   "t": 54.82,
+   "aai": "Premier mouvement.",
+   "google": "premier mouvement",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 167,
+   "word": "mouvement :",
+   "t": 55.1,
+   "aai": "mouvement.",
+   "google": "premier mouvement",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 168,
+   "word": "la",
+   "t": 56.03,
+   "aai": "La cheville au",
+   "google": "la chev",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 169,
+   "word": "cheville",
+   "t": 56.19,
+   "aai": "cheville ou...",
+   "google": "la",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 170,
+   "word": "au",
+   "t": 56.61,
+   "aai": "meilleur.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 171,
+   "word": "mur.",
+   "t": 56.62,
+   "aai": "Pose un",
+   "google": "au mur",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 172,
+   "word": "Pose",
+   "t": 57.39,
+   "aai": "Pose un pied",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 173,
+   "word": "un",
+   "t": 57.65,
+   "aai": "un pied.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 174,
+   "word": "pied",
+   "t": 57.8,
+   "aai": "pieds.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 175,
+   "word": "à",
+   "t": 58.05,
+   "aai": "une main.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 176,
+   "word": "une",
+   "t": 58.13,
+   "aai": "une main.",
+   "google": "à",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 177,
+   "word": "main",
+   "t": 58.28,
+   "aai": "main du maître.",
+   "google": "une",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 178,
+   "word": "du",
+   "t": 58.44,
+   "aai": "du mur.",
+   "google": "la fin",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 179,
+   "word": "mur.",
+   "t": 58.6,
+   "aai": "Pousse-toi.",
+   "google": "du mur",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 180,
+   "word": "Pousse",
+   "t": 59.32,
+   "aai": "Pousse ton jeu",
+   "google": "pouce",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 181,
+   "word": "ton",
+   "t": 59.56,
+   "aai": "ton genou vers",
+   "google": "juste ton",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 182,
+   "word": "genou",
+   "t": 59.8,
+   "aai": "genoux vers le",
+   "google": "un gène",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 183,
+   "word": "vers",
+   "t": 60.04,
+   "aai": "vers le mur.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 184,
+   "word": "le",
+   "t": 60.2,
+   "aai": "le mur.",
+   "google": "vers le",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 185,
+   "word": "mur,",
+   "t": 60.28,
+   "aai": "sans doute.",
+   "google": "sur le mur",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 186,
+   "word": "sans",
+   "t": 60.69,
+   "aai": "sans décoller le",
+   "google": "sens",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 187,
+   "word": "décoller",
+   "t": 60.85,
+   "aai": "décoller le",
+   "google": "en décoller",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 188,
+   "word": "le",
+   "t": 61.25,
+   "aai": "le talon.",
+   "google": "le",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 189,
+   "word": "talon.",
+   "t": 61.41,
+   "aai": "Le",
+   "google": "le talon",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 190,
+   "word": "Le",
+   "t": 62.29,
+   "aai": "Le geste qui",
+   "google": "le geste",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 191,
+   "word": "geste",
+   "t": 62.4,
+   "aai": "geste qui choque.",
+   "google": "le geste",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 192,
+   "word": "qui",
+   "t": 62.77,
+   "aai": "qui change.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 193,
+   "word": "change",
+   "t": 62.85,
+   "aai": "qui change tout.",
+   "google": "qui",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 194,
+   "word": "tout :",
+   "t": 63.17,
+   "aai": "Le tableau",
+   "google": "surtout le",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 195,
+   "word": "le",
+   "t": 63.82,
+   "aai": "Le talon reste",
+   "google": "le tal",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 196,
+   "word": "talon",
+   "t": 63.98,
+   "aai": "Talon reste collé.",
+   "google": "des talons",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 197,
+   "word": "reste",
+   "t": 64.22,
+   "aai": "reste collé aux",
+   "google": "reste",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 198,
+   "word": "collé",
+   "t": 64.54,
+   "aai": "coller au sol.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 199,
+   "word": "au",
+   "t": 64.8,
+   "aai": "au sol.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 200,
+   "word": "sol.",
+   "t": 64.89,
+   "aai": "Si ton",
+   "google": "au sol",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 201,
+   "word": "Si",
+   "t": 65.66,
+   "aai": "Si ton jeu",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 202,
+   "word": "ton",
+   "t": 65.82,
+   "aai": "ton genou.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 203,
+   "word": "genou",
+   "t": 65.98,
+   "aai": "genou touche le mur.",
+   "google": "son genou",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 204,
+   "word": "touche",
+   "t": 66.31,
+   "aai": "Touche le mur.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 205,
+   "word": "le",
+   "t": 66.55,
+   "aai": "le mur.",
+   "google": "le",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 206,
+   "word": "mur",
+   "t": 66.58,
+   "aai": "le mur facilement.",
+   "google": "le mur facilement",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 207,
+   "word": "facilement,",
+   "t": 66.87,
+   "aai": "Facilement, recule-le.",
+   "google": "facilement rec",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 208,
+   "word": "recule",
+   "t": 67.59,
+   "aai": "Recule le pied.",
+   "google": "on recule",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 209,
+   "word": "le",
+   "t": 67.91,
+   "aai": "le pied.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 210,
+   "word": "pied.",
+   "t": 68.07,
+   "aai": "Faites",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 211,
+   "word": "Fais",
+   "t": 68.79,
+   "aai": "fait 10 000.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 212,
+   "word": "10",
+   "t": 68.95,
+   "aai": "10 mouvements lents.",
+   "google": "10 mouvements",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 213,
+   "word": "mouvements",
+   "t": 69.08,
+   "aai": "mouvement l'empêche.",
+   "google": "un petit mouvement",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 214,
+   "word": "lents",
+   "t": 69.44,
+   "aai": "par côté.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 215,
+   "word": "par",
+   "t": 69.6,
+   "aai": "par côté.",
+   "google": "par côté",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 216,
+   "word": "côté,",
+   "t": 69.76,
+   "aai": "sur 2.",
+   "google": "de côté sur",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 217,
+   "word": "sur",
+   "t": 70.08,
+   "aai": "sur 2.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 218,
+   "word": "2",
+   "t": 70.32,
+   "aai": "de série.",
+   "google": "en deux",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 219,
+   "word": "séries.",
+   "t": 70.43,
+   "aai": "Pourquoi?",
+   "google": "en série pourquoi",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 220,
+   "word": "Pourquoi?",
+   "t": 71.12,
+   "aai": "Pourquoi?",
+   "google": "pourquoi",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 221,
+   "word": "Quand",
+   "t": 72.08,
+   "aai": "ta chemise.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 222,
+   "word": "ta",
+   "t": 72.17,
+   "aai": "ta cheville.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 223,
+   "word": "cheville",
+   "t": 72.33,
+   "aai": "cheville bloque.",
+   "google": "la cheville BL",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 224,
+   "word": "bloque,",
+   "t": 72.65,
+   "aai": "Ton corps",
+   "google": "le bloc",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "ERREUR"
+  },
+  {
+   "i": 225,
+   "word": "ton",
+   "t": 73.53,
+   "aai": "ton corps.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 226,
+   "word": "corps",
+   "t": 73.69,
+   "aai": "riche.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 227,
+   "word": "triche :",
+   "t": 73.93,
+   "aai": "Souvent,",
+   "google": "souvent",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "ERREUR"
+  },
+  {
+   "i": 228,
+   "word": "souvent,",
+   "t": 74.73,
+   "aai": "Souvent, le tableau",
+   "google": "souvent le",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 229,
+   "word": "le",
+   "t": 75.62,
+   "aai": "Le talent des",
+   "google": "le tal",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 230,
+   "word": "talon",
+   "t": 75.78,
+   "aai": "talons décollent.",
+   "google": "le talent d'école",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 231,
+   "word": "décolle",
+   "t": 76.02,
+   "aai": "d'école ou le",
+   "google": "on décolle",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 232,
+   "word": "ou",
+   "t": 76.66,
+   "aai": "le bas.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 233,
+   "word": "le",
+   "t": 76.69,
+   "aai": "bas du dos.",
+   "google": "le",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 234,
+   "word": "bas",
+   "t": 76.82,
+   "aai": "du dos.",
+   "google": "le",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 235,
+   "word": "du",
+   "t": 76.98,
+   "aai": "dosser.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 236,
+   "word": "dos",
+   "t": 77.03,
+   "aai": "dos arrondi.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 237,
+   "word": "s'arrondit.",
+   "t": 77.24,
+   "aai": "Deuxième",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 238,
+   "word": "Deuxième",
+   "t": 78.59,
+   "aai": "Deuxième mouvement.",
+   "google": "deuxième mouvement",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 239,
+   "word": "mouvement :",
+   "t": 78.89,
+   "aai": "mouvement.",
+   "google": "deuxième mouvement",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 240,
+   "word": "la",
+   "t": 79.65,
+   "aai": "La fin de",
+   "google": "la",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 241,
+   "word": "fente",
+   "t": 79.79,
+   "aai": "fente basse.",
+   "google": "la fente",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 242,
+   "word": "basse.",
+   "t": 80.11,
+   "aai": "Un",
+   "google": "basse",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 243,
+   "word": "Un",
+   "t": 81.01,
+   "aai": "Un genou.",
+   "google": "un",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 244,
+   "word": "genou",
+   "t": 81.11,
+   "aai": "genou au sol.",
+   "google": "un",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 245,
+   "word": "au",
+   "t": 81.42,
+   "aai": "au sol.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 246,
+   "word": "sol,",
+   "t": 81.51,
+   "aai": "L'autre pied.",
+   "google": "au sol l'autre",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 247,
+   "word": "l'autre",
+   "t": 82.15,
+   "aai": "L'autre pied de",
+   "google": "l'autre",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 248,
+   "word": "pied",
+   "t": 82.52,
+   "aai": "pied devant.",
+   "google": "copier",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 249,
+   "word": "devant.",
+   "t": 82.68,
+   "aai": "Pousse le",
+   "google": "était devant",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 250,
+   "word": "Pousse",
+   "t": 83.49,
+   "aai": "Pousse le",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 251,
+   "word": "le",
+   "t": 83.73,
+   "aai": "le bassin.",
+   "google": "le",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 252,
+   "word": "bassin",
+   "t": 83.81,
+   "aai": "bassin vers le haut.",
+   "google": "le bassin",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 253,
+   "word": "vers",
+   "t": 84.13,
+   "aai": "vers l'avant.",
+   "google": "chemin vers",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 254,
+   "word": "l'avant,",
+   "t": 84.27,
+   "aai": "Buste droit.",
+   "google": "vers l'avant",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 255,
+   "word": "buste",
+   "t": 85.01,
+   "aai": "Buste droit.",
+   "google": "buste",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 256,
+   "word": "droit.",
+   "t": 85.33,
+   "aai": "Serre la",
+   "google": "de droit",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 257,
+   "word": "Serre",
+   "t": 86.14,
+   "aai": "Serre la",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 258,
+   "word": "la",
+   "t": 86.38,
+   "aai": "la fesse du",
+   "google": "dans",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 259,
+   "word": "fesse",
+   "t": 86.54,
+   "aai": "fesses du côté.",
+   "google": "les fess",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 260,
+   "word": "du",
+   "t": 86.78,
+   "aai": "du côté du",
+   "google": "du côté",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 261,
+   "word": "côté",
+   "t": 86.94,
+   "aai": "côté du jeu.",
+   "google": "du côté",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 262,
+   "word": "du",
+   "t": 87.18,
+   "aai": "du genou aussi.",
+   "google": "du genou",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 263,
+   "word": "genou",
+   "t": 87.29,
+   "aai": "genoux au sol.",
+   "google": "les genoux",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 264,
+   "word": "au",
+   "t": 87.6,
+   "aai": "au sol.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 265,
+   "word": "sol.",
+   "t": 87.66,
+   "aai": "L'erreur",
+   "google": "le sol l'erre",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 266,
+   "word": "L'erreur,",
+   "t": 88.64,
+   "aai": "L'erreur, c'est de",
+   "google": "l'erreur",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 267,
+   "word": "c'est",
+   "t": 89.51,
+   "aai": "de quoi.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 268,
+   "word": "de",
+   "t": 89.59,
+   "aai": "de cambrer le dos.",
+   "google": "c'est de cam",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 269,
+   "word": "cambrer",
+   "t": 89.75,
+   "aai": "cambrer le bas.",
+   "google": "cam",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 270,
+   "word": "le",
+   "t": 90.07,
+   "aai": "bas du",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 271,
+   "word": "bas",
+   "t": 90.15,
+   "aai": "du dos.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 272,
+   "word": "du",
+   "t": 90.27,
+   "aai": "du dos.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 273,
+   "word": "dos.",
+   "t": 90.36,
+   "aai": "Si",
+   "google": "judo",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 274,
+   "word": "Si",
+   "t": 91.04,
+   "aai": "Si ça tient.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 275,
+   "word": "ça",
+   "t": 91.15,
+   "aai": "s'attirent.",
+   "google": "si",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 276,
+   "word": "tire",
+   "t": 91.28,
+   "aai": "dans le jeu.",
+   "google": "bâtir",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 277,
+   "word": "dans",
+   "t": 91.47,
+   "aai": "d'enjeux.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 278,
+   "word": "le",
+   "t": 91.6,
+   "aai": "genou.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 279,
+   "word": "genou,",
+   "t": 91.68,
+   "aai": "Glisse une",
+   "google": "le genou",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 280,
+   "word": "glisse",
+   "t": 92.32,
+   "aai": "Glisse une",
+   "google": "église",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 281,
+   "word": "une",
+   "t": 92.58,
+   "aai": "une serviette de bain.",
+   "google": "est une serviette",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 282,
+   "word": "serviette",
+   "t": 92.72,
+   "aai": "serviette dessous.",
+   "google": "une serviette de",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 283,
+   "word": "dessous.",
+   "t": 93.12,
+   "aai": "Tiens trop.",
+   "google": "dessous",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 284,
+   "word": "Tiens",
+   "t": 93.85,
+   "aai": "30 secondes.",
+   "google": "tient",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 285,
+   "word": "30",
+   "t": 94.01,
+   "aai": "30 secondes par",
+   "google": "30 secondes",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 286,
+   "word": "secondes",
+   "t": 94.25,
+   "aai": "par côté.",
+   "google": "30 secondes",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 287,
+   "word": "par",
+   "t": 94.57,
+   "aai": "par côté.",
+   "google": "par",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 288,
+   "word": "côté.",
+   "t": 94.73,
+   "aai": "Troisième mouvement.",
+   "google": "de son côté troisième",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 289,
+   "word": "Troisième",
+   "t": 95.94,
+   "aai": "Troisième mouvement.",
+   "google": "troisième mouvement",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 290,
+   "word": "mouvement :",
+   "t": 96.42,
+   "aai": "Le papier",
+   "google": "le mouvement le",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 291,
+   "word": "le",
+   "t": 97.46,
+   "aai": "papillon.",
+   "google": "le papillon",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 292,
+   "word": "papillon.",
+   "t": 97.54,
+   "aai": "Papillon.",
+   "google": "le papillon",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 293,
+   "word": "Assis",
+   "t": 98.52,
+   "aai": "gracieuse.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 294,
+   "word": "au",
+   "t": 98.76,
+   "aai": "au sol.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 295,
+   "word": "sol,",
+   "t": 98.83,
+   "aai": "Plante des",
+   "google": "dans le sol plante",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 296,
+   "word": "plantes",
+   "t": 99.47,
+   "aai": "Plante des pieds.",
+   "google": "une plante",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 297,
+   "word": "des",
+   "t": 99.87,
+   "aai": "des pieds lus.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 298,
+   "word": "pieds",
+   "t": 99.95,
+   "aai": "L'une",
+   "google": "les pieds",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 299,
+   "word": "l'une",
+   "t": 100.17,
+   "aai": "l'une contre l'autre.",
+   "google": "l'une contre",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 300,
+   "word": "contre",
+   "t": 100.43,
+   "aai": "contre l'autre.",
+   "google": "lutte contre l'autre",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 301,
+   "word": "l'autre.",
+   "t": 100.74,
+   "aai": "D'où",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 302,
+   "word": "Dos",
+   "t": 101.52,
+   "aai": "de long.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 303,
+   "word": "long,",
+   "t": 101.83,
+   "aai": "Je nous",
+   "google": "blond gêne",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 304,
+   "word": "genoux",
+   "t": 102.68,
+   "aai": "genoux qui tombent.",
+   "google": "le genou",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 305,
+   "word": "qui",
+   "t": 103.0,
+   "aai": "qui tombe d'où.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 306,
+   "word": "tombent",
+   "t": 103.16,
+   "aai": "doucement.",
+   "google": "tombe douce",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 307,
+   "word": "doucement.",
+   "t": 103.4,
+   "aai": "Ne",
+   "google": "doucement",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 308,
+   "word": "Ne",
+   "t": 104.21,
+   "aai": "Ne force jamais",
+   "google": "ne",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 309,
+   "word": "force",
+   "t": 104.37,
+   "aai": "force jamais à",
+   "google": "la force jamais",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 310,
+   "word": "jamais",
+   "t": 104.69,
+   "aai": "jamais avec lui.",
+   "google": "jamais avec",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 311,
+   "word": "avec",
+   "t": 104.99,
+   "aai": "avec les mains.",
+   "google": "avec",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 312,
+   "word": "les",
+   "t": 105.25,
+   "aai": "les mains.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 313,
+   "word": "mains",
+   "t": 105.28,
+   "aai": "mains sur la",
+   "google": "les",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 314,
+   "word": "sur",
+   "t": 105.49,
+   "aai": "sur les gens.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 315,
+   "word": "les",
+   "t": 105.65,
+   "aai": "les genoux.",
+   "google": "sur les",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 316,
+   "word": "genoux.",
+   "t": 105.76,
+   "aai": "Respire.",
+   "google": "les genoux resp",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 317,
+   "word": "Respire",
+   "t": 106.57,
+   "aai": "Respire et",
+   "google": "respire",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 318,
+   "word": "et",
+   "t": 107.27,
+   "aai": "Et tiens",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 319,
+   "word": "tiens",
+   "t": 107.42,
+   "aai": "tient 30",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 320,
+   "word": "30",
+   "t": 107.66,
+   "aai": "30 secondes.",
+   "google": "130 secondes",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 321,
+   "word": "secondes.",
+   "t": 107.9,
+   "aai": "Trop dur.",
+   "google": "30 secondes",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 322,
+   "word": "Trop",
+   "t": 108.86,
+   "aai": "Trop dur?",
+   "google": "trop",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 323,
+   "word": "dur?",
+   "t": 109.1,
+   "aai": "Assieds-toi",
+   "google": "trop dur assie",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 324,
+   "word": "Assieds-toi",
+   "t": 109.87,
+   "aai": "Assieds-toi sur une",
+   "google": "assieds-toi",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 325,
+   "word": "sur",
+   "t": 110.31,
+   "aai": "sur Instagram.",
+   "google": "ça",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 326,
+   "word": "une",
+   "t": 110.48,
+   "aai": "une serviette pliée.",
+   "google": "sur une servi",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 327,
+   "word": "serviette",
+   "t": 110.55,
+   "aai": "une serviette pliée.",
+   "google": "une serviette",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 328,
+   "word": "pliée.",
+   "t": 110.95,
+   "aai": "Quatrièmement,",
+   "google": "multiplier quatrième",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 329,
+   "word": "Quatrième",
+   "t": 112.23,
+   "aai": "Quatrième mouvement.",
+   "google": "quatrième mouvement",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 330,
+   "word": "mouvement :",
+   "t": 112.62,
+   "aai": "mouvement.",
+   "google": "le mouvement",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 331,
+   "word": "le",
+   "t": 113.6,
+   "aai": "Le squat",
+   "google": "le",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 332,
+   "word": "squat",
+   "t": 113.68,
+   "aai": "squats tenus.",
+   "google": "le squat",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 333,
+   "word": "tenu.",
+   "t": 114.0,
+   "aai": "C'est le",
+   "google": "petite tenue",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 334,
+   "word": "C'est",
+   "t": 114.88,
+   "aai": "C'est le même",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 335,
+   "word": "le",
+   "t": 115.0,
+   "aai": "le même.",
+   "google": "c'est",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 336,
+   "word": "même",
+   "t": 115.08,
+   "aai": "même geste.",
+   "google": "le même geste",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 337,
+   "word": "geste",
+   "t": 115.36,
+   "aai": "gestes que ton",
+   "google": "un geste",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 338,
+   "word": "que",
+   "t": 115.61,
+   "aai": "que ton texte.",
+   "google": "plus",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 339,
+   "word": "ton",
+   "t": 115.77,
+   "aai": "ton test.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 340,
+   "word": "test.",
+   "t": 115.93,
+   "aai": "Tu n'es",
+   "google": "test",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 341,
+   "word": "Tu",
+   "t": 116.73,
+   "aai": "Tu descends?",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 342,
+   "word": "descends,",
+   "t": 116.84,
+   "aai": "Les",
+   "google": "tu descends",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 343,
+   "word": "les",
+   "t": 117.77,
+   "aai": "les mains jointes.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 344,
+   "word": "mains",
+   "t": 117.81,
+   "aai": "mains jointes.",
+   "google": "les mains JO",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 345,
+   "word": "jointes,",
+   "t": 118.02,
+   "aai": "Et les",
+   "google": "conjointe",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 346,
+   "word": "et",
+   "t": 118.83,
+   "aai": "Il est",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 347,
+   "word": "les",
+   "t": 118.9,
+   "aai": "les coups de pouce.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 348,
+   "word": "coudes",
+   "t": 118.98,
+   "aai": "pouce légèrement.",
+   "google": "les coups de",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "ERREUR"
+  },
+  {
+   "i": 349,
+   "word": "poussent",
+   "t": 119.3,
+   "aai": "Tous les jeux",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 350,
+   "word": "les",
+   "t": 119.54,
+   "aai": "les genoux vers",
+   "google": "tous les",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 351,
+   "word": "genoux",
+   "t": 119.62,
+   "aai": "genoux vers les",
+   "google": "les",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 352,
+   "word": "vers",
+   "t": 119.86,
+   "aai": "vers l'extérieur.",
+   "google": "vers l'extérieur",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 353,
+   "word": "l'extérieur.",
+   "t": 119.96,
+   "aai": "l'extérieur.",
+   "google": "vers l'extérieur",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 354,
+   "word": "Tes",
+   "t": 121.06,
+   "aai": "talents des",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 355,
+   "word": "talons",
+   "t": 121.23,
+   "aai": "talons d'école.",
+   "google": "les talons déc",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 356,
+   "word": "décollent?",
+   "t": 121.47,
+   "aai": "Glisse une",
+   "google": "on décolle GL",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 357,
+   "word": "Glisse",
+   "t": 122.35,
+   "aai": "Il est une",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 358,
+   "word": "une",
+   "t": 122.61,
+   "aai": "serviette rouge.",
+   "google": "une servent",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 359,
+   "word": "serviette",
+   "t": 122.67,
+   "aai": "serviette roulée de",
+   "google": "une serviette roul",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 360,
+   "word": "roulée",
+   "t": 123.07,
+   "aai": "rouler dessous.",
+   "google": "contrôler dessous",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 361,
+   "word": "dessous.",
+   "t": 123.27,
+   "aai": "C'est une",
+   "google": "en dessous c'est",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 362,
+   "word": "C'est",
+   "t": 124.28,
+   "aai": "une aide.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 363,
+   "word": "une",
+   "t": 124.45,
+   "aai": "une aide.",
+   "google": "une",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 364,
+   "word": "aide,",
+   "t": 124.61,
+   "aai": "Pas de",
+   "google": "possède",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 365,
+   "word": "pas",
+   "t": 125.16,
+   "aai": "de la Terre.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 366,
+   "word": "de",
+   "t": 125.24,
+   "aai": "de la trame.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 367,
+   "word": "la",
+   "t": 125.32,
+   "aai": "la triche.",
+   "google": "de la",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 368,
+   "word": "triche.",
+   "t": 125.4,
+   "aai": "Tiens, 20",
+   "google": "la triche",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 369,
+   "word": "Tiens",
+   "t": 126.28,
+   "aai": "20 à 30",
+   "google": "obtient",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 370,
+   "word": "20",
+   "t": 126.52,
+   "aai": "20 à 30.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 371,
+   "word": "à",
+   "t": 126.78,
+   "aai": "30 secondes.",
+   "google": "à",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 372,
+   "word": "30",
+   "t": 126.84,
+   "aai": "30 secondes.",
+   "google": "30 secondes",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 373,
+   "word": "secondes,",
+   "t": 127.09,
+   "aai": "3 fois.",
+   "google": "30 secondes 3",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 374,
+   "word": "3",
+   "t": 127.57,
+   "aai": "3 fois.",
+   "google": "trois",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 375,
+   "word": "fois,",
+   "t": 127.81,
+   "aai": "Avec une",
+   "google": "une fois avec",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 376,
+   "word": "avec",
+   "t": 128.55,
+   "aai": "Avec une",
+   "google": "avec",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 377,
+   "word": "1",
+   "t": 128.87,
+   "aai": "minutes de route.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 378,
+   "word": "minute",
+   "t": 128.88,
+   "aai": "minutes de repos.",
+   "google": "10 minutes",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 379,
+   "word": "de",
+   "t": 129.17,
+   "aai": "de repos.",
+   "google": "de",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 380,
+   "word": "repos.",
+   "t": 129.29,
+   "aai": "Trop de",
+   "google": "de repos",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 381,
+   "word": "Trop",
+   "t": 129.98,
+   "aai": "trop dur.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 382,
+   "word": "dur?",
+   "t": 130.14,
+   "aai": "Tiens-toi",
+   "google": "trop dur tiens",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 383,
+   "word": "Tiens-toi",
+   "t": 130.78,
+   "aai": "Tiens-toi à",
+   "google": "tiens",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 384,
+   "word": "à",
+   "t": 131.12,
+   "aai": "une.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 385,
+   "word": "une",
+   "t": 131.13,
+   "aai": "une porte.",
+   "google": "à une",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 386,
+   "word": "porte.",
+   "t": 131.26,
+   "aai": "une porte. Cinquième",
+   "google": "une porte",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 387,
+   "word": "Cinquième",
+   "t": 132.62,
+   "aai": "Cinquième mouvement.",
+   "google": "cinquième mouvement",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 388,
+   "word": "mouvement :",
+   "t": 132.98,
+   "aai": "mouvement.",
+   "google": "deuxième mouvement",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 389,
+   "word": "le",
+   "t": 133.83,
+   "aai": "Le squat",
+   "google": "le",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 390,
+   "word": "squat",
+   "t": 133.99,
+   "aai": "scouette lente.",
+   "google": "on squat",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 391,
+   "word": "lent.",
+   "t": 134.31,
+   "aai": "Descends",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 392,
+   "word": "Descends",
+   "t": 135.03,
+   "aai": "d'essence.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 393,
+   "word": "en",
+   "t": 135.37,
+   "aai": "5 secondes.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 394,
+   "word": "5",
+   "t": 135.44,
+   "aai": "5 secondes.",
+   "google": "en 5 secondes",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 395,
+   "word": "secondes,",
+   "t": 135.68,
+   "aai": "Remontant.",
+   "google": "5 secondes rem",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 396,
+   "word": "remonte",
+   "t": 136.43,
+   "aai": "remonte normalement.",
+   "google": "remonte normalement",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 397,
+   "word": "normalement.",
+   "t": 136.8,
+   "aai": "De ce",
+   "google": "normalement",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 398,
+   "word": "2",
+   "t": 137.68,
+   "aai": "2 séries de",
+   "google": "de",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 399,
+   "word": "séries",
+   "t": 137.79,
+   "aai": "série de 5.",
+   "google": "de séries",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 400,
+   "word": "de",
+   "t": 138.08,
+   "aai": "de 5.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 401,
+   "word": "5.",
+   "t": 138.16,
+   "aai": "C'est la",
+   "google": "de 5",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 402,
+   "word": "C'est",
+   "t": 138.97,
+   "aai": "C'est là que",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 403,
+   "word": "là",
+   "t": 139.05,
+   "aai": "C'est là que tu as",
+   "google": "c'est",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 404,
+   "word": "que",
+   "t": 139.21,
+   "aai": "ta forme.",
+   "google": "ce que",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 405,
+   "word": "ta",
+   "t": 139.29,
+   "aai": "ta force à.",
+   "google": "que ta",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 406,
+   "word": "force",
+   "t": 139.45,
+   "aai": "force apprend à",
+   "google": "la force",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 407,
+   "word": "apprend",
+   "t": 139.71,
+   "aai": "prendre.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 408,
+   "word": "à",
+   "t": 139.95,
+   "aai": "travailler.",
+   "google": "à travailler",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 409,
+   "word": "travailler",
+   "t": 139.96,
+   "aai": "travailler tout en haut.",
+   "google": "on va travailler",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 410,
+   "word": "tout",
+   "t": 140.33,
+   "aai": "tout en bas.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 411,
+   "word": "en",
+   "t": 140.51,
+   "aai": "en bas.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 412,
+   "word": "bas.",
+   "t": 140.65,
+   "aai": "Attention,",
+   "google": "en bas attention",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 413,
+   "word": "Attention :",
+   "t": 141.79,
+   "aai": "Attention, ta main",
+   "google": "attention",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 414,
+   "word": "ta",
+   "t": 142.66,
+   "aai": "morphologie.",
+   "google": "résultat morphologie",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 415,
+   "word": "morphologie",
+   "t": 142.77,
+   "aai": "La morphologie compte aussi.",
+   "google": "la morphologie",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 416,
+   "word": "compte",
+   "t": 143.46,
+   "aai": "compte aussi.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 417,
+   "word": "aussi.",
+   "t": 143.72,
+   "aai": "La",
+   "google": "aussi",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 418,
+   "word": "La",
+   "t": 144.43,
+   "aai": "La forme de",
+   "google": "la",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 419,
+   "word": "forme",
+   "t": 144.59,
+   "aai": "forme de table.",
+   "google": "la forme",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 420,
+   "word": "de",
+   "t": 144.83,
+   "aai": "de temps.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 421,
+   "word": "ta",
+   "t": 144.99,
+   "aai": "ta hanche.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 422,
+   "word": "hanche",
+   "t": 145.08,
+   "aai": "Change la",
+   "google": "la hanche change",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 423,
+   "word": "change",
+   "t": 145.79,
+   "aai": "change la prochaine.",
+   "google": "échange",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 424,
+   "word": "la",
+   "t": 146.03,
+   "aai": "profondeur.",
+   "google": "la profondeur",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 425,
+   "word": "profondeur",
+   "t": 146.11,
+   "aai": "profondeur possible.",
+   "google": "en profondeur possible",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 426,
+   "word": "possible.",
+   "t": 146.59,
+   "aai": "Si ça",
+   "google": "possible",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 427,
+   "word": "Si",
+   "t": 147.47,
+   "aai": "Si ça passe,",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 428,
+   "word": "ça",
+   "t": 147.64,
+   "aai": "sa pince dans",
+   "google": "petit ça",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 429,
+   "word": "pince",
+   "t": 147.88,
+   "aai": "dans le...",
+   "google": "pain",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 430,
+   "word": "dans",
+   "t": 148.12,
+   "aai": "dans le pli.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 431,
+   "word": "le",
+   "t": 148.2,
+   "aai": "le pli de la",
+   "google": "dans",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 432,
+   "word": "pli",
+   "t": 148.36,
+   "aai": "de la.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 433,
+   "word": "de",
+   "t": 148.52,
+   "aai": "de l'arbre.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 434,
+   "word": "la",
+   "t": 148.6,
+   "aai": "la hanche.",
+   "google": "de la",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 435,
+   "word": "hanche,",
+   "t": 148.69,
+   "aai": "N'insiste pas.",
+   "google": "la hanche n'insiste",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 436,
+   "word": "n'insiste",
+   "t": 149.27,
+   "aai": "N'insiste pas.",
+   "google": "n'insiste pas",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 437,
+   "word": "pas :",
+   "t": 149.88,
+   "aai": "Écarte d'avant.",
+   "google": "pas Eckhart",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 438,
+   "word": "écarte",
+   "t": 150.46,
+   "aai": "cartes davantage les",
+   "google": "les cartes davantage",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 439,
+   "word": "davantage",
+   "t": 150.85,
+   "aai": "davantage les pieds.",
+   "google": "davantage",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 440,
+   "word": "les",
+   "t": 151.33,
+   "aai": "pieds.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 441,
+   "word": "pieds.",
+   "t": 151.41,
+   "aai": "Voilà tes",
+   "google": "voilà",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 442,
+   "word": "Voilà",
+   "t": 152.69,
+   "aai": "Voilà, Tessa.",
+   "google": "voilà",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 443,
+   "word": "tes",
+   "t": 153.01,
+   "aai": "5 mots.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 444,
+   "word": "5",
+   "t": 153.13,
+   "aai": "5 mouvements.",
+   "google": "5 mouvements",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 445,
+   "word": "mouvements.",
+   "t": 153.5,
+   "aai": "Ce qu'il",
+   "google": "mouvement ce",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 446,
+   "word": "Ce",
+   "t": 154.38,
+   "aai": "ce qu'il t'a.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 447,
+   "word": "qu'ils",
+   "t": 154.54,
+   "aai": "qu'il t'apporte des",
+   "google": "qu'il t'apporte",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 448,
+   "word": "t'apportent",
+   "t": 154.7,
+   "aai": "porte dépend d'une",
+   "google": "ça porte dép",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "ERREUR"
+  },
+  {
+   "i": 449,
+   "word": "dépend",
+   "t": 155.18,
+   "aai": "d'une seule",
+   "google": "dépend",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 450,
+   "word": "d'une",
+   "t": 155.5,
+   "aai": "d'une seule chose.",
+   "google": "d'une",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 451,
+   "word": "seule",
+   "t": 155.74,
+   "aai": "chose.",
+   "google": "la seule chose",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 452,
+   "word": "chose :",
+   "t": 155.9,
+   "aai": "La",
+   "google": "autre chose",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 453,
+   "word": "la",
+   "t": 156.47,
+   "aai": "La régularité.",
+   "google": "la regular",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 454,
+   "word": "régularité.",
+   "t": 156.63,
+   "aai": "La régularité.",
+   "google": "la régularité",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 455,
+   "word": "3",
+   "t": 157.67,
+   "aai": "3 séances",
+   "google": "trois",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 456,
+   "word": "séances",
+   "t": 157.86,
+   "aai": "séances par semaine.",
+   "google": "trois séances",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 457,
+   "word": "par",
+   "t": 158.15,
+   "aai": "par semaine.",
+   "google": "commence par",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 458,
+   "word": "semaine,",
+   "t": 158.31,
+   "aai": "semaine.",
+   "google": "par semaine",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 459,
+   "word": "10",
+   "t": 159.19,
+   "aai": "diminute.",
+   "google": "10",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 460,
+   "word": "minutes.",
+   "t": 159.32,
+   "aai": "Lundi,",
+   "google": "10 minutes lundi",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 461,
+   "word": "Lundi,",
+   "t": 160.32,
+   "aai": "Lundi, mercredi.",
+   "google": "lundi mercredi",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 462,
+   "word": "mercredi,",
+   "t": 161.28,
+   "aai": "Mercredi, vendredi.",
+   "google": "mercredi vendredi",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 463,
+   "word": "vendredi.",
+   "t": 162.25,
+   "aai": "Vendredi.",
+   "google": "vendredi",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 464,
+   "word": "Les",
+   "t": 163.13,
+   "aai": "Les 5",
+   "google": "les",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 465,
+   "word": "5",
+   "t": 163.29,
+   "aai": "5 mouvements.",
+   "google": "les cinq mouvements",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 466,
+   "word": "mouvements,",
+   "t": 163.53,
+   "aai": "mouvement.",
+   "google": "chaque mouvement",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 467,
+   "word": "2",
+   "t": 164.49,
+   "aai": "deux tours.",
+   "google": "de",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 468,
+   "word": "tours.",
+   "t": 164.65,
+   "aai": "Chaque",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 469,
+   "word": "Chaque",
+   "t": 165.54,
+   "aai": "Chaque semaine,",
+   "google": "chaque semaine",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 470,
+   "word": "semaine,",
+   "t": 165.78,
+   "aai": "Essaie de",
+   "google": "chaque semaine",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 471,
+   "word": "essaie",
+   "t": 166.6,
+   "aai": "Essaie de",
+   "google": "Ess",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 472,
+   "word": "de",
+   "t": 166.82,
+   "aai": "de descendre.",
+   "google": "et de descendre",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 473,
+   "word": "descendre",
+   "t": 166.98,
+   "aai": "descendre un peu.",
+   "google": "en des",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 474,
+   "word": "un",
+   "t": 167.32,
+   "aai": "un peu plus.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 475,
+   "word": "peu",
+   "t": 167.38,
+   "aai": "un peu plus bas.",
+   "google": "un peu",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 476,
+   "word": "plus",
+   "t": 167.54,
+   "aai": "plus bas.",
+   "google": "le",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 477,
+   "word": "bas",
+   "t": 167.7,
+   "aai": "Ou",
+   "google": "Pays-Bas",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 478,
+   "word": "ou",
+   "t": 168.2,
+   "aai": "ou de te...",
+   "google": "ou",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 479,
+   "word": "de",
+   "t": 168.26,
+   "aai": "de tenir quelqu'un.",
+   "google": "donc de tenir",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 480,
+   "word": "tenir",
+   "t": 168.43,
+   "aai": "tenir quelques secondes.",
+   "google": "d'obtenir",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 481,
+   "word": "quelques",
+   "t": 168.75,
+   "aai": "quelques secondes.",
+   "google": "quelques secondes",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 482,
+   "word": "secondes",
+   "t": 168.99,
+   "aai": "de plus.",
+   "google": "quelques secondes",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 483,
+   "word": "de",
+   "t": 169.23,
+   "aai": "de plus.",
+   "google": "de",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 484,
+   "word": "plus.",
+   "t": 169.39,
+   "aai": "Ta",
+   "google": "plus",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 485,
+   "word": "Ta",
+   "t": 170.19,
+   "aai": "Ta mobilité",
+   "google": "ta mobilité",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 486,
+   "word": "mobilité",
+   "t": 170.34,
+   "aai": "mobilité change lentement.",
+   "google": "la mobilité",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 487,
+   "word": "change",
+   "t": 170.83,
+   "aai": "échange lentement.",
+   "google": "des changes lentement",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 488,
+   "word": "lentement,",
+   "t": 171.16,
+   "aai": "Alors je",
+   "google": "lentement alors",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 489,
+   "word": "alors",
+   "t": 172.05,
+   "aai": "Alors juge à droite.",
+   "google": "alors",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 490,
+   "word": "juge",
+   "t": 172.28,
+   "aai": "j'adore.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 491,
+   "word": "à",
+   "t": 172.46,
+   "aai": "12 heures.",
+   "google": "déjà",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 492,
+   "word": "12",
+   "t": 172.6,
+   "aai": "12 semaines.",
+   "google": "12",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 493,
+   "word": "semaines.",
+   "t": 172.84,
+   "aai": "Si",
+   "google": "une semaine",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 494,
+   "word": "Si",
+   "t": 173.88,
+   "aai": "Si c'est une",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 495,
+   "word": "c'est",
+   "t": 174.04,
+   "aai": "une arme.",
+   "google": "fixe",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "ERREUR"
+  },
+  {
+   "i": 496,
+   "word": "une",
+   "t": 174.22,
+   "aai": "articulation qui",
+   "google": "une articulation",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 497,
+   "word": "articulation",
+   "t": 174.3,
+   "aai": "articulation qui fait",
+   "google": "les articulations qui",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 498,
+   "word": "qui",
+   "t": 175.01,
+   "aai": "qui fait mal.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 499,
+   "word": "fait",
+   "t": 175.17,
+   "aai": "fait mal.",
+   "google": "ça me fait",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 500,
+   "word": "mal,",
+   "t": 175.28,
+   "aai": "mal.",
+   "google": "fait mal",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 501,
+   "word": "et",
+   "t": 176.15,
+   "aai": "Et pas juste",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 502,
+   "word": "pas",
+   "t": 176.37,
+   "aai": "pas juste un effet.",
+   "google": "pas",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 503,
+   "word": "juste",
+   "t": 176.53,
+   "aai": "juste un état.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 504,
+   "word": "un",
+   "t": 176.79,
+   "aai": "un étirement.",
+   "google": "un ét",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 505,
+   "word": "étirement,",
+   "t": 176.87,
+   "aai": "Tu as raison.",
+   "google": "un étirement tu",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 506,
+   "word": "tu",
+   "t": 177.82,
+   "aai": "Tu arrêtes.",
+   "google": "que tu",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 507,
+   "word": "arrêtes.",
+   "t": 177.99,
+   "aai": "Et maintenant",
+   "google": "s'arrête",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 508,
+   "word": "Et",
+   "t": 179.36,
+   "aai": "Et maintenant?",
+   "google": "et maintenant",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 509,
+   "word": "maintenant,",
+   "t": 179.46,
+   "aai": "Maintenant, ton test.",
+   "google": "maintenant",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 510,
+   "word": "ton",
+   "t": 180.39,
+   "aai": "ton test.",
+   "google": "ton",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 511,
+   "word": "test.",
+   "t": 180.55,
+   "aai": "Reprends ton",
+   "google": "reprends",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 512,
+   "word": "Reprends",
+   "t": 181.43,
+   "aai": "Reprends ton temps.",
+   "google": "reprends",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 513,
+   "word": "ton",
+   "t": 181.75,
+   "aai": "temps.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 514,
+   "word": "temps",
+   "t": 181.91,
+   "aai": "temps.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 515,
+   "word": "en",
+   "t": 182.18,
+   "aai": "en squat.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 516,
+   "word": "squat",
+   "t": 182.23,
+   "aai": "squat profond.",
+   "google": "squat prof",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 517,
+   "word": "profond.",
+   "t": 182.55,
+   "aai": "Moins de",
+   "google": "profond",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 518,
+   "word": "Moins",
+   "t": 183.44,
+   "aai": "Moins de",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 519,
+   "word": "de",
+   "t": 183.6,
+   "aai": "de 10 ans.",
+   "google": "moins",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 520,
+   "word": "10",
+   "t": 183.68,
+   "aai": "10 secondes.",
+   "google": "de 10 secondes",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 521,
+   "word": "secondes,",
+   "t": 183.84,
+   "aai": "10 secondes ou",
+   "google": "10 secondes",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 522,
+   "word": "ou",
+   "t": 184.18,
+   "aai": "ou talons.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 523,
+   "word": "talons",
+   "t": 184.32,
+   "aai": "talon qui descend.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 524,
+   "word": "qui",
+   "t": 184.56,
+   "aai": "qui décolle.",
+   "google": "qui déc",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 525,
+   "word": "décollent?",
+   "t": 184.72,
+   "aai": "décolle?",
+   "google": "qui décolle",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 526,
+   "word": "Commence",
+   "t": 185.6,
+   "aai": "Commence par les",
+   "google": "commence",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 527,
+   "word": "par",
+   "t": 185.93,
+   "aai": "par les vers.",
+   "google": "commence",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 528,
+   "word": "les",
+   "t": 186.09,
+   "aai": "les versions.",
+   "google": "par les",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 529,
+   "word": "versions",
+   "t": 186.17,
+   "aai": "version facile.",
+   "google": "des versions faciles",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 530,
+   "word": "faciles.",
+   "t": 186.41,
+   "aai": "Entre",
+   "google": "facile entre",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 531,
+   "word": "Entre",
+   "t": 187.39,
+   "aai": "Entre 10 et",
+   "google": "entre",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 532,
+   "word": "10",
+   "t": 187.69,
+   "aai": "17.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 533,
+   "word": "et",
+   "t": 187.87,
+   "aai": "30 secondes.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 534,
+   "word": "30",
+   "t": 187.93,
+   "aai": "30 secondes.",
+   "google": "c'est 30 secondes",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 535,
+   "word": "secondes,",
+   "t": 188.17,
+   "aai": "Fais-le",
+   "google": "30 secondes",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 536,
+   "word": "fais",
+   "t": 189.06,
+   "aai": "Fais-le",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 537,
+   "word": "le",
+   "t": 189.14,
+   "aai": "le programme.",
+   "google": "quel est le programme",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 538,
+   "word": "programme",
+   "t": 189.22,
+   "aai": "programme tel quel.",
+   "google": "le programme",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 539,
+   "word": "tel",
+   "t": 189.7,
+   "aai": "tel quel.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 540,
+   "word": "quel.",
+   "t": 189.94,
+   "aai": "Entre",
+   "google": "nickel",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 541,
+   "word": "Entre",
+   "t": 190.84,
+   "aai": "Entre 30",
+   "google": "entre",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 542,
+   "word": "30",
+   "t": 191.06,
+   "aai": "30 secondes.",
+   "google": "entre 30 secondes",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 543,
+   "word": "secondes",
+   "t": 191.3,
+   "aai": "seconde et une.",
+   "google": "30 secondes",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 544,
+   "word": "et",
+   "t": 191.64,
+   "aai": "une minute.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 545,
+   "word": "1",
+   "t": 191.72,
+   "aai": "une minute.",
+   "google": "à une minute",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 546,
+   "word": "minute,",
+   "t": 191.87,
+   "aai": "Tu es",
+   "google": "une minute",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 547,
+   "word": "tu",
+   "t": 192.35,
+   "aai": "Tu es",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 548,
+   "word": "es",
+   "t": 192.52,
+   "aai": "solide.",
+   "google": "il est",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 549,
+   "word": "solide :",
+   "t": 192.59,
+   "aai": "Ajoute-le",
+   "google": "solide ajoute",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 550,
+   "word": "ajoute",
+   "t": 193.41,
+   "aai": "Ajoute le",
+   "google": "ajoute",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 551,
+   "word": "le",
+   "t": 193.71,
+   "aai": "squat là.",
+   "google": "le",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 552,
+   "word": "squat",
+   "t": 193.79,
+   "aai": "squatlan.",
+   "google": "de squat",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 553,
+   "word": "lent.",
+   "t": 194.11,
+   "aai": "Plus d'une",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 554,
+   "word": "Plus",
+   "t": 194.68,
+   "aai": "Plus d'une minute.",
+   "google": "plus",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 555,
+   "word": "d'1",
+   "t": 194.92,
+   "aai": "d'une minute.",
+   "google": "moins d'une minute",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "ERREUR"
+  },
+  {
+   "i": 556,
+   "word": "minute,",
+   "t": 195.08,
+   "aai": "Tu peux",
+   "google": "10 minutes tu",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 557,
+   "word": "tu",
+   "t": 195.8,
+   "aai": "Tu peux pas",
+   "google": "tu",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 558,
+   "word": "peux",
+   "t": 195.96,
+   "aai": "passer à",
+   "google": "tu peux passer",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 559,
+   "word": "passer",
+   "t": 196.04,
+   "aai": "passer à des",
+   "google": "de",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 560,
+   "word": "à",
+   "t": 196.31,
+   "aai": "des pions.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 561,
+   "word": "des",
+   "t": 196.36,
+   "aai": "des positions plus",
+   "google": "des positions",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 562,
+   "word": "positions",
+   "t": 196.52,
+   "aai": "position plus difficile.",
+   "google": "la position plus",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 563,
+   "word": "plus",
+   "t": 197.0,
+   "aai": "plus difficile.",
+   "google": "plus difficile",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 564,
+   "word": "difficiles.",
+   "t": 197.16,
+   "aai": "C'est un",
+   "google": "très difficile",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 565,
+   "word": "C'est",
+   "t": 198.21,
+   "aai": "C'est un re-",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 566,
+   "word": "un",
+   "t": 198.38,
+   "aai": "un repère dans",
+   "google": "un",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 567,
+   "word": "repère",
+   "t": 198.45,
+   "aai": "repère d'entraîneur.",
+   "google": "un repère d'entraineur",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 568,
+   "word": "d'entraîneur,",
+   "t": 198.77,
+   "aai": "d'entraîneur, pas un",
+   "google": "d'entraîneur",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 569,
+   "word": "pas",
+   "t": 199.57,
+   "aai": "Pas un",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 570,
+   "word": "un",
+   "t": 199.75,
+   "aai": "intestins.",
+   "google": "dans un",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 571,
+   "word": "test",
+   "t": 199.89,
+   "aai": "test médical.",
+   "google": "un test médical",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 572,
+   "word": "médical.",
+   "t": 200.13,
+   "aai": "Écris ton",
+   "google": "médical écrit",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 573,
+   "word": "Écris",
+   "t": 201.76,
+   "aai": "écrit-on tant.",
+   "google": "décris",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 574,
+   "word": "ton",
+   "t": 201.98,
+   "aai": "ton temps.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 575,
+   "word": "temps",
+   "t": 202.14,
+   "aai": "encore.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 576,
+   "word": "en",
+   "t": 202.21,
+   "aai": "en commentaire.",
+   "google": "en commentaire",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 577,
+   "word": "commentaire.",
+   "t": 202.38,
+   "aai": "Dans",
+   "google": "en commentaire",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 578,
+   "word": "Dans",
+   "t": 203.43,
+   "aai": "4 semaines.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 579,
+   "word": "4",
+   "t": 203.51,
+   "aai": "4 semaines.",
+   "google": "4 semaines",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 580,
+   "word": "semaines,",
+   "t": 203.67,
+   "aai": "refait le tour.",
+   "google": "fin de semaine",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 581,
+   "word": "refais",
+   "t": 204.07,
+   "aai": "refais le test.",
+   "google": "réf",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 582,
+   "word": "le",
+   "t": 204.23,
+   "aai": "le test.",
+   "google": "le",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 583,
+   "word": "test",
+   "t": 204.39,
+   "aai": "et à la suite.",
+   "google": "le test",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 584,
+   "word": "et",
+   "t": 204.73,
+   "aai": "ajoute ton",
+   "google": "et",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 585,
+   "word": "ajoute",
+   "t": 204.81,
+   "aai": "Ajoute ton nouveau",
+   "google": "on ajoute",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 586,
+   "word": "ton",
+   "t": 205.11,
+   "aai": "nouveau temps.",
+   "google": "ton",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 587,
+   "word": "nouveau",
+   "t": 205.22,
+   "aai": "nouveaux temps.",
+   "google": "un nouveau",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 588,
+   "word": "temps",
+   "t": 205.51,
+   "aai": "de...",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 589,
+   "word": "en",
+   "t": 205.58,
+   "aai": "en dessous.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 590,
+   "word": "dessous.",
+   "t": 205.75,
+   "aai": "Abonne-toi.",
+   "google": "en dessous abonne-toi",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 591,
+   "word": "Abonne-toi,",
+   "t": 206.57,
+   "aai": "Abonne-toi et on",
+   "google": "abonne-toi et",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 592,
+   "word": "et",
+   "t": 207.46,
+   "aai": "un compte.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 593,
+   "word": "on",
+   "t": 207.54,
+   "aai": "comparaison.",
+   "google": "en",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 594,
+   "word": "compare",
+   "t": 207.6,
+   "aai": "compar ensemble.",
+   "google": "la compare ensemble",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 595,
+   "word": "ensemble.",
+   "t": 207.94,
+   "aai": "Tu",
+   "google": "ensemble",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 596,
+   "word": "Tu",
+   "t": 208.73,
+   "aai": "Tu n'avais",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 597,
+   "word": "n'avais",
+   "t": 208.76,
+   "aai": "Tu n'avais pas",
+   "google": "tu",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 598,
+   "word": "pas",
+   "t": 209.13,
+   "aai": "pas besoin de",
+   "google": "pas",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 599,
+   "word": "besoin",
+   "t": 209.21,
+   "aai": "besoin de gens.",
+   "google": "même pas besoin de",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 600,
+   "word": "de",
+   "t": 209.53,
+   "aai": "de jambes.",
+   "google": "moins",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 601,
+   "word": "jambes",
+   "t": 209.69,
+   "aai": "jambe plus fort.",
+   "google": "de",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 602,
+   "word": "plus",
+   "t": 209.85,
+   "aai": "plus forte.",
+   "google": "monde plus fort",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 603,
+   "word": "fortes.",
+   "t": 210.09,
+   "aai": "Tu as",
+   "google": "plus fort",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 604,
+   "word": "Tu",
+   "t": 211.06,
+   "aai": "Tu avais",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 605,
+   "word": "avais",
+   "t": 211.16,
+   "aai": "avais besoin de.",
+   "google": "tu avais besoin",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 606,
+   "word": "besoin",
+   "t": 211.38,
+   "aai": "besoin de",
+   "google": "on a besoin",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 607,
+   "word": "de",
+   "t": 211.62,
+   "aai": "de plus de",
+   "google": "besoin",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 608,
+   "word": "plus",
+   "t": 211.78,
+   "aai": "plus d'espace dans",
+   "google": "plus d'ESP",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 609,
+   "word": "d'espace",
+   "t": 211.94,
+   "aai": "d'espace dans tes",
+   "google": "plus d'espace",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 610,
+   "word": "dans",
+   "t": 212.35,
+   "aai": "dans tes chemins.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 611,
+   "word": "tes",
+   "t": 212.43,
+   "aai": "tes chevilles.",
+   "google": "présenter chev",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 612,
+   "word": "chevilles",
+   "t": 212.54,
+   "aai": "chevilles et tout.",
+   "google": "des chev",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 613,
+   "word": "et",
+   "t": 212.93,
+   "aai": "était en.",
+   "google": "",
+   "ok_aai": true,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 614,
+   "word": "tes",
+   "t": 212.99,
+   "aai": "hanches.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 615,
+   "word": "hanches.",
+   "t": 213.17,
+   "aai": "Retrouve-nous",
+   "google": "des hanches retrouve",
+   "ok_aai": false,
+   "ok_google": true,
+   "verdict": "DOUTE"
+  },
+  {
+   "i": 616,
+   "word": "Retrouve-nous",
+   "t": 214.04,
+   "aai": "Retrouve-nous sur",
+   "google": "retrouve-nous",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 617,
+   "word": "sur",
+   "t": 214.52,
+   "aai": "sur Calibody.",
+   "google": "surtout sur calibre",
+   "ok_aai": true,
+   "ok_google": true,
+   "verdict": "OK"
+  },
+  {
+   "i": 618,
+   "word": "CaliBodi",
+   "t": 214.73,
+   "aai": "calibody.com.",
+   "google": "Cali body.com",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "ERREUR"
+  },
+  {
+   "i": 619,
+   "word": "point",
+   "t": 215.3,
+   "aai": "com.",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  },
+  {
+   "i": 620,
+   "word": "com !",
+   "t": 215.86,
+   "aai": "",
+   "google": "",
+   "ok_aai": false,
+   "ok_google": false,
+   "verdict": "OK"
+  }
+ ],
+ "phrases": [
+  {
+   "phrase": 1,
+   "par": "Google",
+   "attendu": "accroupir tout en bas talons au sol",
+   "entendu": "accompagner"
+  },
+  {
+   "phrase": 3,
+   "par": "AssemblyAI",
+   "attendu": "cinq",
+   "entendu": "5"
+  },
+  {
+   "phrase": 3,
+   "par": "Google",
+   "attendu": "cinq",
+   "entendu": "5"
+  },
+  {
+   "phrase": 10,
+   "par": "AssemblyAI",
+   "attendu": "dix",
+   "entendu": "10"
+  },
+  {
+   "phrase": 10,
+   "par": "AssemblyAI",
+   "attendu": "deux",
+   "entendu": "2"
+  },
+  {
+   "phrase": 10,
+   "par": "Google",
+   "attendu": "fais dix",
+   "entendu": "fait 10"
+  },
+  {
+   "phrase": 11,
+   "par": "Google",
+   "attendu": "ta",
+   "entendu": "a"
+  },
+  {
+   "phrase": 13,
+   "par": "AssemblyAI",
+   "attendu": "trente",
+   "entendu": "30"
+  },
+  {
+   "phrase": 13,
+   "par": "Google",
+   "attendu": "dessous tiens trente",
+   "entendu": "de sous tient 30"
+  },
+  {
+   "phrase": 14,
+   "par": "AssemblyAI",
+   "attendu": "trente",
+   "entendu": "30"
+  },
+  {
+   "phrase": 14,
+   "par": "Google",
+   "attendu": "tiens trente",
+   "entendu": "tient 30"
+  },
+  {
+   "phrase": 15,
+   "par": "Google",
+   "attendu": "pliee",
+   "entendu": "pli"
+  },
+  {
+   "phrase": 17,
+   "par": "AssemblyAI",
+   "attendu": "vingt",
+   "entendu": "20"
+  },
+  {
+   "phrase": 17,
+   "par": "AssemblyAI",
+   "attendu": "trente",
+   "entendu": "30"
+  },
+  {
+   "phrase": 17,
+   "par": "AssemblyAI",
+   "attendu": "trois",
+   "entendu": "3"
+  },
+  {
+   "phrase": 17,
+   "par": "AssemblyAI",
+   "attendu": "une",
+   "entendu": "1"
+  },
+  {
+   "phrase": 17,
+   "par": "Google",
+   "attendu": "vingt",
+   "entendu": "20"
+  },
+  {
+   "phrase": 17,
+   "par": "Google",
+   "attendu": "trente",
+   "entendu": "30"
+  },
+  {
+   "phrase": 17,
+   "par": "Google",
+   "attendu": "trois",
+   "entendu": "3"
+  },
+  {
+   "phrase": 18,
+   "par": "AssemblyAI",
+   "attendu": "cinquieme",
+   "entendu": "5e"
+  },
+  {
+   "phrase": 18,
+   "par": "AssemblyAI",
+   "attendu": "cinq",
+   "entendu": "5"
+  },
+  {
+   "phrase": 18,
+   "par": "AssemblyAI",
+   "attendu": "deux",
+   "entendu": "2"
+  },
+  {
+   "phrase": 18,
+   "par": "AssemblyAI",
+   "attendu": "cinq",
+   "entendu": "5"
+  },
+  {
+   "phrase": 18,
+   "par": "Google",
+   "attendu": "cinq",
+   "entendu": "5"
+  },
+  {
+   "phrase": 18,
+   "par": "Google",
+   "attendu": "cinq",
+   "entendu": "5"
+  },
+  {
+   "phrase": 20,
+   "par": "AssemblyAI",
+   "attendu": "cinq",
+   "entendu": "5"
+  },
+  {
+   "phrase": 20,
+   "par": "AssemblyAI",
+   "attendu": "trois",
+   "entendu": "3"
+  },
+  {
+   "phrase": 20,
+   "par": "AssemblyAI",
+   "attendu": "dix",
+   "entendu": "10"
+  },
+  {
+   "phrase": 20,
+   "par": "AssemblyAI",
+   "attendu": "cinq",
+   "entendu": "5"
+  },
+  {
+   "phrase": 20,
+   "par": "AssemblyAI",
+   "attendu": "deux",
+   "entendu": "2"
+  },
+  {
+   "phrase": 20,
+   "par": "Google",
+   "attendu": "cinq",
+   "entendu": "5"
+  },
+  {
+   "phrase": 20,
+   "par": "Google",
+   "attendu": "dix",
+   "entendu": "10"
+  },
+  {
+   "phrase": 20,
+   "par": "Google",
+   "attendu": "cinq",
+   "entendu": "5"
+  },
+  {
+   "phrase": 20,
+   "par": "Google",
+   "attendu": "deux",
+   "entendu": "de"
+  },
+  {
+   "phrase": 21,
+   "par": "AssemblyAI",
+   "attendu": "douze",
+   "entendu": "12"
+  },
+  {
+   "phrase": 21,
+   "par": "Google",
+   "attendu": "douze",
+   "entendu": "12"
+  },
+  {
+   "phrase": 23,
+   "par": "AssemblyAI",
+   "attendu": "dix",
+   "entendu": "10"
+  },
+  {
+   "phrase": 23,
+   "par": "AssemblyAI",
+   "attendu": "dix",
+   "entendu": "10"
+  },
+  {
+   "phrase": 23,
+   "par": "AssemblyAI",
+   "attendu": "trente",
+   "entendu": "30"
+  },
+  {
+   "phrase": 23,
+   "par": "Google",
+   "attendu": "dix",
+   "entendu": "10"
+  },
+  {
+   "phrase": 23,
+   "par": "Google",
+   "attendu": "dix",
+   "entendu": "10"
+  },
+  {
+   "phrase": 23,
+   "par": "Google",
+   "attendu": "trente",
+   "entendu": "30"
+  },
+  {
+   "phrase": 24,
+   "par": "AssemblyAI",
+   "attendu": "trente",
+   "entendu": "30"
+  },
+  {
+   "phrase": 24,
+   "par": "AssemblyAI",
+   "attendu": "une",
+   "entendu": "1"
+  },
+  {
+   "phrase": 24,
+   "par": "AssemblyAI",
+   "attendu": "une",
+   "entendu": "1"
+  },
+  {
+   "phrase": 24,
+   "par": "Google",
+   "attendu": "trente",
+   "entendu": "30"
+  },
+  {
+   "phrase": 25,
+   "par": "AssemblyAI",
+   "attendu": "quatre",
+   "entendu": "4"
+  },
+  {
+   "phrase": 25,
+   "par": "Google",
+   "attendu": "quatre",
+   "entendu": "4"
+  },
+  {
+   "phrase": 25,
+   "par": "Google",
+   "attendu": "refais",
+   "entendu": "on refait"
+  },
+  {
+   "phrase": 25,
+   "par": "Google",
+   "attendu": "jambes",
+   "entendu": "gens"
+  }
+ ],
+ "anomalies": []
+}

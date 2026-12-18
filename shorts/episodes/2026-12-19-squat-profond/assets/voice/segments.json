@@ -1,5 +1,5 @@
 {
- "duration": 216.998,
+ "duration": 216.712,
  "segments": [
   {
    "id": "s01",
@@ -95,67 +95,67 @@
    "id": "s16",
    "text": "Quatrième mouvement : le squat tenu. C'est le même geste que ton test. Tu descends, les mains jointes, et les coudes poussent les genoux vers l'extérieur. Tes talons décollent? Glisse une serviette roulée dessous.",
    "start": 112.167,
-   "end": 123.614
+   "end": 123.465
   },
   {
    "id": "s17",
    "text": "C'est une aide, pas de la triche. Tiens 20 à 30 secondes, 3 fois, avec 1 minute de repos. Trop dur? Tiens-toi à une porte.",
-   "start": 124.114,
-   "end": 131.652
+   "start": 123.965,
+   "end": 131.503
   },
   {
    "id": "s18",
    "text": "Cinquième mouvement : le squat lent. Descends en 5 secondes, remonte normalement. 2 séries de 5. C'est là que ta force apprend à travailler tout en bas.",
-   "start": 132.552,
-   "end": 140.817
+   "start": 132.403,
+   "end": 140.668
   },
   {
    "id": "s19",
    "text": "Attention : ta morphologie compte aussi. La forme de ta hanche change la profondeur possible. Si ça pince dans le pli de la hanche, n'insiste pas : écarte davantage les pieds.",
-   "start": 141.716,
-   "end": 151.647
+   "start": 141.568,
+   "end": 151.498
   },
   {
    "id": "s20",
    "text": "Voilà tes 5 mouvements. Ce qu'ils t'apportent dépend d'une seule chose : la régularité. 3 séances par semaine, 10 minutes. Lundi, mercredi, vendredi. Les 5 mouvements, 2 tours.",
-   "start": 152.547,
-   "end": 164.924
+   "start": 152.398,
+   "end": 164.775
   },
   {
    "id": "s21",
    "text": "Chaque semaine, essaie de descendre un peu plus bas ou de tenir quelques secondes de plus. Ta mobilité change lentement, alors juge à 12 semaines.",
-   "start": 165.424,
-   "end": 173.25
+   "start": 165.275,
+   "end": 173.101
   },
   {
    "id": "s22",
    "text": "Si c'est une articulation qui fait mal, et pas juste un étirement, tu arrêtes.",
-   "start": 173.75,
-   "end": 178.343
+   "start": 173.601,
+   "end": 178.058
   },
   {
    "id": "s23",
    "text": "Et maintenant, ton test. Reprends ton temps en squat profond. Moins de 10 secondes, ou talons qui décollent? Commence par les versions faciles. Entre 10 et 30 secondes, fais le programme tel quel.",
-   "start": 179.243,
-   "end": 190.234
+   "start": 178.958,
+   "end": 189.949
   },
   {
    "id": "s24",
    "text": "Entre 30 secondes et 1 minute, tu es solide : ajoute le squat lent. Plus d'1 minute, tu peux passer à des positions plus difficiles. C'est un repère d'entraîneur, pas un test médical.",
-   "start": 190.734,
-   "end": 200.707
+   "start": 190.449,
+   "end": 200.421
   },
   {
    "id": "s25",
    "text": "Écris ton temps en commentaire. Dans 4 semaines, refais le test et ajoute ton nouveau temps en dessous. Abonne-toi, et on compare ensemble. Tu n'avais pas besoin de jambes plus fortes.",
-   "start": 201.607,
-   "end": 210.501
+   "start": 201.321,
+   "end": 210.215
   },
   {
    "id": "s26",
    "text": "Tu avais besoin de plus d'espace dans tes chevilles et tes hanches. Retrouve-nous sur CaliBodi point com !",
-   "start": 211.001,
-   "end": 215.798
+   "start": 210.715,
+   "end": 215.512
   }
  ]
 }

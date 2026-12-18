@@ -98,7 +98,8 @@
    "id": "s16",
    "text": "Quatrième mouvement : le squat tenu. C'est le même geste que ton test. Tu descends, les mains jointes, et les coudes poussent les genoux vers l'extérieur. Tes talons décollent? Glisse une serviette roulée dessous.",
    "pause": 0.5,
-   "say": "Quatrième mouvement : le squat tenu. C'est le même geste que ton test. Tu descends, les mains jointes, et les coudes poussent les genoux vers l'extérieur. Tes talons décollent? Glisse une serviette roulée dessous."
+   "say": "Quatrième mouvement : le squat tenu. C'est le même geste que ton test. Tu descends, les mains jointes, et les coudes poussent les genoux vers l'extérieur. Tes talons décollent? Glisse une serviette roulée dessous.",
+   "take": 1
   },
   {
    "id": "s17",
@@ -134,7 +135,8 @@
    "id": "s22",
    "text": "Si c'est une articulation qui fait mal, et pas juste un étirement, tu arrêtes.",
    "pause": 0.9,
-   "say": "Si c'est une articulation qui fait mal, et pas juste un étirement, tu arrêtes."
+   "say": "Si c'est une articulation qui fait mal, et pas juste un étirement, tu arrêtes.",
+   "take": 1
   },
   {
    "id": "s23",
