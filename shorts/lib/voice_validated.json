@@ -493,6 +493,79 @@
    "mode": "ipa",
    "value": "lasɛzɔnmɑ̃",
    "auto": true
+  },
+  "t'accroupir": {
+   "mode": "ipa",
+   "value": "takʁupiʁ",
+   "auto": true
+  },
+  "d'espace": {
+   "mode": "ipa",
+   "value": "dɛspas",
+   "auto": true
+  },
+  "d'abord": {
+   "mode": "ipa",
+   "value": "dabɔʁ",
+   "auto": true
+  },
+  "s'arrondit": {
+   "mode": "ipa",
+   "value": "saʁɔ̃di",
+   "auto": true
+  },
+  "l'avant": {
+   "mode": "ipa",
+   "value": "lavɑ̃",
+   "auto": true
+  },
+  "l'erreur": {
+   "mode": "ipa",
+   "value": "lɛʁœʁ",
+   "auto": true
+  },
+  "l'une": {
+   "mode": "ipa",
+   "value": "lyn",
+   "auto": true
+  },
+  "assieds-toi": {
+   "mode": "raw",
+   "auto": true
+  },
+  "l'extérieur": {
+   "mode": "ipa",
+   "value": "lɛksteʁjœʁ",
+   "auto": true
+  },
+  "tiens-toi": {
+   "mode": "raw",
+   "auto": true
+  },
+  "n'insiste": {
+   "mode": "ipa",
+   "value": "nɛ̃sist",
+   "auto": true
+  },
+  "qu'ils": {
+   "mode": "ipa",
+   "value": "kil",
+   "auto": true
+  },
+  "t'apportent": {
+   "mode": "ipa",
+   "value": "tapɔʁt",
+   "auto": true
+  },
+  "d'entraîneur": {
+   "mode": "ipa",
+   "value": "dɑ̃tʁɛnœʁ",
+   "auto": true
+  },
+  "n'avais": {
+   "mode": "ipa",
+   "value": "navɛ",
+   "auto": true
   }
  }
 }

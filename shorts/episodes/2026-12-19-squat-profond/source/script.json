@@ -1,0 +1,164 @@
+{
+ "voice": "fr-FR-Chirp3-HD-Iapetus",
+ "rate": 1.0,
+ "lead": 0.15,
+ "max_gap": 0.5,
+ "sentences": [
+  {
+   "id": "s01",
+   "text": "Tu as les jambes fortes. Tu fais du sport depuis des mois. Et pourtant, tu n'arrives pas à t'accroupir tout en bas, talons au sol. Ce n'est pas un problème de force.",
+   "pause": 0.5,
+   "say": "Tu as les jambes fortes. Tu fais du sport depuis des mois. Et pourtant, tu n'arrives pas à t'accroupir tout en bas, talons au sol. Ce n'est pas un problème de force."
+  },
+  {
+   "id": "s02",
+   "text": "C'est un problème d'espace.",
+   "pause": 0.9,
+   "say": "C'est un problème d'espace."
+  },
+  {
+   "id": "s03",
+   "text": "Dans cette vidéo, tu vas voir 5 mouvements qui libèrent tes chevilles et tes hanches. Puis la règle qui décide si ça marche. Et un test que tu vas faire tout de suite.",
+   "pause": 0.5,
+   "say": "Dans cette vidéo, tu vas voir cinq mouvements qui libèrent tes chevilles et tes hanches. Puis la règle qui décide si ça marche. Et un test que tu vas faire tout de suite."
+  },
+  {
+   "id": "s04",
+   "text": "Le matériel? Le sol, un mur et une serviette.",
+   "pause": 0.9,
+   "say": "Le matériel? Le sol, un mur et une serviette."
+  },
+  {
+   "id": "s05",
+   "text": "Avant de commencer : une blessure récente à la cheville, au genou ou à la hanche? Demande d'abord à ton médecin.",
+   "pause": 0.9,
+   "say": "Avant de commencer : une blessure récente à la cheville, au genou ou à la hanche? Demande d'abord à ton médecin."
+  },
+  {
+   "id": "s06",
+   "text": "Le test d'abord. C'est aussi ton point de départ. Écarte les pieds à la largeur des épaules. Descends en squat le plus bas possible, talons au sol, dos droit.",
+   "pause": 0.5,
+   "say": "Le test d'abord. C'est aussi ton point de départ. Écarte les pieds à la largeur des épaules. Descends en squat le plus bas possible, talons au sol, dos droit."
+  },
+  {
+   "id": "s07",
+   "text": "Joins les mains devant ta poitrine. Lance le chrono, respire et tiens. Si tes talons décollent, tu arrêtes le chrono. Une douleur vive? Tu arrêtes tout. Note ton temps.",
+   "pause": 0.5,
+   "say": "Joins les mains devant ta poitrine. Lance le chrono, respire et tiens. Si tes talons décollent, tu arrêtes le chrono. Une douleur vive? Tu arrêtes tout. Note ton temps."
+  },
+  {
+   "id": "s08",
+   "text": "Ce qu'il veut dire, tu le sauras à la fin.",
+   "pause": 0.9,
+   "say": "Ce qu'il veut dire, tu le sauras à la fin."
+  },
+  {
+   "id": "s09",
+   "text": "Premier mouvement : la cheville au mur. Pose un pied à une main du mur. Pousse ton genou vers le mur, sans décoller le talon.",
+   "pause": 0.5,
+   "say": "Premier mouvement : la cheville au mur. Pose un pied à une main du mur. Pousse ton genou vers le mur, sans décoller le talon."
+  },
+  {
+   "id": "s10",
+   "text": "Le geste qui change tout : le talon reste collé au sol. Si ton genou touche le mur facilement, recule le pied. Fais 10 mouvements lents par côté, sur 2 séries. Pourquoi?",
+   "pause": 0.5,
+   "say": "Le geste qui change tout : le talon reste collé au sol. Si ton genou touche le mur facilement, recule le pied. Fais dix mouvements lents par côté, sur deux séries. Pourquoi?"
+  },
+  {
+   "id": "s11",
+   "text": "Quand ta cheville bloque, ton corps triche : souvent, le talon décolle ou le bas du dos s'arrondit.",
+   "pause": 0.9,
+   "say": "Quand ta cheville bloque, ton corps triche : souvent, le talon décolle ou le bas du dos s'arrondit."
+  },
+  {
+   "id": "s12",
+   "text": "Deuxième mouvement : la fente basse. Un genou au sol, l'autre pied devant. Pousse le bassin vers l'avant, buste droit. Serre la fesse du côté du genou au sol.",
+   "pause": 0.5,
+   "say": "Deuxième mouvement : la fente basse. Un genou au sol, l'autre pied devant. Pousse le bassin vers l'avant, buste droit. Serre la fesse du côté du genou au sol."
+  },
+  {
+   "id": "s13",
+   "text": "L'erreur, c'est de cambrer le bas du dos. Si ça tire dans le genou, glisse une serviette dessous. Tiens 30 secondes par côté.",
+   "pause": 0.9,
+   "say": "L'erreur, c'est de cambrer le bas du dos. Si ça tire dans le genou, glisse une serviette dessous. Tiens trente secondes par côté."
+  },
+  {
+   "id": "s14",
+   "text": "Troisième mouvement : le papillon. Assis au sol, plantes des pieds l'une contre l'autre. Dos long, genoux qui tombent doucement. Ne force jamais avec les mains sur les genoux. Respire et tiens 30 secondes.",
+   "pause": 0.5,
+   "say": "Troisième mouvement : le papillon. Assis au sol, plantes des pieds l'une contre l'autre. Dos long, genoux qui tombent doucement. Ne force jamais avec les mains sur les genoux. Respire et tiens trente secondes."
+  },
+  {
+   "id": "s15",
+   "text": "Trop dur? Assieds-toi sur une serviette pliée.",
+   "pause": 0.9,
+   "say": "Trop dur? Assieds-toi sur une serviette pliée."
+  },
+  {
+   "id": "s16",
+   "text": "Quatrième mouvement : le squat tenu. C'est le même geste que ton test. Tu descends, les mains jointes, et les coudes poussent les genoux vers l'extérieur. Tes talons décollent? Glisse une serviette roulée dessous.",
+   "pause": 0.5,
+   "say": "Quatrième mouvement : le squat tenu. C'est le même geste que ton test. Tu descends, les mains jointes, et les coudes poussent les genoux vers l'extérieur. Tes talons décollent? Glisse une serviette roulée dessous."
+  },
+  {
+   "id": "s17",
+   "text": "C'est une aide, pas de la triche. Tiens 20 à 30 secondes, 3 fois, avec 1 minute de repos. Trop dur? Tiens-toi à une porte.",
+   "pause": 0.9,
+   "say": "C'est une aide, pas de la triche. Tiens vingt à trente secondes, trois fois, avec une minute de repos. Trop dur? Tiens-toi à une porte."
+  },
+  {
+   "id": "s18",
+   "text": "Cinquième mouvement : le squat lent. Descends en 5 secondes, remonte normalement. 2 séries de 5. C'est là que ta force apprend à travailler tout en bas.",
+   "pause": 0.9,
+   "say": "Cinquième mouvement : le squat lent. Descends en cinq secondes, remonte normalement. deux séries de cinq. C'est là que ta force apprend à travailler tout en bas."
+  },
+  {
+   "id": "s19",
+   "text": "Attention : ta morphologie compte aussi. La forme de ta hanche change la profondeur possible. Si ça pince dans le pli de la hanche, n'insiste pas : écarte davantage les pieds.",
+   "pause": 0.9,
+   "say": "Attention : ta morphologie compte aussi. La forme de ta hanche change la profondeur possible. Si ça pince dans le pli de la hanche, n'insiste pas : écarte davantage les pieds."
+  },
+  {
+   "id": "s20",
+   "text": "Voilà tes 5 mouvements. Ce qu'ils t'apportent dépend d'une seule chose : la régularité. 3 séances par semaine, 10 minutes. Lundi, mercredi, vendredi. Les 5 mouvements, 2 tours.",
+   "pause": 0.5,
+   "say": "Voilà tes cinq mouvements. Ce qu'ils t'apportent dépend d'une seule chose : la régularité. trois séances par semaine, dix minutes. Lundi, mercredi, vendredi. Les cinq mouvements, deux tours."
+  },
+  {
+   "id": "s21",
+   "text": "Chaque semaine, essaie de descendre un peu plus bas ou de tenir quelques secondes de plus. Ta mobilité change lentement, alors juge à 12 semaines.",
+   "pause": 0.5,
+   "say": "Chaque semaine, essaie de descendre un peu plus bas ou de tenir quelques secondes de plus. Ta mobilité change lentement, alors juge à douze semaines."
+  },
+  {
+   "id": "s22",
+   "text": "Si c'est une articulation qui fait mal, et pas juste un étirement, tu arrêtes.",
+   "pause": 0.9,
+   "say": "Si c'est une articulation qui fait mal, et pas juste un étirement, tu arrêtes."
+  },
+  {
+   "id": "s23",
+   "text": "Et maintenant, ton test. Reprends ton temps en squat profond. Moins de 10 secondes, ou talons qui décollent? Commence par les versions faciles. Entre 10 et 30 secondes, fais le programme tel quel.",
+   "pause": 0.5,
+   "say": "Et maintenant, ton test. Reprends ton temps en squat profond. Moins de dix secondes, ou talons qui décollent? Commence par les versions faciles. Entre dix et trente secondes, fais le programme tel quel."
+  },
+  {
+   "id": "s24",
+   "text": "Entre 30 secondes et 1 minute, tu es solide : ajoute le squat lent. Plus d'1 minute, tu peux passer à des positions plus difficiles. C'est un repère d'entraîneur, pas un test médical.",
+   "pause": 0.9,
+   "say": "Entre trente secondes et une minute, tu es solide : ajoute le squat lent. Plus d'une minute, tu peux passer à des positions plus difficiles. C'est un repère d'entraîneur, pas un test médical."
+  },
+  {
+   "id": "s25",
+   "text": "Écris ton temps en commentaire. Dans 4 semaines, refais le test et ajoute ton nouveau temps en dessous. Abonne-toi, et on compare ensemble. Tu n'avais pas besoin de jambes plus fortes.",
+   "pause": 0.5,
+   "say": "Écris ton temps en commentaire. Dans quatre semaines, refais le test et ajoute ton nouveau temps en dessous. Abonne-toi, et on compare ensemble. Tu n'avais pas besoin de jambes plus fortes."
+  },
+  {
+   "id": "s26",
+   "text": "Tu avais besoin de plus d'espace dans tes chevilles et tes hanches. Retrouve-nous sur CaliBodi point com !",
+   "pause": 0.9,
+   "say": "Tu avais besoin de plus d'espace dans tes chevilles et tes hanches. Retrouve-nous sur CaliBodi point com !"
+  }
+ ]
+}
