@@ -1,161 +1,173 @@
 {
- "duration": 216.712,
+ "duration": 224.382,
  "segments": [
   {
    "id": "s01",
-   "text": "Tu as les jambes fortes. Tu fais du sport depuis des mois. Et pourtant, tu n'arrives pas à t'accroupir tout en bas, talons au sol. Ce n'est pas un problème de force.",
+   "text": "Pose ton téléphone une seconde.",
    "start": 0.15,
-   "end": 8.697
+   "end": 1.569
+  },
+  {
+   "id": "s01b",
+   "text": "Accroupis-toi le plus bas possible, talons au sol.",
+   "start": 2.019,
+   "end": 4.61
+  },
+  {
+   "id": "s01c",
+   "text": "Tes talons décollent? Ton dos s'arrondit? Alors écoute bien : ce n'est pas un problème de force.",
+   "start": 5.41,
+   "end": 10.315
   },
   {
    "id": "s02",
-   "text": "C'est un problème d'espace.",
-   "start": 9.197,
-   "end": 10.493
+   "text": "Tu as les jambes fortes. Tu fais du sport depuis des mois. Et pourtant, tu bloques. Ce qui te limite, ce sont tes chevilles et tes hanches.",
+   "start": 11.215,
+   "end": 18.952
   },
   {
    "id": "s03",
-   "text": "Dans cette vidéo, tu vas voir 5 mouvements qui libèrent tes chevilles et tes hanches. Puis la règle qui décide si ça marche. Et un test que tu vas faire tout de suite.",
-   "start": 11.393,
-   "end": 18.919
+   "text": "Et la bonne nouvelle : ça se travaille.",
+   "start": 19.452,
+   "end": 21.446
   },
   {
    "id": "s04",
-   "text": "Le matériel? Le sol, un mur et une serviette.",
-   "start": 19.419,
-   "end": 22.85
+   "text": "Je te donne 5 mouvements, une règle simple, et un test à refaire dans 4 semaines. Le matériel? Le sol, un mur et une serviette.",
+   "start": 22.346,
+   "end": 30.52
   },
   {
    "id": "s05",
    "text": "Avant de commencer : une blessure récente à la cheville, au genou ou à la hanche? Demande d'abord à ton médecin.",
-   "start": 23.75,
-   "end": 30.073
+   "start": 31.42,
+   "end": 37.743
   },
   {
    "id": "s06",
    "text": "Le test d'abord. C'est aussi ton point de départ. Écarte les pieds à la largeur des épaules. Descends en squat le plus bas possible, talons au sol, dos droit.",
-   "start": 30.973,
-   "end": 40.476
+   "start": 38.643,
+   "end": 48.146
   },
   {
    "id": "s07",
    "text": "Joins les mains devant ta poitrine. Lance le chrono, respire et tiens. Si tes talons décollent, tu arrêtes le chrono. Une douleur vive? Tu arrêtes tout. Note ton temps.",
-   "start": 40.976,
-   "end": 51.76
+   "start": 48.646,
+   "end": 59.43
   },
   {
    "id": "s08",
    "text": "Ce qu'il veut dire, tu le sauras à la fin.",
-   "start": 52.26,
-   "end": 53.876
+   "start": 59.93,
+   "end": 61.546
   },
   {
    "id": "s09",
    "text": "Premier mouvement : la cheville au mur. Pose un pied à une main du mur. Pousse ton genou vers le mur, sans décoller le talon.",
-   "start": 54.776,
-   "end": 61.687
+   "start": 62.446,
+   "end": 69.356
   },
   {
    "id": "s10",
    "text": "Le geste qui change tout : le talon reste collé au sol. Si ton genou touche le mur facilement, recule le pied. Fais 10 mouvements lents par côté, sur 2 séries. Pourquoi?",
-   "start": 62.187,
-   "end": 71.454
+   "start": 69.856,
+   "end": 79.124
   },
   {
    "id": "s11",
    "text": "Quand ta cheville bloque, ton corps triche : souvent, le talon décolle ou le bas du dos s'arrondit.",
-   "start": 71.954,
-   "end": 77.641
+   "start": 79.624,
+   "end": 85.31
   },
   {
    "id": "s12",
    "text": "Deuxième mouvement : la fente basse. Un genou au sol, l'autre pied devant. Pousse le bassin vers l'avant, buste droit. Serre la fesse du côté du genou au sol.",
-   "start": 78.541,
-   "end": 88.053
+   "start": 86.21,
+   "end": 95.723
   },
   {
    "id": "s13",
    "text": "L'erreur, c'est de cambrer le bas du dos. Si ça tire dans le genou, glisse une serviette dessous. Tiens 30 secondes par côté.",
-   "start": 88.553,
-   "end": 94.987
+   "start": 96.223,
+   "end": 102.657
   },
   {
    "id": "s14",
    "text": "Troisième mouvement : le papillon. Assis au sol, plantes des pieds l'une contre l'autre. Dos long, genoux qui tombent doucement. Ne force jamais avec les mains sur les genoux. Respire et tiens 30 secondes.",
-   "start": 95.887,
-   "end": 108.367
+   "start": 103.557,
+   "end": 116.036
   },
   {
    "id": "s15",
    "text": "Trop dur? Assieds-toi sur une serviette pliée.",
-   "start": 108.867,
-   "end": 111.267
+   "start": 116.536,
+   "end": 118.936
   },
   {
    "id": "s16",
    "text": "Quatrième mouvement : le squat tenu. C'est le même geste que ton test. Tu descends, les mains jointes, et les coudes poussent les genoux vers l'extérieur. Tes talons décollent? Glisse une serviette roulée dessous.",
-   "start": 112.167,
-   "end": 123.465
+   "start": 119.836,
+   "end": 131.134
   },
   {
    "id": "s17",
    "text": "C'est une aide, pas de la triche. Tiens 20 à 30 secondes, 3 fois, avec 1 minute de repos. Trop dur? Tiens-toi à une porte.",
-   "start": 123.965,
-   "end": 131.503
+   "start": 131.634,
+   "end": 139.173
   },
   {
    "id": "s18",
    "text": "Cinquième mouvement : le squat lent. Descends en 5 secondes, remonte normalement. 2 séries de 5. C'est là que ta force apprend à travailler tout en bas.",
-   "start": 132.403,
-   "end": 140.668
+   "start": 140.073,
+   "end": 148.337
   },
   {
    "id": "s19",
    "text": "Attention : ta morphologie compte aussi. La forme de ta hanche change la profondeur possible. Si ça pince dans le pli de la hanche, n'insiste pas : écarte davantage les pieds.",
-   "start": 141.568,
-   "end": 151.498
+   "start": 149.237,
+   "end": 159.167
   },
   {
    "id": "s20",
    "text": "Voilà tes 5 mouvements. Ce qu'ils t'apportent dépend d'une seule chose : la régularité. 3 séances par semaine, 10 minutes. Lundi, mercredi, vendredi. Les 5 mouvements, 2 tours.",
-   "start": 152.398,
-   "end": 164.775
+   "start": 160.067,
+   "end": 172.445
   },
   {
    "id": "s21",
    "text": "Chaque semaine, essaie de descendre un peu plus bas ou de tenir quelques secondes de plus. Ta mobilité change lentement, alors juge à 12 semaines.",
-   "start": 165.275,
-   "end": 173.101
+   "start": 172.945,
+   "end": 180.771
   },
   {
    "id": "s22",
    "text": "Si c'est une articulation qui fait mal, et pas juste un étirement, tu arrêtes.",
-   "start": 173.601,
-   "end": 178.058
+   "start": 181.271,
+   "end": 185.727
   },
   {
    "id": "s23",
    "text": "Et maintenant, ton test. Reprends ton temps en squat profond. Moins de 10 secondes, ou talons qui décollent? Commence par les versions faciles. Entre 10 et 30 secondes, fais le programme tel quel.",
-   "start": 178.958,
-   "end": 189.949
+   "start": 186.627,
+   "end": 197.619
   },
   {
    "id": "s24",
    "text": "Entre 30 secondes et 1 minute, tu es solide : ajoute le squat lent. Plus d'1 minute, tu peux passer à des positions plus difficiles. C'est un repère d'entraîneur, pas un test médical.",
-   "start": 190.449,
-   "end": 200.421
+   "start": 198.119,
+   "end": 208.091
   },
   {
    "id": "s25",
    "text": "Écris ton temps en commentaire. Dans 4 semaines, refais le test et ajoute ton nouveau temps en dessous. Abonne-toi, et on compare ensemble. Tu n'avais pas besoin de jambes plus fortes.",
-   "start": 201.321,
-   "end": 210.215
+   "start": 208.991,
+   "end": 217.885
   },
   {
    "id": "s26",
    "text": "Tu avais besoin de plus d'espace dans tes chevilles et tes hanches. Retrouve-nous sur CaliBodi point com !",
-   "start": 210.715,
-   "end": 215.512
+   "start": 218.385,
+   "end": 223.182
   }
  ]
 }

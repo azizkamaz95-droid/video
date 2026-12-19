@@ -6,27 +6,39 @@
  "sentences": [
   {
    "id": "s01",
-   "text": "Tu as les jambes fortes. Tu fais du sport depuis des mois. Et pourtant, tu n'arrives pas à t'accroupir tout en bas, talons au sol. Ce n'est pas un problème de force.",
-   "pause": 0.5,
-   "say": "Tu as les jambes fortes. Tu fais du sport depuis des mois. Et pourtant, tu n'arrives pas à t'accroupir tout en bas, talons au sol. Ce n'est pas un problème de force."
+   "text": "Pose ton téléphone une seconde.",
+   "pause": 0.45,
+   "say": "Pose ton téléphone une seconde."
+  },
+  {
+   "id": "s01b",
+   "text": "Accroupis-toi le plus bas possible, talons au sol.",
+   "pause": 0.8,
+   "say": "Accroupis-toi le plus bas possible, talons au sol."
+  },
+  {
+   "id": "s01c",
+   "text": "Tes talons décollent? Ton dos s'arrondit? Alors écoute bien : ce n'est pas un problème de force.",
+   "pause": 0.9,
+   "say": "Tes talons décollent? Ton dos s'arrondit? Alors écoute bien : ce n'est pas un problème de force."
   },
   {
    "id": "s02",
-   "text": "C'est un problème d'espace.",
-   "pause": 0.9,
-   "say": "C'est un problème d'espace."
+   "text": "Tu as les jambes fortes. Tu fais du sport depuis des mois. Et pourtant, tu bloques. Ce qui te limite, ce sont tes chevilles et tes hanches.",
+   "pause": 0.5,
+   "say": "Tu as les jambes fortes. Tu fais du sport depuis des mois. Et pourtant, tu bloques. Ce qui te limite, ce sont tes chevilles et tes hanches."
   },
   {
    "id": "s03",
-   "text": "Dans cette vidéo, tu vas voir 5 mouvements qui libèrent tes chevilles et tes hanches. Puis la règle qui décide si ça marche. Et un test que tu vas faire tout de suite.",
-   "pause": 0.5,
-   "say": "Dans cette vidéo, tu vas voir cinq mouvements qui libèrent tes chevilles et tes hanches. Puis la règle qui décide si ça marche. Et un test que tu vas faire tout de suite."
+   "text": "Et la bonne nouvelle : ça se travaille.",
+   "pause": 0.9,
+   "say": "Et la bonne nouvelle : ça se travaille."
   },
   {
    "id": "s04",
-   "text": "Le matériel? Le sol, un mur et une serviette.",
+   "text": "Je te donne 5 mouvements, une règle simple, et un test à refaire dans 4 semaines. Le matériel? Le sol, un mur et une serviette.",
    "pause": 0.9,
-   "say": "Le matériel? Le sol, un mur et une serviette."
+   "say": "Je te donne cinq mouvements, une règle simple, et un test à refaire dans quatre semaines. Le matériel? Le sol, un mur et une serviette."
   },
   {
    "id": "s05",

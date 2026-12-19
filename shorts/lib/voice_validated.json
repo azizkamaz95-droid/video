@@ -566,6 +566,10 @@
    "mode": "ipa",
    "value": "navɛ",
    "auto": true
+  },
+  "accroupis-toi": {
+   "mode": "raw",
+   "auto": true
   }
  }
 }
