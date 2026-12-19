@@ -19,48 +19,49 @@
 .shot { position: absolute; inset: 0; overflow: hidden; background: #000; }
 .kb { position: absolute; inset: 0; }
 .pose { position: absolute; left: 40px; width: 1000px; top: 250px; height: 980px; object-fit: contain; opacity: 0; }
-.t { position: absolute; left: 0; width: 1080px; text-align: center; font-family: "Montserrat", sans-serif; font-weight: 900; color: #fff;
+.t { z-index: 5; position: absolute; left: 0; width: 1080px; text-align: center; font-family: "Montserrat", sans-serif; font-weight: 900; color: #fff;
      text-transform: uppercase; letter-spacing: -.02em; line-height: 1.02; opacity: 0; }
-.rowc { position: absolute; left: 0; width: 1080px; text-align: center; opacity: 0; white-space: nowrap; }
+.rowc { z-index: 5; position: absolute; left: 0; width: 1080px; text-align: center; opacity: 0; white-space: nowrap; }
 .chip { display: inline-block; padding: 18px 38px 22px; border-radius: 26px; background: rgba(255,255,255,.10); border: 4px solid rgba(255,255,255,.55);
         font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 50px; line-height: 1.05; color: #fff; text-transform: uppercase; letter-spacing: -.01em; }
 .chip.y { background: #F9AD01; border-color: #F9AD01; color: #111; }
 .chip.r { background: #E13334; border-color: #E13334; color: #fff; }
 .chip.b { background: #3A92FF; border-color: #3A92FF; color: #fff; }
 .lbl { position: absolute; font-family: "Montserrat", sans-serif; font-weight: 800; color: #fff; text-transform: uppercase; opacity: 0; text-align: center; }
-svg.ic { position: absolute; opacity: 0; overflow: visible; }
-#s11-t1 { top: 640px; font-size: 46px; color: #fff;  }
-#s11-t2 { top: 730px; font-size: 112px; color: #E13334;  }
-#s11-i3 { top: 290px; height: 900px;  }
-#s11-w4 { position: absolute; inset: 0; opacity: 0; } #s11-w4a, #s11-w4b { top: 290px; height: 900px; opacity: 1; } #s11-w4b { opacity: 0; }
-#s11-p5 { left: 800px; top: 240px; width: 200px; height: auto; }
-#s11-t6 { top: 120px; font-size: 66px; color: #E13334;  }
-#s11-c7 { top: 1235px; }
-#s11-c8 { top: 1330px; }
-#s11-c9 { top: 1425px; }
+svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
+#s11-i1 { top: 230px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
+#s11-t2 { top: 120px; font-size: 76px; color: #fff;  }
+#s11-i3 { top: 350px; height: 700px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
+#s11-c4 { top: 1260px; }
+#s11-i5 { top: 250px; height: 950px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
+#s11-c6 { top: 1260px; }
+#s11-i7 { top: 330px; height: 860px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
+#s11-c10 { top: 1260px; }
       </style>
-      <div id="root" data-composition-id="s11" data-width="1080" data-height="1920" data-duration="20.432">
-        <div class="shot" id="s11"><div class="t" id="s11-t1">MOUVEMENT 4</div><div class="t" id="s11-t2">LE SQUAT TENU</div><img class="pose" id="s11-i3" src="assets/pose/v2-b4.png" alt="" /><div class="pw" id="s11-w4"><img class="pose" id="s11-w4a" src="assets/pose/v2-a5.png" alt="" /><img class="pose" id="s11-w4b" src="assets/pose/v2-a5r.png" alt="" /></div><img class="pose" id="s11-p5" src="assets/pose/v2-p-porte.png" alt="" /><div class="t" id="s11-t6">LE SQUAT TENU</div><div class="rowc" id="s11-c7"><span class="chip " style="font-size:40px">coudes vers l'extérieur</span></div><div class="rowc" id="s11-c8"><span class="chip y" style="font-size:40px">serviette sous les talons : une aide</span></div><div class="rowc" id="s11-c9"><span class="chip y" style="font-size:40px">20-30 s × 3 · repos 1 min</span></div></div>
+      <div id="root" data-composition-id="s11" data-width="1080" data-height="1920" data-duration="11.0">
+        <div class="shot" id="s11"><img class="pose" id="s11-i1" src="assets/pose/v2-fiche-profil.png" alt="" /><div class="t" id="s11-t2">TA MORPHOLOGIE</div><img class="pose" id="s11-i3" src="assets/pose/v4-p2-bassins.png" alt="" /><div class="rowc" id="s11-c4"><span class="chip y" style="font-size:44px">la forme de ta hanche change tout</span></div><img class="pose" id="s11-i5" src="assets/pose/v4-p2-pli-hanche.png" alt="" /><div class="rowc" id="s11-c6"><span class="chip r" style="font-size:50px">ça pince ? n'insiste pas</span></div><img class="pose" id="s11-i7" src="assets/pose/v2-a4.png" alt="" /><svg class="ic" id="s11-a8" viewBox="0 0 1080 1920" style="left:0;top:0;width:1080px;height:1920px"><path id="s11-a8p" d="M330 1060 L120 1060" stroke="#F9AD01" stroke-width="16" stroke-linecap="round" fill="none" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/><path id="s11-a8h" d="M151 1045 L120 1060 L151 1075" stroke="#F9AD01" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" fill="none" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg><svg class="ic" id="s11-a9" viewBox="0 0 1080 1920" style="left:0;top:0;width:1080px;height:1920px"><path id="s11-a9p" d="M750 1060 L960 1060" stroke="#F9AD01" stroke-width="16" stroke-linecap="round" fill="none" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/><path id="s11-a9h" d="M929 1075 L960 1060 L929 1045" stroke="#F9AD01" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" fill="none" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg><div class="rowc" id="s11-c10"><span class="chip y" style="font-size:50px">écarte les pieds</span></div></div>
       </div>
       <script>
         (function () {
           const build = () => {
             const tl = gsap.timeline({ paused: true });
-            const at=(t)=>+Math.max(0,t-111.738).toFixed(3);
+            const at=(t)=>+Math.max(0,t-141.3).toFixed(3);
             tl.fromTo("#s11",{opacity:0},{opacity:1,duration:.18,ease:"none"},0);
-            tl.fromTo("#s11",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},20.292);
-            tl.fromTo("#s11-t1",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(111.938));
-            tl.to("#s11-t1",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(114.138));
-            tl.fromTo("#s11-t2",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(112.088));
-            tl.to("#s11-t2",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(114.138));
-            tl.fromTo("#s11-i3",{opacity:0,scale:1.0},{opacity:1,scale:1.06,duration:.3,ease:"power2.out"},at(114.138));tl.to("#s11-i3",{scale:1.11,duration:17.932,ease:"none"},at(114.438));
-            tl.to("#s11-i3",{opacity:0,duration:.25,ease:"none",immediateRender:false},at(122.066));
-            tl.fromTo("#s11-w4",{opacity:0,scale:1.0},{opacity:1,scale:1.06,duration:.3,ease:"power2.out"},at(122.116));tl.to("#s11-w4",{scale:1.11,duration:9.954,ease:"none"},at(122.416));tl.to("#s11-w4b",{opacity:1,duration:.5,ease:"power1.inOut"},at(122.916));
-            tl.fromTo("#s11-p5",{opacity:0,scale:.5,y:30},{opacity:1,scale:1,y:0,duration:.35,ease:"back.out(2)"},at(131.188));
-            tl.fromTo("#s11-t6",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(114.138));
-            tl.fromTo("#s11-c7",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(118.743));
-            tl.fromTo("#s11-c8",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(122.116));
-            tl.fromTo("#s11-c9",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(126.132));
+            tl.fromTo("#s11",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},10.86);
+            tl.to("#s11-c4",{opacity:0,duration:.15,ease:"none",immediateRender:false},5.7);
+            tl.to("#s11-c6",{opacity:0,duration:.15,ease:"none",immediateRender:false},8.8);
+            tl.to("#s11-c10",{opacity:0,duration:.15,ease:"none",immediateRender:false},10.9);
+            tl.fromTo("#s11-i1",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(141.6));tl.fromTo("#s11-i1",{scale:1.0},{scale:1.12,duration:2.5,ease:"none",immediateRender:false},at(141.6));tl.to("#s11-i1",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(144.04));
+            tl.fromTo("#s11-t2",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(141.7));
+            tl.to("#s11-t2",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(144.0));
+            tl.fromTo("#s11-i3",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(144.2));tl.fromTo("#s11-i3",{scale:1.0},{scale:1.15,duration:3.0,ease:"none",immediateRender:false},at(144.2));tl.to("#s11-i3",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(147.14));
+            tl.fromTo("#s11-c4",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(144.4));
+            tl.fromTo("#s11-i5",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(147.3));tl.fromTo("#s11-i5",{scale:1.0},{scale:1.12,duration:3.0,ease:"none",immediateRender:false},at(147.3));tl.to("#s11-i5",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(150.24));
+            tl.fromTo("#s11-c6",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(147.5));
+            tl.fromTo("#s11-i7",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(150.3));tl.fromTo("#s11-i7",{scale:1.0},{scale:1.12,duration:2.0,ease:"none",immediateRender:false},at(150.3));tl.to("#s11-i7",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(152.24));
+            tl.set("#s11-a8",{opacity:1},at(150.5));tl.to("#s11-a8p",{strokeDashoffset:0,duration:.35,ease:"power2.out"},at(150.5));tl.to("#s11-a8h",{strokeDashoffset:0,duration:.2,ease:"power2.out"},at(150.8));tl.to("#s11-a8",{opacity:0,duration:.15,ease:"none",immediateRender:false},at(152.0));
+            tl.set("#s11-a9",{opacity:1},at(150.5));tl.to("#s11-a9p",{strokeDashoffset:0,duration:.35,ease:"power2.out"},at(150.5));tl.to("#s11-a9h",{strokeDashoffset:0,duration:.2,ease:"power2.out"},at(150.8));tl.to("#s11-a9",{opacity:0,duration:.15,ease:"none",immediateRender:false},at(152.0));
+            tl.fromTo("#s11-c10",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(150.6));
             window.__timelines["s11"] = tl;
           };
           document.fonts.ready.then(build);

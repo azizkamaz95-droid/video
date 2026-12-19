@@ -19,35 +19,80 @@
 .shot { position: absolute; inset: 0; overflow: hidden; background: #000; }
 .kb { position: absolute; inset: 0; }
 .pose { position: absolute; left: 40px; width: 1000px; top: 250px; height: 980px; object-fit: contain; opacity: 0; }
-.t { position: absolute; left: 0; width: 1080px; text-align: center; font-family: "Montserrat", sans-serif; font-weight: 900; color: #fff;
+.t { z-index: 5; position: absolute; left: 0; width: 1080px; text-align: center; font-family: "Montserrat", sans-serif; font-weight: 900; color: #fff;
      text-transform: uppercase; letter-spacing: -.02em; line-height: 1.02; opacity: 0; }
-.rowc { position: absolute; left: 0; width: 1080px; text-align: center; opacity: 0; white-space: nowrap; }
+.rowc { z-index: 5; position: absolute; left: 0; width: 1080px; text-align: center; opacity: 0; white-space: nowrap; }
 .chip { display: inline-block; padding: 18px 38px 22px; border-radius: 26px; background: rgba(255,255,255,.10); border: 4px solid rgba(255,255,255,.55);
         font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 50px; line-height: 1.05; color: #fff; text-transform: uppercase; letter-spacing: -.01em; }
 .chip.y { background: #F9AD01; border-color: #F9AD01; color: #111; }
 .chip.r { background: #E13334; border-color: #E13334; color: #fff; }
 .chip.b { background: #3A92FF; border-color: #3A92FF; color: #fff; }
 .lbl { position: absolute; font-family: "Montserrat", sans-serif; font-weight: 800; color: #fff; text-transform: uppercase; opacity: 0; text-align: center; }
-svg.ic { position: absolute; opacity: 0; overflow: visible; }
-#s6-t1 { top: 520px; font-size: 84px; color: #fff;  }
-#s6-c2 { top: 760px; }
-#s6-t3 { top: 960px; font-size: 62px; color: #fff;  }
-#s6-c4 { top: 1180px; }
+svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
+#s6-t1 { top: 700px; font-size: 46px; color: #fff;  }
+#s6-t2 { top: 790px; font-size: 92px; color: #E13334;  }
+#s6-i3 { top: 240px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
+#s6-c4 { top: 1260px; }
+#s6-i5 { top: 230px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
+#s6-c6 { top: 1260px; }
+#s6-t7 { top: 680px; font-size: 70px; color: #fff;  }
+#s6-i8 { top: 240px; height: 950px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
+#s6-c9 { top: 1260px; }
+#s6-i10 { top: 230px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
+#s6-c11 { top: 1260px; }
+#s6-w13 { position: absolute; inset: 0; opacity: 0; } #s6-w13a, #s6-w13b { top: 290px; height: 900px; opacity: 1; } #s6-w13b { opacity: 0; }
+#s6-k14 { top: 120px; font-size: 170px; color: #F9AD01; text-transform: none; }
+#s6-t15 { top: 640px; font-size: 130px; color: #fff;  }
+#s6-i16 { top: 230px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
+#s6-c17 { top: 1260px; }
+#s6-i18 { top: 230px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
+#s6-c19 { top: 1260px; }
+#s6-i20 { top: 300px; height: 900px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
+#s6-c21 { top: 1260px; }
       </style>
-      <div id="root" data-composition-id="s6" data-width="1080" data-height="1920" data-duration="7.357">
-        <div class="shot" id="s6"><div class="t" id="s6-t1">AVANT DE COMMENCER</div><div class="rowc" id="s6-c2"><span class="chip r" style="font-size:60px">blessure récente ?</span></div><div class="t" id="s6-t3">CHEVILLE · GENOU · HANCHE</div><div class="rowc" id="s6-c4"><span class="chip y" style="font-size:54px">demande à ton médecin</span></div></div>
+      <div id="root" data-composition-id="s6" data-width="1080" data-height="1920" data-duration="24.1">
+        <div class="shot" id="s6"><div class="t" id="s6-t1">MOUVEMENT 1</div><div class="t" id="s6-t2">CHEVILLE AU MUR</div><img class="pose" id="s6-i3" src="assets/pose/v4-p1-mur-main.png" alt="" /><div class="rowc" id="s6-c4"><span class="chip " style="font-size:50px">à une main du mur</span></div><img class="pose" id="s6-i5" src="assets/pose/v4-p1-genou-mur.png" alt="" /><div class="rowc" id="s6-c6"><span class="chip b" style="font-size:50px">genou vers le mur</span></div><div class="t" id="s6-t7">LE GESTE QUI CHANGE TOUT</div><img class="pose" id="s6-i8" src="assets/pose/v3-g-pied-sol.png" alt="" /><div class="rowc" id="s6-c9"><span class="chip y" style="font-size:50px">le talon reste collé au sol</span></div><img class="pose" id="s6-i10" src="assets/pose/v4-p1-pied-loin.png" alt="" /><div class="rowc" id="s6-c11"><span class="chip " style="font-size:50px">trop facile : recule le pied</span></div><svg class="ic" id="s6-a12" viewBox="0 0 1080 1920" style="left:0;top:0;width:1080px;height:1920px"><path id="s6-a12p" d="M760 760 L440 760" stroke="#F9AD01" stroke-width="16" stroke-linecap="round" fill="none" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/><path id="s6-a12h" d="M471 745 L440 760 L471 775" stroke="#F9AD01" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" fill="none" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg><div class="pw" id="s6-w13"><img class="pose" id="s6-w13a" src="assets/pose/v2-a1.png" alt="" /><img class="pose" id="s6-w13b" src="assets/pose/v2-a1r.png" alt="" /></div><div class="t" id="s6-k14">0 × 2</div><div class="t" id="s6-t15">POURQUOI ?</div><img class="pose" id="s6-i16" src="assets/pose/v3-m-mollet.png" alt="" /><div class="rowc" id="s6-c17"><span class="chip " style="font-size:50px">ta cheville bloque</span></div><img class="pose" id="s6-i18" src="assets/pose/v4-p1-talon-leve-mur.png" alt="" /><div class="rowc" id="s6-c19"><span class="chip r" style="font-size:50px">le talon décolle</span></div><img class="pose" id="s6-i20" src="assets/pose/v3-e-dos-rond.png" alt="" /><div class="rowc" id="s6-c21"><span class="chip r" style="font-size:50px">le dos s'arrondit</span></div></div>
       </div>
       <script>
         (function () {
           const build = () => {
             const tl = gsap.timeline({ paused: true });
-            const at=(t)=>+Math.max(0,t-23.454).toFixed(3);
+            const at=(t)=>+Math.max(0,t-54.4).toFixed(3);
             tl.fromTo("#s6",{opacity:0},{opacity:1,duration:.18,ease:"none"},0);
-            tl.fromTo("#s6",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},7.217);
-            tl.fromTo("#s6-t1",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(23.704));
-            tl.fromTo("#s6-c2",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(25.201));
-            tl.fromTo("#s6-t3",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(26.164));
-            tl.fromTo("#s6-c4",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(29.648));
+            tl.fromTo("#s6",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},23.96);
+            tl.to("#s6-c4",{opacity:0,duration:.15,ease:"none",immediateRender:false},5.05);
+            tl.to("#s6-c6",{opacity:0,duration:.15,ease:"none",immediateRender:false},7.7);
+            tl.to("#s6-c9",{opacity:0,duration:.15,ease:"none",immediateRender:false},11.55);
+            tl.to("#s6-c11",{opacity:0,duration:.15,ease:"none",immediateRender:false},14.2);
+            tl.to("#s6-c17",{opacity:0,duration:.15,ease:"none",immediateRender:false},20.45);
+            tl.to("#s6-c19",{opacity:0,duration:.15,ease:"none",immediateRender:false},21.85);
+            tl.to("#s6-c21",{opacity:0,duration:.15,ease:"none",immediateRender:false},24.0);
+            tl.fromTo("#s6-t1",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(54.6));
+            tl.to("#s6-t1",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(56.9));
+            tl.fromTo("#s6-t2",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(54.75));
+            tl.to("#s6-t2",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(56.9));
+            tl.fromTo("#s6-i3",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(57.0));tl.fromTo("#s6-i3",{scale:1.0},{scale:1.15,duration:2.2,ease:"none",immediateRender:false},at(57.0));tl.to("#s6-i3",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(59.14));
+            tl.fromTo("#s6-c4",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(57.5));
+            tl.fromTo("#s6-i5",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(59.25));tl.fromTo("#s6-i5",{scale:1.0},{scale:1.18,duration:2.35,ease:"none",immediateRender:false},at(59.25));tl.to("#s6-i5",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(61.54));
+            tl.fromTo("#s6-c6",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(59.5));
+            tl.fromTo("#s6-t7",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(62.3));
+            tl.to("#s6-t7",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(63.7));
+            tl.fromTo("#s6-i8",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(63.8));tl.fromTo("#s6-i8",{scale:1.0},{scale:1.15,duration:1.8,ease:"none",immediateRender:false},at(63.8));tl.to("#s6-i8",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(65.54));
+            tl.fromTo("#s6-c9",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(63.9));
+            tl.fromTo("#s6-i10",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(65.7));tl.fromTo("#s6-i10",{scale:1.0},{scale:1.1,duration:3.0,ease:"none",immediateRender:false},at(65.7));tl.to("#s6-i10",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(68.64));
+            tl.fromTo("#s6-c11",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(66.0));
+            tl.set("#s6-a12",{opacity:1},at(66.3));tl.to("#s6-a12p",{strokeDashoffset:0,duration:.35,ease:"power2.out"},at(66.3));tl.to("#s6-a12h",{strokeDashoffset:0,duration:.2,ease:"power2.out"},at(66.6));tl.to("#s6-a12",{opacity:0,duration:.15,ease:"none",immediateRender:false},at(68.6));
+            tl.fromTo("#s6-w13",{opacity:0,scale:1.0},{opacity:1,scale:1.06,duration:.3,ease:"power2.out"},at(68.8));tl.to("#s6-w13",{scale:1.11,duration:9.6,ease:"none"},at(69.1));tl.to("#s6-w13b",{opacity:1,duration:.5,ease:"power1.inOut"},at(69.6));
+            tl.to("#s6-w13",{opacity:0,duration:.25,ease:"none",immediateRender:false},at(71.0));
+            const qs6_k14={v:0};tl.fromTo("#s6-k14",{opacity:0,scale:1.4},{opacity:1,scale:1,duration:.25,ease:"power3.out"},at(68.9));tl.to(qs6_k14,{v:10,duration:1.8,ease:"none",onUpdate:()=>{document.getElementById("s6-k14").textContent=Math.round(qs6_k14.v)+" × 2";}},at(68.9));
+            tl.fromTo("#s6-t15",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(71.1));
+            tl.to("#s6-t15",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(72.0));
+            tl.fromTo("#s6-i16",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(72.1));tl.fromTo("#s6-i16",{scale:1.0},{scale:1.12,duration:2.5,ease:"none",immediateRender:false},at(72.1));tl.to("#s6-i16",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(74.54));
+            tl.fromTo("#s6-c17",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(72.3));
+            tl.fromTo("#s6-i18",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(74.7));tl.fromTo("#s6-i18",{scale:1.0},{scale:1.1,duration:1.4,ease:"none",immediateRender:false},at(74.7));tl.to("#s6-i18",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(76.04));
+            tl.fromTo("#s6-c19",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(74.9));
+            tl.fromTo("#s6-i20",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(76.1));tl.fromTo("#s6-i20",{scale:1.0},{scale:1.1,duration:2.4,ease:"none",immediateRender:false},at(76.1));tl.to("#s6-i20",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(78.44));
+            tl.fromTo("#s6-c21",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(76.3));
             window.__timelines["s6"] = tl;
           };
           document.fonts.ready.then(build);
