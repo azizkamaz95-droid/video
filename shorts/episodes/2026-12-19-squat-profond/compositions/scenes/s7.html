@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fr">
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family:"Caveat"; src:url("assets/fonts/Caveat-700-latin-ext.woff2") format("woff2"); font-weight:700; font-style:normal; font-display:block; unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family:"Caveat"; src:url("assets/fonts/Caveat-700-latin.woff2") format("woff2"); font-weight:700; font-style:normal; font-display:block; unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-500-latin-ext.woff2") format("woff2"); font-weight:500; font-style:normal; font-display:block; unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-500-latin.woff2") format("woff2"); font-weight:500; font-style:normal; font-display:block; unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-600-latin-ext.woff2") format("woff2"); font-weight:600; font-style:normal; font-display:block; unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-600-latin.woff2") format("woff2"); font-weight:600; font-style:normal; font-display:block; unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-800-latin-ext.woff2") format("woff2"); font-weight:800; font-style:normal; font-display:block; unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-800-latin.woff2") format("woff2"); font-weight:800; font-style:normal; font-display:block; unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-900-latin-ext.woff2") format("woff2"); font-weight:900; font-style:normal; font-display:block; unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-900-latin.woff2") format("woff2"); font-weight:900; font-style:normal; font-display:block; unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+        #root { position: absolute; inset: 0; overflow: hidden; }
+
+.shot { position: absolute; inset: 0; overflow: hidden; background: #000; }
+.kb { position: absolute; inset: 0; }
+.pose { position: absolute; left: 40px; width: 1000px; top: 250px; height: 980px; object-fit: contain; opacity: 0; }
+.t { position: absolute; left: 0; width: 1080px; text-align: center; font-family: "Montserrat", sans-serif; font-weight: 900; color: #fff;
+     text-transform: uppercase; letter-spacing: -.02em; line-height: 1.02; opacity: 0; }
+.rowc { position: absolute; left: 0; width: 1080px; text-align: center; opacity: 0; }
+.chip { display: inline-block; padding: 18px 38px 22px; border-radius: 26px; background: rgba(255,255,255,.10); border: 4px solid rgba(255,255,255,.55);
+        font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 50px; line-height: 1.05; color: #fff; text-transform: uppercase; letter-spacing: -.01em; }
+.chip.y { background: #F9AD01; border-color: #F9AD01; color: #111; }
+.chip.r { background: #E13334; border-color: #E13334; color: #fff; }
+.chip.b { background: #3A92FF; border-color: #3A92FF; color: #fff; }
+.lbl { position: absolute; font-family: "Montserrat", sans-serif; font-weight: 800; color: #fff; text-transform: uppercase; opacity: 0; text-align: center; }
+svg.ic { position: absolute; opacity: 0; overflow: visible; }
+#s7-t1 { top: 640px; font-size: 46px; color: #fff;  }
+#s7-t2 { top: 730px; font-size: 112px; color: #E13334;  }
+#s7-i3 { top: 330px; height: 860px;  }
+
+#s7-c5 { top: 1260px; }
+#s7-c6 { top: 1260px; }
+#s7-c7 { top: 1370px; }
+#s7-c8 { top: 1260px; }
+#s7-c9 { top: 1260px; }
+#s7-c10 { top: 1370px; }
+      </style>
+      <div id="root" data-composition-id="s7" data-width="1080" data-height="1920" data-duration="23.913">
+        <div class="shot" id="s7"><div class="t" id="s7-t1">TEST DE DÉPART</div><div class="t" id="s7-t2">LE TEST</div><img class="pose" id="s7-i3" src="assets/pose/poses-squat.png" alt="" /><div class="t" id="s7-k4" style="top:130px;font-size:190px;color:#F9AD01">0:00</div><div class="rowc" id="s7-c5"><span class="chip " style="font-size:46px">pieds largeur d'épaules</span></div><div class="rowc" id="s7-c6"><span class="chip " style="font-size:46px">squat le plus bas</span></div><div class="rowc" id="s7-c7"><span class="chip y" style="font-size:46px">talons au sol · dos droit</span></div><div class="rowc" id="s7-c8"><span class="chip " style="font-size:46px">mains jointes</span></div><div class="rowc" id="s7-c9"><span class="chip r" style="font-size:46px">talons qui décollent = stop</span></div><div class="rowc" id="s7-c10"><span class="chip b" style="font-size:54px">note ton temps</span></div></div>
+      </div>
+      <script>
+        (function () {
+          const build = () => {
+            const tl = gsap.timeline({ paused: true });
+            const at=(t)=>+Math.max(0,t-30.611).toFixed(3);
+            tl.fromTo("#s7",{opacity:0},{opacity:1,duration:.18,ease:"none"},0);
+            tl.fromTo("#s7",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},23.773);
+            tl.fromTo("#s7-t1",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(30.811));
+            tl.to("#s7-t1",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(33.011));
+            tl.fromTo("#s7-t2",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(30.961));
+            tl.to("#s7-t2",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(33.011));
+            tl.fromTo("#s7-i3",{opacity:0,scale:1.0},{opacity:1,scale:1.06,duration:.3,ease:"power2.out"},at(32.911));tl.to("#s7-i3",{scale:1.11,duration:21.513,ease:"none"},at(33.211));
+            const ks7={v:0};tl.fromTo("#s7-k4",{opacity:0},{opacity:1,duration:.2,ease:"none"},at(43.244));tl.to(ks7,{v:4.351,duration:4.351,ease:"none",onUpdate:()=>{const q=Math.floor(ks7.v);document.getElementById("s7-k4").textContent="0:"+String(q).padStart(2,"0");}},at(43.344));
+            tl.fromTo("#s7-c5",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(34.288));
+            tl.to("#s7-c5",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(36.42));
+            tl.fromTo("#s7-c6",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(36.52));
+            tl.to("#s7-c6",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(41.076));
+            tl.fromTo("#s7-c7",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(38.768));
+            tl.to("#s7-c7",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(43.244));
+            tl.fromTo("#s7-c8",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(41.176));
+            tl.to("#s7-c8",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(43.244));
+            tl.fromTo("#s7-c9",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(47.695));
+            tl.fromTo("#s7-c10",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(51.212));
+            window.__timelines["s7"] = tl;
+          };
+          document.fonts.ready.then(build);
+        })();
+      </script>
+    </template>
+  </body>
+</html>
