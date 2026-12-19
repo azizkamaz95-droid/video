@@ -106,6 +106,18 @@ class Scene:
             self.add_js(f'tl.to("#{i}",{{opacity:0,duration:.25,ease:"none",immediateRender:false}},at({r(out)}));')
         return i
 
+    def pair(self, name, t, t_col, out=None, top=250, height=980):
+        w = self.nid("w")
+        a, b = f"{w}a", f"{w}b"
+        self.html.append(f'<div class="pw" id="{w}"><img class="pose" id="{a}" src="assets/pose/{name}.png" alt="" /><img class="pose" id="{b}" src="assets/pose/{name}r.png" alt="" /></div>')
+        self.css.append(f"#{w} {{ position: absolute; inset: 0; opacity: 0; }} #{a}, #{b} {{ top: {top}px; height: {height}px; opacity: 1; }} #{b} {{ opacity: 0; }}")
+        self.add_js(f'tl.fromTo("#{w}",{{opacity:0,scale:1.0}},{{opacity:1,scale:1.06,duration:.3,ease:"power2.out"}},at({r(t)}));'
+                    f'tl.to("#{w}",{{scale:1.11,duration:{r(max(self.t1 - t, 1))},ease:"none"}},at({r(t + 0.3)}));'
+                    f'tl.to("#{b}",{{opacity:1,duration:.5,ease:"power1.inOut"}},at({r(t_col)}));')
+        if out:
+            self.add_js(f'tl.to("#{w}",{{opacity:0,duration:.25,ease:"none",immediateRender:false}},at({r(out)}));')
+        return w
+
     def text(self, txt, t, top, size, color="#fff", out=None, stroke=False, y=None, keep=False):
         i = self.nid("t")
         self.html.append(f'<div class="t" id="{i}">{txt}</div>')
@@ -122,6 +134,13 @@ class Scene:
         self.add_js(f'tl.fromTo("#{i}",{{opacity:0,y:40,scale:.85}},{{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"}},at({r(t)}));')
         if out:
             self.add_js(f'tl.to("#{i}",{{opacity:0,duration:.2,ease:"none",immediateRender:false}},at({r(out)}));')
+        return i
+
+    def prop(self, name, t, left, width, top=240):
+        i = self.nid("p")
+        self.html.append(f'<img class="pose" id="{i}" src="assets/pose/{name}.png" alt="" />')
+        self.css.append(f"#{i} {{ left: {left}px; top: {top}px; width: {width}px; height: auto; }}")
+        self.add_js(f'tl.fromTo("#{i}",{{opacity:0,scale:.5,y:30}},{{opacity:1,scale:1,y:0,duration:.35,ease:"back.out(2)"}},at({r(t)}));')
         return i
 
     def raw(self, html, css, js=""):
@@ -185,11 +204,10 @@ def chapter_card(s, t0, kicker, title, top=640, hold=2.3):
 
 # 1. accroche : le personnage, puis les jambes colorées
 s = new("hook1", 0.0, T["hook2"])
-s.img("fiche-face", 0.1, out=tw("jambes") - 0.05, top=230, height=1000)
-s.img("muscles-debout-couleur", tw("jambes") - 0.05, top=230, height=1000)
+s.img("v2-fiche-face", 0.1, top=230, height=1000)
 s.chip("jambes fortes", tw("jambes"), 1260, "r")
 s2 = new("hook2", T["hook2"], T["force"])
-s2.img("poses-squat", T["hook2"] + 0.05, top=270, height=900)
+s2.img("v2-a4", T["hook2"] + 0.05, top=270, height=900)
 s2.chip("talons au sol ?", tw("talons"), 1260, "y")
 
 # 3. pas la force, l'espace
@@ -210,20 +228,16 @@ s.chip("un test", tw("un test"), 1360, "y")
 
 # 5. matériel : 3 icônes
 s = new("matos", T["matos"], T["warn"])
-icon = {
-    "sol": '<line x1="10" y1="200" x2="290" y2="200" stroke="#fff" stroke-width="8" stroke-dasharray="18 14" stroke-linecap="round"/>',
-    "mur": '<rect x="120" y="30" width="60" height="180" fill="none" stroke="#fff" stroke-width="8"/>' +
-           "".join(f'<line x1="120" y1="{40 + 28 * i}" x2="180" y2="{20 + 28 * i + 20}" stroke="#fff" stroke-width="5"/>' for i in range(6)),
-    "serviette": '<ellipse cx="150" cy="120" rx="48" ry="70" fill="none" stroke="#fff" stroke-width="8"/>'
-                 '<path d="M150 120 m-14 0 a14 22 0 1 1 28 0 a24 38 0 1 1 -48 0" fill="none" stroke="#fff" stroke-width="6"/>'
-                 '<path d="M150 50 H250 a30 70 0 0 1 0 140 H150" fill="none" stroke="#fff" stroke-width="8"/>',
-}
 for n, (key, label) in enumerate((("sol", "le sol"), ("mur", "un mur"), ("serviette", "une serviette"))):
     x = 30 + n * 345
     tt = tw(label.split()[-1], T["matos"])
     i = s.nid("v")
-    s.raw(f'<svg class="ic" id="{i}" viewBox="0 0 300 240" style="left:{x}px;top:600px;width:330px;height:264px">{icon[key]}</svg>',
-          "", f'tl.fromTo("#{i}",{{opacity:0,y:60}},{{opacity:1,y:0,duration:.35,ease:"back.out(2)"}},at({r(tt - 0.1)}));')
+    if key == "sol":
+        s.raw(f'<svg class="ic" id="{i}" viewBox="0 0 300 240" style="left:{x}px;top:600px;width:330px;height:264px"><line x1="10" y1="200" x2="290" y2="200" stroke="#fff" stroke-width="8" stroke-dasharray="18 14" stroke-linecap="round"/></svg>',
+              "", f'tl.fromTo("#{i}",{{opacity:0,y:60}},{{opacity:1,y:0,duration:.35,ease:"back.out(2)"}},at({r(tt - 0.1)}));')
+    else:
+        pn = "v2-p-mur" if key == "mur" else "v2-p-serviette-roulee"
+        s.prop(pn, tt - 0.1, x, 330, top=620)
     s.raw(f'<div class="lbl" id="{i}l" style="left:{x - 15}px;top:900px;width:360px;font-size:54px">{label}</div>', "",
           f'tl.fromTo("#{i}l",{{opacity:0,y:30}},{{opacity:1,y:0,duration:.3,ease:"power3.out"}},at({r(tt)}));')
 
@@ -238,13 +252,14 @@ s.chip("demande à ton médecin", tw("médecin"), 1180, "y", size=54)
 s = new("test", T["test"], T["m1"])
 chapter_card(s, T["test"], "TEST DE DÉPART", "LE TEST")
 ti = T["test"] + 2.2
-s.img("poses-squat", ti, top=330, height=860)
+s.img("v2-a4", ti, top=330, height=860)
 tc = tw("chrono", ti)
 ta = tw("arrêtes", tc)
 cid = s.nid("k")
 s.raw(f'<div class="t" id="{cid}" style="top:130px;font-size:190px;color:{Y}">0:00</div>', "",
       f'const k{s.sid}={{v:0}};tl.fromTo("#{cid}",{{opacity:0}},{{opacity:1,duration:.2,ease:"none"}},at({r(tc - 0.1)}));'
       f'tl.to(k{s.sid},{{v:{r(ta - tc)},duration:{r(ta - tc)},ease:"none",onUpdate:()=>{{const q=Math.floor(k{s.sid}.v);document.getElementById("{cid}").textContent="0:"+String(q).padStart(2,"0");}}}},at({r(tc)}));')
+s.prop("v2-p-chrono", tc - 0.1, 40, 200, top=120)
 s.chip("pieds largeur d'épaules", tw("écarte", ti), 1260, "", out=tw("descends", ti) - 0.1, size=46)
 s.chip("squat le plus bas", tw("descends", ti), 1260, "", out=tw("joins", ti) - 0.1, size=46)
 s.chip("talons au sol · dos droit", tw("talons", tw("descends", ti)), 1370, "y", size=46, out=tc - 0.1)
@@ -253,16 +268,17 @@ s.chip("talons qui décollent = stop", ta, 1260, "r", size=46)
 s.chip("note ton temps", tw("note", ta), 1370, "b", size=54)
 
 # mouvements
+PROPS = {"m2": [(0, "serviette", "v2-p-serviette-roulee")], "m3": [(0, "pliée", "v2-p-serviette-pliee")], "m4": [(0, "porte", "v2-p-porte")]}
 MOVES = [
-    ("m1", "m2", "MOUVEMENT 1", "CHEVILLE AU MUR", "poses-fente",
+    ("m1", "m2", "MOUVEMENT 1", "CHEVILLE AU MUR", "v2-a1",
      [("10 par côté · 2 séries", "10", 0), ("le talon reste collé au sol", "le geste", 1), ("ta cheville bloque : le talon décolle", "quand", 0)]),
-    ("m2", "m3", "MOUVEMENT 2", "FENTE BASSE", "poses-fente",
+    ("m2", "m3", "MOUVEMENT 2", "FENTE BASSE", "v2-a2",
      [("serre la fesse (genou au sol)", "serre", 0), ("erreur : cambrer le dos", "l'erreur", 2), ("30 s par côté", "tiens", 1)]),
-    ("m3", "m4", "MOUVEMENT 3", "LE PAPILLON", "poses-etirement",
+    ("m3", "m4", "MOUVEMENT 3", "LE PAPILLON", "v2-a3",
      [("dos long", "dos", 0), ("ne force jamais avec les mains", "ne", 2), ("30 s · assis sur une serviette si dur", "respire", 1)]),
-    ("m4", "m5", "MOUVEMENT 4", "LE SQUAT TENU", "poses-squat",
+    ("m4", "m5", "MOUVEMENT 4", "LE SQUAT TENU", "v2-b4",
      [("coudes vers l'extérieur", "coudes", 0), ("serviette sous les talons : une aide", "glisse", 1), ("20-30 s × 3 · repos 1 min", "tiens", 1)]),
-    ("m5", "morph", "MOUVEMENT 5", "LE SQUAT LENT", "poses-squat",
+    ("m5", "morph", "MOUVEMENT 5", "LE SQUAT LENT", "v2-a6",
      [("descente en 5 s", "descends", 0), ("2 séries de 5", "remonte", 1)]),
 ]
 for a, b, kick, title, img, chips in MOVES:
@@ -271,7 +287,16 @@ for a, b, kick, title, img, chips in MOVES:
     chapter_card(s, t0, kick, title)
     ti = t0 + 2.3
     top = 290
-    ii = s.img(img, ti, top=top, height=900)
+    if a == "m4":
+        tsw = tw("glisse", t0 + 0.5)
+        s.img(img, ti, out=tsw - 0.05, top=top, height=900)
+        s.pair("v2-a5", tsw, tsw + 0.8, top=top, height=900)
+    elif os.path.exists(os.path.join(EP, f"assets/pose/{img}r.png")):
+        s.pair(img, ti, ti + 1.3, top=top, height=900)
+    else:
+        s.img(img, ti, top=top, height=900)
+    for pa, pw, pn in PROPS.get(a, []):
+        s.prop(pn, max(tw(pw, t0 + 0.5), ti + 0.1), 780 if pn != "v2-p-porte" else 800, 220 if pn != "v2-p-porte" else 200)
     s.text(title, ti, 120, 66, RD)
     for txt, w, row, *_ in [(c[0], c[1], c[2]) for c in chips]:
         pass
@@ -280,17 +305,9 @@ for a, b, kick, title, img, chips in MOVES:
         kind = "r" if row == 2 else ("y" if row == 1 else "")
         s.chip(txt, tt, 1235 + 95 * k, kind, size=40)
 
-# fente de la mobilité de la cheville : mur dessiné (accessoire provisoire)
-mv = scenes[-5]
-wi = mv.nid("w")
-mv.raw(f'<svg class="ic" id="{wi}" viewBox="0 0 120 600" style="left:40px;top:300px;width:110px;height:560px">'
-       '<rect x="40" y="10" width="50" height="580" fill="none" stroke="#fff" stroke-width="8"/>' +
-       "".join(f'<line x1="40" y1="{30 + 40 * i}" x2="90" y2="{10 + 40 * i}" stroke="#fff" stroke-width="5"/>' for i in range(14)) + "</svg>", "",
-       f'tl.fromTo("#{wi}",{{opacity:0,x:-40}},{{opacity:1,x:0,duration:.35,ease:"power2.out"}},at({r(mv.t0 + 2.5)}));')
-
 # 13. morphologie
 s = new("morph", T["morph"], T["prog"])
-s.img("fiche-profil", T["morph"] + 0.1, top=290, height=900)
+s.img("v2-fiche-profil", T["morph"] + 0.1, top=290, height=900)
 s.text("TA MORPHOLOGIE", T["morph"] + 0.2, 120, 76, "#fff")
 s.chip("forme de la hanche", tw("forme", T["morph"]), 1250, "")
 s.chip("ça pince ? écarte les pieds", tw("pince", T["morph"]), 1360, "y", size=46)
@@ -321,7 +338,7 @@ for n, (v, t, tt) in enumerate(rows):
           f'<span class="chip" style="font-size:42px;margin-left:14px">{t}</span></div>', "",
           f'tl.fromTo("#{i}",{{opacity:0,x:-80}},{{opacity:1,x:0,duration:.35,ease:"power3.out"}},at({r(max(tt, tb))}));')
 _first = min(r_[2] for r_ in rows)
-s.img("poses-squat", tb, out=max(_first, tb + 0.5) - 0.05, top=330, height=860)
+s.img("v2-a4", tb, out=max(_first, tb + 0.5) - 0.05, top=330, height=860)
 s.chip("reprends ton temps", tb + 0.1, 1260, "y", out=max(_first, tb + 0.5) - 0.05)
 s.chip("repère d'entraîneur · pas un test médical", tw("repère", T["bar"]), 1260, "", size=40)
 
@@ -334,7 +351,7 @@ s.chip("abonne-toi · on compare", tw("abonne-toi", T["cta"]), 900, "b", size=54
 
 # 17. fin : pas la force, de l'espace
 s = new("close", T["close"], T["outro"])
-s.img("muscles-debout-couleur", T["close"] + 0.1, top=250, height=980)
+s.img("v2-fiche-face", T["close"] + 0.1, top=250, height=980)
 s.chip("pas plus de force", tw("n'avais", T["close"]), 1260, "")
 s.chip("plus d'espace", tw("d'espace", T["close"]), 1370, "y")
 

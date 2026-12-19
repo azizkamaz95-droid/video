@@ -32,13 +32,14 @@ svg.ic { position: absolute; opacity: 0; overflow: visible; }
 #s10-t1 { top: 640px; font-size: 46px; color: #fff;  }
 #s10-t2 { top: 730px; font-size: 112px; color: #E13334;  }
 #s10-i3 { top: 290px; height: 900px;  }
-#s10-t4 { top: 120px; font-size: 66px; color: #E13334;  }
-#s10-c5 { top: 1235px; }
-#s10-c6 { top: 1330px; }
-#s10-c7 { top: 1425px; }
+#s10-p4 { left: 780px; top: 240px; width: 220px; height: auto; }
+#s10-t5 { top: 120px; font-size: 66px; color: #E13334;  }
+#s10-c6 { top: 1235px; }
+#s10-c7 { top: 1330px; }
+#s10-c8 { top: 1425px; }
       </style>
       <div id="root" data-composition-id="s10" data-width="1080" data-height="1920" data-duration="16.503">
-        <div class="shot" id="s10"><div class="t" id="s10-t1">MOUVEMENT 3</div><div class="t" id="s10-t2">LE PAPILLON</div><img class="pose" id="s10-i3" src="assets/pose/poses-etirement.png" alt="" /><div class="t" id="s10-t4">LE PAPILLON</div><div class="rowc" id="s10-c5"><span class="chip " style="font-size:40px">dos long</span></div><div class="rowc" id="s10-c6"><span class="chip r" style="font-size:40px">ne force jamais avec les mains</span></div><div class="rowc" id="s10-c7"><span class="chip y" style="font-size:40px">30 s · assis sur une serviette si dur</span></div></div>
+        <div class="shot" id="s10"><div class="t" id="s10-t1">MOUVEMENT 3</div><div class="t" id="s10-t2">LE PAPILLON</div><img class="pose" id="s10-i3" src="assets/pose/v2-a3.png" alt="" /><img class="pose" id="s10-p4" src="assets/pose/v2-p-serviette-pliee.png" alt="" /><div class="t" id="s10-t5">LE PAPILLON</div><div class="rowc" id="s10-c6"><span class="chip " style="font-size:40px">dos long</span></div><div class="rowc" id="s10-c7"><span class="chip r" style="font-size:40px">ne force jamais avec les mains</span></div><div class="rowc" id="s10-c8"><span class="chip y" style="font-size:40px">30 s · assis sur une serviette si dur</span></div></div>
       </div>
       <script>
         (function () {
@@ -52,10 +53,11 @@ svg.ic { position: absolute; opacity: 0; overflow: visible; }
             tl.fromTo("#s10-t2",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(95.785));
             tl.to("#s10-t2",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(97.835));
             tl.fromTo("#s10-i3",{opacity:0,scale:1.0},{opacity:1,scale:1.06,duration:.3,ease:"power2.out"},at(97.835));tl.to("#s10-i3",{scale:1.11,duration:14.003,ease:"none"},at(98.135));
-            tl.fromTo("#s10-t4",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(97.835));
-            tl.fromTo("#s10-c5",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(101.524));
-            tl.fromTo("#s10-c6",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(104.207));
-            tl.fromTo("#s10-c7",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(106.568));
+            tl.fromTo("#s10-p4",{opacity:0,scale:.5,y:30},{opacity:1,scale:1,y:0,duration:.35,ease:"back.out(2)"},at(110.953));
+            tl.fromTo("#s10-t5",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(97.835));
+            tl.fromTo("#s10-c6",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(101.524));
+            tl.fromTo("#s10-c7",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(104.207));
+            tl.fromTo("#s10-c8",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(106.568));
             window.__timelines["s10"] = tl;
           };
           document.fonts.ready.then(build);

@@ -31,13 +31,13 @@
 svg.ic { position: absolute; opacity: 0; overflow: visible; }
 
 
+#s5-p3 { left: 375px; top: 620px; width: 330px; height: auto; }
 
-
-
+#s5-p5 { left: 720px; top: 620px; width: 330px; height: auto; }
 
       </style>
       <div id="root" data-composition-id="s5" data-width="1080" data-height="1920" data-duration="4.467">
-        <div class="shot" id="s5"><svg class="ic" id="s5-v1" viewBox="0 0 300 240" style="left:30px;top:600px;width:330px;height:264px"><line x1="10" y1="200" x2="290" y2="200" stroke="#fff" stroke-width="8" stroke-dasharray="18 14" stroke-linecap="round"/></svg><div class="lbl" id="s5-v1l" style="left:15px;top:900px;width:360px;font-size:54px">le sol</div><svg class="ic" id="s5-v2" viewBox="0 0 300 240" style="left:375px;top:600px;width:330px;height:264px"><rect x="120" y="30" width="60" height="180" fill="none" stroke="#fff" stroke-width="8"/><line x1="120" y1="40" x2="180" y2="40" stroke="#fff" stroke-width="5"/><line x1="120" y1="68" x2="180" y2="68" stroke="#fff" stroke-width="5"/><line x1="120" y1="96" x2="180" y2="96" stroke="#fff" stroke-width="5"/><line x1="120" y1="124" x2="180" y2="124" stroke="#fff" stroke-width="5"/><line x1="120" y1="152" x2="180" y2="152" stroke="#fff" stroke-width="5"/><line x1="120" y1="180" x2="180" y2="180" stroke="#fff" stroke-width="5"/></svg><div class="lbl" id="s5-v2l" style="left:360px;top:900px;width:360px;font-size:54px">un mur</div><svg class="ic" id="s5-v3" viewBox="0 0 300 240" style="left:720px;top:600px;width:330px;height:264px"><ellipse cx="150" cy="120" rx="48" ry="70" fill="none" stroke="#fff" stroke-width="8"/><path d="M150 120 m-14 0 a14 22 0 1 1 28 0 a24 38 0 1 1 -48 0" fill="none" stroke="#fff" stroke-width="6"/><path d="M150 50 H250 a30 70 0 0 1 0 140 H150" fill="none" stroke="#fff" stroke-width="8"/></svg><div class="lbl" id="s5-v3l" style="left:705px;top:900px;width:360px;font-size:54px">une serviette</div></div>
+        <div class="shot" id="s5"><svg class="ic" id="s5-v1" viewBox="0 0 300 240" style="left:30px;top:600px;width:330px;height:264px"><line x1="10" y1="200" x2="290" y2="200" stroke="#fff" stroke-width="8" stroke-dasharray="18 14" stroke-linecap="round"/></svg><div class="lbl" id="s5-v1l" style="left:15px;top:900px;width:360px;font-size:54px">le sol</div><img class="pose" id="s5-p3" src="assets/pose/v2-p-mur.png" alt="" /><div class="lbl" id="s5-v2l" style="left:360px;top:900px;width:360px;font-size:54px">un mur</div><img class="pose" id="s5-p5" src="assets/pose/v2-p-serviette-roulee.png" alt="" /><div class="lbl" id="s5-v4l" style="left:705px;top:900px;width:360px;font-size:54px">une serviette</div></div>
       </div>
       <script>
         (function () {
@@ -48,10 +48,10 @@ svg.ic { position: absolute; opacity: 0; overflow: visible; }
             tl.fromTo("#s5",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},4.327);
             tl.fromTo("#s5-v1",{opacity:0,y:60},{opacity:1,y:0,duration:.35,ease:"back.out(2)"},at(20.77));
             tl.fromTo("#s5-v1l",{opacity:0,y:30},{opacity:1,y:0,duration:.3,ease:"power3.out"},at(20.87));
-            tl.fromTo("#s5-v2",{opacity:0,y:60},{opacity:1,y:0,duration:.35,ease:"back.out(2)"},at(21.765));
+            tl.fromTo("#s5-p3",{opacity:0,scale:.5,y:30},{opacity:1,scale:1,y:0,duration:.35,ease:"back.out(2)"},at(21.765));
             tl.fromTo("#s5-v2l",{opacity:0,y:30},{opacity:1,y:0,duration:.3,ease:"power3.out"},at(21.865));
-            tl.fromTo("#s5-v3",{opacity:0,y:60},{opacity:1,y:0,duration:.35,ease:"back.out(2)"},at(22.214));
-            tl.fromTo("#s5-v3l",{opacity:0,y:30},{opacity:1,y:0,duration:.3,ease:"power3.out"},at(22.314));
+            tl.fromTo("#s5-p5",{opacity:0,scale:.5,y:30},{opacity:1,scale:1,y:0,duration:.35,ease:"back.out(2)"},at(22.214));
+            tl.fromTo("#s5-v4l",{opacity:0,y:30},{opacity:1,y:0,duration:.3,ease:"power3.out"},at(22.314));
             window.__timelines["s5"] = tl;
           };
           document.fonts.ready.then(build);

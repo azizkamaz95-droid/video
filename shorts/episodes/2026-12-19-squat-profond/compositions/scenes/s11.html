@@ -32,13 +32,15 @@ svg.ic { position: absolute; opacity: 0; overflow: visible; }
 #s11-t1 { top: 640px; font-size: 46px; color: #fff;  }
 #s11-t2 { top: 730px; font-size: 112px; color: #E13334;  }
 #s11-i3 { top: 290px; height: 900px;  }
-#s11-t4 { top: 120px; font-size: 66px; color: #E13334;  }
-#s11-c5 { top: 1235px; }
-#s11-c6 { top: 1330px; }
-#s11-c7 { top: 1425px; }
+#s11-w4 { position: absolute; inset: 0; opacity: 0; } #s11-w4a, #s11-w4b { top: 290px; height: 900px; opacity: 1; } #s11-w4b { opacity: 0; }
+#s11-p5 { left: 800px; top: 240px; width: 200px; height: auto; }
+#s11-t6 { top: 120px; font-size: 66px; color: #E13334;  }
+#s11-c7 { top: 1235px; }
+#s11-c8 { top: 1330px; }
+#s11-c9 { top: 1425px; }
       </style>
       <div id="root" data-composition-id="s11" data-width="1080" data-height="1920" data-duration="20.432">
-        <div class="shot" id="s11"><div class="t" id="s11-t1">MOUVEMENT 4</div><div class="t" id="s11-t2">LE SQUAT TENU</div><img class="pose" id="s11-i3" src="assets/pose/poses-squat.png" alt="" /><div class="t" id="s11-t4">LE SQUAT TENU</div><div class="rowc" id="s11-c5"><span class="chip " style="font-size:40px">coudes vers l'extérieur</span></div><div class="rowc" id="s11-c6"><span class="chip y" style="font-size:40px">serviette sous les talons : une aide</span></div><div class="rowc" id="s11-c7"><span class="chip y" style="font-size:40px">20-30 s × 3 · repos 1 min</span></div></div>
+        <div class="shot" id="s11"><div class="t" id="s11-t1">MOUVEMENT 4</div><div class="t" id="s11-t2">LE SQUAT TENU</div><img class="pose" id="s11-i3" src="assets/pose/v2-b4.png" alt="" /><div class="pw" id="s11-w4"><img class="pose" id="s11-w4a" src="assets/pose/v2-a5.png" alt="" /><img class="pose" id="s11-w4b" src="assets/pose/v2-a5r.png" alt="" /></div><img class="pose" id="s11-p5" src="assets/pose/v2-p-porte.png" alt="" /><div class="t" id="s11-t6">LE SQUAT TENU</div><div class="rowc" id="s11-c7"><span class="chip " style="font-size:40px">coudes vers l'extérieur</span></div><div class="rowc" id="s11-c8"><span class="chip y" style="font-size:40px">serviette sous les talons : une aide</span></div><div class="rowc" id="s11-c9"><span class="chip y" style="font-size:40px">20-30 s × 3 · repos 1 min</span></div></div>
       </div>
       <script>
         (function () {
@@ -52,10 +54,13 @@ svg.ic { position: absolute; opacity: 0; overflow: visible; }
             tl.fromTo("#s11-t2",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(112.088));
             tl.to("#s11-t2",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(114.138));
             tl.fromTo("#s11-i3",{opacity:0,scale:1.0},{opacity:1,scale:1.06,duration:.3,ease:"power2.out"},at(114.138));tl.to("#s11-i3",{scale:1.11,duration:17.932,ease:"none"},at(114.438));
-            tl.fromTo("#s11-t4",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(114.138));
-            tl.fromTo("#s11-c5",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(118.743));
-            tl.fromTo("#s11-c6",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(122.116));
-            tl.fromTo("#s11-c7",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(126.132));
+            tl.to("#s11-i3",{opacity:0,duration:.25,ease:"none",immediateRender:false},at(122.066));
+            tl.fromTo("#s11-w4",{opacity:0,scale:1.0},{opacity:1,scale:1.06,duration:.3,ease:"power2.out"},at(122.116));tl.to("#s11-w4",{scale:1.11,duration:9.954,ease:"none"},at(122.416));tl.to("#s11-w4b",{opacity:1,duration:.5,ease:"power1.inOut"},at(122.916));
+            tl.fromTo("#s11-p5",{opacity:0,scale:.5,y:30},{opacity:1,scale:1,y:0,duration:.35,ease:"back.out(2)"},at(131.188));
+            tl.fromTo("#s11-t6",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(114.138));
+            tl.fromTo("#s11-c7",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(118.743));
+            tl.fromTo("#s11-c8",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(122.116));
+            tl.fromTo("#s11-c9",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(126.132));
             window.__timelines["s11"] = tl;
           };
           document.fonts.ready.then(build);

@@ -33,15 +33,16 @@ svg.ic { position: absolute; opacity: 0; overflow: visible; }
 #s7-t2 { top: 730px; font-size: 112px; color: #E13334;  }
 #s7-i3 { top: 330px; height: 860px;  }
 
-#s7-c5 { top: 1260px; }
+#s7-p5 { left: 40px; top: 120px; width: 200px; height: auto; }
 #s7-c6 { top: 1260px; }
-#s7-c7 { top: 1370px; }
-#s7-c8 { top: 1260px; }
+#s7-c7 { top: 1260px; }
+#s7-c8 { top: 1370px; }
 #s7-c9 { top: 1260px; }
-#s7-c10 { top: 1370px; }
+#s7-c10 { top: 1260px; }
+#s7-c11 { top: 1370px; }
       </style>
       <div id="root" data-composition-id="s7" data-width="1080" data-height="1920" data-duration="23.913">
-        <div class="shot" id="s7"><div class="t" id="s7-t1">TEST DE DÉPART</div><div class="t" id="s7-t2">LE TEST</div><img class="pose" id="s7-i3" src="assets/pose/poses-squat.png" alt="" /><div class="t" id="s7-k4" style="top:130px;font-size:190px;color:#F9AD01">0:00</div><div class="rowc" id="s7-c5"><span class="chip " style="font-size:46px">pieds largeur d'épaules</span></div><div class="rowc" id="s7-c6"><span class="chip " style="font-size:46px">squat le plus bas</span></div><div class="rowc" id="s7-c7"><span class="chip y" style="font-size:46px">talons au sol · dos droit</span></div><div class="rowc" id="s7-c8"><span class="chip " style="font-size:46px">mains jointes</span></div><div class="rowc" id="s7-c9"><span class="chip r" style="font-size:46px">talons qui décollent = stop</span></div><div class="rowc" id="s7-c10"><span class="chip b" style="font-size:54px">note ton temps</span></div></div>
+        <div class="shot" id="s7"><div class="t" id="s7-t1">TEST DE DÉPART</div><div class="t" id="s7-t2">LE TEST</div><img class="pose" id="s7-i3" src="assets/pose/v2-a4.png" alt="" /><div class="t" id="s7-k4" style="top:130px;font-size:190px;color:#F9AD01">0:00</div><img class="pose" id="s7-p5" src="assets/pose/v2-p-chrono.png" alt="" /><div class="rowc" id="s7-c6"><span class="chip " style="font-size:46px">pieds largeur d'épaules</span></div><div class="rowc" id="s7-c7"><span class="chip " style="font-size:46px">squat le plus bas</span></div><div class="rowc" id="s7-c8"><span class="chip y" style="font-size:46px">talons au sol · dos droit</span></div><div class="rowc" id="s7-c9"><span class="chip " style="font-size:46px">mains jointes</span></div><div class="rowc" id="s7-c10"><span class="chip r" style="font-size:46px">talons qui décollent = stop</span></div><div class="rowc" id="s7-c11"><span class="chip b" style="font-size:54px">note ton temps</span></div></div>
       </div>
       <script>
         (function () {
@@ -56,16 +57,17 @@ svg.ic { position: absolute; opacity: 0; overflow: visible; }
             tl.to("#s7-t2",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(33.011));
             tl.fromTo("#s7-i3",{opacity:0,scale:1.0},{opacity:1,scale:1.06,duration:.3,ease:"power2.out"},at(32.911));tl.to("#s7-i3",{scale:1.11,duration:21.513,ease:"none"},at(33.211));
             const ks7={v:0};tl.fromTo("#s7-k4",{opacity:0},{opacity:1,duration:.2,ease:"none"},at(43.244));tl.to(ks7,{v:4.351,duration:4.351,ease:"none",onUpdate:()=>{const q=Math.floor(ks7.v);document.getElementById("s7-k4").textContent="0:"+String(q).padStart(2,"0");}},at(43.344));
-            tl.fromTo("#s7-c5",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(34.288));
-            tl.to("#s7-c5",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(36.42));
-            tl.fromTo("#s7-c6",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(36.52));
-            tl.to("#s7-c6",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(41.076));
-            tl.fromTo("#s7-c7",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(38.768));
-            tl.to("#s7-c7",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(43.244));
-            tl.fromTo("#s7-c8",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(41.176));
+            tl.fromTo("#s7-p5",{opacity:0,scale:.5,y:30},{opacity:1,scale:1,y:0,duration:.35,ease:"back.out(2)"},at(43.244));
+            tl.fromTo("#s7-c6",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(34.288));
+            tl.to("#s7-c6",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(36.42));
+            tl.fromTo("#s7-c7",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(36.52));
+            tl.to("#s7-c7",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(41.076));
+            tl.fromTo("#s7-c8",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(38.768));
             tl.to("#s7-c8",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(43.244));
-            tl.fromTo("#s7-c9",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(47.695));
-            tl.fromTo("#s7-c10",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(51.212));
+            tl.fromTo("#s7-c9",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(41.176));
+            tl.to("#s7-c9",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(43.244));
+            tl.fromTo("#s7-c10",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(47.695));
+            tl.fromTo("#s7-c11",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(51.212));
             window.__timelines["s7"] = tl;
           };
           document.fonts.ready.then(build);

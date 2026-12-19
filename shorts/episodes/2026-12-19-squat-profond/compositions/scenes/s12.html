@@ -31,13 +31,13 @@
 svg.ic { position: absolute; opacity: 0; overflow: visible; }
 #s12-t1 { top: 640px; font-size: 46px; color: #fff;  }
 #s12-t2 { top: 730px; font-size: 112px; color: #E13334;  }
-#s12-i3 { top: 290px; height: 900px;  }
+#s12-w3 { position: absolute; inset: 0; opacity: 0; } #s12-w3a, #s12-w3b { top: 290px; height: 900px; opacity: 1; } #s12-w3b { opacity: 0; }
 #s12-t4 { top: 120px; font-size: 66px; color: #E13334;  }
 #s12-c5 { top: 1235px; }
 #s12-c6 { top: 1330px; }
       </style>
       <div id="root" data-composition-id="s12" data-width="1080" data-height="1920" data-duration="9.35">
-        <div class="shot" id="s12"><div class="t" id="s12-t1">MOUVEMENT 5</div><div class="t" id="s12-t2">LE SQUAT LENT</div><img class="pose" id="s12-i3" src="assets/pose/poses-squat.png" alt="" /><div class="t" id="s12-t4">LE SQUAT LENT</div><div class="rowc" id="s12-c5"><span class="chip " style="font-size:40px">descente en 5 s</span></div><div class="rowc" id="s12-c6"><span class="chip y" style="font-size:40px">2 séries de 5</span></div></div>
+        <div class="shot" id="s12"><div class="t" id="s12-t1">MOUVEMENT 5</div><div class="t" id="s12-t2">LE SQUAT LENT</div><div class="pw" id="s12-w3"><img class="pose" id="s12-w3a" src="assets/pose/v2-a6.png" alt="" /><img class="pose" id="s12-w3b" src="assets/pose/v2-a6r.png" alt="" /></div><div class="t" id="s12-t4">LE SQUAT LENT</div><div class="rowc" id="s12-c5"><span class="chip " style="font-size:40px">descente en 5 s</span></div><div class="rowc" id="s12-c6"><span class="chip y" style="font-size:40px">2 séries de 5</span></div></div>
       </div>
       <script>
         (function () {
@@ -50,7 +50,7 @@ svg.ic { position: absolute; opacity: 0; overflow: visible; }
             tl.to("#s12-t1",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(134.37));
             tl.fromTo("#s12-t2",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(132.32));
             tl.to("#s12-t2",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(134.37));
-            tl.fromTo("#s12-i3",{opacity:0,scale:1.0},{opacity:1,scale:1.06,duration:.3,ease:"power2.out"},at(134.37));tl.to("#s12-i3",{scale:1.11,duration:6.85,ease:"none"},at(134.67));
+            tl.fromTo("#s12-w3",{opacity:0,scale:1.0},{opacity:1,scale:1.06,duration:.3,ease:"power2.out"},at(134.37));tl.to("#s12-w3",{scale:1.11,duration:6.85,ease:"none"},at(134.67));tl.to("#s12-w3b",{opacity:1,duration:.5,ease:"power1.inOut"},at(135.67));
             tl.fromTo("#s12-t4",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(134.37));
             tl.fromTo("#s12-c5",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(134.873));
             tl.fromTo("#s12-c6",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(136.268));

@@ -31,15 +31,14 @@
 svg.ic { position: absolute; opacity: 0; overflow: visible; }
 #s8-t1 { top: 640px; font-size: 46px; color: #fff;  }
 #s8-t2 { top: 730px; font-size: 92px; color: #E13334;  }
-#s8-i3 { top: 290px; height: 900px;  }
+#s8-w3 { position: absolute; inset: 0; opacity: 0; } #s8-w3a, #s8-w3b { top: 290px; height: 900px; opacity: 1; } #s8-w3b { opacity: 0; }
 #s8-t4 { top: 120px; font-size: 66px; color: #E13334;  }
 #s8-c5 { top: 1235px; }
 #s8-c6 { top: 1330px; }
 #s8-c7 { top: 1425px; }
-
       </style>
       <div id="root" data-composition-id="s8" data-width="1080" data-height="1920" data-duration="23.964">
-        <div class="shot" id="s8"><div class="t" id="s8-t1">MOUVEMENT 1</div><div class="t" id="s8-t2">CHEVILLE AU MUR</div><img class="pose" id="s8-i3" src="assets/pose/poses-fente.png" alt="" /><div class="t" id="s8-t4">CHEVILLE AU MUR</div><div class="rowc" id="s8-c5"><span class="chip " style="font-size:40px">10 par côté · 2 séries</span></div><div class="rowc" id="s8-c6"><span class="chip y" style="font-size:40px">le talon reste collé au sol</span></div><div class="rowc" id="s8-c7"><span class="chip " style="font-size:40px">ta cheville bloque : le talon décolle</span></div><svg class="ic" id="s8-w8" viewBox="0 0 120 600" style="left:40px;top:300px;width:110px;height:560px"><rect x="40" y="10" width="50" height="580" fill="none" stroke="#fff" stroke-width="8"/><line x1="40" y1="30" x2="90" y2="10" stroke="#fff" stroke-width="5"/><line x1="40" y1="70" x2="90" y2="50" stroke="#fff" stroke-width="5"/><line x1="40" y1="110" x2="90" y2="90" stroke="#fff" stroke-width="5"/><line x1="40" y1="150" x2="90" y2="130" stroke="#fff" stroke-width="5"/><line x1="40" y1="190" x2="90" y2="170" stroke="#fff" stroke-width="5"/><line x1="40" y1="230" x2="90" y2="210" stroke="#fff" stroke-width="5"/><line x1="40" y1="270" x2="90" y2="250" stroke="#fff" stroke-width="5"/><line x1="40" y1="310" x2="90" y2="290" stroke="#fff" stroke-width="5"/><line x1="40" y1="350" x2="90" y2="330" stroke="#fff" stroke-width="5"/><line x1="40" y1="390" x2="90" y2="370" stroke="#fff" stroke-width="5"/><line x1="40" y1="430" x2="90" y2="410" stroke="#fff" stroke-width="5"/><line x1="40" y1="470" x2="90" y2="450" stroke="#fff" stroke-width="5"/><line x1="40" y1="510" x2="90" y2="490" stroke="#fff" stroke-width="5"/><line x1="40" y1="550" x2="90" y2="530" stroke="#fff" stroke-width="5"/></svg></div>
+        <div class="shot" id="s8"><div class="t" id="s8-t1">MOUVEMENT 1</div><div class="t" id="s8-t2">CHEVILLE AU MUR</div><div class="pw" id="s8-w3"><img class="pose" id="s8-w3a" src="assets/pose/v2-a1.png" alt="" /><img class="pose" id="s8-w3b" src="assets/pose/v2-a1r.png" alt="" /></div><div class="t" id="s8-t4">CHEVILLE AU MUR</div><div class="rowc" id="s8-c5"><span class="chip " style="font-size:40px">10 par côté · 2 séries</span></div><div class="rowc" id="s8-c6"><span class="chip y" style="font-size:40px">le talon reste collé au sol</span></div><div class="rowc" id="s8-c7"><span class="chip " style="font-size:40px">ta cheville bloque : le talon décolle</span></div></div>
       </div>
       <script>
         (function () {
@@ -52,12 +51,11 @@ svg.ic { position: absolute; opacity: 0; overflow: visible; }
             tl.to("#s8-t1",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(56.724));
             tl.fromTo("#s8-t2",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(54.674));
             tl.to("#s8-t2",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(56.724));
-            tl.fromTo("#s8-i3",{opacity:0,scale:1.0},{opacity:1,scale:1.06,duration:.3,ease:"power2.out"},at(56.724));tl.to("#s8-i3",{scale:1.11,duration:21.464,ease:"none"},at(57.024));
+            tl.fromTo("#s8-w3",{opacity:0,scale:1.0},{opacity:1,scale:1.06,duration:.3,ease:"power2.out"},at(56.724));tl.to("#s8-w3",{scale:1.11,duration:21.464,ease:"none"},at(57.024));tl.to("#s8-w3b",{opacity:1,duration:.5,ease:"power1.inOut"},at(58.024));
             tl.fromTo("#s8-t4",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(56.724));
             tl.fromTo("#s8-c5",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(68.954));
             tl.fromTo("#s8-c6",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(62.291));
             tl.fromTo("#s8-c7",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(72.085));
-            tl.fromTo("#s8-w8",{opacity:0,x:-40},{opacity:1,x:0,duration:.35,ease:"power2.out"},at(56.924));
             window.__timelines["s8"] = tl;
           };
           document.fonts.ready.then(build);

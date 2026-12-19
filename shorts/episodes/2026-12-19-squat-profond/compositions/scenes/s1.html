@@ -30,11 +30,10 @@
 .lbl { position: absolute; font-family: "Montserrat", sans-serif; font-weight: 800; color: #fff; text-transform: uppercase; opacity: 0; text-align: center; }
 svg.ic { position: absolute; opacity: 0; overflow: visible; }
 #s1-i1 { top: 230px; height: 1000px;  }
-#s1-i2 { top: 230px; height: 1000px;  }
-#s1-c3 { top: 1260px; }
+#s1-c2 { top: 1260px; }
       </style>
       <div id="root" data-composition-id="s1" data-width="1080" data-height="1920" data-duration="3.3">
-        <div class="shot" id="s1"><img class="pose" id="s1-i1" src="assets/pose/fiche-face.png" alt="" /><img class="pose" id="s1-i2" src="assets/pose/muscles-debout-couleur.png" alt="" /><div class="rowc" id="s1-c3"><span class="chip r" style="font-size:50px">jambes fortes</span></div></div>
+        <div class="shot" id="s1"><img class="pose" id="s1-i1" src="assets/pose/v2-fiche-face.png" alt="" /><div class="rowc" id="s1-c2"><span class="chip r" style="font-size:50px">jambes fortes</span></div></div>
       </div>
       <script>
         (function () {
@@ -43,9 +42,7 @@ svg.ic { position: absolute; opacity: 0; overflow: visible; }
             const at=(t)=>+Math.max(0,t-0).toFixed(3);
             tl.fromTo("#s1",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},3.16);
             tl.fromTo("#s1-i1",{opacity:0,scale:1.0},{opacity:1,scale:1.06,duration:.3,ease:"power2.out"},at(0.1));tl.to("#s1-i1",{scale:1.11,duration:3.1,ease:"none"},at(0.4));
-            tl.to("#s1-i1",{opacity:0,duration:.25,ease:"none",immediateRender:false},at(0.447));
-            tl.fromTo("#s1-i2",{opacity:0,scale:1.0},{opacity:1,scale:1.06,duration:.3,ease:"power2.out"},at(0.447));tl.to("#s1-i2",{scale:1.11,duration:2.753,ease:"none"},at(0.747));
-            tl.fromTo("#s1-c3",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(0.497));
+            tl.fromTo("#s1-c2",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(0.497));
             window.__timelines["s1"] = tl;
           };
           document.fonts.ready.then(build);
