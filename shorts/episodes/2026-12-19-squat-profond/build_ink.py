@@ -73,7 +73,7 @@ BASE_CSS = """
 .pose { position: absolute; left: 40px; width: 1000px; top: 250px; height: 980px; object-fit: contain; opacity: 0; }
 .t { position: absolute; left: 0; width: 1080px; text-align: center; font-family: "Montserrat", sans-serif; font-weight: 900; color: #fff;
      text-transform: uppercase; letter-spacing: -.02em; line-height: 1.02; opacity: 0; }
-.rowc { position: absolute; left: 0; width: 1080px; text-align: center; opacity: 0; }
+.rowc { position: absolute; left: 0; width: 1080px; text-align: center; opacity: 0; white-space: nowrap; }
 .chip { display: inline-block; padding: 18px 38px 22px; border-radius: 26px; background: rgba(255,255,255,.10); border: 4px solid rgba(255,255,255,.55);
         font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 50px; line-height: 1.05; color: #fff; text-transform: uppercase; letter-spacing: -.01em; }
 .chip.y { background: #F9AD01; border-color: #F9AD01; color: #111; }
@@ -317,8 +317,8 @@ rows = [("< 10 s", "versions faciles", tw("moins", T["bar"])), ("10-30 s", "le p
 for n, (v, t, tt) in enumerate(rows):
     i = s.nid("r")
     top = 330 + n * 215
-    s.raw(f'<div class="rowc" id="{i}" style="top:{top}px"><span class="chip y" style="font-size:64px;min-width:300px">{v}</span>'
-          f'<span class="chip" style="font-size:50px;margin-left:16px">{t}</span></div>', "",
+    s.raw(f'<div class="rowc" id="{i}" style="top:{top}px"><span class="chip y" style="font-size:54px;min-width:270px">{v}</span>'
+          f'<span class="chip" style="font-size:42px;margin-left:14px">{t}</span></div>', "",
           f'tl.fromTo("#{i}",{{opacity:0,x:-80}},{{opacity:1,x:0,duration:.35,ease:"power3.out"}},at({r(max(tt, tb))}));')
 _first = min(r_[2] for r_ in rows)
 s.img("poses-squat", tb, out=max(_first, tb + 0.5) - 0.05, top=330, height=860)
