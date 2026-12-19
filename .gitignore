@@ -15,3 +15,6 @@ shorts/episodes/*/assets/stock/
 shorts/episodes/*/renders/raw.mp4
 shorts/episodes/*/renders/cover.mp4
 .hyperframes/
+shorts/episodes/*/renders/*-v2.mp4
+shorts/episodes/*/renders/*apercu.mp4
+shorts/episodes/*/renders/render.log
