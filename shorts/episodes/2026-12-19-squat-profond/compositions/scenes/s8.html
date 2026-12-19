@@ -24,59 +24,64 @@
 .rowc { z-index: 5; position: absolute; left: 0; width: 1080px; text-align: center; opacity: 0; white-space: nowrap; }
 .chip { display: inline-block; padding: 18px 38px 22px; border-radius: 26px; background: rgba(255,255,255,.10); border: 4px solid rgba(255,255,255,.55);
         font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 50px; line-height: 1.05; color: #fff; text-transform: uppercase; letter-spacing: -.01em; }
-.chip.y { background: #F9AD01; border-color: #F9AD01; color: #111; }
-.chip.r { background: #E13334; border-color: #E13334; color: #fff; }
-.chip.b { background: #3A92FF; border-color: #3A92FF; color: #fff; }
+.chip.y { background: linear-gradient(120deg, #F9AD01, #ED7417); border-color: #F9AD01; color: #111; }
+.chip.r { background: #ED7417; border-color: #ED7417; color: #fff; }
+.chip.b { background: #fff; border-color: #fff; color: #111; }
+.inner { position: absolute; inset: 0; transform: scale(.88); transform-origin: 50% 0%; }
+.wipe { position: absolute; inset: 0; z-index: 30; background: linear-gradient(100deg, #F9AD01 0%, #ED7417 100%); transform: translateX(-105%); }
 .lbl { position: absolute; font-family: "Montserrat", sans-serif; font-weight: 800; color: #fff; text-transform: uppercase; opacity: 0; text-align: center; }
 svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
-#s8-t1 { top: 700px; font-size: 46px; color: #fff;  }
-#s8-t2 { top: 790px; font-size: 112px; color: #E13334;  }
-#s8-i3 { top: 330px; height: 800px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
-#s8-c4 { top: 1260px; }
-#s8-i5 { top: 300px; height: 900px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
-#s8-i6 { top: 300px; height: 900px; left: 40px; width: 1000px; transform-origin: 50% 75%; }
-#s8-c9 { top: 1260px; }
-#s8-i10 { top: 300px; height: 900px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
-#s8-c11 { top: 1260px; }
-#s8-i13 { top: 300px; height: 900px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
-#s8-t15 { top: 640px; font-size: 130px; color: #fff;  }
-#s8-i16 { top: 300px; height: 900px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
-#s8-c17 { top: 1260px; }
+#s8-t2 { top: 700px; font-size: 46px; color: #fff;  }
+#s8-t3 { top: 790px; font-size: 112px; color: #F9AD01;  }
+#s8-w4 { position: absolute; inset: 0; opacity: 0; } #s8-w4a, #s8-w4b { top: 290px; height: 900px; opacity: 1; } #s8-w4b { opacity: 0; }
+#s8-c5 { top: 1260px; }
+#s8-i6 { top: 290px; height: 900px; left: 40px; width: 1000px; transform-origin: 62% 70%; }
+#s8-c8 { top: 1260px; }
+#s8-i9 { top: 230px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
+#s8-c10 { top: 1260px; }
+#s8-i11 { top: 300px; height: 900px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
+#s8-c12 { top: 1260px; }
+#s8-i14 { top: 250px; height: 950px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
+#s8-c15 { top: 1260px; }
+#s8-w16 { position: absolute; inset: 0; opacity: 0; } #s8-w16a, #s8-w16b { top: 290px; height: 900px; opacity: 1; } #s8-w16b { opacity: 0; }
       </style>
-      <div id="root" data-composition-id="s8" data-width="1080" data-height="1920" data-duration="16.5">
-        <div class="shot" id="s8"><div class="t" id="s8-t1">MOUVEMENT 3</div><div class="t" id="s8-t2">LE PAPILLON</div><img class="pose" id="s8-i3" src="assets/pose/v4-p2-plantes-pieds.png" alt="" /><div class="rowc" id="s8-c4"><span class="chip " style="font-size:50px">plantes des pieds ensemble</span></div><img class="pose" id="s8-i5" src="assets/pose/v2-a3.png" alt="" /><img class="pose" id="s8-i6" src="assets/pose/v2-a3.png" alt="" /><svg class="ic" id="s8-a7" viewBox="0 0 1080 1920" style="left:0;top:0;width:1080px;height:1920px"><path id="s8-a7p" d="M190 640 L190 800" stroke="#F9AD01" stroke-width="16" stroke-linecap="round" fill="none" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/><path id="s8-a7h" d="M175 769 L190 800 L205 769" stroke="#F9AD01" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" fill="none" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg><svg class="ic" id="s8-a8" viewBox="0 0 1080 1920" style="left:0;top:0;width:1080px;height:1920px"><path id="s8-a8p" d="M890 640 L890 800" stroke="#F9AD01" stroke-width="16" stroke-linecap="round" fill="none" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/><path id="s8-a8h" d="M875 769 L890 800 L905 769" stroke="#F9AD01" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" fill="none" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg><div class="rowc" id="s8-c9"><span class="chip y" style="font-size:44px">dos long · genoux qui tombent</span></div><img class="pose" id="s8-i10" src="assets/pose/v3-e-papillon-force.png" alt="" /><div class="rowc" id="s8-c11"><span class="chip r" style="font-size:44px">ne force jamais avec les mains</span></div><svg class="ic" id="s8-x12" viewBox="0 0 100 100" style="left:700px;top:300px;width:240px;height:240px"><path d="M12 12 L88 88 M88 12 L12 88" stroke="#E13334" stroke-width="14" stroke-linecap="round" fill="none" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" id="s8-x12p"/></svg><img class="pose" id="s8-i13" src="assets/pose/v2-a3.png" alt="" /><div id="s8-r14" style="position:absolute;left:760px;top:1180px;width:240px;height:240px;opacity:0"><svg viewBox="0 0 100 100" width="240" height="240"><circle cx="50" cy="50" r="44" fill="none" stroke="rgba(255,255,255,.22)" stroke-width="8"/><circle id="s8-r14c" cx="50" cy="50" r="44" fill="none" stroke="#F9AD01" stroke-width="8" stroke-linecap="round" stroke-dasharray="276.5" stroke-dashoffset="0" transform="rotate(-90 50 50)"/></svg><div id="s8-r14n" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:Montserrat,sans-serif;font-weight:900;font-size:86px;color:#fff">30</div></div><div class="t" id="s8-t15">TROP DUR ?</div><img class="pose" id="s8-i16" src="assets/pose/v4-p2-papillon-serviette.png" alt="" /><div class="rowc" id="s8-c17"><span class="chip y" style="font-size:44px">assis sur une serviette pliée</span></div></div>
+      <div id="root" data-composition-id="s8" data-width="1080" data-height="1920" data-duration="17.349">
+        <div class="shot" id="s8"><div class="inner"><div class="t" id="s8-t2">MOUVEMENT 2</div><div class="t" id="s8-t3">FENTE BASSE</div><div class="pw" id="s8-w4"><img class="pose" id="s8-w4a" src="assets/pose/v2-a2.png" alt="" /><img class="pose" id="s8-w4b" src="assets/pose/v2-a2r.png" alt="" /></div><div class="rowc" id="s8-c5"><span class="chip " style="font-size:50px">un genou au sol</span></div><img class="pose" id="s8-i6" src="assets/pose/v2-a2.png" alt="" /><svg class="ic" id="s8-a7" viewBox="0 0 1080 1920" style="left:0;top:0;width:1080px;height:1920px"><path id="s8-a7p" d="M380 600 L560 600" stroke="#F9AD01" stroke-width="16" stroke-linecap="round" fill="none" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/><path id="s8-a7h" d="M529 615 L560 600 L529 585" stroke="#F9AD01" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" fill="none" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg><div class="rowc" id="s8-c8"><span class="chip y" style="font-size:44px">bassin vers l'avant · buste droit</span></div><img class="pose" id="s8-i9" src="assets/pose/v3-m-fessiers.png" alt="" /><div class="rowc" id="s8-c10"><span class="chip b" style="font-size:50px">serre la fesse</span></div><img class="pose" id="s8-i11" src="assets/pose/v3-e-fente-cambre.png" alt="" /><div class="rowc" id="s8-c12"><span class="chip r" style="font-size:50px">erreur : cambrer le dos</span></div><svg class="ic" id="s8-x13" viewBox="0 0 100 100" style="left:700px;top:300px;width:240px;height:240px"><path d="M12 12 L88 88 M88 12 L12 88" stroke="#ED7417" stroke-width="14" stroke-linecap="round" fill="none" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" id="s8-x13p"/></svg><img class="pose" id="s8-i14" src="assets/pose/v4-p1-genou-serviette.png" alt="" /><div class="rowc" id="s8-c15"><span class="chip y" style="font-size:44px">ça tire ? une serviette dessous</span></div><div class="pw" id="s8-w16"><img class="pose" id="s8-w16a" src="assets/pose/v2-a2.png" alt="" /><img class="pose" id="s8-w16b" src="assets/pose/v2-a2r.png" alt="" /></div><div id="s8-r17" style="position:absolute;left:760px;top:1180px;width:240px;height:240px;opacity:0"><svg viewBox="0 0 100 100" width="240" height="240"><circle cx="50" cy="50" r="44" fill="none" stroke="rgba(255,255,255,.22)" stroke-width="8"/><circle id="s8-r17c" cx="50" cy="50" r="44" fill="none" stroke="#F9AD01" stroke-width="8" stroke-linecap="round" stroke-dasharray="276.5" stroke-dashoffset="0" transform="rotate(-90 50 50)"/></svg><div id="s8-r17n" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:Montserrat,sans-serif;font-weight:900;font-size:86px;color:#fff">30</div></div></div><div class="wipe" id="s8-wp1"></div></div>
       </div>
       <script>
         (function () {
           const build = () => {
             const tl = gsap.timeline({ paused: true });
-            const at=(t)=>+Math.max(0,t-95.6).toFixed(3);
+            const MX=[72.647, 73.53, 73.691, 73.932, 74.735, 75.618, 75.778, 76.019, 76.661, 76.693, 76.822, 76.982, 77.031, 77.239, 78.588, 78.894, 79.648, 79.793, 80.114, 81.014, 81.11, 81.415, 81.512, 82.154, 82.523, 82.684, 83.487, 83.728, 83.808, 84.13, 84.274, 85.013, 85.334, 86.137, 86.378, 86.539, 86.78, 86.94, 87.181, 87.294, 87.599, 87.663, 88.643, 89.51, 89.59, 89.751, 90.072, 90.153, 90.265, 90.361, 91.036, 91.148, 91.277, 91.47, 91.598, 91.678, 92.321, 92.578, 92.722, 93.124, 93.847, 94.007, 94.248, 94.57, 94.73, 95.935, 96.417, 97.461, 97.541, 98.521, 98.762, 98.826, 99.468, 99.87, 99.95, 100.175, 100.432, 100.737, 101.524],MY=[77.513, 78.074, 78.234, 78.554, 79.276, 79.837, 79.997, 80.269, 80.895, 80.959, 81.119, 81.279, 81.408, 81.696, 82.562, 82.963, 83.684, 83.844, 84.325, 84.999, 85.319, 85.624, 85.688, 86.105, 86.65, 86.81, 87.451, 87.692, 87.852, 88.253, 88.445, 89.135, 89.536, 90.097, 90.449, 90.578, 90.898, 90.978, 91.299, 91.411, 91.636, 91.78, 92.373, 93.143, 93.303, 93.463, 93.944, 94.104, 94.265, 94.393, 94.986, 95.066, 95.227, 95.467, 95.627, 95.708, 96.189, 96.445, 96.589, 96.99, 97.711, 98.032, 98.273, 98.834, 99.074, 99.715, 100.276, 100.918, 101.158, 102.056, 102.377, 102.441, 103.002, 103.322, 103.483, 103.659, 104.044, 104.3, 104.91];const Mf=(t)=>{let i=0;while(i<MX.length-2&&t>=MX[i+1])i++;return MY[i]+(t-MX[i])*(MY[i+1]-MY[i])/(MX[i+1]-MX[i]);};
+            const at=(t)=>+Math.max(0,Mf(t)-82.341).toFixed(3);
             tl.fromTo("#s8",{opacity:0},{opacity:1,duration:.18,ease:"none"},0);
-            tl.fromTo("#s8",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},16.36);
-            tl.to("#s8-c4",{opacity:0,duration:.15,ease:"none",immediateRender:false},5.5);
-            tl.to("#s8-c9",{opacity:0,duration:.15,ease:"none",immediateRender:false},8.75);
-            tl.to("#s8-c11",{opacity:0,duration:.15,ease:"none",immediateRender:false},11.4);
-            tl.to("#s8-c17",{opacity:0,duration:.15,ease:"none",immediateRender:false},16.4);
-            tl.fromTo("#s8-t1",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(95.8));
-            tl.to("#s8-t1",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(98.0));
-            tl.fromTo("#s8-t2",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(95.95));
-            tl.to("#s8-t2",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(98.0));
-            tl.fromTo("#s8-i3",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(98.0));tl.fromTo("#s8-i3",{scale:1.0},{scale:1.15,duration:1.9,ease:"none",immediateRender:false},at(98.0));tl.to("#s8-i3",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(99.84));
-            tl.fromTo("#s8-c4",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(98.5));
-            tl.fromTo("#s8-i5",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(99.9));tl.fromTo("#s8-i5",{scale:1.0},{scale:1.1,duration:1.55,ease:"none",immediateRender:false},at(99.9));tl.to("#s8-i5",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(101.39));
-            tl.fromTo("#s8-i6",{opacity:0,scale:1.12},{opacity:1,duration:.08,ease:"none"},at(101.5));tl.fromTo("#s8-i6",{scale:1.12},{scale:1.28,duration:1.5,ease:"none",immediateRender:false},at(101.5));tl.to("#s8-i6",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(102.94));
-            tl.set("#s8-a7",{opacity:1},at(101.8));tl.to("#s8-a7p",{strokeDashoffset:0,duration:.35,ease:"power2.out"},at(101.8));tl.to("#s8-a7h",{strokeDashoffset:0,duration:.2,ease:"power2.out"},at(102.1));tl.to("#s8-a7",{opacity:0,duration:.15,ease:"none",immediateRender:false},at(103.6));
-            tl.set("#s8-a8",{opacity:1},at(101.8));tl.to("#s8-a8p",{strokeDashoffset:0,duration:.35,ease:"power2.out"},at(101.8));tl.to("#s8-a8h",{strokeDashoffset:0,duration:.2,ease:"power2.out"},at(102.1));tl.to("#s8-a8",{opacity:0,duration:.15,ease:"none",immediateRender:false},at(103.6));
-            tl.fromTo("#s8-c9",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(101.9));
-            tl.fromTo("#s8-i10",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(104.2));tl.fromTo("#s8-i10",{scale:1.0},{scale:1.1,duration:2.3,ease:"none",immediateRender:false},at(104.2));tl.to("#s8-i10",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(106.44));
-            tl.fromTo("#s8-c11",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(104.4));
-            tl.set("#s8-x12",{opacity:1},at(104.8));tl.to("#s8-x12p",{strokeDashoffset:0,duration:.3,ease:"power2.out"},at(104.8));tl.to("#s8-x12",{opacity:0,duration:.15,ease:"none",immediateRender:false},at(106.4));
-            tl.fromTo("#s8-i13",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(106.6));tl.fromTo("#s8-i13",{scale:1.0},{scale:1.1,duration:2.25,ease:"none",immediateRender:false},at(106.6));tl.to("#s8-i13",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(108.79));
-            const qs8_r14={v:0};tl.fromTo("#s8-r14",{opacity:0,scale:.6},{opacity:1,scale:1,duration:.25,ease:"back.out(2)"},at(106.7));tl.to("#s8-r14c",{strokeDashoffset:276.5,duration:2.0,ease:"none"},at(106.7));tl.to(qs8_r14,{v:1,duration:2.0,ease:"none",onUpdate:()=>{document.getElementById("s8-r14n").textContent=Math.max(0,Math.ceil(30*(1-qs8_r14.v)));}},at(106.7));tl.to("#s8-r14",{opacity:0,duration:.15,ease:"none",immediateRender:false},at(108.7));
-            tl.fromTo("#s8-t15",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(108.9));
-            tl.to("#s8-t15",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(109.8));
-            tl.fromTo("#s8-i16",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(109.9));tl.fromTo("#s8-i16",{scale:1.0},{scale:1.12,duration:2.2,ease:"none",immediateRender:false},at(109.9));tl.to("#s8-i16",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(112.04));
-            tl.fromTo("#s8-c17",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(110.1));
+            tl.fromTo("#s8",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},17.209);
+            tl.to("#s8-c5",{opacity:0,duration:.15,ease:"none",immediateRender:false},5.223);
+            tl.to("#s8-c8",{opacity:0,duration:.15,ease:"none",immediateRender:false},7.775);
+            tl.to("#s8-c10",{opacity:0,duration:.15,ease:"none",immediateRender:false},10.127);
+            tl.to("#s8-c12",{opacity:0,duration:.15,ease:"none",immediateRender:false},12.727);
+            tl.to("#s8-c15",{opacity:0,duration:.15,ease:"none",immediateRender:false},15.323);
+            tl.fromTo("#s8-wp1",{xPercent:-105},{xPercent:0,duration:.26,ease:"power3.in"},at(78.35));tl.to("#s8-wp1",{xPercent:105,duration:.3,ease:"power3.out"},at(78.61));
+            tl.fromTo("#s8-t2",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(78.7));
+            tl.to("#s8-t2",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(80.6));
+            tl.fromTo("#s8-t3",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(78.8));
+            tl.to("#s8-t3",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(80.6));
+            tl.fromTo("#s8-w4",{opacity:0,scale:1.0},{opacity:1,scale:1.06,duration:.3,ease:"power2.out"},at(80.7));tl.to("#s8-w4",{scale:1.11,duration:15.0,ease:"none"},at(81.0));tl.to("#s8-w4b",{opacity:1,duration:.5,ease:"power1.inOut"},at(82.0));
+            tl.to("#s8-w4",{opacity:0,duration:.25,ease:"none",immediateRender:false},at(83.4));
+            tl.fromTo("#s8-c5",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(81.0));
+            tl.fromTo("#s8-i6",{opacity:0,scale:1.1},{opacity:1,duration:.08,ease:"none"},at(83.5));tl.fromTo("#s8-i6",{scale:1.1},{scale:1.35,duration:2.4,ease:"none",immediateRender:false},at(83.5));tl.to("#s8-i6",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(85.84));
+            tl.set("#s8-a7",{opacity:1},at(83.8));tl.to("#s8-a7p",{strokeDashoffset:0,duration:.35,ease:"power2.out"},at(83.8));tl.to("#s8-a7h",{strokeDashoffset:0,duration:.2,ease:"power2.out"},at(84.1));tl.to("#s8-a7",{opacity:0,duration:.15,ease:"none",immediateRender:false},at(85.6));
+            tl.fromTo("#s8-c8",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(83.7));
+            tl.fromTo("#s8-i9",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(86.1));tl.fromTo("#s8-i9",{scale:1.0},{scale:1.12,duration:2.4,ease:"none",immediateRender:false},at(86.1));tl.to("#s8-i9",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(88.44));
+            tl.fromTo("#s8-c10",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(86.2));
+            tl.fromTo("#s8-i11",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(88.6));tl.fromTo("#s8-i11",{scale:1.0},{scale:1.1,duration:2.3,ease:"none",immediateRender:false},at(88.6));tl.to("#s8-i11",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(90.84));
+            tl.fromTo("#s8-c12",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(88.8));
+            tl.set("#s8-x13",{opacity:1},at(89.0));tl.to("#s8-x13p",{strokeDashoffset:0,duration:.3,ease:"power2.out"},at(89.0));tl.to("#s8-x13",{opacity:0,duration:.15,ease:"none",immediateRender:false},at(90.8));
+            tl.fromTo("#s8-i14",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(91.0));tl.fromTo("#s8-i14",{scale:1.0},{scale:1.12,duration:2.7,ease:"none",immediateRender:false},at(91.0));tl.to("#s8-i14",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(93.64));
+            tl.fromTo("#s8-c15",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(91.2));
+            tl.fromTo("#s8-w16",{opacity:0,scale:1.0},{opacity:1,scale:1.06,duration:.3,ease:"power2.out"},at(93.8));tl.to("#s8-w16",{scale:1.11,duration:1.9,ease:"none"},at(94.1));tl.to("#s8-w16b",{opacity:1,duration:.5,ease:"power1.inOut"},at(94.2));
+            tl.to("#s8-w16",{opacity:0,duration:.25,ease:"none",immediateRender:false},at(95.8));
+            const qs8_r17={v:0};tl.fromTo("#s8-r17",{opacity:0,scale:.6},{opacity:1,scale:1,duration:.25,ease:"back.out(2)"},at(93.9));tl.to("#s8-r17c",{strokeDashoffset:276.5,duration:1.8,ease:"none"},at(93.9));tl.to(qs8_r17,{v:1,duration:1.8,ease:"none",onUpdate:()=>{document.getElementById("s8-r17n").textContent=Math.max(0,Math.ceil(30*(1-qs8_r17.v)));}},at(93.9));tl.to("#s8-r17",{opacity:0,duration:.15,ease:"none",immediateRender:false},at(95.7));
             window.__timelines["s8"] = tl;
           };
           document.fonts.ready.then(build);
