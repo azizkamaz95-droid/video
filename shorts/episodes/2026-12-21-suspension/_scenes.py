@@ -87,8 +87,7 @@ s.chip("les coachs s'en servent", 39.8, 1260, "b")
 
 # 6. TROIS : LE VENTRE (montée de tension, SANS silence) 42.1 – 54.0
 s = newh(42.1, 54.0)
-SFX.append(("tension-cine", 41.8, -6, 8.0))
-SFX.append(("battement-lent", 42.4, -10, 5.5))
+SFX.append(("impact-montee", 42.6, -14))
 sh(s, "v7-g-3", 42.1, 43.0, 1.0, 1.12, top=420, height=700)
 sh(s, "v7-y-double", 43.0, 45.28, 1.0, 1.55, fx=.45, fy=.45, top=250, height=1000)
 s.chip("celle-là, personne ne s'y attend", 43.2, 1260, "y", size=44)
@@ -102,7 +101,6 @@ sh(s, "v6-hr-upper", 50.6, 51.9, 1.0, 1.12, top=250, height=980)
 s.chip("ton dos aussi", 50.8, 1260, "b")
 sh(s, "v7-h-pose", 51.9, 54.1, 1.0, 1.12, top=210, height=1020)
 s.chip("ton corps entier travaille", 52.1, 1260, "y")
-SFX.append(("impact-montee", 51.9, -12))
 
 # 7. LA RÈGLE + SÉCURITÉ 54.0 – 69.3
 s = newh(54.0, 69.3)
@@ -195,10 +193,8 @@ s.text("TON TEMPS", 109.9, 130, 110, "#fff", out=112.1)
 s.chip("en commentaire", 110.1, 1260, "b")
 sh(s, "o-calendar", 112.2, 112.7, 1.0, 1.1, top=300, height=800)
 s.text("DANS 4 SEMAINES", 110.2, 130, 80, "#fff", out=112.1) if False else None
-sh(s, "v7-y-sourire", 112.7, 115.6, 1.0, 1.1, top=250, height=1000)
+sh(s, "v7-y-sourire", 112.7, 116.2, 1.0, 1.1, top=250, height=1000)
 s.chip("ce que je n'ai pas expliqué", 113.0, 1260, "y", size=44)
-sh(s, "v7-o-fork", 115.0, 116.3, 1.0, 1.2, top=320, height=800)
-SFX.append(("pop", 115.0, -12))
 
 # 13. OUTRO
 s = newh(116.1, D)
