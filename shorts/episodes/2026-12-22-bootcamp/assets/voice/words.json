@@ -1,0 +1,1739 @@
+{
+ "duration": 105.953,
+ "words": [
+  {
+   "i": 0,
+   "word": "Fais",
+   "start": 0.096,
+   "end": 0.208
+  },
+  {
+   "i": 1,
+   "word": "ça",
+   "start": 0.208,
+   "end": 0.417
+  },
+  {
+   "i": 2,
+   "word": "tout",
+   "start": 0.417,
+   "end": 0.497
+  },
+  {
+   "i": 3,
+   "word": "de",
+   "start": 0.497,
+   "end": 0.578
+  },
+  {
+   "i": 4,
+   "word": "suite",
+   "start": 0.578,
+   "end": 0.995
+  },
+  {
+   "i": 5,
+   "word": "et",
+   "start": 1.156,
+   "end": 1.22
+  },
+  {
+   "i": 6,
+   "word": "dans",
+   "start": 1.22,
+   "end": 1.38
+  },
+  {
+   "i": 7,
+   "word": "trente",
+   "start": 1.38,
+   "end": 1.621
+  },
+  {
+   "i": 8,
+   "word": "jours,",
+   "start": 1.621,
+   "end": 1.991
+  },
+  {
+   "i": 9,
+   "word": "tu",
+   "start": 2.103,
+   "end": 2.263
+  },
+  {
+   "i": 10,
+   "word": "seras",
+   "start": 2.263,
+   "end": 2.504
+  },
+  {
+   "i": 11,
+   "word": "plus",
+   "start": 2.504,
+   "end": 2.665
+  },
+  {
+   "i": 12,
+   "word": "musclé",
+   "start": 2.665,
+   "end": 3.066
+  },
+  {
+   "i": 13,
+   "word": "et",
+   "start": 3.243,
+   "end": 3.307
+  },
+  {
+   "i": 14,
+   "word": "plus",
+   "start": 3.468,
+   "end": 3.628
+  },
+  {
+   "i": 15,
+   "word": "beau",
+   "start": 3.628,
+   "end": 3.789
+  },
+  {
+   "i": 16,
+   "word": "gosse.",
+   "start": 3.789,
+   "end": 3.998
+  },
+  {
+   "i": 17,
+   "word": "À",
+   "start": 4.527,
+   "end": 4.688
+  },
+  {
+   "i": 18,
+   "word": "une",
+   "start": 4.688,
+   "end": 4.833
+  },
+  {
+   "i": 19,
+   "word": "condition:",
+   "start": 4.833,
+   "end": 5.282
+  },
+  {
+   "i": 20,
+   "word": "rester",
+   "start": 5.716,
+   "end": 6.149
+  },
+  {
+   "i": 21,
+   "word": "régulier.",
+   "start": 6.149,
+   "end": 6.647
+  },
+  {
+   "i": 22,
+   "word": "On",
+   "start": 7.097,
+   "end": 7.161
+  },
+  {
+   "i": 23,
+   "word": "démarre",
+   "start": 7.161,
+   "end": 7.402
+  },
+  {
+   "i": 24,
+   "word": "fort,",
+   "start": 7.402,
+   "end": 7.691
+  },
+  {
+   "i": 25,
+   "word": "garde",
+   "start": 8.124,
+   "end": 8.365
+  },
+  {
+   "i": 26,
+   "word": "le",
+   "start": 8.365,
+   "end": 8.477
+  },
+  {
+   "i": 27,
+   "word": "rythme.",
+   "start": 8.477,
+   "end": 8.75
+  },
+  {
+   "i": 28,
+   "word": "Tu",
+   "start": 9.088,
+   "end": 9.264
+  },
+  {
+   "i": 29,
+   "word": "as",
+   "start": 9.264,
+   "end": 9.328
+  },
+  {
+   "i": 30,
+   "word": "dix",
+   "start": 9.328,
+   "end": 9.489
+  },
+  {
+   "i": 31,
+   "word": "minutes",
+   "start": 9.489,
+   "end": 9.906
+  },
+  {
+   "i": 32,
+   "word": "et",
+   "start": 9.906,
+   "end": 9.922
+  },
+  {
+   "i": 33,
+   "word": "zéro",
+   "start": 9.971,
+   "end": 10.212
+  },
+  {
+   "i": 34,
+   "word": "matériel?",
+   "start": 10.244,
+   "end": 10.741
+  },
+  {
+   "i": 35,
+   "word": "Alors",
+   "start": 11.191,
+   "end": 11.319
+  },
+  {
+   "i": 36,
+   "word": "pose",
+   "start": 11.416,
+   "end": 11.592
+  },
+  {
+   "i": 37,
+   "word": "ton",
+   "start": 11.657,
+   "end": 11.817
+  },
+  {
+   "i": 38,
+   "word": "téléphone",
+   "start": 11.817,
+   "end": 12.251
+  },
+  {
+   "i": 39,
+   "word": "et",
+   "start": 12.636,
+   "end": 12.7
+  },
+  {
+   "i": 40,
+   "word": "suis-moi.",
+   "start": 12.7,
+   "end": 12.989
+  },
+  {
+   "i": 41,
+   "word": "Un",
+   "start": 13.599,
+   "end": 13.664
+  },
+  {
+   "i": 42,
+   "word": "souci",
+   "start": 13.664,
+   "end": 13.953
+  },
+  {
+   "i": 43,
+   "word": "à",
+   "start": 13.953,
+   "end": 14.001
+  },
+  {
+   "i": 44,
+   "word": "l'épaule,",
+   "start": 14.001,
+   "end": 14.418
+  },
+  {
+   "i": 45,
+   "word": "au",
+   "start": 14.643,
+   "end": 14.707
+  },
+  {
+   "i": 46,
+   "word": "poignet",
+   "start": 14.788,
+   "end": 15.109
+  },
+  {
+   "i": 47,
+   "word": "ou",
+   "start": 15.269,
+   "end": 15.285
+  },
+  {
+   "i": 48,
+   "word": "au",
+   "start": 15.285,
+   "end": 15.382
+  },
+  {
+   "i": 49,
+   "word": "dos?",
+   "start": 15.398,
+   "end": 15.494
+  },
+  {
+   "i": 50,
+   "word": "Demande",
+   "start": 16.072,
+   "end": 16.474
+  },
+  {
+   "i": 51,
+   "word": "d'abord",
+   "start": 16.474,
+   "end": 16.811
+  },
+  {
+   "i": 52,
+   "word": "à",
+   "start": 16.811,
+   "end": 16.875
+  },
+  {
+   "i": 53,
+   "word": "ton",
+   "start": 16.875,
+   "end": 16.987
+  },
+  {
+   "i": 54,
+   "word": "médecin.",
+   "start": 16.987,
+   "end": 17.325
+  },
+  {
+   "i": 55,
+   "word": "Le",
+   "start": 17.838,
+   "end": 17.919
+  },
+  {
+   "i": 56,
+   "word": "principe:",
+   "start": 17.951,
+   "end": 18.449
+  },
+  {
+   "i": 57,
+   "word": "quatre",
+   "start": 18.802,
+   "end": 19.075
+  },
+  {
+   "i": 58,
+   "word": "mouvements,",
+   "start": 19.075,
+   "end": 19.444
+  },
+  {
+   "i": 59,
+   "word": "quarante",
+   "start": 19.765,
+   "end": 20.054
+  },
+  {
+   "i": 60,
+   "word": "secondes",
+   "start": 20.086,
+   "end": 20.407
+  },
+  {
+   "i": 61,
+   "word": "d'effort,",
+   "start": 20.407,
+   "end": 20.857
+  },
+  {
+   "i": 62,
+   "word": "vingt",
+   "start": 21.13,
+   "end": 21.242
+  },
+  {
+   "i": 63,
+   "word": "secondes",
+   "start": 21.323,
+   "end": 21.692
+  },
+  {
+   "i": 64,
+   "word": "de",
+   "start": 21.692,
+   "end": 21.804
+  },
+  {
+   "i": 65,
+   "word": "repos.",
+   "start": 21.804,
+   "end": 22.061
+  },
+  {
+   "i": 66,
+   "word": "quatre",
+   "start": 22.575,
+   "end": 22.896
+  },
+  {
+   "i": 67,
+   "word": "tours",
+   "start": 22.896,
+   "end": 23.121
+  },
+  {
+   "i": 68,
+   "word": "de",
+   "start": 23.137,
+   "end": 23.217
+  },
+  {
+   "i": 69,
+   "word": "trois",
+   "start": 23.217,
+   "end": 23.41
+  },
+  {
+   "i": 70,
+   "word": "minutes,",
+   "start": 23.41,
+   "end": 23.811
+  },
+  {
+   "i": 71,
+   "word": "ça",
+   "start": 24.02,
+   "end": 24.181
+  },
+  {
+   "i": 72,
+   "word": "fait",
+   "start": 24.181,
+   "end": 24.422
+  },
+  {
+   "i": 73,
+   "word": "quinze",
+   "start": 24.422,
+   "end": 24.743
+  },
+  {
+   "i": 74,
+   "word": "minutes",
+   "start": 24.743,
+   "end": 25.08
+  },
+  {
+   "i": 75,
+   "word": "en",
+   "start": 25.08,
+   "end": 25.144
+  },
+  {
+   "i": 76,
+   "word": "tout.",
+   "start": 25.144,
+   "end": 25.273
+  },
+  {
+   "i": 77,
+   "word": "Tu",
+   "start": 25.626,
+   "end": 25.786
+  },
+  {
+   "i": 78,
+   "word": "enchaînes",
+   "start": 25.802,
+   "end": 26.268
+  },
+  {
+   "i": 79,
+   "word": "sans",
+   "start": 26.268,
+   "end": 26.589
+  },
+  {
+   "i": 80,
+   "word": "t'arrêter.",
+   "start": 26.589,
+   "end": 26.958
+  },
+  {
+   "i": 81,
+   "word": "Prêt?",
+   "start": 27.472,
+   "end": 27.6
+  },
+  {
+   "i": 82,
+   "word": "Mouvement",
+   "start": 28.194,
+   "end": 28.628
+  },
+  {
+   "i": 83,
+   "word": "un:",
+   "start": 28.692,
+   "end": 28.724
+  },
+  {
+   "i": 84,
+   "word": "les",
+   "start": 29.158,
+   "end": 29.318
+  },
+  {
+   "i": 85,
+   "word": "pompes.",
+   "start": 29.318,
+   "end": 29.607
+  },
+  {
+   "i": 86,
+   "word": "Mains",
+   "start": 30.041,
+   "end": 30.233
+  },
+  {
+   "i": 87,
+   "word": "sous",
+   "start": 30.233,
+   "end": 30.394
+  },
+  {
+   "i": 88,
+   "word": "les",
+   "start": 30.394,
+   "end": 30.538
+  },
+  {
+   "i": 89,
+   "word": "épaules,",
+   "start": 30.538,
+   "end": 30.972
+  },
+  {
+   "i": 90,
+   "word": "corps",
+   "start": 31.245,
+   "end": 31.47
+  },
+  {
+   "i": 91,
+   "word": "droit,",
+   "start": 31.486,
+   "end": 31.775
+  },
+  {
+   "i": 92,
+   "word": "la",
+   "start": 32.128,
+   "end": 32.288
+  },
+  {
+   "i": 93,
+   "word": "poitrine",
+   "start": 32.288,
+   "end": 32.738
+  },
+  {
+   "i": 94,
+   "word": "descend",
+   "start": 32.77,
+   "end": 33.091
+  },
+  {
+   "i": 95,
+   "word": "près",
+   "start": 33.091,
+   "end": 33.203
+  },
+  {
+   "i": 96,
+   "word": "du",
+   "start": 33.203,
+   "end": 33.332
+  },
+  {
+   "i": 97,
+   "word": "sol,",
+   "start": 33.332,
+   "end": 33.605
+  },
+  {
+   "i": 98,
+   "word": "tu",
+   "start": 33.894,
+   "end": 34.134
+  },
+  {
+   "i": 99,
+   "word": "remontes",
+   "start": 34.134,
+   "end": 34.456
+  },
+  {
+   "i": 100,
+   "word": "fort.",
+   "start": 34.456,
+   "end": 34.905
+  },
+  {
+   "i": 101,
+   "word": "Trop",
+   "start": 35.579,
+   "end": 35.74
+  },
+  {
+   "i": 102,
+   "word": "dur?",
+   "start": 35.772,
+   "end": 35.949
+  },
+  {
+   "i": 103,
+   "word": "Tes",
+   "start": 36.382,
+   "end": 36.543
+  },
+  {
+   "i": 104,
+   "word": "mains",
+   "start": 36.543,
+   "end": 36.703
+  },
+  {
+   "i": 105,
+   "word": "sur",
+   "start": 36.703,
+   "end": 36.88
+  },
+  {
+   "i": 106,
+   "word": "une",
+   "start": 36.88,
+   "end": 36.944
+  },
+  {
+   "i": 107,
+   "word": "chaise.",
+   "start": 36.944,
+   "end": 37.233
+  },
+  {
+   "i": 108,
+   "word": "Mouvement",
+   "start": 37.747,
+   "end": 38.068
+  },
+  {
+   "i": 109,
+   "word": "deux:",
+   "start": 38.148,
+   "end": 38.196
+  },
+  {
+   "i": 110,
+   "word": "les",
+   "start": 38.71,
+   "end": 38.79
+  },
+  {
+   "i": 111,
+   "word": "squats.",
+   "start": 38.79,
+   "end": 39.079
+  },
+  {
+   "i": 112,
+   "word": "Pieds",
+   "start": 39.673,
+   "end": 39.93
+  },
+  {
+   "i": 113,
+   "word": "à",
+   "start": 39.93,
+   "end": 39.978
+  },
+  {
+   "i": 114,
+   "word": "la",
+   "start": 39.978,
+   "end": 40.042
+  },
+  {
+   "i": 115,
+   "word": "largeur",
+   "start": 40.074,
+   "end": 40.396
+  },
+  {
+   "i": 116,
+   "word": "des",
+   "start": 40.396,
+   "end": 40.572
+  },
+  {
+   "i": 117,
+   "word": "épaules,",
+   "start": 40.572,
+   "end": 40.925
+  },
+  {
+   "i": 118,
+   "word": "talons",
+   "start": 41.198,
+   "end": 41.471
+  },
+  {
+   "i": 119,
+   "word": "au",
+   "start": 41.471,
+   "end": 41.487
+  },
+  {
+   "i": 120,
+   "word": "sol,",
+   "start": 41.6,
+   "end": 41.873
+  },
+  {
+   "i": 121,
+   "word": "tu",
+   "start": 42.242,
+   "end": 42.402
+  },
+  {
+   "i": 122,
+   "word": "descends",
+   "start": 42.402,
+   "end": 42.836
+  },
+  {
+   "i": 123,
+   "word": "comme",
+   "start": 42.884,
+   "end": 43.044
+  },
+  {
+   "i": 124,
+   "word": "pour",
+   "start": 43.044,
+   "end": 43.189
+  },
+  {
+   "i": 125,
+   "word": "t'asseoir,",
+   "start": 43.205,
+   "end": 43.719
+  },
+  {
+   "i": 126,
+   "word": "le",
+   "start": 44.008,
+   "end": 44.136
+  },
+  {
+   "i": 127,
+   "word": "dos",
+   "start": 44.136,
+   "end": 44.409
+  },
+  {
+   "i": 128,
+   "word": "droit.",
+   "start": 44.409,
+   "end": 44.618
+  },
+  {
+   "i": 129,
+   "word": "Les",
+   "start": 45.132,
+   "end": 45.292
+  },
+  {
+   "i": 130,
+   "word": "genoux",
+   "start": 45.292,
+   "end": 45.533
+  },
+  {
+   "i": 131,
+   "word": "suivent",
+   "start": 45.613,
+   "end": 46.014
+  },
+  {
+   "i": 132,
+   "word": "les",
+   "start": 46.014,
+   "end": 46.095
+  },
+  {
+   "i": 133,
+   "word": "pieds.",
+   "start": 46.095,
+   "end": 46.303
+  },
+  {
+   "i": 134,
+   "word": "Mouvement",
+   "start": 46.817,
+   "end": 47.138
+  },
+  {
+   "i": 135,
+   "word": "trois:",
+   "start": 47.138,
+   "end": 47.427
+  },
+  {
+   "i": 136,
+   "word": "la",
+   "start": 47.78,
+   "end": 47.829
+  },
+  {
+   "i": 137,
+   "word": "planche.",
+   "start": 47.941,
+   "end": 48.31
+  },
+  {
+   "i": 138,
+   "word": "Avant-bras",
+   "start": 48.84,
+   "end": 49.241
+  },
+  {
+   "i": 139,
+   "word": "au",
+   "start": 49.241,
+   "end": 49.273
+  },
+  {
+   "i": 140,
+   "word": "sol,",
+   "start": 49.306,
+   "end": 49.675
+  },
+  {
+   "i": 141,
+   "word": "corps",
+   "start": 49.948,
+   "end": 50.172
+  },
+  {
+   "i": 142,
+   "word": "droit,",
+   "start": 50.189,
+   "end": 50.461
+  },
+  {
+   "i": 143,
+   "word": "fesses",
+   "start": 50.831,
+   "end": 51.168
+  },
+  {
+   "i": 144,
+   "word": "et",
+   "start": 51.168,
+   "end": 51.232
+  },
+  {
+   "i": 145,
+   "word": "ventre",
+   "start": 51.232,
+   "end": 51.617
+  },
+  {
+   "i": 146,
+   "word": "serrés,",
+   "start": 51.633,
+   "end": 51.954
+  },
+  {
+   "i": 147,
+   "word": "Tu",
+   "start": 52.356,
+   "end": 52.468
+  },
+  {
+   "i": 148,
+   "word": "respires.",
+   "start": 52.468,
+   "end": 53.127
+  },
+  {
+   "i": 149,
+   "word": "Mouvement",
+   "start": 53.56,
+   "end": 53.881
+  },
+  {
+   "i": 150,
+   "word": "quatre:",
+   "start": 53.881,
+   "end": 54.235
+  },
+  {
+   "i": 151,
+   "word": "les",
+   "start": 54.524,
+   "end": 54.572
+  },
+  {
+   "i": 152,
+   "word": "mountain",
+   "start": 54.572,
+   "end": 55.086
+  },
+  {
+   "i": 153,
+   "word": "climbers.",
+   "start": 55.086,
+   "end": 55.616
+  },
+  {
+   "i": 154,
+   "word": "En",
+   "start": 56.066,
+   "end": 56.13
+  },
+  {
+   "i": 155,
+   "word": "position",
+   "start": 56.21,
+   "end": 56.579
+  },
+  {
+   "i": 156,
+   "word": "de",
+   "start": 56.579,
+   "end": 56.692
+  },
+  {
+   "i": 157,
+   "word": "pompe,",
+   "start": 56.692,
+   "end": 57.061
+  },
+  {
+   "i": 158,
+   "word": "un",
+   "start": 57.35,
+   "end": 57.415
+  },
+  {
+   "i": 159,
+   "word": "genou",
+   "start": 57.415,
+   "end": 57.655
+  },
+  {
+   "i": 160,
+   "word": "vers",
+   "start": 57.655,
+   "end": 57.8
+  },
+  {
+   "i": 161,
+   "word": "la",
+   "start": 57.816,
+   "end": 57.864
+  },
+  {
+   "i": 162,
+   "word": "poitrine,",
+   "start": 57.896,
+   "end": 58.282
+  },
+  {
+   "i": 163,
+   "word": "puis",
+   "start": 58.619,
+   "end": 58.747
+  },
+  {
+   "i": 164,
+   "word": "l'autre.",
+   "start": 58.747,
+   "end": 59.069
+  },
+  {
+   "i": 165,
+   "word": "Vite!",
+   "start": 59.261,
+   "end": 59.534
+  },
+  {
+   "i": 166,
+   "word": "Comme",
+   "start": 60.386,
+   "end": 60.562
+  },
+  {
+   "i": 167,
+   "word": "le",
+   "start": 60.626,
+   "end": 60.707
+  },
+  {
+   "i": 168,
+   "word": "célèbre",
+   "start": 60.707,
+   "end": 61.092
+  },
+  {
+   "i": 169,
+   "word": "plombier",
+   "start": 61.108,
+   "end": 61.461
+  },
+  {
+   "i": 170,
+   "word": "moustachu",
+   "start": 61.461,
+   "end": 61.991
+  },
+  {
+   "i": 171,
+   "word": "tout",
+   "start": 61.991,
+   "end": 62.248
+  },
+  {
+   "i": 172,
+   "word": "en",
+   "start": 62.248,
+   "end": 62.313
+  },
+  {
+   "i": 173,
+   "word": "rouge",
+   "start": 62.345,
+   "end": 62.65
+  },
+  {
+   "i": 174,
+   "word": "qui",
+   "start": 62.714,
+   "end": 62.907
+  },
+  {
+   "i": 175,
+   "word": "saute",
+   "start": 62.907,
+   "end": 63.116
+  },
+  {
+   "i": 176,
+   "word": "partout.",
+   "start": 63.116,
+   "end": 63.485
+  },
+  {
+   "i": 177,
+   "word": "Voilà",
+   "start": 63.919,
+   "end": 64.127
+  },
+  {
+   "i": 178,
+   "word": "ta",
+   "start": 64.24,
+   "end": 64.32
+  },
+  {
+   "i": 179,
+   "word": "routine",
+   "start": 64.32,
+   "end": 64.609
+  },
+  {
+   "i": 180,
+   "word": "express.",
+   "start": 64.609,
+   "end": 65.027
+  },
+  {
+   "i": 181,
+   "word": "trois",
+   "start": 65.444,
+   "end": 65.685
+  },
+  {
+   "i": 182,
+   "word": "fois",
+   "start": 65.685,
+   "end": 65.846
+  },
+  {
+   "i": 183,
+   "word": "par",
+   "start": 65.846,
+   "end": 66.006
+  },
+  {
+   "i": 184,
+   "word": "semaine",
+   "start": 66.006,
+   "end": 66.408
+  },
+  {
+   "i": 185,
+   "word": "pendant",
+   "start": 66.408,
+   "end": 66.729
+  },
+  {
+   "i": 186,
+   "word": "trente",
+   "start": 66.729,
+   "end": 66.97
+  },
+  {
+   "i": 187,
+   "word": "jours,",
+   "start": 66.97,
+   "end": 67.259
+  },
+  {
+   "i": 188,
+   "word": "avec",
+   "start": 67.628,
+   "end": 67.869
+  },
+  {
+   "i": 189,
+   "word": "une",
+   "start": 67.869,
+   "end": 67.917
+  },
+  {
+   "i": 190,
+   "word": "journée",
+   "start": 68.014,
+   "end": 68.255
+  },
+  {
+   "i": 191,
+   "word": "de",
+   "start": 68.255,
+   "end": 68.335
+  },
+  {
+   "i": 192,
+   "word": "repos",
+   "start": 68.335,
+   "end": 68.672
+  },
+  {
+   "i": 193,
+   "word": "entre",
+   "start": 68.672,
+   "end": 68.833
+  },
+  {
+   "i": 194,
+   "word": "chaque.",
+   "start": 68.897,
+   "end": 69.186
+  },
+  {
+   "i": 195,
+   "word": "Et",
+   "start": 69.555,
+   "end": 69.62
+  },
+  {
+   "i": 196,
+   "word": "les",
+   "start": 69.62,
+   "end": 69.732
+  },
+  {
+   "i": 197,
+   "word": "progrès",
+   "start": 69.732,
+   "end": 70.037
+  },
+  {
+   "i": 198,
+   "word": "s'accélèrent",
+   "start": 70.037,
+   "end": 70.663
+  },
+  {
+   "i": 199,
+   "word": "quand",
+   "start": 70.663,
+   "end": 70.824
+  },
+  {
+   "i": 200,
+   "word": "tu",
+   "start": 70.824,
+   "end": 70.969
+  },
+  {
+   "i": 201,
+   "word": "restes",
+   "start": 70.969,
+   "end": 71.306
+  },
+  {
+   "i": 202,
+   "word": "constant,",
+   "start": 71.306,
+   "end": 71.755
+  },
+  {
+   "i": 203,
+   "word": "jour",
+   "start": 72.028,
+   "end": 72.285
+  },
+  {
+   "i": 204,
+   "word": "après",
+   "start": 72.285,
+   "end": 72.591
+  },
+  {
+   "i": 205,
+   "word": "jour.",
+   "start": 72.591,
+   "end": 72.799
+  },
+  {
+   "i": 206,
+   "word": "Petite",
+   "start": 73.313,
+   "end": 73.57
+  },
+  {
+   "i": 207,
+   "word": "histoire:",
+   "start": 73.57,
+   "end": 74.004
+  },
+  {
+   "i": 208,
+   "word": "en",
+   "start": 74.534,
+   "end": 74.598
+  },
+  {
+   "i": 209,
+   "word": "deux mille neuf,",
+   "start": 74.598,
+   "end": 75.289
+  },
+  {
+   "i": 210,
+   "word": "un",
+   "start": 75.545,
+   "end": 75.594
+  },
+  {
+   "i": 211,
+   "word": "livre,",
+   "start": 75.594,
+   "end": 75.931
+  },
+  {
+   "i": 212,
+   "word": "Convict",
+   "start": 76.204,
+   "end": 76.638
+  },
+  {
+   "i": 213,
+   "word": "Conditioning,",
+   "start": 76.638,
+   "end": 77.312
+  },
+  {
+   "i": 214,
+   "word": "raconte",
+   "start": 77.762,
+   "end": 78.131
+  },
+  {
+   "i": 215,
+   "word": "comment",
+   "start": 78.131,
+   "end": 78.452
+  },
+  {
+   "i": 216,
+   "word": "des",
+   "start": 78.452,
+   "end": 78.533
+  },
+  {
+   "i": 217,
+   "word": "détenus",
+   "start": 78.613,
+   "end": 78.902
+  },
+  {
+   "i": 218,
+   "word": "américains",
+   "start": 78.95,
+   "end": 79.496
+  },
+  {
+   "i": 219,
+   "word": "se",
+   "start": 79.496,
+   "end": 79.608
+  },
+  {
+   "i": 220,
+   "word": "musclent",
+   "start": 79.608,
+   "end": 80.026
+  },
+  {
+   "i": 221,
+   "word": "en",
+   "start": 80.074,
+   "end": 80.138
+  },
+  {
+   "i": 222,
+   "word": "prison",
+   "start": 80.138,
+   "end": 80.54
+  },
+  {
+   "i": 223,
+   "word": "sans",
+   "start": 80.572,
+   "end": 80.893
+  },
+  {
+   "i": 224,
+   "word": "aucun",
+   "start": 80.957,
+   "end": 81.214
+  },
+  {
+   "i": 225,
+   "word": "matériel.",
+   "start": 81.214,
+   "end": 81.776
+  },
+  {
+   "i": 226,
+   "word": "Juste",
+   "start": 82.226,
+   "end": 82.547
+  },
+  {
+   "i": 227,
+   "word": "des",
+   "start": 82.547,
+   "end": 82.707
+  },
+  {
+   "i": 228,
+   "word": "pompes",
+   "start": 82.707,
+   "end": 83.108
+  },
+  {
+   "i": 229,
+   "word": "et",
+   "start": 83.205,
+   "end": 83.269
+  },
+  {
+   "i": 230,
+   "word": "des",
+   "start": 83.269,
+   "end": 83.349
+  },
+  {
+   "i": 231,
+   "word": "squats,",
+   "start": 83.349,
+   "end": 83.782
+  },
+  {
+   "i": 232,
+   "word": "de",
+   "start": 83.991,
+   "end": 84.231
+  },
+  {
+   "i": 233,
+   "word": "plus",
+   "start": 84.231,
+   "end": 84.36
+  },
+  {
+   "i": 234,
+   "word": "en",
+   "start": 84.488,
+   "end": 84.552
+  },
+  {
+   "i": 235,
+   "word": "plus",
+   "start": 84.552,
+   "end": 84.68
+  },
+  {
+   "i": 236,
+   "word": "durs.",
+   "start": 84.712,
+   "end": 85.001
+  },
+  {
+   "i": 237,
+   "word": "Et",
+   "start": 85.45,
+   "end": 85.531
+  },
+  {
+   "i": 238,
+   "word": "Herschel",
+   "start": 85.531,
+   "end": 85.884
+  },
+  {
+   "i": 239,
+   "word": "Walker,",
+   "start": 85.884,
+   "end": 86.381
+  },
+  {
+   "i": 240,
+   "word": "légende",
+   "start": 86.718,
+   "end": 87.119
+  },
+  {
+   "i": 241,
+   "word": "du",
+   "start": 87.119,
+   "end": 87.247
+  },
+  {
+   "i": 242,
+   "word": "football",
+   "start": 87.247,
+   "end": 87.584
+  },
+  {
+   "i": 243,
+   "word": "américain,",
+   "start": 87.616,
+   "end": 88.049
+  },
+  {
+   "i": 244,
+   "word": "dit",
+   "start": 88.482,
+   "end": 88.595
+  },
+  {
+   "i": 245,
+   "word": "s'être",
+   "start": 88.595,
+   "end": 88.964
+  },
+  {
+   "i": 246,
+   "word": "construit",
+   "start": 88.964,
+   "end": 89.461
+  },
+  {
+   "i": 247,
+   "word": "avec",
+   "start": 89.461,
+   "end": 89.686
+  },
+  {
+   "i": 248,
+   "word": "des",
+   "start": 89.686,
+   "end": 89.926
+  },
+  {
+   "i": 249,
+   "word": "pompes,",
+   "start": 89.926,
+   "end": 90.279
+  },
+  {
+   "i": 250,
+   "word": "des",
+   "start": 90.488,
+   "end": 90.664
+  },
+  {
+   "i": 251,
+   "word": "abdos",
+   "start": 90.664,
+   "end": 90.937
+  },
+  {
+   "i": 252,
+   "word": "et",
+   "start": 91.226,
+   "end": 91.29
+  },
+  {
+   "i": 253,
+   "word": "des",
+   "start": 91.29,
+   "end": 91.37
+  },
+  {
+   "i": 254,
+   "word": "sprints.",
+   "start": 91.37,
+   "end": 91.819
+  },
+  {
+   "i": 255,
+   "word": "Mon",
+   "start": 92.332,
+   "end": 92.413
+  },
+  {
+   "i": 256,
+   "word": "secret",
+   "start": 92.413,
+   "end": 92.734
+  },
+  {
+   "i": 257,
+   "word": "pour",
+   "start": 92.734,
+   "end": 92.878
+  },
+  {
+   "i": 258,
+   "word": "tenir?",
+   "start": 92.894,
+   "end": 93.183
+  },
+  {
+   "i": 259,
+   "word": "Personnellement,",
+   "start": 93.696,
+   "end": 94.258
+  },
+  {
+   "i": 260,
+   "word": "j'utilise",
+   "start": 94.498,
+   "end": 94.931
+  },
+  {
+   "i": 261,
+   "word": "l'application",
+   "start": 94.931,
+   "end": 95.621
+  },
+  {
+   "i": 262,
+   "word": "CaliBodi.",
+   "start": 95.669,
+   "end": 96.247
+  },
+  {
+   "i": 263,
+   "word": "Teste",
+   "start": 96.744,
+   "end": 97.065
+  },
+  {
+   "i": 264,
+   "word": "la",
+   "start": 97.065,
+   "end": 97.113
+  },
+  {
+   "i": 265,
+   "word": "routine,",
+   "start": 97.145,
+   "end": 97.45
+  },
+  {
+   "i": 266,
+   "word": "filme-la",
+   "start": 97.787,
+   "end": 98.22
+  },
+  {
+   "i": 267,
+   "word": "et",
+   "start": 98.22,
+   "end": 98.268
+  },
+  {
+   "i": 268,
+   "word": "écris",
+   "start": 98.605,
+   "end": 99.006
+  },
+  {
+   "i": 269,
+   "word": "en",
+   "start": 99.006,
+   "end": 99.07
+  },
+  {
+   "i": 270,
+   "word": "commentaire",
+   "start": 99.07,
+   "end": 99.519
+  },
+  {
+   "i": 271,
+   "word": "à",
+   "start": 99.567,
+   "end": 99.712
+  },
+  {
+   "i": 272,
+   "word": "quel",
+   "start": 99.712,
+   "end": 99.856
+  },
+  {
+   "i": 273,
+   "word": "tour",
+   "start": 99.952,
+   "end": 100.193
+  },
+  {
+   "i": 274,
+   "word": "tu",
+   "start": 100.193,
+   "end": 100.289
+  },
+  {
+   "i": 275,
+   "word": "as",
+   "start": 100.289,
+   "end": 100.337
+  },
+  {
+   "i": 276,
+   "word": "craqué.",
+   "start": 100.354,
+   "end": 100.722
+  },
+  {
+   "i": 277,
+   "word": "Le",
+   "start": 101.075,
+   "end": 101.348
+  },
+  {
+   "i": 278,
+   "word": "un,",
+   "start": 101.412,
+   "end": 101.476
+  },
+  {
+   "i": 279,
+   "word": "le",
+   "start": 101.797,
+   "end": 101.958
+  },
+  {
+   "i": 280,
+   "word": "deux,",
+   "start": 101.958,
+   "end": 102.118
+  },
+  {
+   "i": 281,
+   "word": "le",
+   "start": 102.359,
+   "end": 102.519
+  },
+  {
+   "i": 282,
+   "word": "trois",
+   "start": 102.519,
+   "end": 102.84
+  },
+  {
+   "i": 283,
+   "word": "ou",
+   "start": 103.016,
+   "end": 103.113
+  },
+  {
+   "i": 284,
+   "word": "le",
+   "start": 103.113,
+   "end": 103.241
+  },
+  {
+   "i": 285,
+   "word": "quatre?",
+   "start": 103.241,
+   "end": 103.594
+  },
+  {
+   "i": 286,
+   "word": "Retrouve-nous",
+   "start": 104.043,
+   "end": 104.524
+  },
+  {
+   "i": 287,
+   "word": "sur",
+   "start": 104.524,
+   "end": 104.733
+  },
+  {
+   "i": 288,
+   "word": "CaliBodi.com.",
+   "start": 104.733,
+   "end": 105.696
+  }
+ ]
+}

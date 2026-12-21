@@ -1,0 +1,5 @@
+renders/*.mp4
+renders/work-*
+renders/render.log
+.hyperframes/
+assets/clips/*.mp4
