@@ -1,0 +1,1931 @@
+{
+ "duration": 132.519,
+ "words": [
+  {
+   "word": "Tu",
+   "start": 0.016,
+   "end": 0.192
+  },
+  {
+   "word": "as",
+   "start": 0.192,
+   "end": 0.256
+  },
+  {
+   "word": "mal",
+   "start": 0.256,
+   "end": 0.432
+  },
+  {
+   "word": "au",
+   "start": 0.432,
+   "end": 0.464
+  },
+  {
+   "word": "bas",
+   "start": 0.496,
+   "end": 0.657
+  },
+  {
+   "word": "du",
+   "start": 0.657,
+   "end": 0.705
+  },
+  {
+   "word": "dos?",
+   "start": 0.705,
+   "end": 0.881
+  },
+  {
+   "word": "Ce",
+   "start": 1.619,
+   "end": 1.651
+  },
+  {
+   "word": "n'est",
+   "start": 1.651,
+   "end": 1.779
+  },
+  {
+   "word": "probablement",
+   "start": 1.859,
+   "end": 2.42
+  },
+  {
+   "word": "pas",
+   "start": 2.42,
+   "end": 2.58
+  },
+  {
+   "word": "ton",
+   "start": 2.58,
+   "end": 2.709
+  },
+  {
+   "word": "dos",
+   "start": 2.709,
+   "end": 2.965
+  },
+  {
+   "word": "qui",
+   "start": 3.061,
+   "end": 3.158
+  },
+  {
+   "word": "est",
+   "start": 3.158,
+   "end": 3.238
+  },
+  {
+   "word": "le",
+   "start": 3.238,
+   "end": 3.302
+  },
+  {
+   "word": "problème.",
+   "start": 3.302,
+   "end": 3.671
+  },
+  {
+   "word": "Et",
+   "start": 4.28,
+   "end": 4.344
+  },
+  {
+   "word": "d'ici",
+   "start": 4.376,
+   "end": 4.664
+  },
+  {
+   "word": "2",
+   "start": 4.745,
+   "end": 4.857
+  },
+  {
+   "word": "minutes,",
+   "start": 4.857,
+   "end": 5.258
+  },
+  {
+   "word": "tu",
+   "start": 5.546,
+   "end": 5.706
+  },
+  {
+   "word": "sauras",
+   "start": 5.706,
+   "end": 6.107
+  },
+  {
+   "word": "ce",
+   "start": 6.107,
+   "end": 6.267
+  },
+  {
+   "word": "qui",
+   "start": 6.267,
+   "end": 6.38
+  },
+  {
+   "word": "le",
+   "start": 6.38,
+   "end": 6.508
+  },
+  {
+   "word": "fait",
+   "start": 6.508,
+   "end": 6.62
+  },
+  {
+   "word": "vraiment",
+   "start": 6.748,
+   "end": 7.149
+  },
+  {
+   "word": "souffrir.",
+   "start": 7.149,
+   "end": 7.598
+  },
+  {
+   "word": "Tu",
+   "start": 8.191,
+   "end": 8.351
+  },
+  {
+   "word": "passes",
+   "start": 8.351,
+   "end": 8.496
+  },
+  {
+   "word": "des",
+   "start": 8.592,
+   "end": 8.752
+  },
+  {
+   "word": "heures",
+   "start": 8.848,
+   "end": 9.089
+  },
+  {
+   "word": "assis,",
+   "start": 9.089,
+   "end": 9.281
+  },
+  {
+   "word": "tu",
+   "start": 9.874,
+   "end": 9.955
+  },
+  {
+   "word": "te",
+   "start": 9.955,
+   "end": 10.115
+  },
+  {
+   "word": "lèves",
+   "start": 10.115,
+   "end": 10.452
+  },
+  {
+   "word": "et",
+   "start": 10.852,
+   "end": 10.916
+  },
+  {
+   "word": "là,",
+   "start": 10.916,
+   "end": 11.125
+  },
+  {
+   "word": "aïe!",
+   "start": 11.654,
+   "end": 11.766
+  },
+  {
+   "word": "Tu",
+   "start": 12.519,
+   "end": 12.616
+  },
+  {
+   "word": "marches",
+   "start": 12.616,
+   "end": 12.92
+  },
+  {
+   "word": "comme",
+   "start": 12.92,
+   "end": 13.081
+  },
+  {
+   "word": "le",
+   "start": 13.081,
+   "end": 13.161
+  },
+  {
+   "word": "célèbre",
+   "start": 13.161,
+   "end": 13.626
+  },
+  {
+   "word": "sonneur",
+   "start": 13.642,
+   "end": 14.042
+  },
+  {
+   "word": "de",
+   "start": 14.042,
+   "end": 14.123
+  },
+  {
+   "word": "cloche",
+   "start": 14.123,
+   "end": 14.443
+  },
+  {
+   "word": "de",
+   "start": 14.443,
+   "end": 14.475
+  },
+  {
+   "word": "Notre-Dame.",
+   "start": 14.475,
+   "end": 14.972
+  },
+  {
+   "word": "Ça",
+   "start": 15.645,
+   "end": 15.726
+  },
+  {
+   "word": "te",
+   "start": 16.046,
+   "end": 16.19
+  },
+  {
+   "word": "dit",
+   "start": 16.19,
+   "end": 16.367
+  },
+  {
+   "word": "quelque",
+   "start": 16.367,
+   "end": 16.607
+  },
+  {
+   "word": "chose?",
+   "start": 16.607,
+   "end": 16.896
+  },
+  {
+   "word": "Voilà",
+   "start": 17.569,
+   "end": 17.842
+  },
+  {
+   "word": "ce",
+   "start": 17.842,
+   "end": 17.97
+  },
+  {
+   "word": "qui",
+   "start": 17.97,
+   "end": 18.05
+  },
+  {
+   "word": "se",
+   "start": 18.05,
+   "end": 18.13
+  },
+  {
+   "word": "passe.",
+   "start": 18.13,
+   "end": 18.339
+  },
+  {
+   "word": "Quand",
+   "start": 18.932,
+   "end": 19.012
+  },
+  {
+   "word": "tu",
+   "start": 19.012,
+   "end": 19.172
+  },
+  {
+   "word": "restes",
+   "start": 19.172,
+   "end": 19.429
+  },
+  {
+   "word": "assis,",
+   "start": 19.429,
+   "end": 19.701
+  },
+  {
+   "word": "tes",
+   "start": 20.054,
+   "end": 20.31
+  },
+  {
+   "word": "hanches",
+   "start": 20.31,
+   "end": 20.439
+  },
+  {
+   "word": "se",
+   "start": 20.535,
+   "end": 20.647
+  },
+  {
+   "word": "raidissent",
+   "start": 20.647,
+   "end": 21.192
+  },
+  {
+   "word": "et",
+   "start": 21.433,
+   "end": 21.497
+  },
+  {
+   "word": "tes",
+   "start": 21.497,
+   "end": 21.577
+  },
+  {
+   "word": "fessiers",
+   "start": 21.577,
+   "end": 21.994
+  },
+  {
+   "word": "s'endorment.",
+   "start": 21.994,
+   "end": 22.507
+  },
+  {
+   "word": "Et",
+   "start": 23.036,
+   "end": 23.1
+  },
+  {
+   "word": "ton",
+   "start": 23.1,
+   "end": 23.26
+  },
+  {
+   "word": "dos",
+   "start": 23.308,
+   "end": 23.565
+  },
+  {
+   "word": "compense.",
+   "start": 23.581,
+   "end": 24.029
+  },
+  {
+   "word": "Il",
+   "start": 24.558,
+   "end": 24.639
+  },
+  {
+   "word": "fait",
+   "start": 24.703,
+   "end": 24.815
+  },
+  {
+   "word": "le",
+   "start": 24.815,
+   "end": 24.943
+  },
+  {
+   "word": "travail",
+   "start": 24.943,
+   "end": 25.28
+  },
+  {
+   "word": "à",
+   "start": 25.28,
+   "end": 25.344
+  },
+  {
+   "word": "leur",
+   "start": 25.344,
+   "end": 25.488
+  },
+  {
+   "word": "place.",
+   "start": 25.504,
+   "end": 25.713
+  },
+  {
+   "word": "Le",
+   "start": 26.386,
+   "end": 26.547
+  },
+  {
+   "word": "bas",
+   "start": 26.547,
+   "end": 26.627
+  },
+  {
+   "word": "du",
+   "start": 26.627,
+   "end": 26.756
+  },
+  {
+   "word": "dos",
+   "start": 26.756,
+   "end": 27.013
+  },
+  {
+   "word": "souffre,",
+   "start": 27.029,
+   "end": 27.398
+  },
+  {
+   "word": "mais",
+   "start": 27.751,
+   "end": 27.832
+  },
+  {
+   "word": "ce",
+   "start": 27.832,
+   "end": 27.944
+  },
+  {
+   "word": "sont",
+   "start": 27.944,
+   "end": 28.104
+  },
+  {
+   "word": "les",
+   "start": 28.104,
+   "end": 28.329
+  },
+  {
+   "word": "hanches",
+   "start": 28.329,
+   "end": 28.522
+  },
+  {
+   "word": "et",
+   "start": 28.57,
+   "end": 28.634
+  },
+  {
+   "word": "les",
+   "start": 28.634,
+   "end": 28.715
+  },
+  {
+   "word": "fessiers",
+   "start": 28.795,
+   "end": 29.277
+  },
+  {
+   "word": "qu'il",
+   "start": 29.277,
+   "end": 29.421
+  },
+  {
+   "word": "faut",
+   "start": 29.437,
+   "end": 29.598
+  },
+  {
+   "word": "réveiller.",
+   "start": 29.598,
+   "end": 29.967
+  },
+  {
+   "word": "Il",
+   "start": 30.497,
+   "end": 30.641
+  },
+  {
+   "word": "te",
+   "start": 30.641,
+   "end": 30.722
+  },
+  {
+   "word": "faut",
+   "start": 30.722,
+   "end": 30.882
+  },
+  {
+   "word": "3",
+   "start": 30.963,
+   "end": 31.203
+  },
+  {
+   "word": "choses:",
+   "start": 31.203,
+   "end": 31.573
+  },
+  {
+   "word": "le",
+   "start": 32.006,
+   "end": 32.119
+  },
+  {
+   "word": "sol,",
+   "start": 32.119,
+   "end": 32.44
+  },
+  {
+   "word": "10",
+   "start": 32.889,
+   "end": 33.05
+  },
+  {
+   "word": "minutes",
+   "start": 33.05,
+   "end": 33.548
+  },
+  {
+   "word": "et",
+   "start": 33.789,
+   "end": 33.869
+  },
+  {
+   "word": "une",
+   "start": 33.869,
+   "end": 33.917
+  },
+  {
+   "word": "cuillère.",
+   "start": 33.965,
+   "end": 34.383
+  },
+  {
+   "word": "1.",
+   "start": 35.073,
+   "end": 35.137
+  },
+  {
+   "word": "Le",
+   "start": 35.699,
+   "end": 35.812
+  },
+  {
+   "word": "chavache.",
+   "start": 35.812,
+   "end": 36.229
+  },
+  {
+   "word": "À",
+   "start": 37.0,
+   "end": 37.064
+  },
+  {
+   "word": "4",
+   "start": 37.064,
+   "end": 37.369
+  },
+  {
+   "word": "pattes,",
+   "start": 37.385,
+   "end": 37.658
+  },
+  {
+   "word": "mains",
+   "start": 38.027,
+   "end": 38.22
+  },
+  {
+   "word": "sous",
+   "start": 38.22,
+   "end": 38.381
+  },
+  {
+   "word": "les",
+   "start": 38.381,
+   "end": 38.525
+  },
+  {
+   "word": "épaules,",
+   "start": 38.525,
+   "end": 38.927
+  },
+  {
+   "word": "genoux",
+   "start": 39.312,
+   "end": 39.633
+  },
+  {
+   "word": "sous",
+   "start": 39.633,
+   "end": 39.794
+  },
+  {
+   "word": "les",
+   "start": 39.794,
+   "end": 39.922
+  },
+  {
+   "word": "hanches.",
+   "start": 39.97,
+   "end": 40.163
+  },
+  {
+   "word": "Tu",
+   "start": 40.677,
+   "end": 40.837
+  },
+  {
+   "word": "arrondis",
+   "start": 40.853,
+   "end": 41.175
+  },
+  {
+   "word": "le",
+   "start": 41.175,
+   "end": 41.287
+  },
+  {
+   "word": "dos",
+   "start": 41.287,
+   "end": 41.544
+  },
+  {
+   "word": "en",
+   "start": 41.624,
+   "end": 41.64
+  },
+  {
+   "word": "soufflant,",
+   "start": 41.64,
+   "end": 42.009
+  },
+  {
+   "word": "puis",
+   "start": 42.443,
+   "end": 42.604
+  },
+  {
+   "word": "tu",
+   "start": 42.604,
+   "end": 42.684
+  },
+  {
+   "word": "le",
+   "start": 42.684,
+   "end": 42.764
+  },
+  {
+   "word": "creuses",
+   "start": 42.844,
+   "end": 43.15
+  },
+  {
+   "word": "doucement",
+   "start": 43.166,
+   "end": 43.76
+  },
+  {
+   "word": "en",
+   "start": 43.76,
+   "end": 43.904
+  },
+  {
+   "word": "inspirant.",
+   "start": 43.904,
+   "end": 44.338
+  },
+  {
+   "word": "10",
+   "start": 44.932,
+   "end": 45.076
+  },
+  {
+   "word": "fois,",
+   "start": 45.092,
+   "end": 45.381
+  },
+  {
+   "word": "lentement.",
+   "start": 45.815,
+   "end": 46.184
+  },
+  {
+   "word": "Tu",
+   "start": 46.778,
+   "end": 46.859
+  },
+  {
+   "word": "ne",
+   "start": 46.859,
+   "end": 46.939
+  },
+  {
+   "word": "forces",
+   "start": 46.939,
+   "end": 47.34
+  },
+  {
+   "word": "pas,",
+   "start": 47.34,
+   "end": 47.469
+  },
+  {
+   "word": "tu",
+   "start": 47.902,
+   "end": 48.063
+  },
+  {
+   "word": "bouges",
+   "start": 48.063,
+   "end": 48.336
+  },
+  {
+   "word": "sans",
+   "start": 48.384,
+   "end": 48.625
+  },
+  {
+   "word": "douleur.",
+   "start": 48.625,
+   "end": 48.994
+  },
+  {
+   "word": "2.",
+   "start": 49.668,
+   "end": 49.829
+  },
+  {
+   "word": "Le",
+   "start": 50.391,
+   "end": 50.471
+  },
+  {
+   "word": "pont",
+   "start": 50.632,
+   "end": 50.792
+  },
+  {
+   "word": "fessier.",
+   "start": 50.792,
+   "end": 51.242
+  },
+  {
+   "word": "Allongé",
+   "start": 51.772,
+   "end": 52.156
+  },
+  {
+   "word": "sur",
+   "start": 52.156,
+   "end": 52.317
+  },
+  {
+   "word": "le",
+   "start": 52.317,
+   "end": 52.365
+  },
+  {
+   "word": "dos,",
+   "start": 52.365,
+   "end": 52.621
+  },
+  {
+   "word": "genoux",
+   "start": 53.038,
+   "end": 53.278
+  },
+  {
+   "word": "pliés,",
+   "start": 53.278,
+   "end": 53.647
+  },
+  {
+   "word": "pieds",
+   "start": 53.999,
+   "end": 54.255
+  },
+  {
+   "word": "au",
+   "start": 54.255,
+   "end": 54.32
+  },
+  {
+   "word": "sol.",
+   "start": 54.32,
+   "end": 54.592
+  },
+  {
+   "word": "Tu",
+   "start": 55.121,
+   "end": 55.329
+  },
+  {
+   "word": "pousses",
+   "start": 55.361,
+   "end": 55.602
+  },
+  {
+   "word": "dans",
+   "start": 55.602,
+   "end": 55.714
+  },
+  {
+   "word": "les",
+   "start": 55.714,
+   "end": 55.842
+  },
+  {
+   "word": "talons",
+   "start": 55.842,
+   "end": 56.162
+  },
+  {
+   "word": "et",
+   "start": 56.419,
+   "end": 56.483
+  },
+  {
+   "word": "tu",
+   "start": 56.515,
+   "end": 56.643
+  },
+  {
+   "word": "montes",
+   "start": 56.643,
+   "end": 56.98
+  },
+  {
+   "word": "le",
+   "start": 56.98,
+   "end": 57.044
+  },
+  {
+   "word": "bassin",
+   "start": 57.044,
+   "end": 57.524
+  },
+  {
+   "word": "en",
+   "start": 57.54,
+   "end": 57.605
+  },
+  {
+   "word": "serrant",
+   "start": 57.605,
+   "end": 58.005
+  },
+  {
+   "word": "les",
+   "start": 58.005,
+   "end": 58.085
+  },
+  {
+   "word": "fessiers.",
+   "start": 58.085,
+   "end": 58.454
+  },
+  {
+   "word": "Tu",
+   "start": 58.887,
+   "end": 59.047
+  },
+  {
+   "word": "tiens",
+   "start": 59.047,
+   "end": 59.287
+  },
+  {
+   "word": "2",
+   "start": 59.367,
+   "end": 59.527
+  },
+  {
+   "word": "secondes",
+   "start": 59.527,
+   "end": 59.896
+  },
+  {
+   "word": "en",
+   "start": 59.896,
+   "end": 59.944
+  },
+  {
+   "word": "haut.",
+   "start": 59.944,
+   "end": 59.976
+  },
+  {
+   "word": "3",
+   "start": 60.649,
+   "end": 60.841
+  },
+  {
+   "word": "séries",
+   "start": 60.841,
+   "end": 61.21
+  },
+  {
+   "word": "de",
+   "start": 61.21,
+   "end": 61.29
+  },
+  {
+   "word": "10",
+   "start": 61.37,
+   "end": 61.563
+  },
+  {
+   "word": "répétitions.",
+   "start": 61.563,
+   "end": 62.139
+  },
+  {
+   "word": "Ça",
+   "start": 62.572,
+   "end": 62.732
+  },
+  {
+   "word": "fait",
+   "start": 62.732,
+   "end": 62.973
+  },
+  {
+   "word": "40",
+   "start": 62.973,
+   "end": 63.373
+  },
+  {
+   "word": "répétitions",
+   "start": 63.373,
+   "end": 63.838
+  },
+  {
+   "word": "en",
+   "start": 63.838,
+   "end": 63.886
+  },
+  {
+   "word": "tout.",
+   "start": 64.014,
+   "end": 64.143
+  },
+  {
+   "word": "3.",
+   "start": 64.655,
+   "end": 64.944
+  },
+  {
+   "word": "L'étirement",
+   "start": 65.457,
+   "end": 65.969
+  },
+  {
+   "word": "de",
+   "start": 65.969,
+   "end": 66.049
+  },
+  {
+   "word": "la",
+   "start": 66.049,
+   "end": 66.114
+  },
+  {
+   "word": "hanche.",
+   "start": 66.114,
+   "end": 66.466
+  },
+  {
+   "word": "Un",
+   "start": 67.075,
+   "end": 67.139
+  },
+  {
+   "word": "genou",
+   "start": 67.139,
+   "end": 67.379
+  },
+  {
+   "word": "au",
+   "start": 67.395,
+   "end": 67.428
+  },
+  {
+   "word": "sol,",
+   "start": 67.46,
+   "end": 67.812
+  },
+  {
+   "word": "sur",
+   "start": 68.02,
+   "end": 68.197
+  },
+  {
+   "word": "une",
+   "start": 68.197,
+   "end": 68.341
+  },
+  {
+   "word": "serviette.",
+   "start": 68.341,
+   "end": 68.709
+  },
+  {
+   "word": "L'autre",
+   "start": 69.094,
+   "end": 69.527
+  },
+  {
+   "word": "pied",
+   "start": 69.543,
+   "end": 69.703
+  },
+  {
+   "word": "devant.",
+   "start": 69.703,
+   "end": 69.991
+  },
+  {
+   "word": "Tu",
+   "start": 70.504,
+   "end": 70.68
+  },
+  {
+   "word": "avances",
+   "start": 70.68,
+   "end": 71.065
+  },
+  {
+   "word": "doucement",
+   "start": 71.065,
+   "end": 71.466
+  },
+  {
+   "word": "le",
+   "start": 71.466,
+   "end": 71.546
+  },
+  {
+   "word": "bassin,",
+   "start": 71.546,
+   "end": 71.914
+  },
+  {
+   "word": "le",
+   "start": 72.347,
+   "end": 72.427
+  },
+  {
+   "word": "buste",
+   "start": 72.427,
+   "end": 72.828
+  },
+  {
+   "word": "bien",
+   "start": 72.828,
+   "end": 73.068
+  },
+  {
+   "word": "droit,",
+   "start": 73.068,
+   "end": 73.341
+  },
+  {
+   "word": "et",
+   "start": 73.805,
+   "end": 73.869
+  },
+  {
+   "word": "tu",
+   "start": 73.869,
+   "end": 73.981
+  },
+  {
+   "word": "sens",
+   "start": 74.03,
+   "end": 74.19
+  },
+  {
+   "word": "le",
+   "start": 74.19,
+   "end": 74.27
+  },
+  {
+   "word": "devant",
+   "start": 74.35,
+   "end": 74.671
+  },
+  {
+   "word": "de",
+   "start": 74.671,
+   "end": 74.751
+  },
+  {
+   "word": "la",
+   "start": 74.751,
+   "end": 74.847
+  },
+  {
+   "word": "hanche",
+   "start": 74.847,
+   "end": 75.103
+  },
+  {
+   "word": "s'étirer.",
+   "start": 75.103,
+   "end": 75.6
+  },
+  {
+   "word": "30",
+   "start": 76.193,
+   "end": 76.513
+  },
+  {
+   "word": "secondes",
+   "start": 76.513,
+   "end": 76.914
+  },
+  {
+   "word": "de",
+   "start": 76.914,
+   "end": 77.074
+  },
+  {
+   "word": "chaque",
+   "start": 77.074,
+   "end": 77.315
+  },
+  {
+   "word": "côté.",
+   "start": 77.315,
+   "end": 77.603
+  },
+  {
+   "word": "Maintenant,",
+   "start": 78.196,
+   "end": 78.565
+  },
+  {
+   "word": "la",
+   "start": 78.998,
+   "end": 79.079
+  },
+  {
+   "word": "règle:",
+   "start": 79.079,
+   "end": 79.448
+  },
+  {
+   "word": "jamais",
+   "start": 79.881,
+   "end": 80.346
+  },
+  {
+   "word": "de",
+   "start": 80.346,
+   "end": 80.442
+  },
+  {
+   "word": "douleur",
+   "start": 80.442,
+   "end": 80.715
+  },
+  {
+   "word": "vive.",
+   "start": 80.763,
+   "end": 80.972
+  },
+  {
+   "word": "Une",
+   "start": 81.581,
+   "end": 81.726
+  },
+  {
+   "word": "gêne",
+   "start": 81.726,
+   "end": 81.87
+  },
+  {
+   "word": "qui",
+   "start": 81.967,
+   "end": 82.047
+  },
+  {
+   "word": "se",
+   "start": 82.047,
+   "end": 82.191
+  },
+  {
+   "word": "relâche,",
+   "start": 82.191,
+   "end": 82.496
+  },
+  {
+   "word": "oui.",
+   "start": 82.849,
+   "end": 82.977
+  },
+  {
+   "word": "Une",
+   "start": 83.507,
+   "end": 83.571
+  },
+  {
+   "word": "douleur",
+   "start": 83.571,
+   "end": 83.876
+  },
+  {
+   "word": "qui",
+   "start": 83.892,
+   "end": 84.132
+  },
+  {
+   "word": "pique,",
+   "start": 84.132,
+   "end": 84.405
+  },
+  {
+   "word": "non.",
+   "start": 84.774,
+   "end": 84.903
+  },
+  {
+   "word": "Et",
+   "start": 85.512,
+   "end": 85.528
+  },
+  {
+   "word": "si",
+   "start": 85.528,
+   "end": 85.673
+  },
+  {
+   "word": "la",
+   "start": 85.673,
+   "end": 85.817
+  },
+  {
+   "word": "douleur",
+   "start": 85.817,
+   "end": 86.042
+  },
+  {
+   "word": "descend",
+   "start": 86.138,
+   "end": 86.459
+  },
+  {
+   "word": "dans",
+   "start": 86.459,
+   "end": 86.571
+  },
+  {
+   "word": "la",
+   "start": 86.571,
+   "end": 86.699
+  },
+  {
+   "word": "jambe,",
+   "start": 86.699,
+   "end": 86.988
+  },
+  {
+   "word": "si",
+   "start": 87.341,
+   "end": 87.502
+  },
+  {
+   "word": "ta",
+   "start": 87.502,
+   "end": 87.614
+  },
+  {
+   "word": "jambe",
+   "start": 87.614,
+   "end": 87.839
+  },
+  {
+   "word": "s'engourdit",
+   "start": 87.839,
+   "end": 88.464
+  },
+  {
+   "word": "ou",
+   "start": 88.801,
+   "end": 88.865
+  },
+  {
+   "word": "si",
+   "start": 88.865,
+   "end": 89.042
+  },
+  {
+   "word": "elle",
+   "start": 89.042,
+   "end": 89.122
+  },
+  {
+   "word": "arrive",
+   "start": 89.122,
+   "end": 89.363
+  },
+  {
+   "word": "après",
+   "start": 89.363,
+   "end": 89.603
+  },
+  {
+   "word": "une",
+   "start": 89.603,
+   "end": 89.748
+  },
+  {
+   "word": "chute,",
+   "start": 89.748,
+   "end": 90.101
+  },
+  {
+   "word": "tu",
+   "start": 90.47,
+   "end": 90.678
+  },
+  {
+   "word": "consultes",
+   "start": 90.71,
+   "end": 91.208
+  },
+  {
+   "word": "un",
+   "start": 91.208,
+   "end": 91.224
+  },
+  {
+   "word": "médecin,",
+   "start": 91.224,
+   "end": 91.561
+  },
+  {
+   "word": "sans",
+   "start": 91.994,
+   "end": 92.219
+  },
+  {
+   "word": "attendre.",
+   "start": 92.251,
+   "end": 92.604
+  },
+  {
+   "word": "Franchement,",
+   "start": 93.679,
+   "end": 94.128
+  },
+  {
+   "word": "la",
+   "start": 94.401,
+   "end": 94.513
+  },
+  {
+   "word": "meilleure",
+   "start": 94.513,
+   "end": 94.866
+  },
+  {
+   "word": "solution,",
+   "start": 94.882,
+   "end": 95.331
+  },
+  {
+   "word": "c'est",
+   "start": 95.604,
+   "end": 95.764
+  },
+  {
+   "word": "de",
+   "start": 95.764,
+   "end": 95.796
+  },
+  {
+   "word": "ne",
+   "start": 95.796,
+   "end": 95.925
+  },
+  {
+   "word": "plus",
+   "start": 96.005,
+   "end": 96.213
+  },
+  {
+   "word": "jamais",
+   "start": 96.278,
+   "end": 96.55
+  },
+  {
+   "word": "t'asseoir.",
+   "start": 96.55,
+   "end": 97.016
+  },
+  {
+   "word": "Facile,",
+   "start": 97.529,
+   "end": 97.898
+  },
+  {
+   "word": "non?",
+   "start": 97.93,
+   "end": 98.059
+  },
+  {
+   "word": "Et",
+   "start": 98.668,
+   "end": 98.684
+  },
+  {
+   "word": "le",
+   "start": 98.684,
+   "end": 98.813
+  },
+  {
+   "word": "vrai",
+   "start": 98.813,
+   "end": 99.021
+  },
+  {
+   "word": "secret,",
+   "start": 99.053,
+   "end": 99.422
+  },
+  {
+   "word": "c'est",
+   "start": 99.855,
+   "end": 99.936
+  },
+  {
+   "word": "de",
+   "start": 99.936,
+   "end": 100.176
+  },
+  {
+   "word": "bouger",
+   "start": 100.176,
+   "end": 100.529
+  },
+  {
+   "word": "régulièrement.",
+   "start": 100.529,
+   "end": 101.107
+  },
+  {
+   "word": "Lève-toi",
+   "start": 101.7,
+   "end": 102.182
+  },
+  {
+   "word": "toutes",
+   "start": 102.182,
+   "end": 102.374
+  },
+  {
+   "word": "les",
+   "start": 102.374,
+   "end": 102.503
+  },
+  {
+   "word": "demi-heures",
+   "start": 102.503,
+   "end": 102.92
+  },
+  {
+   "word": "environ,",
+   "start": 102.92,
+   "end": 103.273
+  },
+  {
+   "word": "Marche",
+   "start": 103.546,
+   "end": 103.883
+  },
+  {
+   "word": "une",
+   "start": 103.883,
+   "end": 103.931
+  },
+  {
+   "word": "minute.",
+   "start": 103.963,
+   "end": 104.316
+  },
+  {
+   "word": "Et",
+   "start": 104.846,
+   "end": 104.863
+  },
+  {
+   "word": "je",
+   "start": 104.863,
+   "end": 104.911
+  },
+  {
+   "word": "te",
+   "start": 104.911,
+   "end": 105.071
+  },
+  {
+   "word": "donne",
+   "start": 105.071,
+   "end": 105.184
+  },
+  {
+   "word": "mon",
+   "start": 105.232,
+   "end": 105.393
+  },
+  {
+   "word": "secret",
+   "start": 105.393,
+   "end": 105.794
+  },
+  {
+   "word": "pour",
+   "start": 105.874,
+   "end": 106.115
+  },
+  {
+   "word": "tenir",
+   "start": 106.115,
+   "end": 106.42
+  },
+  {
+   "word": "dans",
+   "start": 106.436,
+   "end": 106.517
+  },
+  {
+   "word": "la",
+   "start": 106.517,
+   "end": 106.613
+  },
+  {
+   "word": "durée.",
+   "start": 106.613,
+   "end": 106.886
+  },
+  {
+   "word": "Personnellement,",
+   "start": 107.4,
+   "end": 108.042
+  },
+  {
+   "word": "j'utilise",
+   "start": 108.364,
+   "end": 108.749
+  },
+  {
+   "word": "l'application",
+   "start": 108.781,
+   "end": 109.295
+  },
+  {
+   "word": "CaliBodi.",
+   "start": 109.456,
+   "end": 110.034
+  },
+  {
+   "word": "Alors,",
+   "start": 110.628,
+   "end": 110.821
+  },
+  {
+   "word": "ton",
+   "start": 111.174,
+   "end": 111.335
+  },
+  {
+   "word": "résultat?",
+   "start": 111.335,
+   "end": 111.704
+  },
+  {
+   "word": "Tu",
+   "start": 112.218,
+   "end": 112.331
+  },
+  {
+   "word": "te",
+   "start": 112.331,
+   "end": 112.459
+  },
+  {
+   "word": "lèves",
+   "start": 112.459,
+   "end": 112.636
+  },
+  {
+   "word": "sans",
+   "start": 112.7,
+   "end": 112.941
+  },
+  {
+   "word": "grimacer",
+   "start": 112.941,
+   "end": 113.439
+  },
+  {
+   "word": "après",
+   "start": 113.439,
+   "end": 113.744
+  },
+  {
+   "word": "10",
+   "start": 113.744,
+   "end": 113.824
+  },
+  {
+   "word": "minutes?",
+   "start": 113.824,
+   "end": 114.113
+  },
+  {
+   "word": "Parfait,",
+   "start": 114.547,
+   "end": 114.916
+  },
+  {
+   "word": "tu",
+   "start": 115.27,
+   "end": 115.43
+  },
+  {
+   "word": "continues.",
+   "start": 115.43,
+   "end": 115.8
+  },
+  {
+   "word": "Tu",
+   "start": 116.233,
+   "end": 116.346
+  },
+  {
+   "word": "as",
+   "start": 116.346,
+   "end": 116.49
+  },
+  {
+   "word": "encore",
+   "start": 116.49,
+   "end": 116.747
+  },
+  {
+   "word": "mal?",
+   "start": 116.747,
+   "end": 116.924
+  },
+  {
+   "word": "Tu",
+   "start": 117.438,
+   "end": 117.598
+  },
+  {
+   "word": "fais",
+   "start": 117.598,
+   "end": 117.679
+  },
+  {
+   "word": "la",
+   "start": 117.679,
+   "end": 117.759
+  },
+  {
+   "word": "séance",
+   "start": 117.759,
+   "end": 118.241
+  },
+  {
+   "word": "tous",
+   "start": 118.241,
+   "end": 118.353
+  },
+  {
+   "word": "les",
+   "start": 118.353,
+   "end": 118.482
+  },
+  {
+   "word": "jours",
+   "start": 118.482,
+   "end": 118.803
+  },
+  {
+   "word": "pendant",
+   "start": 118.803,
+   "end": 119.044
+  },
+  {
+   "word": "une",
+   "start": 119.14,
+   "end": 119.188
+  },
+  {
+   "word": "semaine",
+   "start": 119.285,
+   "end": 119.735
+  },
+  {
+   "word": "et",
+   "start": 120.024,
+   "end": 120.088
+  },
+  {
+   "word": "tu",
+   "start": 120.088,
+   "end": 120.2
+  },
+  {
+   "word": "me",
+   "start": 120.2,
+   "end": 120.329
+  },
+  {
+   "word": "dis",
+   "start": 120.329,
+   "end": 120.489
+  },
+  {
+   "word": "ce",
+   "start": 120.489,
+   "end": 120.65
+  },
+  {
+   "word": "qui",
+   "start": 120.65,
+   "end": 120.811
+  },
+  {
+   "word": "change.",
+   "start": 120.811,
+   "end": 121.1
+  },
+  {
+   "word": "Écris",
+   "start": 121.63,
+   "end": 121.871
+  },
+  {
+   "word": "en",
+   "start": 121.871,
+   "end": 122.015
+  },
+  {
+   "word": "commentaire",
+   "start": 122.015,
+   "end": 122.497
+  },
+  {
+   "word": "ce",
+   "start": 122.497,
+   "end": 122.609
+  },
+  {
+   "word": "qui",
+   "start": 122.609,
+   "end": 122.738
+  },
+  {
+   "word": "te",
+   "start": 122.738,
+   "end": 122.818
+  },
+  {
+   "word": "fait",
+   "start": 122.818,
+   "end": 122.979
+  },
+  {
+   "word": "le",
+   "start": 122.979,
+   "end": 123.139
+  },
+  {
+   "word": "plus",
+   "start": 123.139,
+   "end": 123.38
+  },
+  {
+   "word": "mal:",
+   "start": 123.38,
+   "end": 123.573
+  },
+  {
+   "word": "assis,",
+   "start": 124.039,
+   "end": 124.344
+  },
+  {
+   "word": "penché",
+   "start": 124.745,
+   "end": 125.147
+  },
+  {
+   "word": "ou",
+   "start": 125.564,
+   "end": 125.597
+  },
+  {
+   "word": "au",
+   "start": 125.645,
+   "end": 125.709
+  },
+  {
+   "word": "réveil.",
+   "start": 125.709,
+   "end": 125.998
+  },
+  {
+   "word": "Et",
+   "start": 126.608,
+   "end": 126.673
+  },
+  {
+   "word": "si",
+   "start": 126.673,
+   "end": 126.833
+  },
+  {
+   "word": "tu",
+   "start": 126.833,
+   "end": 126.93
+  },
+  {
+   "word": "as",
+   "start": 126.93,
+   "end": 126.994
+  },
+  {
+   "word": "deviné",
+   "start": 126.994,
+   "end": 127.395
+  },
+  {
+   "word": "ce",
+   "start": 127.428,
+   "end": 127.556
+  },
+  {
+   "word": "que",
+   "start": 127.556,
+   "end": 127.668
+  },
+  {
+   "word": "je",
+   "start": 127.668,
+   "end": 127.733
+  },
+  {
+   "word": "n'ai",
+   "start": 127.733,
+   "end": 127.829
+  },
+  {
+   "word": "pas",
+   "start": 127.877,
+   "end": 128.054
+  },
+  {
+   "word": "expliqué,",
+   "start": 128.054,
+   "end": 128.488
+  },
+  {
+   "word": "tu",
+   "start": 128.921,
+   "end": 129.082
+  },
+  {
+   "word": "sais",
+   "start": 129.082,
+   "end": 129.274
+  },
+  {
+   "word": "où",
+   "start": 129.403,
+   "end": 129.419
+  },
+  {
+   "word": "l'écrire.",
+   "start": 129.419,
+   "end": 129.853
+  },
+  {
+   "word": "Retrouve-nous",
+   "start": 130.286,
+   "end": 130.768
+  },
+  {
+   "word": "sur",
+   "start": 130.881,
+   "end": 131.137
+  },
+  {
+   "word": "calibody.com.",
+   "start": 131.137,
+   "end": 132.262
+  }
+ ],
+ "text": "Tu as mal au bas du dos? Ce n'est probablement pas ton dos qui est le problème. Et d'ici 2 minutes, tu sauras ce qui le fait vraiment souffrir. Tu passes des heures assis, tu te lèves et là, aïe! Tu marches comme le célèbre sonneur de cloche de Notre-Dame. Ça te dit quelque chose? Voilà ce qui se passe. Quand tu restes assis, tes hanches se raidissent et tes fessiers s'endorment. Et ton dos compense. Il fait le travail à leur place. Le bas du dos souffre, mais ce sont les hanches et les fessiers qu'il faut réveiller. Il te faut 3 choses: le sol, 10 minutes et une cuillère. 1. Le chavache. À 4 pattes, mains sous les épaules, genoux sous les hanches. Tu arrondis le dos en soufflant, puis tu le creuses doucement en inspirant. 10 fois, lentement. Tu ne forces pas, tu bouges sans douleur. 2. Le pont fessier. Allongé sur le dos, genoux pliés, pieds au sol. Tu pousses dans les talons et tu montes le bassin en serrant les fessiers. Tu tiens 2 secondes en haut. 3 séries de 10 répétitions. Ça fait 40 répétitions en tout. 3. L'étirement de la hanche. Un genou au sol, sur une serviette. L'autre pied devant. Tu avances doucement le bassin, le buste bien droit, et tu sens le devant de la hanche s'étirer. 30 secondes de chaque côté. Maintenant, la règle: jamais de douleur vive. Une gêne qui se relâche, oui. Une douleur qui pique, non. Et si la douleur descend dans la jambe, si ta jambe s'engourdit ou si elle arrive après une chute, tu consultes un médecin, sans attendre. Franchement, la meilleure solution, c'est de ne plus jamais t'asseoir. Facile, non? Et le vrai secret, c'est de bouger régulièrement. Lève-toi toutes les demi-heures environ, Marche une minute. Et je te donne mon secret pour tenir dans la durée. Personnellement, j'utilise l'application CaliBodi. Alors, ton résultat? Tu te lèves sans grimacer après 10 minutes? Parfait, tu continues. Tu as encore mal? Tu fais la séance tous les jours pendant une semaine et tu me dis ce qui change. Écris en commentaire ce qui te fait le plus mal: assis, penché ou au réveil. Et si tu as deviné ce que je n'ai pas expliqué, tu sais où l'écrire. Retrouve-nous sur calibody.com."
+}
