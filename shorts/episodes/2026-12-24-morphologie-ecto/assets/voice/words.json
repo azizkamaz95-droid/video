@@ -1,0 +1,1379 @@
+{
+ "duration": 78.289,
+ "words": [
+  {
+   "i": 0,
+   "word": "Si",
+   "start": 0.096,
+   "end": 0.256
+  },
+  {
+   "i": 1,
+   "word": "tu",
+   "start": 0.256,
+   "end": 0.417
+  },
+  {
+   "i": 2,
+   "word": "peux",
+   "start": 0.417,
+   "end": 0.545
+  },
+  {
+   "i": 3,
+   "word": "avaler",
+   "start": 0.593,
+   "end": 1.01
+  },
+  {
+   "i": 4,
+   "word": "un",
+   "start": 1.058,
+   "end": 1.155
+  },
+  {
+   "i": 5,
+   "word": "énorme",
+   "start": 1.155,
+   "end": 1.523
+  },
+  {
+   "i": 6,
+   "word": "plat",
+   "start": 1.7,
+   "end": 1.941
+  },
+  {
+   "i": 7,
+   "word": "sans",
+   "start": 1.941,
+   "end": 2.181
+  },
+  {
+   "i": 8,
+   "word": "prendre",
+   "start": 2.181,
+   "end": 2.598
+  },
+  {
+   "i": 9,
+   "word": "un",
+   "start": 2.598,
+   "end": 2.662
+  },
+  {
+   "i": 10,
+   "word": "seul",
+   "start": 2.662,
+   "end": 2.887
+  },
+  {
+   "i": 11,
+   "word": "kilo,",
+   "start": 2.903,
+   "end": 3.192
+  },
+  {
+   "i": 12,
+   "word": "tu",
+   "start": 3.625,
+   "end": 3.801
+  },
+  {
+   "i": 13,
+   "word": "es",
+   "start": 3.801,
+   "end": 3.866
+  },
+  {
+   "i": 14,
+   "word": "certainement",
+   "start": 3.866,
+   "end": 4.587
+  },
+  {
+   "i": 15,
+   "word": "un",
+   "start": 4.62,
+   "end": 4.764
+  },
+  {
+   "i": 16,
+   "word": "ectomorphe.",
+   "start": 4.764,
+   "end": 5.358
+  },
+  {
+   "i": 17,
+   "word": "Il",
+   "start": 5.967,
+   "end": 6.015
+  },
+  {
+   "i": 18,
+   "word": "existe",
+   "start": 6.047,
+   "end": 6.513
+  },
+  {
+   "i": 19,
+   "word": "trois",
+   "start": 6.513,
+   "end": 6.849
+  },
+  {
+   "i": 20,
+   "word": "autres",
+   "start": 6.849,
+   "end": 7.058
+  },
+  {
+   "i": 21,
+   "word": "types",
+   "start": 7.154,
+   "end": 7.395
+  },
+  {
+   "i": 22,
+   "word": "de",
+   "start": 7.395,
+   "end": 7.427
+  },
+  {
+   "i": 23,
+   "word": "morphologie:",
+   "start": 7.427,
+   "end": 8.085
+  },
+  {
+   "i": 24,
+   "word": "le",
+   "start": 8.598,
+   "end": 8.758
+  },
+  {
+   "i": 25,
+   "word": "mésomorphe,",
+   "start": 8.758,
+   "end": 9.448
+  },
+  {
+   "i": 26,
+   "word": "l'endomorphe",
+   "start": 9.673,
+   "end": 10.539
+  },
+  {
+   "i": 27,
+   "word": "et",
+   "start": 10.78,
+   "end": 10.844
+  },
+  {
+   "i": 28,
+   "word": "le",
+   "start": 10.844,
+   "end": 10.924
+  },
+  {
+   "i": 29,
+   "word": "type",
+   "start": 10.924,
+   "end": 11.245
+  },
+  {
+   "i": 30,
+   "word": "mixte.",
+   "start": 11.245,
+   "end": 11.614
+  },
+  {
+   "i": 31,
+   "word": "Mais",
+   "start": 12.127,
+   "end": 12.239
+  },
+  {
+   "i": 32,
+   "word": "aujourd'hui,",
+   "start": 12.304,
+   "end": 12.657
+  },
+  {
+   "i": 33,
+   "word": "on",
+   "start": 12.945,
+   "end": 13.009
+  },
+  {
+   "i": 34,
+   "word": "commence",
+   "start": 13.009,
+   "end": 13.33
+  },
+  {
+   "i": 35,
+   "word": "par",
+   "start": 13.33,
+   "end": 13.475
+  },
+  {
+   "i": 36,
+   "word": "le",
+   "start": 13.507,
+   "end": 13.651
+  },
+  {
+   "i": 37,
+   "word": "tien:",
+   "start": 13.651,
+   "end": 13.78
+  },
+  {
+   "i": 38,
+   "word": "l'ectomorphe.",
+   "start": 13.796,
+   "end": 14.983
+  },
+  {
+   "i": 39,
+   "word": "Si",
+   "start": 15.576,
+   "end": 15.656
+  },
+  {
+   "i": 40,
+   "word": "tu",
+   "start": 15.688,
+   "end": 15.817
+  },
+  {
+   "i": 41,
+   "word": "peux",
+   "start": 15.817,
+   "end": 15.977
+  },
+  {
+   "i": 42,
+   "word": "engloutir",
+   "start": 15.993,
+   "end": 16.475
+  },
+  {
+   "i": 43,
+   "word": "une",
+   "start": 16.475,
+   "end": 16.619
+  },
+  {
+   "i": 44,
+   "word": "montagne",
+   "start": 16.619,
+   "end": 17.052
+  },
+  {
+   "i": 45,
+   "word": "de",
+   "start": 17.1,
+   "end": 17.341
+  },
+  {
+   "i": 46,
+   "word": "pâtes",
+   "start": 17.341,
+   "end": 17.581
+  },
+  {
+   "i": 47,
+   "word": "sans",
+   "start": 17.581,
+   "end": 17.822
+  },
+  {
+   "i": 48,
+   "word": "que",
+   "start": 17.886,
+   "end": 17.982
+  },
+  {
+   "i": 49,
+   "word": "la",
+   "start": 17.982,
+   "end": 18.095
+  },
+  {
+   "i": 50,
+   "word": "balance",
+   "start": 18.095,
+   "end": 18.464
+  },
+  {
+   "i": 51,
+   "word": "bouge,",
+   "start": 18.464,
+   "end": 18.833
+  },
+  {
+   "i": 52,
+   "word": "ton",
+   "start": 19.186,
+   "end": 19.426
+  },
+  {
+   "i": 53,
+   "word": "corps",
+   "start": 19.426,
+   "end": 19.571
+  },
+  {
+   "i": 54,
+   "word": "fonctionne",
+   "start": 19.667,
+   "end": 20.052
+  },
+  {
+   "i": 55,
+   "word": "comme",
+   "start": 20.148,
+   "end": 20.309
+  },
+  {
+   "i": 56,
+   "word": "un",
+   "start": 20.405,
+   "end": 20.421
+  },
+  {
+   "i": 57,
+   "word": "moteur",
+   "start": 20.421,
+   "end": 20.95
+  },
+  {
+   "i": 58,
+   "word": "qui",
+   "start": 20.95,
+   "end": 21.063
+  },
+  {
+   "i": 59,
+   "word": "ne",
+   "start": 21.063,
+   "end": 21.175
+  },
+  {
+   "i": 60,
+   "word": "s'éteint",
+   "start": 21.175,
+   "end": 21.672
+  },
+  {
+   "i": 61,
+   "word": "jamais.",
+   "start": 21.672,
+   "end": 22.041
+  },
+  {
+   "i": 62,
+   "word": "Tu",
+   "start": 22.635,
+   "end": 22.715
+  },
+  {
+   "i": 63,
+   "word": "fais",
+   "start": 22.715,
+   "end": 22.875
+  },
+  {
+   "i": 64,
+   "word": "partie",
+   "start": 22.875,
+   "end": 23.116
+  },
+  {
+   "i": 65,
+   "word": "du",
+   "start": 23.116,
+   "end": 23.276
+  },
+  {
+   "i": 66,
+   "word": "groupe",
+   "start": 23.276,
+   "end": 23.517
+  },
+  {
+   "i": 67,
+   "word": "des",
+   "start": 23.517,
+   "end": 23.774
+  },
+  {
+   "i": 68,
+   "word": "ectomorphes,",
+   "start": 23.774,
+   "end": 24.367
+  },
+  {
+   "i": 69,
+   "word": "des",
+   "start": 24.8,
+   "end": 25.009
+  },
+  {
+   "i": 70,
+   "word": "os",
+   "start": 25.057,
+   "end": 25.089
+  },
+  {
+   "i": 71,
+   "word": "fins,",
+   "start": 25.121,
+   "end": 25.41
+  },
+  {
+   "i": 72,
+   "word": "de",
+   "start": 25.763,
+   "end": 26.003
+  },
+  {
+   "i": 73,
+   "word": "longs",
+   "start": 26.003,
+   "end": 26.084
+  },
+  {
+   "i": 74,
+   "word": "membres,",
+   "start": 26.164,
+   "end": 26.581
+  },
+  {
+   "i": 75,
+   "word": "et",
+   "start": 26.902,
+   "end": 26.982
+  },
+  {
+   "i": 76,
+   "word": "un",
+   "start": 26.982,
+   "end": 26.998
+  },
+  {
+   "i": 77,
+   "word": "métabolisme",
+   "start": 26.998,
+   "end": 27.705
+  },
+  {
+   "i": 78,
+   "word": "particulièrement",
+   "start": 27.849,
+   "end": 28.572
+  },
+  {
+   "i": 79,
+   "word": "rapide.",
+   "start": 28.572,
+   "end": 29.022
+  },
+  {
+   "i": 80,
+   "word": "Même",
+   "start": 29.536,
+   "end": 29.712
+  },
+  {
+   "i": 81,
+   "word": "assis,",
+   "start": 29.712,
+   "end": 29.985
+  },
+  {
+   "i": 82,
+   "word": "tu",
+   "start": 30.339,
+   "end": 30.58
+  },
+  {
+   "i": 83,
+   "word": "bouges",
+   "start": 30.58,
+   "end": 30.853
+  },
+  {
+   "i": 84,
+   "word": "sans",
+   "start": 30.901,
+   "end": 31.142
+  },
+  {
+   "i": 85,
+   "word": "t'en",
+   "start": 31.142,
+   "end": 31.254
+  },
+  {
+   "i": 86,
+   "word": "rendre",
+   "start": 31.254,
+   "end": 31.607
+  },
+  {
+   "i": 87,
+   "word": "compte,",
+   "start": 31.624,
+   "end": 31.977
+  },
+  {
+   "i": 88,
+   "word": "et",
+   "start": 32.282,
+   "end": 32.346
+  },
+  {
+   "i": 89,
+   "word": "tu",
+   "start": 32.346,
+   "end": 32.507
+  },
+  {
+   "i": 90,
+   "word": "brûles",
+   "start": 32.507,
+   "end": 32.732
+  },
+  {
+   "i": 91,
+   "word": "de",
+   "start": 32.828,
+   "end": 32.892
+  },
+  {
+   "i": 92,
+   "word": "l'énergie",
+   "start": 32.892,
+   "end": 33.39
+  },
+  {
+   "i": 93,
+   "word": "toute",
+   "start": 33.47,
+   "end": 33.727
+  },
+  {
+   "i": 94,
+   "word": "la",
+   "start": 33.727,
+   "end": 33.872
+  },
+  {
+   "i": 95,
+   "word": "journée.",
+   "start": 33.872,
+   "end": 34.161
+  },
+  {
+   "i": 96,
+   "word": "La",
+   "start": 34.675,
+   "end": 34.787
+  },
+  {
+   "i": 97,
+   "word": "raison?",
+   "start": 34.787,
+   "end": 35.044
+  },
+  {
+   "i": 98,
+   "word": "Quand",
+   "start": 35.638,
+   "end": 35.751
+  },
+  {
+   "i": 99,
+   "word": "tu",
+   "start": 35.751,
+   "end": 35.879
+  },
+  {
+   "i": 100,
+   "word": "manges",
+   "start": 35.879,
+   "end": 36.072
+  },
+  {
+   "i": 101,
+   "word": "plus,",
+   "start": 36.12,
+   "end": 36.474
+  },
+  {
+   "i": 102,
+   "word": "ton",
+   "start": 36.763,
+   "end": 36.923
+  },
+  {
+   "i": 103,
+   "word": "corps",
+   "start": 36.923,
+   "end": 37.116
+  },
+  {
+   "i": 104,
+   "word": "dépense",
+   "start": 37.164,
+   "end": 37.582
+  },
+  {
+   "i": 105,
+   "word": "une",
+   "start": 37.582,
+   "end": 37.726
+  },
+  {
+   "i": 106,
+   "word": "partie",
+   "start": 37.726,
+   "end": 38.047
+  },
+  {
+   "i": 107,
+   "word": "du",
+   "start": 38.047,
+   "end": 38.128
+  },
+  {
+   "i": 108,
+   "word": "surplus",
+   "start": 38.128,
+   "end": 38.545
+  },
+  {
+   "i": 109,
+   "word": "en",
+   "start": 38.545,
+   "end": 38.69
+  },
+  {
+   "i": 110,
+   "word": "chaleur",
+   "start": 38.69,
+   "end": 39.075
+  },
+  {
+   "i": 111,
+   "word": "et",
+   "start": 39.268,
+   "end": 39.429
+  },
+  {
+   "i": 112,
+   "word": "en",
+   "start": 39.429,
+   "end": 39.493
+  },
+  {
+   "i": 113,
+   "word": "petits",
+   "start": 39.493,
+   "end": 39.814
+  },
+  {
+   "i": 114,
+   "word": "mouvements",
+   "start": 39.814,
+   "end": 40.216
+  },
+  {
+   "i": 115,
+   "word": "que",
+   "start": 40.216,
+   "end": 40.376
+  },
+  {
+   "i": 116,
+   "word": "tu",
+   "start": 40.376,
+   "end": 40.456
+  },
+  {
+   "i": 117,
+   "word": "ne",
+   "start": 40.456,
+   "end": 40.537
+  },
+  {
+   "i": 118,
+   "word": "contrôles",
+   "start": 40.537,
+   "end": 41.019
+  },
+  {
+   "i": 119,
+   "word": "pas.",
+   "start": 41.019,
+   "end": 41.147
+  },
+  {
+   "i": 120,
+   "word": "Cependant,",
+   "start": 41.661,
+   "end": 42.111
+  },
+  {
+   "i": 121,
+   "word": "dans",
+   "start": 42.464,
+   "end": 42.625
+  },
+  {
+   "i": 122,
+   "word": "un",
+   "start": 42.721,
+   "end": 42.737
+  },
+  {
+   "i": 123,
+   "word": "monde",
+   "start": 42.737,
+   "end": 43.042
+  },
+  {
+   "i": 124,
+   "word": "où",
+   "start": 43.042,
+   "end": 43.122
+  },
+  {
+   "i": 125,
+   "word": "le",
+   "start": 43.122,
+   "end": 43.219
+  },
+  {
+   "i": 126,
+   "word": "muscle",
+   "start": 43.219,
+   "end": 43.717
+  },
+  {
+   "i": 127,
+   "word": "fait",
+   "start": 43.749,
+   "end": 43.909
+  },
+  {
+   "i": 128,
+   "word": "la",
+   "start": 43.909,
+   "end": 43.958
+  },
+  {
+   "i": 129,
+   "word": "norme,",
+   "start": 44.022,
+   "end": 44.359
+  },
+  {
+   "i": 130,
+   "word": "tu",
+   "start": 44.793,
+   "end": 44.873
+  },
+  {
+   "i": 131,
+   "word": "peux",
+   "start": 44.873,
+   "end": 45.034
+  },
+  {
+   "i": 132,
+   "word": "te",
+   "start": 45.034,
+   "end": 45.114
+  },
+  {
+   "i": 133,
+   "word": "sentir",
+   "start": 45.114,
+   "end": 45.58
+  },
+  {
+   "i": 134,
+   "word": "invisible",
+   "start": 45.692,
+   "end": 46.27
+  },
+  {
+   "i": 135,
+   "word": "devant",
+   "start": 46.399,
+   "end": 46.64
+  },
+  {
+   "i": 136,
+   "word": "le",
+   "start": 46.64,
+   "end": 46.672
+  },
+  {
+   "i": 137,
+   "word": "miroir.",
+   "start": 46.672,
+   "end": 47.009
+  },
+  {
+   "i": 138,
+   "word": "Sur",
+   "start": 47.764,
+   "end": 47.924
+  },
+  {
+   "i": 139,
+   "word": "le",
+   "start": 47.924,
+   "end": 48.005
+  },
+  {
+   "i": 140,
+   "word": "plan",
+   "start": 48.005,
+   "end": 48.197
+  },
+  {
+   "i": 141,
+   "word": "psychologique,",
+   "start": 48.197,
+   "end": 48.92
+  },
+  {
+   "i": 142,
+   "word": "tu",
+   "start": 49.048,
+   "end": 49.177
+  },
+  {
+   "i": 143,
+   "word": "es",
+   "start": 49.225,
+   "end": 49.289
+  },
+  {
+   "i": 144,
+   "word": "souvent",
+   "start": 49.289,
+   "end": 49.691
+  },
+  {
+   "i": 145,
+   "word": "vif,",
+   "start": 49.771,
+   "end": 50.044
+  },
+  {
+   "i": 146,
+   "word": "curieux,",
+   "start": 50.333,
+   "end": 50.703
+  },
+  {
+   "i": 147,
+   "word": "et",
+   "start": 51.152,
+   "end": 51.217
+  },
+  {
+   "i": 148,
+   "word": "ton",
+   "start": 51.217,
+   "end": 51.393
+  },
+  {
+   "i": 149,
+   "word": "esprit",
+   "start": 51.393,
+   "end": 51.698
+  },
+  {
+   "i": 150,
+   "word": "tourne",
+   "start": 51.698,
+   "end": 52.068
+  },
+  {
+   "i": 151,
+   "word": "aussi",
+   "start": 52.116,
+   "end": 52.501
+  },
+  {
+   "i": 152,
+   "word": "vite",
+   "start": 52.501,
+   "end": 52.742
+  },
+  {
+   "i": 153,
+   "word": "que",
+   "start": 52.742,
+   "end": 52.823
+  },
+  {
+   "i": 154,
+   "word": "ton",
+   "start": 52.855,
+   "end": 53.063
+  },
+  {
+   "i": 155,
+   "word": "corps.",
+   "start": 53.063,
+   "end": 53.353
+  },
+  {
+   "i": 156,
+   "word": "Mais",
+   "start": 53.867,
+   "end": 54.044
+  },
+  {
+   "i": 157,
+   "word": "il",
+   "start": 54.044,
+   "end": 54.076
+  },
+  {
+   "i": 158,
+   "word": "y",
+   "start": 54.076,
+   "end": 54.204
+  },
+  {
+   "i": 159,
+   "word": "a",
+   "start": 54.204,
+   "end": 54.285
+  },
+  {
+   "i": 160,
+   "word": "un",
+   "start": 54.285,
+   "end": 54.349
+  },
+  {
+   "i": 161,
+   "word": "piège:",
+   "start": 54.429,
+   "end": 54.799
+  },
+  {
+   "i": 162,
+   "word": "croire",
+   "start": 55.314,
+   "end": 55.7
+  },
+  {
+   "i": 163,
+   "word": "que",
+   "start": 55.716,
+   "end": 55.796
+  },
+  {
+   "i": 164,
+   "word": "tu",
+   "start": 55.796,
+   "end": 55.909
+  },
+  {
+   "i": 165,
+   "word": "manges",
+   "start": 55.909,
+   "end": 56.214
+  },
+  {
+   "i": 166,
+   "word": "énormément",
+   "start": 56.375,
+   "end": 57.082
+  },
+  {
+   "i": 167,
+   "word": "alors",
+   "start": 57.5,
+   "end": 57.645
+  },
+  {
+   "i": 168,
+   "word": "que",
+   "start": 57.645,
+   "end": 57.806
+  },
+  {
+   "i": 169,
+   "word": "tu",
+   "start": 57.806,
+   "end": 57.967
+  },
+  {
+   "i": 170,
+   "word": "sautes",
+   "start": 57.967,
+   "end": 58.272
+  },
+  {
+   "i": 171,
+   "word": "des",
+   "start": 58.288,
+   "end": 58.449
+  },
+  {
+   "i": 172,
+   "word": "repas",
+   "start": 58.449,
+   "end": 58.77
+  },
+  {
+   "i": 173,
+   "word": "sans",
+   "start": 58.77,
+   "end": 59.028
+  },
+  {
+   "i": 174,
+   "word": "le",
+   "start": 59.028,
+   "end": 59.124
+  },
+  {
+   "i": 175,
+   "word": "remarquer.",
+   "start": 59.124,
+   "end": 59.622
+  },
+  {
+   "i": 176,
+   "word": "Pour",
+   "start": 60.137,
+   "end": 60.298
+  },
+  {
+   "i": 177,
+   "word": "prendre",
+   "start": 60.298,
+   "end": 60.684
+  },
+  {
+   "i": 178,
+   "word": "du",
+   "start": 60.7,
+   "end": 60.78
+  },
+  {
+   "i": 179,
+   "word": "muscle,",
+   "start": 60.78,
+   "end": 61.23
+  },
+  {
+   "i": 180,
+   "word": "soulève",
+   "start": 61.584,
+   "end": 61.922
+  },
+  {
+   "i": 181,
+   "word": "lourd",
+   "start": 61.922,
+   "end": 62.163
+  },
+  {
+   "i": 182,
+   "word": "trois",
+   "start": 62.227,
+   "end": 62.549
+  },
+  {
+   "i": 183,
+   "word": "fois",
+   "start": 62.549,
+   "end": 62.677
+  },
+  {
+   "i": 184,
+   "word": "par",
+   "start": 62.709,
+   "end": 62.951
+  },
+  {
+   "i": 185,
+   "word": "semaine,",
+   "start": 62.951,
+   "end": 63.224
+  },
+  {
+   "i": 186,
+   "word": "ajoute",
+   "start": 63.77,
+   "end": 64.092
+  },
+  {
+   "i": 187,
+   "word": "un",
+   "start": 64.092,
+   "end": 64.237
+  },
+  {
+   "i": 188,
+   "word": "vrai",
+   "start": 64.237,
+   "end": 64.478
+  },
+  {
+   "i": 189,
+   "word": "repas",
+   "start": 64.478,
+   "end": 64.799
+  },
+  {
+   "i": 190,
+   "word": "chaque",
+   "start": 64.799,
+   "end": 65.121
+  },
+  {
+   "i": 191,
+   "word": "jour",
+   "start": 65.121,
+   "end": 65.41
+  },
+  {
+   "i": 192,
+   "word": "et",
+   "start": 65.78,
+   "end": 65.844
+  },
+  {
+   "i": 193,
+   "word": "dors",
+   "start": 65.909,
+   "end": 66.07
+  },
+  {
+   "i": 194,
+   "word": "au",
+   "start": 66.343,
+   "end": 66.407
+  },
+  {
+   "i": 195,
+   "word": "moins",
+   "start": 66.407,
+   "end": 66.729
+  },
+  {
+   "i": 196,
+   "word": "8",
+   "start": 66.809,
+   "end": 67.066
+  },
+  {
+   "i": 197,
+   "word": "heures.",
+   "start": 67.066,
+   "end": 67.34
+  },
+  {
+   "i": 198,
+   "word": "Ton",
+   "start": 67.774,
+   "end": 68.015
+  },
+  {
+   "i": 199,
+   "word": "corps",
+   "start": 68.015,
+   "end": 68.32
+  },
+  {
+   "i": 200,
+   "word": "peut",
+   "start": 68.337,
+   "end": 68.497
+  },
+  {
+   "i": 201,
+   "word": "construire,",
+   "start": 68.578,
+   "end": 69.108
+  },
+  {
+   "i": 202,
+   "word": "il",
+   "start": 69.558,
+   "end": 69.623
+  },
+  {
+   "i": 203,
+   "word": "lui",
+   "start": 69.623,
+   "end": 69.751
+  },
+  {
+   "i": 204,
+   "word": "faut",
+   "start": 69.783,
+   "end": 70.025
+  },
+  {
+   "i": 205,
+   "word": "juste",
+   "start": 70.025,
+   "end": 70.427
+  },
+  {
+   "i": 206,
+   "word": "les",
+   "start": 70.427,
+   "end": 70.507
+  },
+  {
+   "i": 207,
+   "word": "matériaux.",
+   "start": 70.507,
+   "end": 70.957
+  },
+  {
+   "i": 208,
+   "word": "La",
+   "start": 71.552,
+   "end": 71.632
+  },
+  {
+   "i": 209,
+   "word": "prochaine",
+   "start": 71.632,
+   "end": 71.954
+  },
+  {
+   "i": 210,
+   "word": "fois,",
+   "start": 71.954,
+   "end": 72.308
+  },
+  {
+   "i": 211,
+   "word": "on",
+   "start": 72.452,
+   "end": 72.597
+  },
+  {
+   "i": 212,
+   "word": "passe",
+   "start": 72.597,
+   "end": 72.854
+  },
+  {
+   "i": 213,
+   "word": "au",
+   "start": 72.854,
+   "end": 72.951
+  },
+  {
+   "i": 214,
+   "word": "mésomorphe,",
+   "start": 72.951,
+   "end": 73.674
+  },
+  {
+   "i": 215,
+   "word": "celui",
+   "start": 73.964,
+   "end": 74.205
+  },
+  {
+   "i": 216,
+   "word": "qui",
+   "start": 74.205,
+   "end": 74.366
+  },
+  {
+   "i": 217,
+   "word": "prend",
+   "start": 74.366,
+   "end": 74.526
+  },
+  {
+   "i": 218,
+   "word": "du",
+   "start": 74.526,
+   "end": 74.639
+  },
+  {
+   "i": 219,
+   "word": "muscle",
+   "start": 74.639,
+   "end": 75.089
+  },
+  {
+   "i": 220,
+   "word": "presque",
+   "start": 75.089,
+   "end": 75.571
+  },
+  {
+   "i": 221,
+   "word": "sans",
+   "start": 75.571,
+   "end": 75.829
+  },
+  {
+   "i": 222,
+   "word": "effort.",
+   "start": 75.829,
+   "end": 76.102
+  },
+  {
+   "i": 223,
+   "word": "Abonne-toi",
+   "start": 76.713,
+   "end": 77.26
+  },
+  {
+   "i": 224,
+   "word": "pour",
+   "start": 77.26,
+   "end": 77.388
+  },
+  {
+   "i": 225,
+   "word": "ne",
+   "start": 77.388,
+   "end": 77.581
+  },
+  {
+   "i": 226,
+   "word": "pas",
+   "start": 77.581,
+   "end": 77.694
+  },
+  {
+   "i": 227,
+   "word": "le",
+   "start": 77.694,
+   "end": 77.742
+  },
+  {
+   "i": 228,
+   "word": "rater!",
+   "start": 77.742,
+   "end": 78.031
+  }
+ ]
+}
