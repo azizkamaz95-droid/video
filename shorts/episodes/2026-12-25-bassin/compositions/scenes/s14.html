@@ -31,28 +31,27 @@
 .wipe { position: absolute; inset: 0; z-index: 30; background: linear-gradient(100deg, #F9AD01 0%, #ED7417 100%); transform: translateX(-105%); }
 .lbl { position: absolute; font-family: "Montserrat", sans-serif; font-weight: 800; color: #fff; text-transform: uppercase; opacity: 0; text-align: center; }
 svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
-#s14-i1 { top: 330px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
-#s14-i2 { top: 330px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
+#s14-t3 { top: 130px; font-size: 140px; color: #fff;  }
 #s14-c4 { top: 1260px; }
 #s14-c5 { top: 1260px; }
       </style>
-      <div id="root" data-composition-id="s14" data-width="1080" data-height="1920" data-duration="4.6">
-        <div class="shot" id="s14"><div class="inner"><img class="pose" id="s14-i1" src="assets/pose/v13-b-tenue.png" alt="" /><img class="pose" id="s14-i2" src="assets/pose/v13-b-miroir.png" alt="" /><div id="s14-r3" style="position:absolute;left:790px;top:170px;width:230px;height:230px;opacity:0"><svg viewBox="0 0 100 100" width="230" height="230"><circle cx="50" cy="50" r="44" fill="none" stroke="rgba(255,255,255,.22)" stroke-width="8"/><circle id="s14-r3c" cx="50" cy="50" r="44" fill="none" stroke="#F9AD01" stroke-width="8" stroke-linecap="round" stroke-dasharray="276.5" stroke-dashoffset="0" transform="rotate(-90 50 50)"/></svg><div id="s14-r3n" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:Montserrat,sans-serif;font-weight:900;font-size:82px;color:#fff">30</div></div><div class="rowc" id="s14-c4"><span class="chip y" style="font-size:50px">30 secondes, puis l'autre côté</span></div><div class="rowc" id="s14-c5"><span class="chip b" style="font-size:42px">2 passages par côté · chaque jour</span></div></div></div>
+      <div id="root" data-composition-id="s14" data-width="1080" data-height="1920" data-duration="9.3">
+        <div class="shot" id="s14"><div class="inner"><div id="s14-g2" style="position:absolute;left:0;top:560px;width:2400px;z-index:1;white-space:nowrap;font-family:Montserrat,sans-serif;font-weight:900;font-size:265px;line-height:1;letter-spacing:-.03em;text-transform:uppercase;opacity:0;color:#F9AD01;">LA FESSE</div><img id="s14-b1" src="assets/pose/v13-b-secret-cut.png" alt="" style="position:absolute;z-index:3;left:40px;top:300px;width:1000px;height:1000px;object-fit:contain;opacity:0;transform-origin:50% 50%" /><div class="t" id="s14-t3">LE SECRET</div><div class="rowc" id="s14-c4"><span class="chip y" style="font-size:50px">serre fort la fesse</span></div><div class="rowc" id="s14-c5"><span class="chip b" style="font-size:40px">rentre le bassin, nombril vers menton</span></div></div></div>
       </div>
       <script>
         (function () {
           const build = () => {
             const tl = gsap.timeline({ paused: true });
-            const at=(t)=>+Math.max(0,t-75.8).toFixed(3);
+            const at=(t)=>+Math.max(0,t-60.4).toFixed(3);
             tl.fromTo("#s14",{opacity:0},{opacity:1,duration:.18,ease:"none"},0);
-            tl.fromTo("#s14",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},4.46);
-            tl.to("#s14-c4",{opacity:0,duration:.15,ease:"none",immediateRender:false},2.55);
-            tl.to("#s14-c5",{opacity:0,duration:.15,ease:"none",immediateRender:false},4.5);
-            tl.fromTo("#s14-i1",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(75.9));tl.fromTo("#s14-i1",{scale:1.0},{scale:1.14,duration:2.3,ease:"none",immediateRender:false},at(75.9));tl.to("#s14-i1",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(78.14));
-            tl.fromTo("#s14-i2",{opacity:0,scale:1.14},{opacity:1,duration:.08,ease:"none"},at(78.2));tl.fromTo("#s14-i2",{scale:1.14},{scale:1.0,duration:2.1,ease:"none",immediateRender:false},at(78.2));tl.to("#s14-i2",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(80.24));
-            const qs14_r3={v:0};tl.fromTo("#s14-r3",{opacity:0,scale:.6},{opacity:1,scale:1,duration:.25,ease:"back.out(2)"},at(76.0));tl.to("#s14-r3c",{strokeDashoffset:276.5,duration:2.1,ease:"none"},at(76.0));tl.to(qs14_r3,{v:1,duration:2.1,ease:"none",onUpdate:()=>{document.getElementById("s14-r3n").textContent=Math.max(0,Math.ceil(30*(1-qs14_r3.v)));}},at(76.0));tl.to("#s14-r3",{opacity:0,duration:.15,ease:"none",immediateRender:false},at(78.1));
-            tl.fromTo("#s14-c4",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(76.2));
-            tl.fromTo("#s14-c5",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(78.4));
+            tl.fromTo("#s14",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},9.16);
+            tl.to("#s14-c4",{opacity:0,duration:.15,ease:"none",immediateRender:false},4.8);
+            tl.to("#s14-c5",{opacity:0,duration:.15,ease:"none",immediateRender:false},8.2);
+            tl.fromTo("#s14-g2",{opacity:0,x:260,scale:1.2},{opacity:.95,x:0,scale:1,duration:0.5,ease:"power3.out"},at(60.6));tl.to("#s14-g2",{x:-330,duration:9.0,ease:"none"},at(60.9));tl.to("#s14-g2",{opacity:0,duration:.18,ease:"none",immediateRender:false},at(69.42));tl.fromTo("#s14-b1",{opacity:0,scale:1.0},{opacity:1,duration:.1,ease:"none"},at(60.6));tl.fromTo("#s14-b1",{scale:1.0},{scale:1.1,duration:9.0,ease:"none",immediateRender:false},at(60.6));tl.to("#s14-b1",{opacity:0,duration:.08,ease:"none",immediateRender:false},at(69.52));
+            tl.fromTo("#s14-t3",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(60.6));
+            tl.to("#s14-t3",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(62.3));
+            tl.fromTo("#s14-c4",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(62.6));
+            tl.fromTo("#s14-c5",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(66.0));
             window.__timelines["s14"] = tl;
           };
           document.fonts.ready.then(build);

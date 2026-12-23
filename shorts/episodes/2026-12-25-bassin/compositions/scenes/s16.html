@@ -31,26 +31,21 @@
 .wipe { position: absolute; inset: 0; z-index: 30; background: linear-gradient(100deg, #F9AD01 0%, #ED7417 100%); transform: translateX(-105%); }
 .lbl { position: absolute; font-family: "Montserrat", sans-serif; font-weight: 800; color: #fff; text-transform: uppercase; opacity: 0; text-align: center; }
 svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
-#s16-i2 { top: 330px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
-#s16-c3 { top: 1260px; }
-#s16-t4 { top: 130px; font-size: 150px; color: #fff;  }
+#s16-c2 { top: 1260px; }
       </style>
-      <div id="root" data-composition-id="s16" data-width="1080" data-height="1920" data-duration="4.7">
-        <div class="shot" id="s16"><div class="inner"><img class="pose" id="s16-i2" src="assets/pose/v13-c-alerte.png" alt="" /><div class="rowc" id="s16-c3"><span class="chip r" style="font-size:42px">douleur vive ? jambe ? tu arrêtes</span></div><div class="t" id="s16-t4">MÉDECIN</div></div><div class="wipe" id="s16-wp1"></div></div>
+      <div id="root" data-composition-id="s16" data-width="1080" data-height="1920" data-duration="3.2">
+        <div class="shot" id="s16"><div class="inner"><video class="clip" id="s16-m1" src="assets/clips/p3.mp4" muted playsinline data-start="0.1" data-duration="3.0" data-media-start="3.3" data-track-index="3" style="position:absolute;left:0;top:0px;width:1080px;height:1920px;object-fit:cover"></video><div class="rowc" id="s16-c2"><span class="chip b" style="font-size:50px">lève le bras : ça tire plus</span></div></div></div>
       </div>
       <script>
         (function () {
           const build = () => {
             const tl = gsap.timeline({ paused: true });
-            const at=(t)=>+Math.max(0,t-86.6).toFixed(3);
+            const at=(t)=>+Math.max(0,t-72.8).toFixed(3);
             tl.fromTo("#s16",{opacity:0},{opacity:1,duration:.18,ease:"none"},0);
-            tl.fromTo("#s16",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},4.56);
-            tl.to("#s16-c3",{opacity:0,duration:.15,ease:"none",immediateRender:false},3.0);
-            tl.fromTo("#s16-wp1",{xPercent:-105},{xPercent:0,duration:.26,ease:"power3.in"},at(86.6));tl.to("#s16-wp1",{xPercent:105,duration:.3,ease:"power3.out"},at(86.86));
-            tl.fromTo("#s16-i2",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(86.7));tl.fromTo("#s16-i2",{scale:1.0},{scale:1.14,duration:4.5,ease:"none",immediateRender:false},at(86.7));tl.to("#s16-i2",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(91.14));
-            tl.fromTo("#s16-c3",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(87.0));
-            tl.fromTo("#s16-t4",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(88.4));
-            tl.to("#s16-t4",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(91.0));
+            tl.fromTo("#s16",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},3.06);
+            tl.to("#s16-c2",{opacity:0,duration:.15,ease:"none",immediateRender:false},2.9);
+            tl.fromTo("#s16-m1",{opacity:0},{opacity:1,duration:.12,ease:"none"},at(72.9));tl.to("#s16-m1",{opacity:0,duration:.12,ease:"none",immediateRender:false},at(75.78));
+            tl.fromTo("#s16-c2",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(73.1));
             window.__timelines["s16"] = tl;
           };
           document.fonts.ready.then(build);

@@ -31,29 +31,31 @@
 .wipe { position: absolute; inset: 0; z-index: 30; background: linear-gradient(100deg, #F9AD01 0%, #ED7417 100%); transform: translateX(-105%); }
 .lbl { position: absolute; font-family: "Montserrat", sans-serif; font-weight: 800; color: #fff; text-transform: uppercase; opacity: 0; text-align: center; }
 svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
-#s10-i1 { top: 330px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
-#s10-i2 { top: 330px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
-#s10-i3 { top: 330px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
-#s10-c4 { top: 1260px; }
+#s10-t4 { top: 160px; font-size: 110px; color: #fff;  }
 #s10-c5 { top: 1260px; }
+#s10-c6 { top: 1260px; }
+#s10-c7 { top: 1260px; }
       </style>
-      <div id="root" data-composition-id="s10" data-width="1080" data-height="1920" data-duration="5.4">
-        <div class="shot" id="s10"><div class="inner"><img class="pose" id="s10-i1" src="assets/pose/v13-g1.png" alt="" /><img class="pose" id="s10-i2" src="assets/pose/v13-g2.png" alt="" /><img class="pose" id="s10-i3" src="assets/pose/v13-g3.png" alt="" /><div class="rowc" id="s10-c4"><span class="chip " style="font-size:50px">genou au sol, sur une serviette</span></div><div class="rowc" id="s10-c5"><span class="chip b" style="font-size:50px">le buste reste droit</span></div></div></div>
+      <div id="root" data-composition-id="s10" data-width="1080" data-height="1920" data-duration="7.6">
+        <div class="shot" id="s10"><div class="inner"><div id="s10-g3" style="position:absolute;left:0;top:600px;width:2400px;z-index:1;white-space:nowrap;font-family:Montserrat,sans-serif;font-weight:900;font-size:275px;line-height:1;letter-spacing:-.03em;text-transform:uppercase;opacity:0;color:#ED7417;">HANCHE</div><img id="s10-b2" src="assets/pose/v13-b-position-cut.png" alt="" style="position:absolute;z-index:3;left:40px;top:300px;width:1000px;height:1000px;object-fit:contain;opacity:0;transform-origin:50% 50%" /><div class="t" id="s10-t4">L'EXERCICE</div><div class="rowc" id="s10-c5"><span class="chip y" style="font-size:50px">l'étirement de la hanche</span></div><div class="rowc" id="s10-c6"><span class="chip r" style="font-size:38px">presque tout le monde le fait à moitié</span></div><div class="rowc" id="s10-c7"><span class="chip b" style="font-size:50px">le détail : à la fin</span></div></div><div class="wipe" id="s10-wp1"></div></div>
       </div>
       <script>
         (function () {
           const build = () => {
             const tl = gsap.timeline({ paused: true });
-            const at=(t)=>+Math.max(0,t-50.3).toFixed(3);
+            const at=(t)=>+Math.max(0,t-42.9).toFixed(3);
             tl.fromTo("#s10",{opacity:0},{opacity:1,duration:.18,ease:"none"},0);
-            tl.fromTo("#s10",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},5.26);
-            tl.to("#s10-c4",{opacity:0,duration:.15,ease:"none",immediateRender:false},2.9);
-            tl.to("#s10-c5",{opacity:0,duration:.15,ease:"none",immediateRender:false},5.3);
-            tl.fromTo("#s10-i1",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(50.4));tl.fromTo("#s10-i1",{scale:1.0},{scale:1.14,duration:1.6,ease:"none",immediateRender:false},at(50.4));tl.to("#s10-i1",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(51.94));
-            tl.fromTo("#s10-i2",{opacity:0,scale:1.14},{opacity:1,duration:.08,ease:"none"},at(52.0));tl.fromTo("#s10-i2",{scale:1.14},{scale:1.0,duration:1.8,ease:"none",immediateRender:false},at(52.0));tl.to("#s10-i2",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(53.74));
-            tl.fromTo("#s10-i3",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(53.8));tl.fromTo("#s10-i3",{scale:1.0},{scale:1.14,duration:1.8,ease:"none",immediateRender:false},at(53.8));tl.to("#s10-i3",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(55.54));
-            tl.fromTo("#s10-c4",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(50.6));
-            tl.fromTo("#s10-c5",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(54.4));
+            tl.fromTo("#s10",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},7.46);
+            tl.to("#s10-c5",{opacity:0,duration:.15,ease:"none",immediateRender:false},2.65);
+            tl.to("#s10-c6",{opacity:0,duration:.15,ease:"none",immediateRender:false},5.25);
+            tl.to("#s10-c7",{opacity:0,duration:.15,ease:"none",immediateRender:false},7.5);
+            tl.fromTo("#s10-wp1",{xPercent:-105},{xPercent:0,duration:.26,ease:"power3.in"},at(42.9));tl.to("#s10-wp1",{xPercent:105,duration:.3,ease:"power3.out"},at(43.16));
+            tl.fromTo("#s10-g3",{opacity:0,x:260,scale:1.2},{opacity:.95,x:0,scale:1,duration:0.5,ease:"power3.out"},at(43.3));tl.to("#s10-g3",{x:-160,duration:7.1,ease:"none"},at(43.6));tl.to("#s10-g3",{opacity:0,duration:.18,ease:"none",immediateRender:false},at(50.22));tl.fromTo("#s10-b2",{opacity:0,scale:1.0},{opacity:1,duration:.1,ease:"none"},at(43.3));tl.fromTo("#s10-b2",{scale:1.0},{scale:1.1,duration:7.1,ease:"none",immediateRender:false},at(43.3));tl.to("#s10-b2",{opacity:0,duration:.08,ease:"none",immediateRender:false},at(50.32));
+            tl.fromTo("#s10-t4",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(43.1));
+            tl.to("#s10-t4",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(45.2));
+            tl.fromTo("#s10-c5",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(44.0));
+            tl.fromTo("#s10-c6",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(45.6));
+            tl.fromTo("#s10-c7",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(48.2));
             window.__timelines["s10"] = tl;
           };
           document.fonts.ready.then(build);

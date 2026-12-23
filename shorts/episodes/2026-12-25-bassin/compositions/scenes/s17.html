@@ -31,21 +31,28 @@
 .wipe { position: absolute; inset: 0; z-index: 30; background: linear-gradient(100deg, #F9AD01 0%, #ED7417 100%); transform: translateX(-105%); }
 .lbl { position: absolute; font-family: "Montserrat", sans-serif; font-weight: 800; color: #fff; text-transform: uppercase; opacity: 0; text-align: center; }
 svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
-#s17-c2 { top: 1260px; }
+#s17-i1 { top: 330px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
+#s17-i2 { top: 330px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
+#s17-c4 { top: 1260px; }
+#s17-c5 { top: 1260px; }
       </style>
-      <div id="root" data-composition-id="s17" data-width="1080" data-height="1920" data-duration="2.8">
-        <div class="shot" id="s17"><div class="inner"><video class="clip" id="s17-m1" src="assets/clips/p5.mp4" muted playsinline data-start="0.1" data-duration="2.6" data-media-start="3.2" data-track-index="3" style="position:absolute;left:0;top:0px;width:1080px;height:1920px;object-fit:cover"></video><div class="rowc" id="s17-c2"><span class="chip y" style="font-size:50px">pas toujours du gras</span></div></div></div>
+      <div id="root" data-composition-id="s17" data-width="1080" data-height="1920" data-duration="4.6">
+        <div class="shot" id="s17"><div class="inner"><img class="pose" id="s17-i1" src="assets/pose/v13-b-tenue.png" alt="" /><img class="pose" id="s17-i2" src="assets/pose/v13-b-miroir.png" alt="" /><div id="s17-r3" style="position:absolute;left:790px;top:170px;width:230px;height:230px;opacity:0"><svg viewBox="0 0 100 100" width="230" height="230"><circle cx="50" cy="50" r="44" fill="none" stroke="rgba(255,255,255,.22)" stroke-width="8"/><circle id="s17-r3c" cx="50" cy="50" r="44" fill="none" stroke="#F9AD01" stroke-width="8" stroke-linecap="round" stroke-dasharray="276.5" stroke-dashoffset="0" transform="rotate(-90 50 50)"/></svg><div id="s17-r3n" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:Montserrat,sans-serif;font-weight:900;font-size:82px;color:#fff">30</div></div><div class="rowc" id="s17-c4"><span class="chip y" style="font-size:50px">30 secondes, puis l'autre côté</span></div><div class="rowc" id="s17-c5"><span class="chip b" style="font-size:42px">2 passages par côté · chaque jour</span></div></div></div>
       </div>
       <script>
         (function () {
           const build = () => {
             const tl = gsap.timeline({ paused: true });
-            const at=(t)=>+Math.max(0,t-91.1).toFixed(3);
+            const at=(t)=>+Math.max(0,t-75.8).toFixed(3);
             tl.fromTo("#s17",{opacity:0},{opacity:1,duration:.18,ease:"none"},0);
-            tl.fromTo("#s17",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},2.66);
-            tl.to("#s17-c2",{opacity:0,duration:.15,ease:"none",immediateRender:false},2.7);
-            tl.fromTo("#s17-m1",{opacity:0},{opacity:1,duration:.12,ease:"none"},at(91.2));tl.to("#s17-m1",{opacity:0,duration:.12,ease:"none",immediateRender:false},at(93.68));
-            tl.fromTo("#s17-c2",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(91.6));
+            tl.fromTo("#s17",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},4.46);
+            tl.to("#s17-c4",{opacity:0,duration:.15,ease:"none",immediateRender:false},2.55);
+            tl.to("#s17-c5",{opacity:0,duration:.15,ease:"none",immediateRender:false},4.5);
+            tl.fromTo("#s17-i1",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(75.9));tl.fromTo("#s17-i1",{scale:1.0},{scale:1.14,duration:2.3,ease:"none",immediateRender:false},at(75.9));tl.to("#s17-i1",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(78.14));
+            tl.fromTo("#s17-i2",{opacity:0,scale:1.14},{opacity:1,duration:.08,ease:"none"},at(78.2));tl.fromTo("#s17-i2",{scale:1.14},{scale:1.0,duration:2.1,ease:"none",immediateRender:false},at(78.2));tl.to("#s17-i2",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(80.24));
+            const qs17_r3={v:0};tl.fromTo("#s17-r3",{opacity:0,scale:.6},{opacity:1,scale:1,duration:.25,ease:"back.out(2)"},at(76.0));tl.to("#s17-r3c",{strokeDashoffset:276.5,duration:2.1,ease:"none"},at(76.0));tl.to(qs17_r3,{v:1,duration:2.1,ease:"none",onUpdate:()=>{document.getElementById("s17-r3n").textContent=Math.max(0,Math.ceil(30*(1-qs17_r3.v)));}},at(76.0));tl.to("#s17-r3",{opacity:0,duration:.15,ease:"none",immediateRender:false},at(78.1));
+            tl.fromTo("#s17-c4",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(76.2));
+            tl.fromTo("#s17-c5",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(78.4));
             window.__timelines["s17"] = tl;
           };
           document.fonts.ready.then(build);

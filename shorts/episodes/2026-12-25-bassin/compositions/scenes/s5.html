@@ -33,30 +33,23 @@
 svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
 #s5-i1 { top: 250px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
 #s5-c2 { top: 1260px; }
-#s5-i3 { top: 330px; height: 950px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
-#s5-c4 { top: 1260px; }
-#s5-i5 { top: 330px; height: 950px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
-#s5-c6 { top: 1260px; }
+#s5-c3 { top: 1260px; }
       </style>
-      <div id="root" data-composition-id="s5" data-width="1080" data-height="1920" data-duration="7.0">
-        <div class="shot" id="s5"><div class="inner"><img class="pose" id="s5-i1" src="assets/pose/v13-a-main.png" alt="" /><div class="rowc" id="s5-c2"><span class="chip r" style="font-size:50px">elle passe sans résistance ?</span></div><img class="pose" id="s5-i3" src="assets/pose/v13-i3.png" alt="" /><div class="rowc" id="s5-c4"><span class="chip r" style="font-size:50px">cambrure trop forte</span></div><img class="pose" id="s5-i5" src="assets/pose/v13-i5.png" alt="" /><div class="rowc" id="s5-c6"><span class="chip b" style="font-size:42px">si elle frotte à peine : c'est bon</span></div></div></div>
+      <div id="root" data-composition-id="s5" data-width="1080" data-height="1920" data-duration="6.1">
+        <div class="shot" id="s5"><div class="inner"><img class="pose" id="s5-i1" src="assets/pose/v13-a-main.png" alt="" /><div class="rowc" id="s5-c2"><span class="chip b" style="font-size:44px">main entre le mur et ton dos</span></div><div class="rowc" id="s5-c3"><span class="chip r" style="font-size:50px">elle passe sans résistance ?</span></div></div></div>
       </div>
       <script>
         (function () {
           const build = () => {
             const tl = gsap.timeline({ paused: true });
-            const at=(t)=>+Math.max(0,t-19.2).toFixed(3);
+            const at=(t)=>+Math.max(0,t-16.5).toFixed(3);
             tl.fromTo("#s5",{opacity:0},{opacity:1,duration:.18,ease:"none"},0);
-            tl.fromTo("#s5",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},6.86);
+            tl.fromTo("#s5",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},5.96);
             tl.to("#s5-c2",{opacity:0,duration:.15,ease:"none",immediateRender:false},3.0);
-            tl.to("#s5-c4",{opacity:0,duration:.15,ease:"none",immediateRender:false},5.25);
-            tl.to("#s5-c6",{opacity:0,duration:.15,ease:"none",immediateRender:false},6.9);
-            tl.fromTo("#s5-i1",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(19.4));tl.fromTo("#s5-i1",{scale:1.0},{scale:1.15,duration:3.0,ease:"none",immediateRender:false},at(19.4));tl.to("#s5-i1",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(22.34));
-            tl.fromTo("#s5-c2",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(19.6));
-            tl.fromTo("#s5-i3",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(22.4));tl.fromTo("#s5-i3",{scale:1.0},{scale:1.1,duration:2.0,ease:"none",immediateRender:false},at(22.4));tl.to("#s5-i3",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(24.34));
-            tl.fromTo("#s5-c4",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(22.6));
-            tl.fromTo("#s5-i5",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(24.4));tl.fromTo("#s5-i5",{scale:1.0},{scale:1.1,duration:1.7,ease:"none",immediateRender:false},at(24.4));tl.to("#s5-i5",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(26.04));
-            tl.fromTo("#s5-c6",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(24.5));
+            tl.to("#s5-c3",{opacity:0,duration:.15,ease:"none",immediateRender:false},5.7);
+            tl.fromTo("#s5-i1",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(16.7));tl.fromTo("#s5-i1",{scale:1.0},{scale:1.15,duration:5.7,ease:"none",immediateRender:false},at(16.7));tl.to("#s5-i1",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(22.34));
+            tl.fromTo("#s5-c2",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(16.9));
+            tl.fromTo("#s5-c3",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(19.6));
             window.__timelines["s5"] = tl;
           };
           document.fonts.ready.then(build);

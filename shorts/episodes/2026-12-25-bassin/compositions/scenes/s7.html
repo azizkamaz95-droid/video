@@ -31,24 +31,36 @@
 .wipe { position: absolute; inset: 0; z-index: 30; background: linear-gradient(100deg, #F9AD01 0%, #ED7417 100%); transform: translateX(-105%); }
 .lbl { position: absolute; font-family: "Montserrat", sans-serif; font-weight: 800; color: #fff; text-transform: uppercase; opacity: 0; text-align: center; }
 svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
-#s7-i1 { top: 330px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
 #s7-i2 { top: 330px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
-#s7-c3 { top: 1260px; }
+#s7-i3 { top: 330px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
+#s7-i4 { top: 330px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
+#s7-t5 { top: 130px; font-size: 140px; color: #F9AD01;  }
+#s7-c6 { top: 1260px; }
+#s7-c7 { top: 1260px; }
+#s7-c8 { top: 1260px; }
       </style>
-      <div id="root" data-composition-id="s7" data-width="1080" data-height="1920" data-duration="4.4">
-        <div class="shot" id="s7"><div class="inner"><img class="pose" id="s7-i1" src="assets/pose/v13-f-psoas.png" alt="" /><img class="pose" id="s7-i2" src="assets/pose/v13-f-fessiers.png" alt="" /><div class="rowc" id="s7-c3"><span class="chip y" style="font-size:42px">fessiers et ventre se relâchent</span></div></div></div>
+      <div id="root" data-composition-id="s7" data-width="1080" data-height="1920" data-duration="8.9">
+        <div class="shot" id="s7"><div class="inner"><img class="pose" id="s7-i2" src="assets/pose/v13-e-voiture.png" alt="" /><img class="pose" id="s7-i3" src="assets/pose/v13-e-bureau.png" alt="" /><img class="pose" id="s7-i4" src="assets/pose/v13-e-levee.png" alt="" /><div class="t" id="s7-t5">POURQUOI ?</div><div class="rowc" id="s7-c6"><span class="chip y" style="font-size:50px">nos journées assis</span></div><div class="rowc" id="s7-c7"><span class="chip b" style="font-size:50px">la hanche reste pliée</span></div><div class="rowc" id="s7-c8"><span class="chip r" style="font-size:42px">ses muscles se raccourcissent</span></div></div><div class="wipe" id="s7-wp1"></div></div>
       </div>
       <script>
         (function () {
           const build = () => {
             const tl = gsap.timeline({ paused: true });
-            const at=(t)=>+Math.max(0,t-34.6).toFixed(3);
+            const at=(t)=>+Math.max(0,t-25.9).toFixed(3);
             tl.fromTo("#s7",{opacity:0},{opacity:1,duration:.18,ease:"none"},0);
-            tl.fromTo("#s7",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},4.26);
-            tl.to("#s7-c3",{opacity:0,duration:.15,ease:"none",immediateRender:false},3.0);
-            tl.fromTo("#s7-i1",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(34.7));tl.fromTo("#s7-i1",{scale:1.0},{scale:1.14,duration:2.2,ease:"none",immediateRender:false},at(34.7));tl.to("#s7-i1",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(36.84));
-            tl.fromTo("#s7-i2",{opacity:0,scale:1.14},{opacity:1,duration:.08,ease:"none"},at(36.9));tl.fromTo("#s7-i2",{scale:1.14},{scale:1.0,duration:2.0,ease:"none",immediateRender:false},at(36.9));tl.to("#s7-i2",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(38.84));
-            tl.fromTo("#s7-c3",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(35.0));
+            tl.fromTo("#s7",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},8.76);
+            tl.to("#s7-c6",{opacity:0,duration:.15,ease:"none",immediateRender:false},3.25);
+            tl.to("#s7-c7",{opacity:0,duration:.15,ease:"none",immediateRender:false},5.25);
+            tl.to("#s7-c8",{opacity:0,duration:.15,ease:"none",immediateRender:false},7.9);
+            tl.fromTo("#s7-wp1",{xPercent:-105},{xPercent:0,duration:.26,ease:"power3.in"},at(25.9));tl.to("#s7-wp1",{xPercent:105,duration:.3,ease:"power3.out"},at(26.16));
+            tl.fromTo("#s7-i2",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(26.0));tl.fromTo("#s7-i2",{scale:1.0},{scale:1.14,duration:2.8,ease:"none",immediateRender:false},at(26.0));tl.to("#s7-i2",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(28.74));
+            tl.fromTo("#s7-i3",{opacity:0,scale:1.14},{opacity:1,duration:.08,ease:"none"},at(28.8));tl.fromTo("#s7-i3",{scale:1.14},{scale:1.0,duration:2.1,ease:"none",immediateRender:false},at(28.8));tl.to("#s7-i3",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(30.84));
+            tl.fromTo("#s7-i4",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(30.9));tl.fromTo("#s7-i4",{scale:1.0},{scale:1.14,duration:3.8,ease:"none",immediateRender:false},at(30.9));tl.to("#s7-i4",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(34.64));
+            tl.fromTo("#s7-t5",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(26.1));
+            tl.to("#s7-t5",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(27.2));
+            tl.fromTo("#s7-c6",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(28.0));
+            tl.fromTo("#s7-c7",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(29.2));
+            tl.fromTo("#s7-c8",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(31.2));
             window.__timelines["s7"] = tl;
           };
           document.fonts.ready.then(build);

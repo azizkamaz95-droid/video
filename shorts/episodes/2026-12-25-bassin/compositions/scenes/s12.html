@@ -31,24 +31,21 @@
 .wipe { position: absolute; inset: 0; z-index: 30; background: linear-gradient(100deg, #F9AD01 0%, #ED7417 100%); transform: translateX(-105%); }
 .lbl { position: absolute; font-family: "Montserrat", sans-serif; font-weight: 800; color: #fff; text-transform: uppercase; opacity: 0; text-align: center; }
 svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
-#s12-c3 { top: 1260px; }
-#s12-c4 { top: 1260px; }
+#s12-c2 { top: 1260px; }
       </style>
-      <div id="root" data-composition-id="s12" data-width="1080" data-height="1920" data-duration="7.2">
-        <div class="shot" id="s12"><div class="inner"><div id="s12-g2" style="position:absolute;left:0;top:560px;width:2400px;z-index:1;white-space:nowrap;font-family:Montserrat,sans-serif;font-weight:900;font-size:265px;line-height:1;letter-spacing:-.03em;text-transform:uppercase;opacity:0;color:#F9AD01;">LA FESSE</div><img id="s12-b1" src="assets/pose/v13-b-secret-cut.png" alt="" style="position:absolute;z-index:3;left:40px;top:300px;width:1000px;height:1000px;object-fit:contain;opacity:0;transform-origin:50% 50%" /><div class="rowc" id="s12-c3"><span class="chip y" style="font-size:50px">serre fort la fesse</span></div><div class="rowc" id="s12-c4"><span class="chip b" style="font-size:40px">rentre le bassin, nombril vers menton</span></div></div></div>
+      <div id="root" data-composition-id="s12" data-width="1080" data-height="1920" data-duration="2.7">
+        <div class="shot" id="s12"><div class="inner"><video class="clip" id="s12-m1" src="assets/clips/p3.mp4" muted playsinline data-start="0.1" data-duration="2.5" data-media-start="0.6" data-track-index="3" style="position:absolute;left:0;top:0px;width:1080px;height:1920px;object-fit:cover"></video><div class="rowc" id="s12-c2"><span class="chip r" style="font-size:50px">l'erreur : creuser encore plus</span></div></div></div>
       </div>
       <script>
         (function () {
           const build = () => {
             const tl = gsap.timeline({ paused: true });
-            const at=(t)=>+Math.max(0,t-62.5).toFixed(3);
+            const at=(t)=>+Math.max(0,t-55.5).toFixed(3);
             tl.fromTo("#s12",{opacity:0},{opacity:1,duration:.18,ease:"none"},0);
-            tl.fromTo("#s12",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},7.06);
-            tl.to("#s12-c3",{opacity:0,duration:.15,ease:"none",immediateRender:false},3.3);
-            tl.to("#s12-c4",{opacity:0,duration:.15,ease:"none",immediateRender:false},6.1);
-            tl.fromTo("#s12-g2",{opacity:0,x:260,scale:1.2},{opacity:.95,x:0,scale:1,duration:0.5,ease:"power3.out"},at(62.7));tl.to("#s12-g2",{x:-330,duration:6.9,ease:"none"},at(63.0));tl.to("#s12-g2",{opacity:0,duration:.18,ease:"none",immediateRender:false},at(69.42));tl.fromTo("#s12-b1",{opacity:0,scale:1.0},{opacity:1,duration:.1,ease:"none"},at(62.7));tl.fromTo("#s12-b1",{scale:1.0},{scale:1.1,duration:6.9,ease:"none",immediateRender:false},at(62.7));tl.to("#s12-b1",{opacity:0,duration:.08,ease:"none",immediateRender:false},at(69.52));
-            tl.fromTo("#s12-c3",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(63.2));
-            tl.fromTo("#s12-c4",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(66.0));
+            tl.fromTo("#s12",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},2.56);
+            tl.to("#s12-c2",{opacity:0,duration:.15,ease:"none",immediateRender:false},2.6);
+            tl.fromTo("#s12-m1",{opacity:0},{opacity:1,duration:.12,ease:"none"},at(55.6));tl.to("#s12-m1",{opacity:0,duration:.12,ease:"none",immediateRender:false},at(57.98));
+            tl.fromTo("#s12-c2",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(56.0));
             window.__timelines["s12"] = tl;
           };
           document.fonts.ready.then(build);

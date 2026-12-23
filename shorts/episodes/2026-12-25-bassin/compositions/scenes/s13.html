@@ -31,27 +31,23 @@
 .wipe { position: absolute; inset: 0; z-index: 30; background: linear-gradient(100deg, #F9AD01 0%, #ED7417 100%); transform: translateX(-105%); }
 .lbl { position: absolute; font-family: "Montserrat", sans-serif; font-weight: 800; color: #fff; text-transform: uppercase; opacity: 0; text-align: center; }
 svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
-#s13-i1 { top: 330px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
-#s13-i2 { top: 330px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
-#s13-c3 { top: 1260px; }
-#s13-c4 { top: 1260px; }
+#s13-i1 { top: 250px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
+#s13-c2 { top: 1260px; }
       </style>
-      <div id="root" data-composition-id="s13" data-width="1080" data-height="1920" data-duration="6.5">
-        <div class="shot" id="s13"><div class="inner"><img class="pose" id="s13-i1" src="assets/pose/v13-h5.png" alt="" /><img class="pose" id="s13-i2" src="assets/pose/v13-h6.png" alt="" /><div class="rowc" id="s13-c3"><span class="chip y" style="font-size:44px">tu sens tirer devant la hanche</span></div><div class="rowc" id="s13-c4"><span class="chip b" style="font-size:50px">lève le bras : ça tire plus</span></div></div></div>
+      <div id="root" data-composition-id="s13" data-width="1080" data-height="1920" data-duration="2.8">
+        <div class="shot" id="s13"><div class="inner"><img class="pose" id="s13-i1" src="assets/pose/v13-b-erreur.png" alt="" /><div class="rowc" id="s13-c2"><span class="chip r" style="font-size:50px">là, tu t'étires à peine</span></div><svg class="ic" id="s13-x3" viewBox="0 0 100 100" style="left:700px;top:300px;width:240px;height:240px"><path d="M12 12 L88 88 M88 12 L12 88" stroke="#ED7417" stroke-width="14" stroke-linecap="round" fill="none" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" id="s13-x3p"/></svg></div></div>
       </div>
       <script>
         (function () {
           const build = () => {
             const tl = gsap.timeline({ paused: true });
-            const at=(t)=>+Math.max(0,t-69.5).toFixed(3);
+            const at=(t)=>+Math.max(0,t-57.9).toFixed(3);
             tl.fromTo("#s13",{opacity:0},{opacity:1,duration:.18,ease:"none"},0);
-            tl.fromTo("#s13",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},6.36);
-            tl.to("#s13-c3",{opacity:0,duration:.15,ease:"none",immediateRender:false},2.9);
-            tl.to("#s13-c4",{opacity:0,duration:.15,ease:"none",immediateRender:false},6.2);
-            tl.fromTo("#s13-i1",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(69.6));tl.fromTo("#s13-i1",{scale:1.0},{scale:1.14,duration:3.3,ease:"none",immediateRender:false},at(69.6));tl.to("#s13-i1",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(72.84));
-            tl.fromTo("#s13-i2",{opacity:0,scale:1.14},{opacity:1,duration:.08,ease:"none"},at(72.9));tl.fromTo("#s13-i2",{scale:1.14},{scale:1.0,duration:3.0,ease:"none",immediateRender:false},at(72.9));tl.to("#s13-i2",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(75.84));
-            tl.fromTo("#s13-c3",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(69.8));
-            tl.fromTo("#s13-c4",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(73.1));
+            tl.fromTo("#s13",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},2.66);
+            tl.to("#s13-c2",{opacity:0,duration:.15,ease:"none",immediateRender:false},2.7);
+            tl.fromTo("#s13-i1",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(58.0));tl.fromTo("#s13-i1",{scale:1.0},{scale:1.1,duration:2.6,ease:"none",immediateRender:false},at(58.0));tl.to("#s13-i1",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(60.54));
+            tl.fromTo("#s13-c2",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(58.3));
+            tl.set("#s13-x3",{opacity:1},at(58.5));tl.to("#s13-x3p",{strokeDashoffset:0,duration:.3,ease:"power2.out"},at(58.5));tl.to("#s13-x3",{opacity:0,duration:.15,ease:"none",immediateRender:false},at(60.4));
             window.__timelines["s13"] = tl;
           };
           document.fonts.ready.then(build);

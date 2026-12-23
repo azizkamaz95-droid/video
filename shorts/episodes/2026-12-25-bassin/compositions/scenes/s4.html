@@ -31,11 +31,12 @@
 .wipe { position: absolute; inset: 0; z-index: 30; background: linear-gradient(100deg, #F9AD01 0%, #ED7417 100%); transform: translateX(-105%); }
 .lbl { position: absolute; font-family: "Montserrat", sans-serif; font-weight: 800; color: #fff; text-transform: uppercase; opacity: 0; text-align: center; }
 svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
-#s4-c2 { top: 1260px; }
+#s4-i1 { top: 250px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
+#s4-t2 { top: 130px; font-size: 150px; color: #fff;  }
 #s4-c3 { top: 1260px; }
       </style>
-      <div id="root" data-composition-id="s4" data-width="1080" data-height="1920" data-duration="7.3">
-        <div class="shot" id="s4"><div class="inner"><video class="clip" id="s4-m1" src="assets/clips/p2.mp4" muted playsinline data-start="1.4" data-duration="5.8" data-media-start="0.4" data-track-index="3" style="position:absolute;left:0;top:0px;width:1080px;height:1920px;object-fit:cover"></video><div class="rowc" id="s4-c2"><span class="chip y" style="font-size:50px">test : dos au mur</span></div><div class="rowc" id="s4-c3"><span class="chip b" style="font-size:44px">main entre le mur et ton dos</span></div></div></div>
+      <div id="root" data-composition-id="s4" data-width="1080" data-height="1920" data-duration="4.6">
+        <div class="shot" id="s4"><div class="inner"><img class="pose" id="s4-i1" src="assets/pose/v13-a-mur.png" alt="" /><div class="t" id="s4-t2">LE TEST</div><div class="rowc" id="s4-c3"><span class="chip y" style="font-size:42px">dos au mur · talons à quelques cm</span></div></div></div>
       </div>
       <script>
         (function () {
@@ -43,12 +44,12 @@ svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
             const tl = gsap.timeline({ paused: true });
             const at=(t)=>+Math.max(0,t-12.2).toFixed(3);
             tl.fromTo("#s4",{opacity:0},{opacity:1,duration:.18,ease:"none"},0);
-            tl.fromTo("#s4",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},7.16);
-            tl.to("#s4-c2",{opacity:0,duration:.15,ease:"none",immediateRender:false},4.2);
-            tl.to("#s4-c3",{opacity:0,duration:.15,ease:"none",immediateRender:false},7.0);
-            tl.fromTo("#s4-m1",{opacity:0},{opacity:1,duration:.12,ease:"none"},at(13.6));tl.to("#s4-m1",{opacity:0,duration:.12,ease:"none",immediateRender:false},at(19.28));
-            tl.fromTo("#s4-c2",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(13.8));
-            tl.fromTo("#s4-c3",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(16.6));
+            tl.fromTo("#s4",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},4.46);
+            tl.to("#s4-c3",{opacity:0,duration:.15,ease:"none",immediateRender:false},4.5);
+            tl.fromTo("#s4-i1",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(12.4));tl.fromTo("#s4-i1",{scale:1.0},{scale:1.1,duration:4.3,ease:"none",immediateRender:false},at(12.4));tl.to("#s4-i1",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(16.64));
+            tl.fromTo("#s4-t2",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(12.5));
+            tl.to("#s4-t2",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(14.6));
+            tl.fromTo("#s4-c3",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(14.2));
             window.__timelines["s4"] = tl;
           };
           document.fonts.ready.then(build);

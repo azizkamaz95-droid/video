@@ -31,27 +31,22 @@
 .wipe { position: absolute; inset: 0; z-index: 30; background: linear-gradient(100deg, #F9AD01 0%, #ED7417 100%); transform: translateX(-105%); }
 .lbl { position: absolute; font-family: "Montserrat", sans-serif; font-weight: 800; color: #fff; text-transform: uppercase; opacity: 0; text-align: center; }
 svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
-#s15-t2 { top: 130px; font-size: 100px; color: #F9AD01;  }
-#s15-c3 { top: 1260px; }
-#s15-c4 { top: 1260px; }
+#s15-i1 { top: 330px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
+#s15-c2 { top: 1260px; }
       </style>
-      <div id="root" data-composition-id="s15" data-width="1080" data-height="1920" data-duration="6.6">
-        <div class="shot" id="s15"><div class="inner"><video class="clip" id="s15-m1" src="assets/clips/p4.mp4" muted playsinline data-start="0.1" data-duration="6.4" data-media-start="0.0" data-track-index="3" style="position:absolute;left:0;top:0px;width:1080px;height:1920px;object-fit:cover"></video><div class="t" id="s15-t2">LE PONT FESSIER</div><div class="rowc" id="s15-c3"><span class="chip y" style="font-size:42px">2 fois par semaine · 10 répétitions</span></div><div class="rowc" id="s15-c4"><span class="chip b" style="font-size:50px">serre bien en haut</span></div></div></div>
+      <div id="root" data-composition-id="s15" data-width="1080" data-height="1920" data-duration="3.5">
+        <div class="shot" id="s15"><div class="inner"><img class="pose" id="s15-i1" src="assets/pose/v13-g5.png" alt="" /><div class="rowc" id="s15-c2"><span class="chip y" style="font-size:44px">tu sens tirer devant la hanche</span></div></div></div>
       </div>
       <script>
         (function () {
           const build = () => {
             const tl = gsap.timeline({ paused: true });
-            const at=(t)=>+Math.max(0,t-80.2).toFixed(3);
+            const at=(t)=>+Math.max(0,t-69.5).toFixed(3);
             tl.fromTo("#s15",{opacity:0},{opacity:1,duration:.18,ease:"none"},0);
-            tl.fromTo("#s15",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},6.46);
-            tl.to("#s15-c3",{opacity:0,duration:.15,ease:"none",immediateRender:false},4.75);
-            tl.to("#s15-c4",{opacity:0,duration:.15,ease:"none",immediateRender:false},6.5);
-            tl.fromTo("#s15-m1",{opacity:0},{opacity:1,duration:.12,ease:"none"},at(80.3));tl.to("#s15-m1",{opacity:0,duration:.12,ease:"none",immediateRender:false},at(86.58));
-            tl.fromTo("#s15-t2",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(80.5));
-            tl.to("#s15-t2",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(82.4));
-            tl.fromTo("#s15-c3",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(82.6));
-            tl.fromTo("#s15-c4",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(85.0));
+            tl.fromTo("#s15",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},3.36);
+            tl.to("#s15-c2",{opacity:0,duration:.15,ease:"none",immediateRender:false},2.9);
+            tl.fromTo("#s15-i1",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(69.6));tl.fromTo("#s15-i1",{scale:1.0},{scale:1.14,duration:3.3,ease:"none",immediateRender:false},at(69.6));tl.to("#s15-i1",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(72.84));
+            tl.fromTo("#s15-c2",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(69.8));
             window.__timelines["s15"] = tl;
           };
           document.fonts.ready.then(build);
