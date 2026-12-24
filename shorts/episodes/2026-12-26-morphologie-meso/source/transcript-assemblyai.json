@@ -1,0 +1,1231 @@
+{
+ "duration": 79.386,
+ "words": [
+  {
+   "word": "Si",
+   "start": 0.096,
+   "end": 0.256
+  },
+  {
+   "word": "tu",
+   "start": 0.256,
+   "end": 0.336
+  },
+  {
+   "word": "prends",
+   "start": 0.336,
+   "end": 0.577
+  },
+  {
+   "word": "du",
+   "start": 0.577,
+   "end": 0.657
+  },
+  {
+   "word": "muscle",
+   "start": 0.657,
+   "end": 1.01
+  },
+  {
+   "word": "presque",
+   "start": 1.138,
+   "end": 1.62
+  },
+  {
+   "word": "sans",
+   "start": 1.62,
+   "end": 1.796
+  },
+  {
+   "word": "effort",
+   "start": 1.796,
+   "end": 2.245
+  },
+  {
+   "word": "et",
+   "start": 2.518,
+   "end": 2.582
+  },
+  {
+   "word": "que",
+   "start": 2.582,
+   "end": 2.742
+  },
+  {
+   "word": "tes",
+   "start": 2.742,
+   "end": 2.919
+  },
+  {
+   "word": "épaules",
+   "start": 2.919,
+   "end": 3.24
+  },
+  {
+   "word": "semblent",
+   "start": 3.304,
+   "end": 3.561
+  },
+  {
+   "word": "s'élargir",
+   "start": 3.561,
+   "end": 4.298
+  },
+  {
+   "word": "dès",
+   "start": 4.427,
+   "end": 4.587
+  },
+  {
+   "word": "que",
+   "start": 4.587,
+   "end": 4.635
+  },
+  {
+   "word": "tu",
+   "start": 4.667,
+   "end": 4.748
+  },
+  {
+   "word": "t'entraînes,",
+   "start": 4.748,
+   "end": 5.165
+  },
+  {
+   "word": "tu",
+   "start": 5.469,
+   "end": 5.566
+  },
+  {
+   "word": "es",
+   "start": 5.566,
+   "end": 5.63
+  },
+  {
+   "word": "certainement",
+   "start": 5.63,
+   "end": 6.368
+  },
+  {
+   "word": "un",
+   "start": 6.368,
+   "end": 6.384
+  },
+  {
+   "word": "mésomorphe.",
+   "start": 6.384,
+   "end": 6.945
+  },
+  {
+   "word": "Il",
+   "start": 7.41,
+   "end": 7.491
+  },
+  {
+   "word": "existe",
+   "start": 7.491,
+   "end": 7.956
+  },
+  {
+   "word": "3",
+   "start": 7.956,
+   "end": 8.18
+  },
+  {
+   "word": "autres",
+   "start": 8.293,
+   "end": 8.517
+  },
+  {
+   "word": "types",
+   "start": 8.517,
+   "end": 8.71
+  },
+  {
+   "word": "de",
+   "start": 8.71,
+   "end": 8.79
+  },
+  {
+   "word": "morphologie:",
+   "start": 8.79,
+   "end": 9.432
+  },
+  {
+   "word": "l'ectomorphe,",
+   "start": 9.592,
+   "end": 10.49
+  },
+  {
+   "word": "l'endomorphe",
+   "start": 10.715,
+   "end": 11.421
+  },
+  {
+   "word": "et",
+   "start": 11.581,
+   "end": 11.645
+  },
+  {
+   "word": "le",
+   "start": 11.645,
+   "end": 11.725
+  },
+  {
+   "word": "type",
+   "start": 11.806,
+   "end": 11.966
+  },
+  {
+   "word": "mixte.",
+   "start": 11.966,
+   "end": 12.319
+  },
+  {
+   "word": "Hier,",
+   "start": 12.848,
+   "end": 13.057
+  },
+  {
+   "word": "on",
+   "start": 13.265,
+   "end": 13.345
+  },
+  {
+   "word": "a",
+   "start": 13.345,
+   "end": 13.41
+  },
+  {
+   "word": "vu",
+   "start": 13.41,
+   "end": 13.49
+  },
+  {
+   "word": "le",
+   "start": 13.49,
+   "end": 13.57
+  },
+  {
+   "word": "premier.",
+   "start": 13.602,
+   "end": 13.939
+  },
+  {
+   "word": "Aujourd'hui,",
+   "start": 14.388,
+   "end": 14.821
+  },
+  {
+   "word": "le",
+   "start": 15.014,
+   "end": 15.094
+  },
+  {
+   "word": "deuxième:",
+   "start": 15.174,
+   "end": 15.543
+  },
+  {
+   "word": "le",
+   "start": 15.976,
+   "end": 16.056
+  },
+  {
+   "word": "mésomorphe.",
+   "start": 16.056,
+   "end": 16.73
+  },
+  {
+   "word": "Le",
+   "start": 17.259,
+   "end": 17.292
+  },
+  {
+   "word": "mésomorphe,",
+   "start": 17.292,
+   "end": 17.853
+  },
+  {
+   "word": "c'est",
+   "start": 18.061,
+   "end": 18.142
+  },
+  {
+   "word": "le",
+   "start": 18.142,
+   "end": 18.222
+  },
+  {
+   "word": "corps",
+   "start": 18.302,
+   "end": 18.446
+  },
+  {
+   "word": "athlétique:",
+   "start": 18.639,
+   "end": 19.216
+  },
+  {
+   "word": "des",
+   "start": 19.585,
+   "end": 19.762
+  },
+  {
+   "word": "épaules",
+   "start": 19.762,
+   "end": 19.97
+  },
+  {
+   "word": "larges,",
+   "start": 20.067,
+   "end": 20.436
+  },
+  {
+   "word": "une",
+   "start": 20.644,
+   "end": 20.74
+  },
+  {
+   "word": "taille",
+   "start": 20.788,
+   "end": 21.029
+  },
+  {
+   "word": "plus",
+   "start": 21.029,
+   "end": 21.27
+  },
+  {
+   "word": "fine,",
+   "start": 21.27,
+   "end": 21.558
+  },
+  {
+   "word": "une",
+   "start": 21.847,
+   "end": 21.927
+  },
+  {
+   "word": "ossature",
+   "start": 21.927,
+   "end": 22.392
+  },
+  {
+   "word": "solide",
+   "start": 22.392,
+   "end": 22.938
+  },
+  {
+   "word": "et",
+   "start": 23.13,
+   "end": 23.195
+  },
+  {
+   "word": "des",
+   "start": 23.195,
+   "end": 23.355
+  },
+  {
+   "word": "muscles",
+   "start": 23.355,
+   "end": 23.756
+  },
+  {
+   "word": "qui",
+   "start": 23.756,
+   "end": 23.916
+  },
+  {
+   "word": "se",
+   "start": 23.916,
+   "end": 23.997
+  },
+  {
+   "word": "dessinent",
+   "start": 24.077,
+   "end": 24.526
+  },
+  {
+   "word": "vite.",
+   "start": 24.558,
+   "end": 24.767
+  },
+  {
+   "word": "Ton",
+   "start": 25.119,
+   "end": 25.28
+  },
+  {
+   "word": "corps",
+   "start": 25.36,
+   "end": 25.52
+  },
+  {
+   "word": "répond",
+   "start": 25.553,
+   "end": 25.857
+  },
+  {
+   "word": "à",
+   "start": 25.857,
+   "end": 25.905
+  },
+  {
+   "word": "l'entraînement",
+   "start": 25.905,
+   "end": 26.403
+  },
+  {
+   "word": "comme",
+   "start": 26.563,
+   "end": 26.74
+  },
+  {
+   "word": "un",
+   "start": 26.74,
+   "end": 26.804
+  },
+  {
+   "word": "ressort.",
+   "start": 26.804,
+   "end": 27.092
+  },
+  {
+   "word": "Tu",
+   "start": 27.526,
+   "end": 27.654
+  },
+  {
+   "word": "pousses,",
+   "start": 27.686,
+   "end": 28.102
+  },
+  {
+   "word": "il",
+   "start": 28.263,
+   "end": 28.407
+  },
+  {
+   "word": "construit.",
+   "start": 28.407,
+   "end": 28.856
+  },
+  {
+   "word": "La",
+   "start": 29.288,
+   "end": 29.401
+  },
+  {
+   "word": "raison?",
+   "start": 29.401,
+   "end": 29.657
+  },
+  {
+   "word": "Quand",
+   "start": 30.09,
+   "end": 30.25
+  },
+  {
+   "word": "tu",
+   "start": 30.25,
+   "end": 30.33
+  },
+  {
+   "word": "t'entraînes,",
+   "start": 30.33,
+   "end": 30.779
+  },
+  {
+   "word": "ton",
+   "start": 30.971,
+   "end": 31.131
+  },
+  {
+   "word": "corps",
+   "start": 31.131,
+   "end": 31.324
+  },
+  {
+   "word": "réagit",
+   "start": 31.324,
+   "end": 31.853
+  },
+  {
+   "word": "vite",
+   "start": 31.853,
+   "end": 32.189
+  },
+  {
+   "word": "et",
+   "start": 32.269,
+   "end": 32.333
+  },
+  {
+   "word": "reprend",
+   "start": 32.365,
+   "end": 32.734
+  },
+  {
+   "word": "du",
+   "start": 32.734,
+   "end": 32.894
+  },
+  {
+   "word": "muscle",
+   "start": 32.894,
+   "end": 33.215
+  },
+  {
+   "word": "sans",
+   "start": 33.215,
+   "end": 33.535
+  },
+  {
+   "word": "traîner.",
+   "start": 33.535,
+   "end": 33.744
+  },
+  {
+   "word": "Les",
+   "start": 34.176,
+   "end": 34.257
+  },
+  {
+   "word": "progrès",
+   "start": 34.257,
+   "end": 34.673
+  },
+  {
+   "word": "arrivent",
+   "start": 34.673,
+   "end": 34.994
+  },
+  {
+   "word": "souvent",
+   "start": 35.298,
+   "end": 35.619
+  },
+  {
+   "word": "plus",
+   "start": 35.619,
+   "end": 35.859
+  },
+  {
+   "word": "tôt",
+   "start": 35.859,
+   "end": 35.971
+  },
+  {
+   "word": "que",
+   "start": 36.019,
+   "end": 36.18
+  },
+  {
+   "word": "chez",
+   "start": 36.18,
+   "end": 36.292
+  },
+  {
+   "word": "les",
+   "start": 36.292,
+   "end": 36.436
+  },
+  {
+   "word": "autres.",
+   "start": 36.436,
+   "end": 36.693
+  },
+  {
+   "word": "Seulement",
+   "start": 37.061,
+   "end": 37.382
+  },
+  {
+   "word": "voilà,",
+   "start": 37.382,
+   "end": 37.59
+  },
+  {
+   "word": "quand",
+   "start": 37.943,
+   "end": 38.183
+  },
+  {
+   "word": "tout",
+   "start": 38.183,
+   "end": 38.343
+  },
+  {
+   "word": "vient",
+   "start": 38.343,
+   "end": 38.504
+  },
+  {
+   "word": "facilement,",
+   "start": 38.504,
+   "end": 38.952
+  },
+  {
+   "word": "on",
+   "start": 39.241,
+   "end": 39.385
+  },
+  {
+   "word": "croit",
+   "start": 39.385,
+   "end": 39.529
+  },
+  {
+   "word": "qu'on",
+   "start": 39.545,
+   "end": 39.609
+  },
+  {
+   "word": "n'a",
+   "start": 39.609,
+   "end": 39.866
+  },
+  {
+   "word": "pas",
+   "start": 39.866,
+   "end": 39.946
+  },
+  {
+   "word": "besoin",
+   "start": 39.946,
+   "end": 40.218
+  },
+  {
+   "word": "de",
+   "start": 40.218,
+   "end": 40.266
+  },
+  {
+   "word": "méthode.",
+   "start": 40.266,
+   "end": 40.555
+  },
+  {
+   "word": "Et",
+   "start": 41.084,
+   "end": 41.116
+  },
+  {
+   "word": "tu",
+   "start": 41.148,
+   "end": 41.228
+  },
+  {
+   "word": "peux",
+   "start": 41.228,
+   "end": 41.388
+  },
+  {
+   "word": "prendre",
+   "start": 41.388,
+   "end": 41.693
+  },
+  {
+   "word": "du",
+   "start": 41.709,
+   "end": 41.789
+  },
+  {
+   "word": "gras",
+   "start": 41.789,
+   "end": 42.142
+  },
+  {
+   "word": "tout",
+   "start": 42.19,
+   "end": 42.366
+  },
+  {
+   "word": "aussi",
+   "start": 42.366,
+   "end": 42.59
+  },
+  {
+   "word": "vite",
+   "start": 42.59,
+   "end": 42.927
+  },
+  {
+   "word": "dès",
+   "start": 43.151,
+   "end": 43.231
+  },
+  {
+   "word": "que",
+   "start": 43.231,
+   "end": 43.311
+  },
+  {
+   "word": "tu",
+   "start": 43.311,
+   "end": 43.472
+  },
+  {
+   "word": "relâches",
+   "start": 43.472,
+   "end": 43.712
+  },
+  {
+   "word": "l'alimentation.",
+   "start": 43.728,
+   "end": 44.321
+  },
+  {
+   "word": "Côté",
+   "start": 44.754,
+   "end": 44.866
+  },
+  {
+   "word": "caractère,",
+   "start": 44.946,
+   "end": 45.603
+  },
+  {
+   "word": "tu",
+   "start": 45.635,
+   "end": 45.747
+  },
+  {
+   "word": "es",
+   "start": 45.78,
+   "end": 45.796
+  },
+  {
+   "word": "souvent",
+   "start": 45.796,
+   "end": 46.116
+  },
+  {
+   "word": "compétitif,",
+   "start": 46.196,
+   "end": 46.933
+  },
+  {
+   "word": "énergique",
+   "start": 47.174,
+   "end": 47.735
+  },
+  {
+   "word": "et",
+   "start": 47.895,
+   "end": 47.959
+  },
+  {
+   "word": "tu",
+   "start": 47.959,
+   "end": 48.216
+  },
+  {
+   "word": "aimes",
+   "start": 48.296,
+   "end": 48.472
+  },
+  {
+   "word": "relever",
+   "start": 48.472,
+   "end": 48.76
+  },
+  {
+   "word": "des",
+   "start": 48.76,
+   "end": 48.841
+  },
+  {
+   "word": "défis.",
+   "start": 48.841,
+   "end": 49.129
+  },
+  {
+   "word": "Mais",
+   "start": 49.562,
+   "end": 49.658
+  },
+  {
+   "word": "il",
+   "start": 49.658,
+   "end": 49.738
+  },
+  {
+   "word": "y",
+   "start": 49.738,
+   "end": 49.866
+  },
+  {
+   "word": "a",
+   "start": 49.866,
+   "end": 49.898
+  },
+  {
+   "word": "un",
+   "start": 49.898,
+   "end": 50.042
+  },
+  {
+   "word": "piège.",
+   "start": 50.042,
+   "end": 50.331
+  },
+  {
+   "word": "Tu",
+   "start": 50.924,
+   "end": 51.004
+  },
+  {
+   "word": "progresses",
+   "start": 51.004,
+   "end": 51.405
+  },
+  {
+   "word": "vite,",
+   "start": 51.405,
+   "end": 51.693
+  },
+  {
+   "word": "alors",
+   "start": 51.902,
+   "end": 52.126
+  },
+  {
+   "word": "tu",
+   "start": 52.126,
+   "end": 52.206
+  },
+  {
+   "word": "notes",
+   "start": 52.206,
+   "end": 52.527
+  },
+  {
+   "word": "rien",
+   "start": 52.527,
+   "end": 52.767
+  },
+  {
+   "word": "et",
+   "start": 52.943,
+   "end": 53.007
+  },
+  {
+   "word": "tu",
+   "start": 53.007,
+   "end": 53.168
+  },
+  {
+   "word": "changes",
+   "start": 53.168,
+   "end": 53.392
+  },
+  {
+   "word": "de",
+   "start": 53.408,
+   "end": 53.488
+  },
+  {
+   "word": "programme",
+   "start": 53.488,
+   "end": 53.793
+  },
+  {
+   "word": "tous",
+   "start": 53.969,
+   "end": 54.129
+  },
+  {
+   "word": "les",
+   "start": 54.129,
+   "end": 54.209
+  },
+  {
+   "word": "15",
+   "start": 54.209,
+   "end": 54.45
+  },
+  {
+   "word": "jours.",
+   "start": 54.45,
+   "end": 54.658
+  },
+  {
+   "word": "Et",
+   "start": 55.187,
+   "end": 55.267
+  },
+  {
+   "word": "un",
+   "start": 55.267,
+   "end": 55.331
+  },
+  {
+   "word": "beau",
+   "start": 55.331,
+   "end": 55.491
+  },
+  {
+   "word": "jour,",
+   "start": 55.491,
+   "end": 55.732
+  },
+  {
+   "word": "tu",
+   "start": 55.972,
+   "end": 56.132
+  },
+  {
+   "word": "stagnes",
+   "start": 56.132,
+   "end": 56.661
+  },
+  {
+   "word": "sans",
+   "start": 56.774,
+   "end": 57.014
+  },
+  {
+   "word": "comprendre",
+   "start": 57.014,
+   "end": 57.367
+  },
+  {
+   "word": "pourquoi.",
+   "start": 57.415,
+   "end": 57.703
+  },
+  {
+   "word": "Pour",
+   "start": 58.056,
+   "end": 58.2
+  },
+  {
+   "word": "continuer",
+   "start": 58.216,
+   "end": 58.634
+  },
+  {
+   "word": "à",
+   "start": 58.634,
+   "end": 58.65
+  },
+  {
+   "word": "progresser,",
+   "start": 58.65,
+   "end": 59.147
+  },
+  {
+   "word": "3",
+   "start": 59.42,
+   "end": 59.741
+  },
+  {
+   "word": "règles:",
+   "start": 59.741,
+   "end": 60.03
+  },
+  {
+   "word": "note",
+   "start": 60.543,
+   "end": 60.784
+  },
+  {
+   "word": "tes",
+   "start": 60.784,
+   "end": 60.945
+  },
+  {
+   "word": "charges",
+   "start": 60.945,
+   "end": 61.282
+  },
+  {
+   "word": "et",
+   "start": 61.282,
+   "end": 61.346
+  },
+  {
+   "word": "tes",
+   "start": 61.346,
+   "end": 61.426
+  },
+  {
+   "word": "répétitions",
+   "start": 61.426,
+   "end": 61.988
+  },
+  {
+   "word": "à",
+   "start": 62.164,
+   "end": 62.181
+  },
+  {
+   "word": "chaque",
+   "start": 62.181,
+   "end": 62.502
+  },
+  {
+   "word": "séance,",
+   "start": 62.55,
+   "end": 62.839
+  },
+  {
+   "word": "ajoute",
+   "start": 63.448,
+   "end": 63.769
+  },
+  {
+   "word": "un",
+   "start": 63.769,
+   "end": 63.834
+  },
+  {
+   "word": "peu",
+   "start": 63.914,
+   "end": 63.994
+  },
+  {
+   "word": "de",
+   "start": 63.994,
+   "end": 64.074
+  },
+  {
+   "word": "charge",
+   "start": 64.074,
+   "end": 64.411
+  },
+  {
+   "word": "régulièrement,",
+   "start": 64.556,
+   "end": 65.085
+  },
+  {
+   "word": "et",
+   "start": 65.615,
+   "end": 65.679
+  },
+  {
+   "word": "garde",
+   "start": 65.679,
+   "end": 65.936
+  },
+  {
+   "word": "une",
+   "start": 65.936,
+   "end": 66.016
+  },
+  {
+   "word": "alimentation",
+   "start": 66.016,
+   "end": 66.723
+  },
+  {
+   "word": "simple",
+   "start": 66.723,
+   "end": 67.188
+  },
+  {
+   "word": "et",
+   "start": 67.3,
+   "end": 67.365
+  },
+  {
+   "word": "stable.",
+   "start": 67.365,
+   "end": 67.734
+  },
+  {
+   "word": "Ton",
+   "start": 68.167,
+   "end": 68.295
+  },
+  {
+   "word": "corps",
+   "start": 68.327,
+   "end": 68.552
+  },
+  {
+   "word": "construit",
+   "start": 68.568,
+   "end": 69.05
+  },
+  {
+   "word": "vite,",
+   "start": 69.05,
+   "end": 69.323
+  },
+  {
+   "word": "à",
+   "start": 69.628,
+   "end": 69.692
+  },
+  {
+   "word": "toi",
+   "start": 69.772,
+   "end": 70.013
+  },
+  {
+   "word": "de",
+   "start": 70.013,
+   "end": 70.093
+  },
+  {
+   "word": "lui",
+   "start": 70.093,
+   "end": 70.173
+  },
+  {
+   "word": "donner",
+   "start": 70.173,
+   "end": 70.43
+  },
+  {
+   "word": "un",
+   "start": 70.43,
+   "end": 70.494
+  },
+  {
+   "word": "plan.",
+   "start": 70.494,
+   "end": 70.623
+  },
+  {
+   "word": "La",
+   "start": 71.056,
+   "end": 71.168
+  },
+  {
+   "word": "prochaine",
+   "start": 71.168,
+   "end": 71.489
+  },
+  {
+   "word": "fois,",
+   "start": 71.489,
+   "end": 71.778
+  },
+  {
+   "word": "le",
+   "start": 71.939,
+   "end": 72.019
+  },
+  {
+   "word": "3e",
+   "start": 72.099,
+   "end": 72.581
+  },
+  {
+   "word": "type:",
+   "start": 72.581,
+   "end": 72.821
+  },
+  {
+   "word": "l'endomorphe,",
+   "start": 73.094,
+   "end": 73.736
+  },
+  {
+   "word": "celui",
+   "start": 74.025,
+   "end": 74.266
+  },
+  {
+   "word": "qui",
+   "start": 74.266,
+   "end": 74.442
+  },
+  {
+   "word": "a",
+   "start": 74.442,
+   "end": 74.458
+  },
+  {
+   "word": "de",
+   "start": 74.458,
+   "end": 74.523
+  },
+  {
+   "word": "la",
+   "start": 74.523,
+   "end": 74.667
+  },
+  {
+   "word": "force",
+   "start": 74.667,
+   "end": 75.165
+  },
+  {
+   "word": "mais",
+   "start": 75.309,
+   "end": 75.389
+  },
+  {
+   "word": "qui",
+   "start": 75.389,
+   "end": 75.47
+  },
+  {
+   "word": "stocke",
+   "start": 75.47,
+   "end": 75.742
+  },
+  {
+   "word": "l'énergie",
+   "start": 75.742,
+   "end": 76.192
+  },
+  {
+   "word": "plus",
+   "start": 76.272,
+   "end": 76.513
+  },
+  {
+   "word": "facilement.",
+   "start": 76.513,
+   "end": 76.882
+  },
+  {
+   "word": "Et",
+   "start": 77.331,
+   "end": 77.395
+  },
+  {
+   "word": "si",
+   "start": 77.395,
+   "end": 77.556
+  },
+  {
+   "word": "tu",
+   "start": 77.556,
+   "end": 77.636
+  },
+  {
+   "word": "veux",
+   "start": 77.636,
+   "end": 77.749
+  },
+  {
+   "word": "connaître",
+   "start": 77.797,
+   "end": 78.07
+  },
+  {
+   "word": "la",
+   "start": 78.07,
+   "end": 78.198
+  },
+  {
+   "word": "suite,",
+   "start": 78.198,
+   "end": 78.487
+  },
+  {
+   "word": "abonne-toi!",
+   "start": 78.776,
+   "end": 79.209
+  }
+ ],
+ "text": "Si tu prends du muscle presque sans effort et que tes épaules semblent s'élargir dès que tu t'entraînes, tu es certainement un mésomorphe. Il existe 3 autres types de morphologie: l'ectomorphe, l'endomorphe et le type mixte. Hier, on a vu le premier. Aujourd'hui, le deuxième: le mésomorphe. Le mésomorphe, c'est le corps athlétique: des épaules larges, une taille plus fine, une ossature solide et des muscles qui se dessinent vite. Ton corps répond à l'entraînement comme un ressort. Tu pousses, il construit. La raison? Quand tu t'entraînes, ton corps réagit vite et reprend du muscle sans traîner. Les progrès arrivent souvent plus tôt que chez les autres. Seulement voilà, quand tout vient facilement, on croit qu'on n'a pas besoin de méthode. Et tu peux prendre du gras tout aussi vite dès que tu relâches l'alimentation. Côté caractère, tu es souvent compétitif, énergique et tu aimes relever des défis. Mais il y a un piège. Tu progresses vite, alors tu notes rien et tu changes de programme tous les 15 jours. Et un beau jour, tu stagnes sans comprendre pourquoi. Pour continuer à progresser, 3 règles: note tes charges et tes répétitions à chaque séance, ajoute un peu de charge régulièrement, et garde une alimentation simple et stable. Ton corps construit vite, à toi de lui donner un plan. La prochaine fois, le 3e type: l'endomorphe, celui qui a de la force mais qui stocke l'énergie plus facilement. Et si tu veux connaître la suite, abonne-toi!"
+}
