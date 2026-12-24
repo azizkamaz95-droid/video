@@ -1,0 +1,946 @@
+{
+ "duration": 62.119,
+ "words": [
+  {
+   "word": "Tu",
+   "start": 0.096,
+   "end": 0.208
+  },
+  {
+   "word": "cherches",
+   "start": 0.256,
+   "end": 0.513
+  },
+  {
+   "word": "un",
+   "start": 0.513,
+   "end": 0.594
+  },
+  {
+   "word": "exercice",
+   "start": 0.594,
+   "end": 1.059
+  },
+  {
+   "word": "de",
+   "start": 1.059,
+   "end": 1.14
+  },
+  {
+   "word": "gainage",
+   "start": 1.172,
+   "end": 1.493
+  },
+  {
+   "word": "pour",
+   "start": 1.541,
+   "end": 1.718
+  },
+  {
+   "word": "un",
+   "start": 1.718,
+   "end": 1.782
+  },
+  {
+   "word": "ventre",
+   "start": 1.782,
+   "end": 2.007
+  },
+  {
+   "word": "plat?",
+   "start": 2.103,
+   "end": 2.232
+  },
+  {
+   "word": "Voici",
+   "start": 2.826,
+   "end": 3.147
+  },
+  {
+   "word": "ce",
+   "start": 3.147,
+   "end": 3.227
+  },
+  {
+   "word": "qu'il",
+   "start": 3.227,
+   "end": 3.388
+  },
+  {
+   "word": "faut",
+   "start": 3.388,
+   "end": 3.436
+  },
+  {
+   "word": "savoir.",
+   "start": 3.468,
+   "end": 3.902
+  },
+  {
+   "word": "10",
+   "start": 4.512,
+   "end": 4.673
+  },
+  {
+   "word": "minutes,",
+   "start": 4.673,
+   "end": 5.026
+  },
+  {
+   "word": "aucun",
+   "start": 5.331,
+   "end": 5.588
+  },
+  {
+   "word": "matériel.",
+   "start": 5.588,
+   "end": 6.086
+  },
+  {
+   "word": "On",
+   "start": 6.616,
+   "end": 6.632
+  },
+  {
+   "word": "commence",
+   "start": 6.68,
+   "end": 7.001
+  },
+  {
+   "word": "tout",
+   "start": 7.001,
+   "end": 7.162
+  },
+  {
+   "word": "de",
+   "start": 7.162,
+   "end": 7.242
+  },
+  {
+   "word": "suite.",
+   "start": 7.242,
+   "end": 7.451
+  },
+  {
+   "word": "3",
+   "start": 7.885,
+   "end": 8.206
+  },
+  {
+   "word": "exercices,",
+   "start": 8.222,
+   "end": 8.816
+  },
+  {
+   "word": "3",
+   "start": 9.089,
+   "end": 9.33
+  },
+  {
+   "word": "tours.",
+   "start": 9.33,
+   "end": 9.458
+  },
+  {
+   "word": "40",
+   "start": 9.972,
+   "end": 10.294
+  },
+  {
+   "word": "secondes",
+   "start": 10.294,
+   "end": 10.615
+  },
+  {
+   "word": "d'effort,",
+   "start": 10.615,
+   "end": 10.984
+  },
+  {
+   "word": "20",
+   "start": 11.418,
+   "end": 11.578
+  },
+  {
+   "word": "secondes",
+   "start": 11.578,
+   "end": 11.899
+  },
+  {
+   "word": "de",
+   "start": 11.899,
+   "end": 11.98
+  },
+  {
+   "word": "repos.",
+   "start": 11.98,
+   "end": 12.189
+  },
+  {
+   "word": "Exercice",
+   "start": 12.719,
+   "end": 13.184
+  },
+  {
+   "word": "numéro",
+   "start": 13.184,
+   "end": 13.586
+  },
+  {
+   "word": "1:",
+   "start": 13.682,
+   "end": 13.746
+  },
+  {
+   "word": "la",
+   "start": 14.148,
+   "end": 14.308
+  },
+  {
+   "word": "planche.",
+   "start": 14.308,
+   "end": 14.678
+  },
+  {
+   "word": "Avant-bras",
+   "start": 15.127,
+   "end": 15.513
+  },
+  {
+   "word": "au",
+   "start": 15.529,
+   "end": 15.593
+  },
+  {
+   "word": "sol,",
+   "start": 15.593,
+   "end": 15.882
+  },
+  {
+   "word": "coudes",
+   "start": 16.155,
+   "end": 16.46
+  },
+  {
+   "word": "sous",
+   "start": 16.476,
+   "end": 16.717
+  },
+  {
+   "word": "les",
+   "start": 16.717,
+   "end": 16.798
+  },
+  {
+   "word": "épaules.",
+   "start": 16.894,
+   "end": 17.087
+  },
+  {
+   "word": "Corps",
+   "start": 17.44,
+   "end": 17.665
+  },
+  {
+   "word": "droit,",
+   "start": 17.681,
+   "end": 17.97
+  },
+  {
+   "word": "fesses",
+   "start": 18.243,
+   "end": 18.404
+  },
+  {
+   "word": "serrées.",
+   "start": 18.404,
+   "end": 18.853
+  },
+  {
+   "word": "Ne",
+   "start": 19.206,
+   "end": 19.319
+  },
+  {
+   "word": "laisse",
+   "start": 19.319,
+   "end": 19.608
+  },
+  {
+   "word": "pas",
+   "start": 19.608,
+   "end": 19.769
+  },
+  {
+   "word": "ton",
+   "start": 19.769,
+   "end": 19.929
+  },
+  {
+   "word": "bassin",
+   "start": 19.929,
+   "end": 20.17
+  },
+  {
+   "word": "tomber.",
+   "start": 20.17,
+   "end": 20.411
+  },
+  {
+   "word": "Exercice",
+   "start": 20.909,
+   "end": 21.374
+  },
+  {
+   "word": "numéro",
+   "start": 21.374,
+   "end": 21.776
+  },
+  {
+   "word": "2:",
+   "start": 21.776,
+   "end": 21.937
+  },
+  {
+   "word": "la",
+   "start": 22.177,
+   "end": 22.418
+  },
+  {
+   "word": "planche",
+   "start": 22.418,
+   "end": 22.74
+  },
+  {
+   "word": "sur",
+   "start": 22.74,
+   "end": 22.884
+  },
+  {
+   "word": "le",
+   "start": 22.9,
+   "end": 22.98
+  },
+  {
+   "word": "côté.",
+   "start": 22.98,
+   "end": 23.269
+  },
+  {
+   "word": "Un",
+   "start": 23.639,
+   "end": 23.703
+  },
+  {
+   "word": "coude",
+   "start": 23.703,
+   "end": 23.96
+  },
+  {
+   "word": "au",
+   "start": 23.96,
+   "end": 24.024
+  },
+  {
+   "word": "sol,",
+   "start": 24.024,
+   "end": 24.313
+  },
+  {
+   "word": "hanche",
+   "start": 24.602,
+   "end": 24.924
+  },
+  {
+   "word": "haute.",
+   "start": 25.004,
+   "end": 25.277
+  },
+  {
+   "word": "20",
+   "start": 25.63,
+   "end": 25.791
+  },
+  {
+   "word": "secondes",
+   "start": 25.791,
+   "end": 26.273
+  },
+  {
+   "word": "de",
+   "start": 26.273,
+   "end": 26.353
+  },
+  {
+   "word": "chaque",
+   "start": 26.353,
+   "end": 26.578
+  },
+  {
+   "word": "côté.",
+   "start": 26.578,
+   "end": 26.883
+  },
+  {
+   "word": "Un",
+   "start": 27.076,
+   "end": 27.188
+  },
+  {
+   "word": "spécialiste",
+   "start": 27.188,
+   "end": 27.829
+  },
+  {
+   "word": "du",
+   "start": 27.829,
+   "end": 27.925
+  },
+  {
+   "word": "dos,",
+   "start": 27.925,
+   "end": 28.182
+  },
+  {
+   "word": "le",
+   "start": 28.358,
+   "end": 28.438
+  },
+  {
+   "word": "docteur",
+   "start": 28.438,
+   "end": 28.743
+  },
+  {
+   "word": "Stuart",
+   "start": 28.759,
+   "end": 29.064
+  },
+  {
+   "word": "McGill,",
+   "start": 29.112,
+   "end": 29.529
+  },
+  {
+   "word": "la",
+   "start": 29.721,
+   "end": 29.801
+  },
+  {
+   "word": "recommande.",
+   "start": 29.801,
+   "end": 30.25
+  },
+  {
+   "word": "Exercice",
+   "start": 30.699,
+   "end": 31.164
+  },
+  {
+   "word": "numéro",
+   "start": 31.164,
+   "end": 31.485
+  },
+  {
+   "word": "3:",
+   "start": 31.517,
+   "end": 31.854
+  },
+  {
+   "word": "le",
+   "start": 32.046,
+   "end": 32.094
+  },
+  {
+   "word": "bird",
+   "start": 32.094,
+   "end": 32.431
+  },
+  {
+   "word": "dog.",
+   "start": 32.527,
+   "end": 32.736
+  },
+  {
+   "word": "À",
+   "start": 33.105,
+   "end": 33.169
+  },
+  {
+   "word": "4",
+   "start": 33.249,
+   "end": 33.473
+  },
+  {
+   "word": "pattes,",
+   "start": 33.57,
+   "end": 33.842
+  },
+  {
+   "word": "tends",
+   "start": 34.051,
+   "end": 34.163
+  },
+  {
+   "word": "le",
+   "start": 34.163,
+   "end": 34.291
+  },
+  {
+   "word": "bras",
+   "start": 34.291,
+   "end": 34.451
+  },
+  {
+   "word": "droit",
+   "start": 34.451,
+   "end": 34.772
+  },
+  {
+   "word": "et",
+   "start": 34.868,
+   "end": 34.932
+  },
+  {
+   "word": "la",
+   "start": 34.932,
+   "end": 35.045
+  },
+  {
+   "word": "jambe",
+   "start": 35.045,
+   "end": 35.253
+  },
+  {
+   "word": "gauche.",
+   "start": 35.253,
+   "end": 35.542
+  },
+  {
+   "word": "Puis",
+   "start": 35.734,
+   "end": 35.943
+  },
+  {
+   "word": "change",
+   "start": 36.135,
+   "end": 36.376
+  },
+  {
+   "word": "de",
+   "start": 36.376,
+   "end": 36.456
+  },
+  {
+   "word": "côté.",
+   "start": 36.536,
+   "end": 36.744
+  },
+  {
+   "word": "Garde",
+   "start": 37.097,
+   "end": 37.338
+  },
+  {
+   "word": "le",
+   "start": 37.338,
+   "end": 37.466
+  },
+  {
+   "word": "dos",
+   "start": 37.466,
+   "end": 37.642
+  },
+  {
+   "word": "bien",
+   "start": 37.738,
+   "end": 38.059
+  },
+  {
+   "word": "plat.",
+   "start": 38.059,
+   "end": 38.187
+  },
+  {
+   "word": "Le",
+   "start": 38.62,
+   "end": 38.701
+  },
+  {
+   "word": "détail",
+   "start": 38.781,
+   "end": 39.101
+  },
+  {
+   "word": "qui",
+   "start": 39.101,
+   "end": 39.262
+  },
+  {
+   "word": "change",
+   "start": 39.262,
+   "end": 39.454
+  },
+  {
+   "word": "tout:",
+   "start": 39.502,
+   "end": 39.631
+  },
+  {
+   "word": "sur",
+   "start": 40.144,
+   "end": 40.32
+  },
+  {
+   "word": "chaque",
+   "start": 40.384,
+   "end": 40.641
+  },
+  {
+   "word": "exercice,",
+   "start": 40.641,
+   "end": 41.154
+  },
+  {
+   "word": "rentre",
+   "start": 41.426,
+   "end": 41.731
+  },
+  {
+   "word": "ton",
+   "start": 41.747,
+   "end": 41.907
+  },
+  {
+   "word": "ventre.",
+   "start": 41.907,
+   "end": 42.196
+  },
+  {
+   "word": "Comme",
+   "start": 42.469,
+   "end": 42.709
+  },
+  {
+   "word": "pour",
+   "start": 42.709,
+   "end": 42.789
+  },
+  {
+   "word": "fermer",
+   "start": 42.789,
+   "end": 43.126
+  },
+  {
+   "word": "un",
+   "start": 43.126,
+   "end": 43.19
+  },
+  {
+   "word": "jean",
+   "start": 43.19,
+   "end": 43.351
+  },
+  {
+   "word": "trop",
+   "start": 43.431,
+   "end": 43.591
+  },
+  {
+   "word": "serré.",
+   "start": 43.591,
+   "end": 43.8
+  },
+  {
+   "word": "Ce",
+   "start": 44.232,
+   "end": 44.393
+  },
+  {
+   "word": "gainage",
+   "start": 44.393,
+   "end": 44.858
+  },
+  {
+   "word": "muscle",
+   "start": 44.954,
+   "end": 45.339
+  },
+  {
+   "word": "ta",
+   "start": 45.435,
+   "end": 45.515
+  },
+  {
+   "word": "sangle",
+   "start": 45.515,
+   "end": 45.772
+  },
+  {
+   "word": "abdominale.",
+   "start": 45.772,
+   "end": 46.285
+  },
+  {
+   "word": "Pour",
+   "start": 46.557,
+   "end": 46.702
+  },
+  {
+   "word": "le",
+   "start": 46.718,
+   "end": 46.798
+  },
+  {
+   "word": "gras",
+   "start": 46.798,
+   "end": 46.958
+  },
+  {
+   "word": "du",
+   "start": 46.958,
+   "end": 47.119
+  },
+  {
+   "word": "ventre,",
+   "start": 47.119,
+   "end": 47.391
+  },
+  {
+   "word": "ajoute",
+   "start": 47.616,
+   "end": 47.84
+  },
+  {
+   "word": "de",
+   "start": 47.84,
+   "end": 47.952
+  },
+  {
+   "word": "la",
+   "start": 47.952,
+   "end": 48.081
+  },
+  {
+   "word": "marche",
+   "start": 48.081,
+   "end": 48.417
+  },
+  {
+   "word": "et",
+   "start": 48.498,
+   "end": 48.53
+  },
+  {
+   "word": "une",
+   "start": 48.578,
+   "end": 48.77
+  },
+  {
+   "word": "bonne",
+   "start": 48.802,
+   "end": 48.979
+  },
+  {
+   "word": "alimentation.",
+   "start": 48.979,
+   "end": 49.492
+  },
+  {
+   "word": "Enregistre",
+   "start": 49.861,
+   "end": 50.326
+  },
+  {
+   "word": "cette",
+   "start": 50.326,
+   "end": 50.486
+  },
+  {
+   "word": "vidéo",
+   "start": 50.486,
+   "end": 50.775
+  },
+  {
+   "word": "pour",
+   "start": 50.887,
+   "end": 51.015
+  },
+  {
+   "word": "la",
+   "start": 51.015,
+   "end": 51.079
+  },
+  {
+   "word": "refaire",
+   "start": 51.079,
+   "end": 51.368
+  },
+  {
+   "word": "demain.",
+   "start": 51.368,
+   "end": 51.576
+  },
+  {
+   "word": "Combien",
+   "start": 51.929,
+   "end": 52.137
+  },
+  {
+   "word": "de",
+   "start": 52.137,
+   "end": 52.17
+  },
+  {
+   "word": "secondes",
+   "start": 52.17,
+   "end": 52.57
+  },
+  {
+   "word": "tu",
+   "start": 52.57,
+   "end": 52.651
+  },
+  {
+   "word": "tiens",
+   "start": 52.651,
+   "end": 52.907
+  },
+  {
+   "word": "en",
+   "start": 52.907,
+   "end": 52.971
+  },
+  {
+   "word": "planche?",
+   "start": 52.971,
+   "end": 53.18
+  },
+  {
+   "word": "Écris",
+   "start": 53.548,
+   "end": 53.773
+  },
+  {
+   "word": "ton",
+   "start": 53.773,
+   "end": 53.933
+  },
+  {
+   "word": "chiffre",
+   "start": 53.933,
+   "end": 54.19
+  },
+  {
+   "word": "en",
+   "start": 54.19,
+   "end": 54.254
+  },
+  {
+   "word": "commentaire.",
+   "start": 54.254,
+   "end": 54.703
+  },
+  {
+   "word": "Envoie",
+   "start": 54.992,
+   "end": 55.22
+  },
+  {
+   "word": "ça",
+   "start": 55.22,
+   "end": 55.399
+  },
+  {
+   "word": "à",
+   "start": 55.399,
+   "end": 55.464
+  },
+  {
+   "word": "quelqu'un",
+   "start": 55.464,
+   "end": 55.789
+  },
+  {
+   "word": "qui",
+   "start": 55.789,
+   "end": 55.952
+  },
+  {
+   "word": "veut",
+   "start": 55.952,
+   "end": 56.05
+  },
+  {
+   "word": "un",
+   "start": 56.05,
+   "end": 56.147
+  },
+  {
+   "word": "ventre",
+   "start": 56.147,
+   "end": 56.44
+  },
+  {
+   "word": "plat.",
+   "start": 56.44,
+   "end": 56.57
+  },
+  {
+   "word": "Abonne-toi,",
+   "start": 56.945,
+   "end": 57.384
+  },
+  {
+   "word": "une",
+   "start": 57.677,
+   "end": 57.774
+  },
+  {
+   "word": "nouvelle",
+   "start": 57.774,
+   "end": 58.149
+  },
+  {
+   "word": "vidéo",
+   "start": 58.149,
+   "end": 58.474
+  },
+  {
+   "word": "chaque",
+   "start": 58.637,
+   "end": 58.962
+  },
+  {
+   "word": "jour.",
+   "start": 58.962,
+   "end": 59.092
+  },
+  {
+   "word": "Retrouve",
+   "start": 59.532,
+   "end": 59.938
+  },
+  {
+   "word": "ton",
+   "start": 59.938,
+   "end": 60.02
+  },
+  {
+   "word": "programme",
+   "start": 60.052,
+   "end": 60.573
+  },
+  {
+   "word": "sur",
+   "start": 60.752,
+   "end": 60.963
+  },
+  {
+   "word": "calibody.com.",
+   "start": 60.963,
+   "end": 61.858
+  }
+ ],
+ "text": "Tu cherches un exercice de gainage pour un ventre plat? Voici ce qu'il faut savoir. 10 minutes, aucun matériel. On commence tout de suite. 3 exercices, 3 tours. 40 secondes d'effort, 20 secondes de repos. Exercice numéro 1: la planche. Avant-bras au sol, coudes sous les épaules. Corps droit, fesses serrées. Ne laisse pas ton bassin tomber. Exercice numéro 2: la planche sur le côté. Un coude au sol, hanche haute. 20 secondes de chaque côté. Un spécialiste du dos, le docteur Stuart McGill, la recommande. Exercice numéro 3: le bird dog. À 4 pattes, tends le bras droit et la jambe gauche. Puis change de côté. Garde le dos bien plat. Le détail qui change tout: sur chaque exercice, rentre ton ventre. Comme pour fermer un jean trop serré. Ce gainage muscle ta sangle abdominale. Pour le gras du ventre, ajoute de la marche et une bonne alimentation. Enregistre cette vidéo pour la refaire demain. Combien de secondes tu tiens en planche? Écris ton chiffre en commentaire. Envoie ça à quelqu'un qui veut un ventre plat. Abonne-toi, une nouvelle vidéo chaque jour. Retrouve ton programme sur calibody.com."
+}
