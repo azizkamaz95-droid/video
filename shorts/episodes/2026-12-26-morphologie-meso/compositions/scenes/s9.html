@@ -31,47 +31,31 @@
 .wipe { position: absolute; inset: 0; z-index: 30; background: linear-gradient(100deg, #F9AD01 0%, #ED7417 100%); transform: translateX(-105%); }
 .lbl { position: absolute; font-family: "Montserrat", sans-serif; font-weight: 800; color: #fff; text-transform: uppercase; opacity: 0; text-align: center; }
 svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
-#s9-i2 { top: 300px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
-#s9-t3 { top: 560px; font-size: 300px; color: #F9AD01;  }
-#s9-i4 { top: 300px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
-#s9-t5 { top: 130px; font-size: 260px; color: #F9AD01;  }
+#s9-t2 { top: 130px; font-size: 140px; color: #F9AD01;  }
+#s9-i3 { top: 300px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
+#s9-c4 { top: 1260px; }
+#s9-i5 { top: 300px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
 #s9-c6 { top: 1260px; }
-#s9-i7 { top: 300px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
-#s9-t8 { top: 130px; font-size: 260px; color: #F9AD01;  }
-#s9-c9 { top: 1260px; }
-#s9-i10 { top: 300px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
-#s9-t11 { top: 130px; font-size: 260px; color: #F9AD01;  }
-#s9-c12 { top: 1260px; }
       </style>
-      <div id="root" data-composition-id="s9" data-width="1080" data-height="1920" data-duration="10.3">
-        <div class="shot" id="s9"><div class="inner"><img class="pose" id="s9-i2" src="assets/pose/v15-f-lignes.png" alt="" /><div class="t" id="s9-t3">3 RÈGLES</div><img class="pose" id="s9-i4" src="assets/pose/v14-n3-carnet.png" alt="" /><div class="t" id="s9-t5">1</div><div class="rowc" id="s9-c6"><span class="chip y" style="font-size:42px">note tes charges et tes répétitions</span></div><img class="pose" id="s9-i7" src="assets/pose/v14-n3-disques.png" alt="" /><div class="t" id="s9-t8">2</div><div class="rowc" id="s9-c9"><span class="chip b" style="font-size:50px">ajoute un peu de charge</span></div><img class="pose" id="s9-i10" src="assets/pose/v14-n3-repas.png" alt="" /><div class="t" id="s9-t11">3</div><div class="rowc" id="s9-c12"><span class="chip y" style="font-size:42px">une alimentation simple et stable</span></div></div><div class="wipe" id="s9-wp1"></div></div>
+      <div id="root" data-composition-id="s9" data-width="1080" data-height="1920" data-duration="8.0">
+        <div class="shot" id="s9"><div class="inner"><div class="t" id="s9-t2">LA RAISON ?</div><img class="pose" id="s9-i3" src="assets/pose/v14-n2-reaction.png" alt="" /><div class="rowc" id="s9-c4"><span class="chip y" style="font-size:50px">ton corps réagit vite</span></div><img class="pose" id="s9-i5" src="assets/pose/v14-n2-trois.png" alt="" /><div class="rowc" id="s9-c6"><span class="chip b" style="font-size:42px">des progrès plus tôt que les autres</span></div></div><div class="wipe" id="s9-wp1"></div></div>
       </div>
       <script>
         (function () {
           const build = () => {
             const tl = gsap.timeline({ paused: true });
-            const at=(t)=>+Math.max(0,t-58.0).toFixed(3);
+            const at=(t)=>+Math.max(0,t-29.2).toFixed(3);
             tl.fromTo("#s9",{opacity:0},{opacity:1,duration:.18,ease:"none"},0);
-            tl.fromTo("#s9",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},10.16);
-            tl.to("#s9-c6",{opacity:0,duration:.15,ease:"none",immediateRender:false},5.5);
-            tl.to("#s9-c9",{opacity:0,duration:.15,ease:"none",immediateRender:false},7.95);
-            tl.to("#s9-c12",{opacity:0,duration:.15,ease:"none",immediateRender:false},10.2);
-            tl.fromTo("#s9-wp1",{xPercent:-105},{xPercent:0,duration:.26,ease:"power3.in"},at(58.0));tl.to("#s9-wp1",{xPercent:105,duration:.3,ease:"power3.out"},at(58.26));
-            tl.fromTo("#s9-i2",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(58.1));tl.fromTo("#s9-i2",{scale:1.0},{scale:1.1,duration:2.4,ease:"none",immediateRender:false},at(58.1));tl.to("#s9-i2",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(60.44));
-            tl.fromTo("#s9-t3",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(58.2));
-            tl.to("#s9-t3",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(60.4));
-            tl.fromTo("#s9-i4",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(60.5));tl.fromTo("#s9-i4",{scale:1.0},{scale:1.12,duration:2.9,ease:"none",immediateRender:false},at(60.5));tl.to("#s9-i4",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(63.34));
-            tl.fromTo("#s9-t5",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(60.6));
-            tl.to("#s9-t5",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(63.3));
-            tl.fromTo("#s9-c6",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(60.9));
-            tl.fromTo("#s9-i7",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(63.4));tl.fromTo("#s9-i7",{scale:1.0},{scale:1.12,duration:2.3,ease:"none",immediateRender:false},at(63.4));tl.to("#s9-i7",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(65.64));
-            tl.fromTo("#s9-t8",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(63.5));
-            tl.to("#s9-t8",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(65.6));
-            tl.fromTo("#s9-c9",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(63.7));
-            tl.fromTo("#s9-i10",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(65.7));tl.fromTo("#s9-i10",{scale:1.0},{scale:1.12,duration:2.6,ease:"none",immediateRender:false},at(65.7));tl.to("#s9-i10",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(68.24));
-            tl.fromTo("#s9-t11",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(65.8));
-            tl.to("#s9-t11",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(68.2));
-            tl.fromTo("#s9-c12",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(66.0));
+            tl.fromTo("#s9",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},7.86);
+            tl.to("#s9-c4",{opacity:0,duration:.15,ease:"none",immediateRender:false},4.2);
+            tl.to("#s9-c6",{opacity:0,duration:.15,ease:"none",immediateRender:false},7.9);
+            tl.fromTo("#s9-wp1",{xPercent:-105},{xPercent:0,duration:.26,ease:"power3.in"},at(29.2));tl.to("#s9-wp1",{xPercent:105,duration:.3,ease:"power3.out"},at(29.46));
+            tl.fromTo("#s9-t2",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(29.4));
+            tl.to("#s9-t2",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(30.4));
+            tl.fromTo("#s9-i3",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(30.4));tl.fromTo("#s9-i3",{scale:1.0},{scale:1.12,duration:3.8,ease:"none",immediateRender:false},at(30.4));tl.to("#s9-i3",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(34.14));
+            tl.fromTo("#s9-c4",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(30.8));
+            tl.fromTo("#s9-i5",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(34.2));tl.fromTo("#s9-i5",{scale:1.0},{scale:1.12,duration:3.0,ease:"none",immediateRender:false},at(34.2));tl.to("#s9-i5",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(37.14));
+            tl.fromTo("#s9-c6",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(34.5));
             window.__timelines["s9"] = tl;
           };
           document.fonts.ready.then(build);

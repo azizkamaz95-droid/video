@@ -33,21 +33,29 @@
 svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
 #s10-i2 { top: 300px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
 #s10-c3 { top: 1260px; }
+#s10-c4 { top: 1260px; }
+#s10-i5 { top: 300px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
+#s10-c6 { top: 1260px; }
       </style>
-      <div id="root" data-composition-id="s10" data-width="1080" data-height="1920" data-duration="3.1">
-        <div class="shot" id="s10"><div class="inner"><img class="pose" id="s10-i2" src="assets/pose/v14-n3-plan.png" alt="" /><div class="rowc" id="s10-c3"><span class="chip y" style="font-size:50px">à toi de lui donner un plan</span></div></div><div class="wipe" id="s10-wp1"></div></div>
+      <div id="root" data-composition-id="s10" data-width="1080" data-height="1920" data-duration="7.9">
+        <div class="shot" id="s10"><div class="inner"><img class="pose" id="s10-i2" src="assets/pose/v14-n2-fleche.png" alt="" /><div class="rowc" id="s10-c3"><span class="chip y" style="font-size:50px">quand tout vient facilement…</span></div><div class="rowc" id="s10-c4"><span class="chip r" style="font-size:38px">…on croit qu'on n'a pas besoin de méthode</span></div><img class="pose" id="s10-i5" src="assets/pose/v14-n2-gras.png" alt="" /><div class="rowc" id="s10-c6"><span class="chip r" style="font-size:50px">le gras revient aussi vite</span></div></div><div class="wipe" id="s10-wp1"></div></div>
       </div>
       <script>
         (function () {
           const build = () => {
             const tl = gsap.timeline({ paused: true });
-            const at=(t)=>+Math.max(0,t-68.1).toFixed(3);
+            const at=(t)=>+Math.max(0,t-37.0).toFixed(3);
             tl.fromTo("#s10",{opacity:0},{opacity:1,duration:.18,ease:"none"},0);
-            tl.fromTo("#s10",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},2.96);
-            tl.to("#s10-c3",{opacity:0,duration:.15,ease:"none",immediateRender:false},3.0);
-            tl.fromTo("#s10-wp1",{xPercent:-105},{xPercent:0,duration:.26,ease:"power3.in"},at(68.1));tl.to("#s10-wp1",{xPercent:105,duration:.3,ease:"power3.out"},at(68.36));
-            tl.fromTo("#s10-i2",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(68.2));tl.fromTo("#s10-i2",{scale:1.0},{scale:1.12,duration:3.0,ease:"none",immediateRender:false},at(68.2));tl.to("#s10-i2",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(71.14));
-            tl.fromTo("#s10-c3",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(68.6));
+            tl.fromTo("#s10",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},7.76);
+            tl.to("#s10-c3",{opacity:0,duration:.15,ease:"none",immediateRender:false},2.35);
+            tl.to("#s10-c4",{opacity:0,duration:.15,ease:"none",immediateRender:false},4.35);
+            tl.to("#s10-c6",{opacity:0,duration:.15,ease:"none",immediateRender:false},7.0);
+            tl.fromTo("#s10-wp1",{xPercent:-105},{xPercent:0,duration:.26,ease:"power3.in"},at(37.0));tl.to("#s10-wp1",{xPercent:105,duration:.3,ease:"power3.out"},at(37.26));
+            tl.fromTo("#s10-i2",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(37.1));tl.fromTo("#s10-i2",{scale:1.0},{scale:1.12,duration:4.0,ease:"none",immediateRender:false},at(37.1));tl.to("#s10-i2",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(41.04));
+            tl.fromTo("#s10-c3",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(37.4));
+            tl.fromTo("#s10-c4",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(39.4));
+            tl.fromTo("#s10-i5",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(41.1));tl.fromTo("#s10-i5",{scale:1.0},{scale:1.12,duration:3.7,ease:"none",immediateRender:false},at(41.1));tl.to("#s10-i5",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(44.74));
+            tl.fromTo("#s10-c6",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(41.4));
             window.__timelines["s10"] = tl;
           };
           document.fonts.ready.then(build);

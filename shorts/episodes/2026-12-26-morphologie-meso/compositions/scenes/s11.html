@@ -31,39 +31,25 @@
 .wipe { position: absolute; inset: 0; z-index: 30; background: linear-gradient(100deg, #F9AD01 0%, #ED7417 100%); transform: translateX(-105%); }
 .lbl { position: absolute; font-family: "Montserrat", sans-serif; font-weight: 800; color: #fff; text-transform: uppercase; opacity: 0; text-align: center; }
 svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
-#s11-i2 { top: 300px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
-#s11-t3 { top: 130px; font-size: 110px; color: #F9AD01;  }
-#s11-c4 { top: 1260px; }
-#s11-i5 { top: 300px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
-#s11-c6 { top: 1260px; }
-#s11-i7 { top: 300px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
-#s11-c8 { top: 1260px; }
-#s11-i9 { top: 300px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
-#s11-t10 { top: 130px; font-size: 130px; color: #F9AD01;  }
+#s11-i1 { top: 300px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
+#s11-c2 { top: 1260px; }
+#s11-c3 { top: 1260px; }
       </style>
-      <div id="root" data-composition-id="s11" data-width="1080" data-height="1920" data-duration="8.99">
-        <div class="shot" id="s11"><div class="inner"><img class="pose" id="s11-i2" src="assets/pose/v14-n4-ombre.png" alt="" /><div class="t" id="s11-t3">LE 3E TYPE</div><div class="rowc" id="s11-c4"><span class="chip b" style="font-size:50px">l'endomorphe</span></div><img class="pose" id="s11-i5" src="assets/pose/v14-n4-bras.png" alt="" /><div class="rowc" id="s11-c6"><span class="chip y" style="font-size:50px">de la force</span></div><img class="pose" id="s11-i7" src="assets/pose/v14-n4-reservoir.png" alt="" /><div class="rowc" id="s11-c8"><span class="chip b" style="font-size:40px">mais il stocke l'énergie plus facilement</span></div><img class="pose" id="s11-i9" src="assets/pose/v14-n4-cloche.png" alt="" /><div class="t" id="s11-t10">ABONNE-TOI</div></div><div class="wipe" id="s11-wp1"></div></div>
+      <div id="root" data-composition-id="s11" data-width="1080" data-height="1920" data-duration="5.0">
+        <div class="shot" id="s11"><div class="inner"><img class="pose" id="s11-i1" src="assets/pose/v14-n2-rival.png" alt="" /><div class="rowc" id="s11-c2"><span class="chip y" style="font-size:50px">compétitif, énergique</span></div><div class="rowc" id="s11-c3"><span class="chip b" style="font-size:50px">tu aimes relever des défis</span></div></div></div>
       </div>
       <script>
         (function () {
           const build = () => {
             const tl = gsap.timeline({ paused: true });
-            const at=(t)=>+Math.max(0,t-71.0).toFixed(3);
+            const at=(t)=>+Math.max(0,t-44.7).toFixed(3);
             tl.fromTo("#s11",{opacity:0},{opacity:1,duration:.18,ease:"none"},0);
-            tl.to("#s11-c4",{opacity:0,duration:.15,ease:"none",immediateRender:false},3.75);
-            tl.to("#s11-c6",{opacity:0,duration:.15,ease:"none",immediateRender:false},4.75);
-            tl.to("#s11-c8",{opacity:0,duration:.15,ease:"none",immediateRender:false},7.4);
-            tl.fromTo("#s11-wp1",{xPercent:-105},{xPercent:0,duration:.26,ease:"power3.in"},at(71.0));tl.to("#s11-wp1",{xPercent:105,duration:.3,ease:"power3.out"},at(71.26));
-            tl.fromTo("#s11-i2",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(71.1));tl.fromTo("#s11-i2",{scale:1.0},{scale:1.12,duration:3.5,ease:"none",immediateRender:false},at(71.1));tl.to("#s11-i2",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(74.54));
-            tl.fromTo("#s11-t3",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(71.3));
-            tl.to("#s11-t3",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(74.4));
-            tl.fromTo("#s11-c4",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(72.8));
-            tl.fromTo("#s11-i5",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(74.6));tl.fromTo("#s11-i5",{scale:1.0},{scale:1.1,duration:0.9,ease:"none",immediateRender:false},at(74.6));tl.to("#s11-i5",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(75.44));
-            tl.fromTo("#s11-c6",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(74.8));
-            tl.fromTo("#s11-i7",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(75.5));tl.fromTo("#s11-i7",{scale:1.0},{scale:1.12,duration:3.2,ease:"none",immediateRender:false},at(75.5));tl.to("#s11-i7",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(78.64));
-            tl.fromTo("#s11-c8",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(75.8));
-            tl.fromTo("#s11-i9",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(78.7));tl.fromTo("#s11-i9",{scale:1.0},{scale:1.14,duration:1.29,ease:"none",immediateRender:false},at(78.7));tl.to("#s11-i9",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(79.93));
-            tl.fromTo("#s11-t10",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(78.9));
+            tl.fromTo("#s11",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},4.86);
+            tl.to("#s11-c2",{opacity:0,duration:.15,ease:"none",immediateRender:false},2.65);
+            tl.to("#s11-c3",{opacity:0,duration:.15,ease:"none",immediateRender:false},4.9);
+            tl.fromTo("#s11-i1",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(44.8));tl.fromTo("#s11-i1",{scale:1.0},{scale:1.12,duration:4.8,ease:"none",immediateRender:false},at(44.8));tl.to("#s11-i1",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(49.54));
+            tl.fromTo("#s11-c2",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(45.0));
+            tl.fromTo("#s11-c3",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(47.4));
             window.__timelines["s11"] = tl;
           };
           document.fonts.ready.then(build);

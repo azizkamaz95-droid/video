@@ -31,31 +31,22 @@
 .wipe { position: absolute; inset: 0; z-index: 30; background: linear-gradient(100deg, #F9AD01 0%, #ED7417 100%); transform: translateX(-105%); }
 .lbl { position: absolute; font-family: "Montserrat", sans-serif; font-weight: 800; color: #fff; text-transform: uppercase; opacity: 0; text-align: center; }
 svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
-#s6-i2 { top: 300px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
-#s6-c3 { top: 1260px; }
-#s6-c4 { top: 1260px; }
-#s6-i5 { top: 300px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
-#s6-c6 { top: 1260px; }
+#s6-i1 { top: 300px; height: 1000px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
+#s6-c2 { top: 1260px; }
       </style>
-      <div id="root" data-composition-id="s6" data-width="1080" data-height="1920" data-duration="7.9">
-        <div class="shot" id="s6"><div class="inner"><img class="pose" id="s6-i2" src="assets/pose/v14-n2-fleche.png" alt="" /><div class="rowc" id="s6-c3"><span class="chip y" style="font-size:50px">quand tout vient facilement…</span></div><div class="rowc" id="s6-c4"><span class="chip r" style="font-size:38px">…on croit qu'on n'a pas besoin de méthode</span></div><img class="pose" id="s6-i5" src="assets/pose/v14-n2-gras.png" alt="" /><div class="rowc" id="s6-c6"><span class="chip r" style="font-size:50px">le gras revient aussi vite</span></div></div><div class="wipe" id="s6-wp1"></div></div>
+      <div id="root" data-composition-id="s6" data-width="1080" data-height="1920" data-duration="1.8">
+        <div class="shot" id="s6"><div class="inner"><img class="pose" id="s6-i1" src="assets/pose/v14-n1-os.png" alt="" /><div class="rowc" id="s6-c2"><span class="chip y" style="font-size:50px">ossature solide</span></div></div></div>
       </div>
       <script>
         (function () {
           const build = () => {
             const tl = gsap.timeline({ paused: true });
-            const at=(t)=>+Math.max(0,t-37.0).toFixed(3);
+            const at=(t)=>+Math.max(0,t-21.7).toFixed(3);
             tl.fromTo("#s6",{opacity:0},{opacity:1,duration:.18,ease:"none"},0);
-            tl.fromTo("#s6",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},7.76);
-            tl.to("#s6-c3",{opacity:0,duration:.15,ease:"none",immediateRender:false},2.35);
-            tl.to("#s6-c4",{opacity:0,duration:.15,ease:"none",immediateRender:false},4.35);
-            tl.to("#s6-c6",{opacity:0,duration:.15,ease:"none",immediateRender:false},7.0);
-            tl.fromTo("#s6-wp1",{xPercent:-105},{xPercent:0,duration:.26,ease:"power3.in"},at(37.0));tl.to("#s6-wp1",{xPercent:105,duration:.3,ease:"power3.out"},at(37.26));
-            tl.fromTo("#s6-i2",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(37.1));tl.fromTo("#s6-i2",{scale:1.0},{scale:1.12,duration:4.0,ease:"none",immediateRender:false},at(37.1));tl.to("#s6-i2",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(41.04));
-            tl.fromTo("#s6-c3",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(37.4));
-            tl.fromTo("#s6-c4",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(39.4));
-            tl.fromTo("#s6-i5",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(41.1));tl.fromTo("#s6-i5",{scale:1.0},{scale:1.12,duration:3.7,ease:"none",immediateRender:false},at(41.1));tl.to("#s6-i5",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(44.74));
-            tl.fromTo("#s6-c6",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(41.4));
+            tl.fromTo("#s6",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},1.66);
+            tl.to("#s6-c2",{opacity:0,duration:.15,ease:"none",immediateRender:false},1.7);
+            tl.fromTo("#s6-i1",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(21.8));tl.fromTo("#s6-i1",{scale:1.0},{scale:1.12,duration:1.6,ease:"none",immediateRender:false},at(21.8));tl.to("#s6-i1",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(23.34));
+            tl.fromTo("#s6-c2",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(22.0));
             window.__timelines["s6"] = tl;
           };
           document.fonts.ready.then(build);
