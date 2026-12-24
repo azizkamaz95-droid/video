@@ -2,7 +2,7 @@
 """Format « encre » — pompes : images fixes du personnage CaliBodi sur fond noir + motion design minimal + voix.
 Pas de musique, pas de Calix : voix, sous-titres, cartons de chapitre, quelques bruitages de transition.
 Écrit index.html et compositions/*. Les temps sont calés sur assets/voice/words.json (recherche de mots)."""
-import json, os, re, unicodedata
+import json, os, re, unicodedata, random
 
 EP = os.path.dirname(os.path.abspath(__file__))
 W, H = 1080, 1920
@@ -314,6 +314,7 @@ T = {"outro": 9.0}
 SFX = []
 scenes = []
 CHAPTERS = []
+rs = random.Random(11)
 
 
 def newh(t0, t1):
@@ -336,113 +337,89 @@ def vid(s, name, t, dur, mstart):
             f'data-media-start="{r(mstart)}" data-track-index="3" style="position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover"></video>')
 
 
-LAY = {0: [(20, 20, 460, 380), (20, 420, 222, 320), (258, 420, 222, 320)],
-       1: [(20, 20, 222, 350), (258, 20, 222, 350), (20, 390, 460, 350)],
-       2: [(20, 20, 460, 230), (20, 270, 460, 230), (20, 520, 460, 220)],
-       3: [(20, 20, 460, 720)]}
-
-
-def page(lay, imgs, side):
-    out = ""
-    for (x, y, w, h), n in zip(LAY[lay], imgs):
-        out += f'<div class="pn" style="left:{x}px;top:{y}px;width:{w}px;height:{h}px"><img src="assets/pose/{n}.png" alt="" /></div>'
-    out += f'<div class="{"spine-r" if side == "r" else "spine-l"}"></div>'
-    return out
-
-
-PAGES = [  # (avant = page de droite, dos = page de gauche après le tour)
-    ((0, ["v14-n1-gains", "v15-m-bras", "v14-n1-os"]), (1, ["v14-n1-epaules", "v14-n1-vtaper", "v15-m-dos"])),
-    ((2, ["v15-o-feu", "v14-n2-reaction", "v15-m-pecs"]), (0, ["v14-n1-ressort", "v15-m-abdos", "v14-n2-trois"])),
-    ((1, ["v15-f-aube", "v14-n4-bras", "v14-n1-biceps"]), (3, ["v14-n2-rival"])),
-    ((0, ["v15-m-epaules", "v15-o-or", "v15-m-avantbras"]), (2, ["v14-n2-sablier", "v15-f-orage", "v14-n3-disques"])),
-    ((1, ["v15-f-lignes", "v14-n3-plan", "v15-m-bras"]), (0, ["v14-n2-fleche", "v14-n1-gains", "v15-f-flash"])),
-    ((2, ["v15-o-rouge", "v14-n1-vtaper", "v15-f-fumee"]), (1, ["v15-m-pecs", "v14-n4-reservoir", "v14-n2-reaction"])),
-    ((3, ["v14-n1-ressort"]), (0, ["v15-o-reflet", "v15-d-barre", "v15-d-grip"])),
-]
-F = [2.2, 2.75, 3.2, 3.6, 3.95, 4.25, 4.5]
-FD = [.5, .45, .4, .35, .3, .28, .28]
-
+SL, SW, PWD, PHT = 16, 32, 512, 780
 CSS = """
-#cam{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:540px 960px}
-.glow{position:absolute;left:-250px;top:260px;width:1580px;height:1400px;background:radial-gradient(ellipse at center,rgba(249,173,1,.6) 0%,rgba(237,116,23,.3) 35%,rgba(0,0,0,0) 70%)}
-#book{position:absolute;left:0;top:560px;width:1080px;height:760px;perspective:2600px}
-#bk{position:absolute;left:0;top:0;width:1080px;height:760px}
-.leaf{position:absolute;left:540px;top:0;width:500px;height:760px;transform-origin:0 50%;transform-style:preserve-3d}
-.face{position:absolute;left:0;top:0;width:500px;height:760px;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden}
-.back{transform:rotateY(180deg)}
-.paper{background-color:#f1e6cb;background-image:radial-gradient(rgba(0,0,0,.12) 1.2px,transparent 1.7px);background-size:9px 9px}
-.pn{position:absolute;border:5px solid #111;overflow:hidden;background:#000;box-shadow:4px 4px 0 rgba(0,0,0,.4)}
-.pn img{width:100%;height:100%;object-fit:cover;display:block}
-.spine-r{position:absolute;left:0;top:0;bottom:0;width:70px;background:linear-gradient(90deg,rgba(0,0,0,.5),rgba(0,0,0,0))}
-.spine-l{position:absolute;right:0;top:0;bottom:0;width:70px;background:linear-gradient(270deg,rgba(0,0,0,.5),rgba(0,0,0,0))}
-.fsh{position:absolute;left:0;top:0;width:500px;height:760px;background:#000;opacity:0}
-.cov{background:radial-gradient(ellipse at 50% 35%,#2a1c08,#0b0906 70%);border:10px solid #F9AD01;box-sizing:border-box}
-.ttl{position:absolute;left:0;width:500px;text-align:center;font-family:Montserrat,sans-serif;font-weight:900;text-transform:uppercase}
+#shake,#cam{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:540px 960px}
+.glow{position:absolute;left:-300px;top:200px;width:1680px;height:1500px;background:radial-gradient(ellipse at center,rgba(249,173,1,.5) 0%,rgba(237,116,23,.22) 38%,rgba(0,0,0,0) 70%)}
+#book{position:absolute;left:0;top:570px;width:1080px;height:780px}
+#bk{position:absolute;left:0;top:0;width:1080px;height:780px;perspective:1500px;perspective-origin:50% 50%}
+.lr{position:absolute;left:540px;top:0;width:0;height:0;transform-style:preserve-3d}
+.lf{position:absolute;top:0;width:33px;height:780px;transform-origin:0 50%;transform-style:preserve-3d}
+.fc{position:absolute;left:0;top:0;width:33px;height:780px;backface-visibility:hidden;-webkit-backface-visibility:hidden;background-size:512px 780px;background-repeat:no-repeat}
+.bkf{transform:rotateY(180deg)}
+.pgs{position:absolute;top:0;width:512px;height:780px;background-size:512px 780px;background-repeat:no-repeat}
+#shR{position:absolute;left:540px;top:0;width:512px;height:780px;background:#000;opacity:0;z-index:90}
 #fl,#fl2{position:absolute;left:0;top:0;width:1080px;height:1920px;background:#fff;opacity:0;z-index:40}
-.frm{position:absolute;left:0;top:0;width:1080px;height:1920px;z-index:25;box-shadow:inset 0 0 0 26px #f1e6cb,inset 0 0 0 34px #111;pointer-events:none}
 """
+FL = [0.9, 1.85, 2.5, 3.0, 3.4, 3.75, 4.05, 4.3]
+FD = [.85, .65, .5, .4, .34, .3, .26, .26]
 
 
-def leaves_html():
-    h = ""
-    cover_front = ('<div class="face cov"><div class="ttl" style="top:48px;font-size:76px;color:#F9AD01;letter-spacing:-.02em">CALIBODI</div>'
-                   '<div class="pn" style="left:40px;top:170px;width:420px;height:430px;border-color:#F9AD01"><img src="assets/pose/v14-n1-vtaper.png" alt="" /></div>'
-                   '<div class="ttl" style="top:640px;font-size:50px;color:#fff;letter-spacing:.22em">CALIX</div></div>')
-    cover_back = ('<div class="face back cov"><img src="assets/brand/icon-512.png" alt="" style="position:absolute;left:130px;top:230px;width:240px;height:240px;border-radius:54px" />'
-                  '<div class="ttl" style="top:520px;font-size:38px;color:#F9AD01;letter-spacing:.12em">LA SÉRIE</div><div class="spine-l"></div></div>')
-    h += f'<div class="leaf" id="lf0" style="z-index:60">{cover_front}{cover_back}<div class="fsh" id="sa0"></div></div>'
-    for k, (fr, bk) in enumerate(PAGES, start=1):
-        h += (f'<div class="leaf" id="lf{k}" style="z-index:{50 - k}">'
-              f'<div class="face paper">{page(fr[0], fr[1], "r")}<div class="fsh" id="sa{k}"></div></div>'
-              f'<div class="face back paper">{page(bk[0], bk[1], "l")}<div class="fsh" id="sb{k}"></div></div></div>')
-    h += f'<div class="leaf" id="lfb" style="z-index:1"><div class="face paper">{page(3, ["v14-n1-vtaper"], "r")}</div></div>'
-    return h
+def chain(k, i):
+    if i == SL:
+        return ""
+    fx, bx = -(SW * i), -(PWD - SW * (i + 1))
+    inner = (f'<div class="fc" style="background-image:url(assets/pages/r{k - 1}.png);background-position:{fx}px 0"></div>'
+             f'<div class="fc bkf" style="background-image:url(assets/pages/b{k}.png);background-position:{bx}px 0"></div>' + chain(k, i + 1))
+    return f'<div class="lf" id="l{k}s{i}" style="left:{0 if i == 0 else SW}px">{inner}</div>'
 
 
-# ---------- scène 1 : le livre (0 – 5.8)
-s = newh(0.0, 5.8)
-html = ('<div id="cam"><div class="glow"></div><div id="book"><div id="bk">' + leaves_html() + '</div></div></div><div id="fl"></div>')
-js = ('tl.fromTo("#cam",{opacity:0},{opacity:1,duration:.5,ease:"none"},at(0));'
-      'tl.fromTo(".glow",{opacity:.35},{opacity:1,duration:1.6,ease:"power1.inOut"},at(0));'
-      'tl.fromTo("#cam",{scale:1.55},{scale:1.3,duration:1.0,ease:"none"},at(0));'
-      'tl.set("#lf0",{zIndex:100},at(1.0));'
-      'tl.fromTo("#lf0",{rotationY:0},{rotationY:-180,duration:.9,ease:"power2.inOut"},at(1.0));'
-      'tl.fromTo("#sa0",{opacity:0},{opacity:.6,duration:.45,ease:"none"},at(1.0));'
-      'tl.fromTo("#bk",{x:-250},{x:0,duration:.9,ease:"power2.inOut"},at(1.0));'
-      'tl.fromTo("#cam",{scale:1.3},{scale:1.04,duration:.9,ease:"power2.inOut",immediateRender:false},at(1.0));'
-      'tl.fromTo("#cam",{scale:1.04},{scale:1.13,duration:2.9,ease:"none",immediateRender:false},at(1.9));'
-      'tl.fromTo("#cam",{scale:1.13,x:0},{scale:2.3,x:-575,duration:.75,ease:"power3.in",immediateRender:false},at(4.8));')
-for k in range(1, 8):
-    f, d = F[k - 1], FD[k - 1]
-    js += (f'tl.set("#lf{k}",{{zIndex:{100 + k}}},at({f}));'
-           f'tl.fromTo("#lf{k}",{{rotationY:0}},{{rotationY:-180,duration:{d},ease:"power2.inOut"}},at({f}));'
-           f'tl.fromTo("#sa{k}",{{opacity:0}},{{opacity:.6,duration:{r(d / 2)},ease:"none"}},at({f}));'
-           f'tl.fromTo("#sb{k}",{{opacity:.6}},{{opacity:0,duration:{r(d / 2)},ease:"none"}},at({r(f + d / 2)}));')
-    SFX.append(("whoosh", f, -17))
-js += 'tl.fromTo("#fl",{opacity:0},{opacity:1,duration:.3,ease:"power2.in"},at(5.5));'
+leaves = "".join(f'<div class="lr" id="lr{k}" style="z-index:{60 - k}">{chain(k, 0)}</div>' for k in range(1, 9))
+base = ('<div class="pgs" style="left:28px;background-image:url(assets/pages/b0.png);z-index:0"></div>'
+        '<div class="pgs" style="left:540px;background-image:url(assets/pages/r8.png);z-index:1"></div>')
+html = ('<div id="shake"><div id="cam"><div class="glow"></div><div id="book"><div id="bk">' + base + leaves + '<div id="shR"></div></div></div></div></div><div id="fl"></div>')
+
+js = 'tl.fromTo("#shake",{opacity:0},{opacity:1,duration:.5,ease:"none"},at(0));tl.fromTo(".glow",{opacity:.3},{opacity:1,duration:2.0,ease:"power1.inOut"},at(0));'
+js += 'tl.fromTo("#cam",{scale:1.78,x:-285,rotation:-2},{scale:2.05,x:-451,rotation:1.2,duration:4.4,ease:"power1.inOut"},at(0));'
+js += 'tl.fromTo("#cam",{scale:2.05,x:-451,rotation:1.2},{scale:2.4,x:-614,rotation:0,duration:.8,ease:"power3.in",immediateRender:false},at(4.4));'
+# caméra à l'épaule
+t_ = 0.0
+while t_ < 5.2:
+    js += f'tl.to("#shake",{{x:{rs.uniform(-7, 7):.1f},y:{rs.uniform(-6, 6):.1f},rotation:{rs.uniform(-.5, .5):.2f},duration:.11,ease:"sine.inOut"}},at({t_:.2f}));'
+    t_ += 0.11
+for k in range(1, 9):
+    f, d = FL[k - 1], FD[k - 1]
+    js += (f'tl.set("#lr{k}",{{zIndex:{100 + k}}},at({f}));'
+           f'tl.fromTo("#l{k}s0",{{rotationY:0}},{{rotationY:-180,duration:{d},ease:"power2.inOut"}},at({f}));'
+           f'tl.fromTo("#shR",{{opacity:0}},{{opacity:.55,duration:{r(d / 2)},ease:"sine.out"}},at({f}));'
+           f'tl.to("#shR",{{opacity:0,duration:{r(d / 2)},ease:"sine.in"}},at({r(f + d / 2)}));')
+    for i in range(1, SL):
+        pk = (3.8 if d > .4 else 3.0) * (0.35 + 0.65 * i / (SL - 1))
+        js += (f'tl.fromTo("#l{k}s{i}",{{rotationY:0}},{{rotationY:{pk:.2f},duration:{r(d * .45)},ease:"sine.out"}},at({f}));'
+               f'tl.to("#l{k}s{i}",{{rotationY:0,duration:{r(d * .55)},ease:"sine.in"}},at({r(f + d * .45)}));')
+js += 'tl.fromTo("#fl",{opacity:0},{opacity:1,duration:.3,ease:"power2.in"},at(5.0));'
+s = newh(0.0, 5.4)
 rawo(s, html, CSS, js)
-SFX.append(("whoosh_in", 0.9, -15))
-SFX.append(("impact-montee", 4.2, -14))
 
-# ---------- scènes 2–4 : les clips dans des cases (5.9 – 9.2)
-for k, (name, t0, ms) in enumerate((("m2", 5.9, 3.0), ("m3", 7.0, 3.8), ("m1", 8.1, 3.3))):
-    s = newh(t0, t0 + 1.1)
-    rawo(s, vid(s, name, t0, 1.1, ms) + '<div class="frm"></div><div id="fl2"></div>', CSS,
-         f'tl.fromTo("#fl2",{{opacity:1}},{{opacity:0,duration:.3,ease:"power2.out"}},at({t0}));')
-    SFX.append(("thump", t0, -13))
+# ---------- 3 clips plein écran (5.3 – 8.7)
+for name, t0, ms in (("bc1", 5.3, 2.2), ("m3", 6.4, 3.6), ("bc5", 7.5, 4.2)):
+    s = newh(t0, t0 + 1.2)
+    rawo(s, vid(s, name, t0, 1.2, ms) + '<div id="fl2"></div>', CSS,
+         f'tl.fromTo("#fl2",{{opacity:1}},{{opacity:0,duration:.28,ease:"power2.out"}},at({t0}));'
+         f'tl.fromTo("#{s.sid}-m1",{{scale:1.08}},{{scale:1.0,duration:1.2,ease:"none"}},at({t0}));')
 
-# ---------- scène 5 : le logo (9.2 – fin)
-s = newh(9.2, D)
-rawo(s, ('<div id="cam"><img src="assets/pose/v15-f-flash.png" alt="" style="position:absolute;left:-60px;top:260px;width:1200px;height:1200px;object-fit:cover;opacity:.55" />'
-         '<img id="lg" src="assets/brand/icon-512.png" alt="CaliBodi" style="position:absolute;left:390px;top:640px;width:300px;height:300px;border-radius:66px;opacity:0" />'
-         '<div class="ttl" id="lt" style="left:40px;width:1000px;top:980px;font-size:150px;color:#fff;-webkit-text-stroke:14px #000;paint-order:stroke fill;text-transform:none;opacity:0">CaliBodi</div>'
-         '<div class="ttl" id="lc" style="left:40px;width:1000px;top:1160px;font-size:66px;color:#fff;-webkit-text-stroke:10px #000;paint-order:stroke fill;text-transform:none;opacity:0">calibodi.com</div></div><div id="fl2"></div>'), CSS,
-     'tl.fromTo("#fl2",{opacity:1},{opacity:0,duration:.35,ease:"power2.out"},at(9.2));'
-     'tl.fromTo("#lg",{opacity:0,scale:0,rotation:-30},{opacity:1,scale:1,rotation:0,duration:.5,ease:"back.out(2.4)"},at(9.45));'
-     'tl.fromTo("#lt",{opacity:0,scale:1.6},{opacity:1,scale:1,duration:.4,ease:"power3.out"},at(9.8));'
-     'tl.fromTo("#lc",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power2.out"},at(10.2));')
-SFX.append(("thump", 9.25, -12))
-SFX.append(("shimmer", 9.5, -14))
+# ---------- plan final : la pose de puissance (8.6 – fin)
+s = newh(8.6, D)
+rawo(s, ('<div id="hz" style="position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden;background:#000"><img src="assets/pose/v7-h-pose.png" alt="" id="hi" style="position:absolute;left:-390px;top:0;width:1860px;height:1920px;object-fit:cover" /></div><div id="fl2"></div>'), CSS,
+     'tl.fromTo("#fl2",{opacity:1},{opacity:0,duration:.3,ease:"power2.out"},at(8.6));'
+     'tl.fromTo("#hi",{scale:1.0},{scale:1.16,duration:2.0,ease:"none"},at(8.6));'
+     'tl.fromTo("#fl2",{opacity:0},{opacity:.9,duration:.06,ease:"none"},at(9.25));tl.to("#fl2",{opacity:0,duration:.25},at(9.32));'
+     'tl.fromTo("#fl2",{opacity:0},{opacity:.7,duration:.05,ease:"none",immediateRender:false},at(9.8));tl.to("#fl2",{opacity:0,duration:.2},at(9.85));')
+
+# ---------- couche pellicule (vignette, grain, fuite de lumière), au-dessus de tout
+fxjs = ""
+t_ = 0.0
+while t_ < D:
+    fxjs += f'tl.set("#gr",{{backgroundPosition:"{rs.randint(0, 255)}px {rs.randint(0, 255)}px"}},{t_:.3f});'
+    t_ += 0.083
+fxjs += ('tl.fromTo("#lk",{opacity:0},{opacity:.55,duration:.3,ease:"sine.out"},5.0);tl.to("#lk",{opacity:0,duration:.6},5.35);'
+         'tl.fromTo("#lk",{opacity:0},{opacity:.5,duration:.2,immediateRender:false},8.55);tl.to("#lk",{opacity:0,duration:.6},8.75);')
+fxstyle = ('#vg{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 45%,rgba(0,0,0,.72) 100%)}'
+           '#gr{position:absolute;inset:0;background-image:url(assets/pages/grain.png);background-size:256px 256px;opacity:.55}'
+           '#lk{position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,150,30,.9),rgba(255,80,0,0) 55%);mix-blend-mode:screen;opacity:0}'
+           '#bars{position:absolute;left:0;right:0;top:0;height:0}')
+open(os.path.join(EP, "compositions/fx.html"), "w").write(
+    sub("fx", D, fxstyle, '        <div id="lk"></div><div id="vg"></div><div id="gr"></div>', "\n".join("            " + j for j in fxjs.split(";") if j) if False else "            " + fxjs))
 # ------------------------------------------------------------------ écriture
 os.makedirs(os.path.join(EP, "compositions/scenes"), exist_ok=True)
 for f in os.listdir(os.path.join(EP, "compositions/scenes")):
@@ -524,6 +501,7 @@ index = f"""<!doctype html>
       <div id="cam">
         {(chr(10) + "        ").join(hosts)}
       </div>
+      {layer("fx", 5)}
       {(chr(10) + "      ").join(aud)}
     </div>
     <script>

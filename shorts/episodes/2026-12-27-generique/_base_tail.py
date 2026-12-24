@@ -79,6 +79,7 @@ index = f"""<!doctype html>
       <div id="cam">
         {(chr(10) + "        ").join(hosts)}
       </div>
+      {layer("fx", 5)}
       {(chr(10) + "      ").join(aud)}
     </div>
     <script>

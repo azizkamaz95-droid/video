@@ -2,7 +2,7 @@
 """Format « encre » — pompes : images fixes du personnage CaliBodi sur fond noir + motion design minimal + voix.
 Pas de musique, pas de Calix : voix, sous-titres, cartons de chapitre, quelques bruitages de transition.
 Écrit index.html et compositions/*. Les temps sont calés sur assets/voice/words.json (recherche de mots)."""
-import json, os, re, unicodedata
+import json, os, re, unicodedata, random
 
 EP = os.path.dirname(os.path.abspath(__file__))
 W, H = 1080, 1920
