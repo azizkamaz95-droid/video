@@ -42,18 +42,19 @@ CSS = """
 #lg1{color:transparent;-webkit-background-clip:text;background-clip:text;background-size:900px 900px}
 #lg2{background:linear-gradient(180deg,#ffffff 0%,#d9d9d9 45%,#9a9a9a 52%,#e6e6e6 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 8px 22px rgba(0,0,0,.65))}
 #sweep{position:absolute;top:760px;left:-300px;width:160px;height:380px;transform:skewX(-20deg);background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.85),rgba(255,255,255,0));z-index:33;opacity:0;mix-blend-mode:overlay}
+#fl{position:absolute;left:0;top:0;width:1080px;height:1920px;background:#fff;opacity:0;z-index:38}
 #black{position:absolute;left:0;top:0;width:1080px;height:1920px;background:#000;z-index:40;opacity:1}
 """
 
 # ------------ pages de BD pleine page qui se tournent de plus en plus vite
 SL, SW = 12, 90
-K = 18
+K = 14
 FL, FD = [], []
-t_, d_ = 0.35, 0.9
+t_, d_ = 0.3, 0.85
 for k in range(K):
     FL.append(round(t_, 3)); FD.append(round(d_, 3))
     t_ += d_ * 0.8
-    d_ = max(0.11, d_ * 0.88)
+    d_ = max(0.11, d_ * 0.86)
 CUT_END = FL[-1] + FD[-1]
 
 
@@ -75,42 +76,41 @@ for k in range(K):
     f, d = FL[k], FD[k]
     js += (f'tl.set("#lr{k}",{{zIndex:{100 + k}}},at({f}));'
            f'tl.fromTo("#l{k}s0",{{rotationY:0}},{{rotationY:-165,duration:{d},ease:"power1.inOut"}},at({f}));'
-           f'tl.fromTo("#shR",{{opacity:0}},{{opacity:.55,duration:{r(d / 2)},ease:"sine.out"}},at({f}));'
+           f'tl.fromTo("#shR",{{opacity:0}},{{opacity:.65,duration:{r(d / 2)},ease:"sine.out"}},at({f}));'
            f'tl.to("#shR",{{opacity:0,duration:{r(d / 2)},ease:"sine.in"}},at({r(f + d / 2)}));')
     for i in range(1, SL):
         pk = (5.2 if d > .4 else 4.0) * (0.35 + 0.65 * i / (SL - 1))
         js += (f'tl.fromTo("#l{k}s{i}",{{rotationY:0}},{{rotationY:{pk:.2f},duration:{r(d * .5)},ease:"sine.out"}},at({f}));'
                f'tl.to("#l{k}s{i}",{{rotationY:0,duration:{r(d * .5)},ease:"sine.in"}},at({r(f + d * .5)}));')
 
-# fragments de lettres géantes qui passent à toute vitesse
 frag = ""
-for j, (tt, word, sz, ty, dxx) in enumerate(((1.5, "CALI", 1100, 300, -140), (3.0, "BODI", 1000, 1100, 120), (3.9, "CALIBODI", 900, 650, -260),
-                                            (4.5, "CAL", 1300, 1250, 80), (5.2, "ODI", 1200, 200, -100), (5.65, "BODI", 1100, 800, 60))):
-    frag += f'<div class="lt" id="lt{j}" style="top:{ty}px;font-size:{sz}px">{word}</div>'
-    js += (f'tl.fromTo("#lt{j}",{{opacity:.8,x:{dxx},scale:1.0}},{{opacity:0,x:{-dxx},scale:1.25,duration:.16,ease:"power2.in",immediateRender:false}},at({tt}));')
 
 # ------------ logo : les lettres se forment dans les fragments puis se solidifient
 LG = "CALIBODI"
 imgbg = f"assets/cut/{IMGS[3]}.png"
 logo = (f'<div id="redbg"></div><div class="lg" id="lg1" style="background-image:url({imgbg})">{LG}</div>'
         f'<div class="lg" id="lg2">{LG}</div><div id="sweep"></div>')
-js += 'tl.fromTo("#redbg",{opacity:0},{opacity:1,duration:1.3,ease:"power2.in"},at(5.7));'
-js += 'tl.fromTo("#lg1",{opacity:0,scale:1.0,filter:"blur(22px)"},{opacity:1,filter:"blur(0px)",duration:1.0,ease:"power2.out"},at(6.2));'
-js += 'tl.fromTo("#lg1",{backgroundPosition:"0px 0px"},{backgroundPosition:"-380px -220px",duration:1.6,ease:"none"},at(6.2));'
-js += 'tl.fromTo("#lg2",{opacity:0},{opacity:1,duration:.7,ease:"power1.inOut"},at(7.0));'
-js += 'tl.fromTo("#lg1,#lg2",{scaleX:.76,scaleY:.95},{scaleX:.8,scaleY:1,duration:2.0,ease:"power2.out",transformOrigin:"50% 50%"},at(6.2));'
-js += 'tl.set("#sweep",{opacity:1},at(7.5));tl.fromTo("#sweep",{x:0},{x:1500,duration:.8,ease:"power2.inOut"},at(7.5));'
-js += 'tl.to("#black",{opacity:0,duration:.35,ease:"none"},at(0.0));tl.to("#black",{opacity:1,duration:.5,ease:"power1.in"},at(9.0));'
-js += 'tl.fromTo("#cam",{scale:1.0},{scale:1.08,duration:9.4,ease:"none"},at(0));'
+js += f'tl.fromTo("#redbg",{{opacity:0}},{{opacity:1,duration:.9,ease:"power2.in"}},at({CUT_END - 0.3:.2f}));'
+Ls = CUT_END + 0.15
+js += f'tl.fromTo("#lg1",{{opacity:0,scale:1.0,filter:"blur(22px)"}},{{opacity:1,filter:"blur(0px)",duration:.9,ease:"power2.out"}},at({Ls:.2f}));'
+js += f'tl.fromTo("#lg1",{{backgroundPosition:"0px 0px"}},{{backgroundPosition:"-380px -220px",duration:1.6,ease:"none"}},at({Ls:.2f}));'
+js += f'tl.fromTo("#lg2",{{opacity:0}},{{opacity:1,duration:.7,ease:"power1.inOut"}},at({Ls + .8:.2f}));'
+js += f'tl.fromTo("#lg1,#lg2",{{scaleX:.76,scaleY:.95}},{{scaleX:.8,scaleY:1,duration:2.0,ease:"power2.out",transformOrigin:"50% 50%"}},at({Ls:.2f}));'
+js += f'tl.set("#sweep",{{opacity:1}},at({Ls + 1.3:.2f}));tl.fromTo("#sweep",{{x:0}},{{x:1500,duration:.8,ease:"power2.inOut"}},at({Ls + 1.3:.2f}));'
+js += f'tl.fromTo("#fl",{{opacity:.75}},{{opacity:0,duration:.35,ease:"power2.out",immediateRender:false}},at({Ls:.2f}));'
+js += 'tl.to("#black",{opacity:0,duration:.3,ease:"none"},at(0.0));'
+js += f'tl.to("#black",{{opacity:1,duration:.5,ease:"power1.in"}},at({D - 0.55:.2f}));'
+js += f'tl.fromTo("#cam",{{scale:1.0}},{{scale:1.08,duration:{D:.2f},ease:"none"}},at(0));'
 t_ = 0.0
-while t_ < 6.2:
-    amp = 5 + 14 * min(1, t_ / 5)
+while t_ < CUT_END + 0.1:
+    amp = 5 + 12 * min(1, t_ / CUT_END)
     js += f'tl.to("#shake",{{x:{rs.uniform(-amp, amp):.1f},y:{rs.uniform(-amp, amp):.1f},rotation:{rs.uniform(-.5, .5):.2f},duration:.07,ease:"sine.inOut"}},at({t_:.2f}));'
     t_ += 0.07
-js += 'tl.to("#shake",{x:0,y:0,rotation:0,duration:.4},at(6.25));'
+js += f'tl.to("#shake",{{x:0,y:0,rotation:0,duration:.4}},at({CUT_END + 0.15:.2f}));'
+open(os.path.join(EP, "timing.json"), "w").write(json.dumps({"flips": FL, "end": CUT_END, "D": D}))
 
 s = newh(0.0, D)
-rawo(s, f'<div id="shake"><div id="cam">{html_c}{frag}<div id="grade"></div><div id="grade2"></div>{logo}</div></div><div id="black"></div>', CSS, js)
+rawo(s, f'<div id="shake"><div id="cam">{html_c}{frag}<div id="grade"></div><div id="grade2"></div>{logo}</div></div><div id="fl"></div><div id="black"></div>', CSS, js)
 
 # ------------ pellicule (vignette + grain)
 fxjs = ""
