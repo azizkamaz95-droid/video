@@ -383,3 +383,10 @@ Outil : dans l'épisode, `mg.py` (scènes HTML/SVG/GSAP : `muscles`, `progress`,
 2. **Une session neuve par vidéo** : le contexte relu à chaque appel est le plus gros poste (une session longue dépasse 700 000 tokens). Ce PLAYBOOK et le CLAUDE.md suffisent à reprendre le travail.
 3. **Lancer les chaînes longues en un seul script d'arrière-plan** (voix : génération, transcription, alignement, audit, reprises automatiques, revue ; rendu : master, couverture, compression) et ne lire que le résumé final.
 4. **Garder Sonnet** (pas Opus) et un effort moyen ; ne regarder que quelques captures de contrôle (planches de plusieurs plans), pas chaque plan séparément.
+
+## Générique CaliBodi devant TOUTES les vidéos (règle de l'utilisateur, 2026-12-24)
+
+- L'intro validée (`shorts/intro/calix-intro.mp4`, 8 s : pages de BD qui défilent de plus en plus vite, logo CALIBODI argenté sur fond rouge, son « impact-montee ») est ajoutée devant chaque vidéo, pour qu'on reconnaisse la chaîne, même si cela retarde l'entrée dans le sujet.
+- Commande : `shorts/lib/add_intro.sh <master.mp4> <sortie.mp4> [--teaser SECONDES] [--continue]` ; ordre : master audio → `add_intro.sh` → `add_cover.sh` (la miniature reste la toute première image).
+- Variante à tester (demandée par l'utilisateur) : `--teaser 3` = un court extrait de la vidéo (l'accroche) avant le générique, puis le générique, puis la vidéo. Comparer les rétentions des deux formules (avec / sans extrait) dans `analytics/log.json`.
+- Ne pas modifier ce générique sans accord. Détails : `shorts/intro/README.md`.
