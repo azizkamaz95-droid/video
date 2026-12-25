@@ -18,3 +18,8 @@ shorts/episodes/*/renders/cover.mp4
 shorts/episodes/*/renders/*-v2.mp4
 shorts/episodes/*/renders/*apercu.mp4
 shorts/episodes/*/renders/render.log
+
+# rendus vidéo des épisodes récents : trop lourds pour git (le fichier final est envoyé à l utilisateur)
+shorts/episodes/2026-12-2[8-9]*/renders/*.mp4
+shorts/episodes/2026-12-3*/renders/*.mp4
+shorts/episodes/2027-*/renders/*.mp4
