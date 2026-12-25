@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="fr" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Sec sans se priver</title>
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+@font-face { font-family:"Caveat"; src:url("assets/fonts/Caveat-700-latin-ext.woff2") format("woff2"); font-weight:700; font-style:normal; font-display:block; unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family:"Caveat"; src:url("assets/fonts/Caveat-700-latin.woff2") format("woff2"); font-weight:700; font-style:normal; font-display:block; unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-500-latin-ext.woff2") format("woff2"); font-weight:500; font-style:normal; font-display:block; unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-500-latin.woff2") format("woff2"); font-weight:500; font-style:normal; font-display:block; unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-600-latin-ext.woff2") format("woff2"); font-weight:600; font-style:normal; font-display:block; unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-600-latin.woff2") format("woff2"); font-weight:600; font-style:normal; font-display:block; unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-800-latin-ext.woff2") format("woff2"); font-weight:800; font-style:normal; font-display:block; unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-800-latin.woff2") format("woff2"); font-weight:800; font-style:normal; font-display:block; unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-900-latin-ext.woff2") format("woff2"); font-weight:900; font-style:normal; font-display:block; unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-900-latin.woff2") format("woff2"); font-weight:900; font-style:normal; font-display:block; unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+      * { margin:0; padding:0; box-sizing:border-box; }
+      html, body { width:1080px; height:1920px; overflow:hidden; background:#000; }
+      #root { position:relative; width:100%; height:100%; overflow:hidden; background:#000; }
+      #cam { position:absolute; inset:0; }
+      [data-composition-id="main"] div[data-composition-src] { position:absolute; inset:0; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="97.75" data-width="1080" data-height="1920">
+      <div id="cam">
+        <div id="el-s1" data-composition-id="s1" data-composition-src="compositions/scenes/s1.html" data-start="0" data-duration="2.0" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s2" data-composition-id="s2" data-composition-src="compositions/scenes/s2.html" data-start="1.7" data-duration="1.8" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s3" data-composition-id="s3" data-composition-src="compositions/scenes/s3.html" data-start="3.2" data-duration="1.6" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s4" data-composition-id="s4" data-composition-src="compositions/scenes/s4.html" data-start="4.5" data-duration="0.9" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s5" data-composition-id="s5" data-composition-src="compositions/scenes/s5.html" data-start="5.1" data-duration="0.9" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s6" data-composition-id="s6" data-composition-src="compositions/scenes/s6.html" data-start="5.7" data-duration="1.8" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s7" data-composition-id="s7" data-composition-src="compositions/scenes/s7.html" data-start="7.2" data-duration="1.4" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s8" data-composition-id="s8" data-composition-src="compositions/scenes/s8.html" data-start="8.3" data-duration="1.9" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s9" data-composition-id="s9" data-composition-src="compositions/scenes/s9.html" data-start="9.9" data-duration="1.6" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s10" data-composition-id="s10" data-composition-src="compositions/scenes/s10.html" data-start="11.2" data-duration="2.7" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s11" data-composition-id="s11" data-composition-src="compositions/scenes/s11.html" data-start="13.5" data-duration="1.2" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s12" data-composition-id="s12" data-composition-src="compositions/scenes/s12.html" data-start="14.4" data-duration="2.4" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s13" data-composition-id="s13" data-composition-src="compositions/scenes/s13.html" data-start="16.5" data-duration="1.9" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s14" data-composition-id="s14" data-composition-src="compositions/scenes/s14.html" data-start="18.1" data-duration="2.2" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s15" data-composition-id="s15" data-composition-src="compositions/scenes/s15.html" data-start="20.0" data-duration="2.3" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s16" data-composition-id="s16" data-composition-src="compositions/scenes/s16.html" data-start="22.0" data-duration="2.5" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s17" data-composition-id="s17" data-composition-src="compositions/scenes/s17.html" data-start="24.2" data-duration="3.0" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s18" data-composition-id="s18" data-composition-src="compositions/scenes/s18.html" data-start="26.9" data-duration="2.9" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s19" data-composition-id="s19" data-composition-src="compositions/scenes/s19.html" data-start="29.5" data-duration="2.1" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s20" data-composition-id="s20" data-composition-src="compositions/scenes/s20.html" data-start="31.3" data-duration="3.1" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s21" data-composition-id="s21" data-composition-src="compositions/scenes/s21.html" data-start="34.1" data-duration="2.4" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s22" data-composition-id="s22" data-composition-src="compositions/scenes/s22.html" data-start="36.2" data-duration="2.4" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s23" data-composition-id="s23" data-composition-src="compositions/scenes/s23.html" data-start="38.3" data-duration="2.1" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s24" data-composition-id="s24" data-composition-src="compositions/scenes/s24.html" data-start="40.1" data-duration="1.9" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s25" data-composition-id="s25" data-composition-src="compositions/scenes/s25.html" data-start="41.7" data-duration="1.7" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s26" data-composition-id="s26" data-composition-src="compositions/scenes/s26.html" data-start="43.1" data-duration="2.2" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s27" data-composition-id="s27" data-composition-src="compositions/scenes/s27.html" data-start="45.0" data-duration="2.9" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s28" data-composition-id="s28" data-composition-src="compositions/scenes/s28.html" data-start="47.6" data-duration="1.5" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s29" data-composition-id="s29" data-composition-src="compositions/scenes/s29.html" data-start="48.8" data-duration="2.3" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s30" data-composition-id="s30" data-composition-src="compositions/scenes/s30.html" data-start="50.8" data-duration="3.2" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s31" data-composition-id="s31" data-composition-src="compositions/scenes/s31.html" data-start="53.7" data-duration="2.0" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s32" data-composition-id="s32" data-composition-src="compositions/scenes/s32.html" data-start="55.4" data-duration="2.2" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s33" data-composition-id="s33" data-composition-src="compositions/scenes/s33.html" data-start="57.3" data-duration="1.3" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s34" data-composition-id="s34" data-composition-src="compositions/scenes/s34.html" data-start="58.3" data-duration="1.6" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s35" data-composition-id="s35" data-composition-src="compositions/scenes/s35.html" data-start="59.6" data-duration="1.5" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s36" data-composition-id="s36" data-composition-src="compositions/scenes/s36.html" data-start="60.7" data-duration="2.7" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s37" data-composition-id="s37" data-composition-src="compositions/scenes/s37.html" data-start="63.1" data-duration="1.8" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s38" data-composition-id="s38" data-composition-src="compositions/scenes/s38.html" data-start="64.6" data-duration="1.1" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s39" data-composition-id="s39" data-composition-src="compositions/scenes/s39.html" data-start="65.4" data-duration="1.3" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s40" data-composition-id="s40" data-composition-src="compositions/scenes/s40.html" data-start="66.3" data-duration="1.0" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s41" data-composition-id="s41" data-composition-src="compositions/scenes/s41.html" data-start="66.9" data-duration="5.1" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s42" data-composition-id="s42" data-composition-src="compositions/scenes/s42.html" data-start="71.7" data-duration="1.4" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s43" data-composition-id="s43" data-composition-src="compositions/scenes/s43.html" data-start="72.8" data-duration="1.3" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s44" data-composition-id="s44" data-composition-src="compositions/scenes/s44.html" data-start="73.7" data-duration="1.9" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s45" data-composition-id="s45" data-composition-src="compositions/scenes/s45.html" data-start="75.3" data-duration="2.1" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s46" data-composition-id="s46" data-composition-src="compositions/scenes/s46.html" data-start="77.1" data-duration="1.4" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s47" data-composition-id="s47" data-composition-src="compositions/scenes/s47.html" data-start="78.2" data-duration="2.5" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s48" data-composition-id="s48" data-composition-src="compositions/scenes/s48.html" data-start="80.6" data-duration="1.4" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s49" data-composition-id="s49" data-composition-src="compositions/scenes/s49.html" data-start="81.7" data-duration="1.3" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s50" data-composition-id="s50" data-composition-src="compositions/scenes/s50.html" data-start="82.7" data-duration="1.1" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s51" data-composition-id="s51" data-composition-src="compositions/scenes/s51.html" data-start="83.5" data-duration="1.7" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s52" data-composition-id="s52" data-composition-src="compositions/scenes/s52.html" data-start="84.9" data-duration="1.2" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s53" data-composition-id="s53" data-composition-src="compositions/scenes/s53.html" data-start="85.8" data-duration="1.6" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s54" data-composition-id="s54" data-composition-src="compositions/scenes/s54.html" data-start="87.1" data-duration="1.0" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s55" data-composition-id="s55" data-composition-src="compositions/scenes/s55.html" data-start="87.8" data-duration="1.1" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s56" data-composition-id="s56" data-composition-src="compositions/scenes/s56.html" data-start="88.6" data-duration="1.1" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s57" data-composition-id="s57" data-composition-src="compositions/scenes/s57.html" data-start="89.4" data-duration="1.7" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s58" data-composition-id="s58" data-composition-src="compositions/scenes/s58.html" data-start="90.8" data-duration="1.7" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s59" data-composition-id="s59" data-composition-src="compositions/scenes/s59.html" data-start="92.2" data-duration="2.8" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="el-s60" data-composition-id="s60" data-composition-src="compositions/scenes/s60.html" data-start="94.7" data-duration="3.05" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      </div>
+      <div id="el-captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="97.75" data-track-index="5" data-track-kind="captions" data-width="1080" data-height="1920"></div>
+      <div id="el-hud" data-composition-id="hud" data-composition-src="compositions/hud.html" data-start="0" data-duration="97.75" data-track-index="6" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <audio id="voice" src="assets/voice/voice.wav" data-start="0" data-duration="97.149" data-track-index="10" data-volume="1"></audio>
+      <audio id="sfx" src="assets/audio/sfx.wav" data-start="0" data-duration="97.75" data-track-index="12" data-volume="1"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
