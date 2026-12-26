@@ -10,3 +10,7 @@ Comment avoir un corps sec sans te priver ? #shorts
 
 ## Description TikTok (proposée)
 Comment avoir un corps sec sans te priver ? 2 leviers et 1 astuce bonus : ton assiette, ton entraînement et la marche. Enregistre la vidéo et dis-moi en commentaire ton plus gros piège : le soda, les chips ou le grignotage. #perdredugras #abdos #musculation #corpssec #deficitcalorique
+
+## Publication (ordre « publie tout de suite » de l'utilisateur)
+YouTube : https://youtube.com/watch?v=UI7DoL96vK4 — Facebook : envoyé — Instagram : envoyé. TikTok : par l'utilisateur. À cocher : « contenu généré par IA ».
+Fichier publié : `renders/sec-pub.mp4` (v2, effets en surimpression retirés).
