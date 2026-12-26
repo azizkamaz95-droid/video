@@ -36,7 +36,7 @@ svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
 #s20-t3 { top: 130px; font-size: 130px; color: #F9AD01;  }
       </style>
       <div id="root" data-composition-id="s20" data-width="1080" data-height="1920" data-duration="3.1">
-        <div class="shot" id="s20"><div class="inner"><img src="assets/pose/A4.png" alt="" style="position:absolute;left:-73px;top:0;width:1227px;height:2182px;object-fit:cover;filter:blur(30px) brightness(.38) saturate(1.2)" /><div class="pw" id="s20-w1"><img class="pose" id="s20-w1a" src="assets/pose/A4.png" alt="" /><img class="pose" id="s20-w1b" src="assets/pose/A4r.png" alt="" /></div><div class="rowc" id="s20-c2"><span class="chip y" style="font-size:50px">abdos visibles</span></div><div class="t" id="s20-t3">10 À 15 %</div></div><img id="s20-f4" src="assets/pose/I4.png" alt="" style="position:absolute;left:-60px;top:380px;width:1200px;height:1100px;object-fit:cover;mix-blend-mode:screen;opacity:0;z-index:20;pointer-events:none" /></div>
+        <div class="shot" id="s20"><div class="inner"><img src="assets/pose/A4.png" alt="" style="position:absolute;left:-73px;top:0;width:1227px;height:2182px;object-fit:cover;filter:blur(30px) brightness(.38) saturate(1.2)" /><div class="pw" id="s20-w1"><img class="pose" id="s20-w1a" src="assets/pose/A4.png" alt="" /><img class="pose" id="s20-w1b" src="assets/pose/A4r.png" alt="" /></div><div class="rowc" id="s20-c2"><span class="chip y" style="font-size:50px">abdos visibles</span></div><div class="t" id="s20-t3">10 À 15 %</div></div></div>
       </div>
       <script>
         (function () {
@@ -51,7 +51,6 @@ svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
             tl.fromTo("#s20-c2",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(31.8));
             tl.fromTo("#s20-t3",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(32.7));
             tl.to("#s20-t3",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(34.0));
-            tl.fromTo("#s20-f4",{opacity:0,scale:1.0},{opacity:0.9,scale:1.35,duration:0.32,ease:"power2.out"},at(31.5));tl.to("#s20-f4",{opacity:0,scale:1.4500000000000002,duration:0.48,ease:"power1.in",immediateRender:false},at(31.82));
             window.__timelines["s20"] = tl;
           };
           document.fonts.ready.then(build);

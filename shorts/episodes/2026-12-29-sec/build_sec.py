@@ -331,12 +331,9 @@ def lclip(s, name, t, dur, mstart=0.0, top=380):
              f'tl.to("#{i}",{{opacity:0,duration:.08,ease:"none",immediateRender:false}},at({r(t + dur - 0.08)}));')
 
 
-def fxo(s, name, t, dur=0.7, op=.9, z0=1.0, z1=1.35):
-    """effet (fond noir) fondu en « screen » par-dessus"""
-    i = s.nid("f")
-    s.outer.append(f'<img id="{i}" src="assets/pose/{name}.png" alt="" style="position:absolute;left:-60px;top:380px;width:1200px;height:1100px;object-fit:cover;mix-blend-mode:screen;opacity:0;z-index:20;pointer-events:none" />')
-    s.add_js(f'tl.fromTo("#{i}",{{opacity:0,scale:{z0}}},{{opacity:{op},scale:{z1},duration:{r(dur * .4)},ease:"power2.out"}},at({r(t)}));'
-             f'tl.to("#{i}",{{opacity:0,scale:{z1 + .1},duration:{r(dur * .6)},ease:"power1.in",immediateRender:false}},at({r(t + dur * .4)}));')
+def fxo(*args, **kwargs):
+    """effets en surimpression supprimés à la demande de l'utilisateur (ils dégradaient l'image)"""
+    return None
 
 
 def cut(name, t0, t1, chips=(), texts=(), tint=False, tcol=None, z=(1.0, 1.1), fx=None, wipe=False, top=300, height=1000, counter=None, cross=None):

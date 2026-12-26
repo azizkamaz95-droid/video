@@ -35,7 +35,7 @@ svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
 #s11-c2 { top: 1260px; }
       </style>
       <div id="root" data-composition-id="s11" data-width="1080" data-height="1920" data-duration="1.2">
-        <div class="shot" id="s11"><div class="inner"><img src="assets/pose/B2.png" alt="" style="position:absolute;left:-73px;top:0;width:1227px;height:2182px;object-fit:cover;filter:blur(30px) brightness(.38) saturate(1.2)" /><img class="pose" id="s11-i1" src="assets/pose/B2.png" alt="" /><div class="rowc" id="s11-c2"><span class="chip r" style="font-size:50px">et tu craques</span></div></div><img id="s11-f3" src="assets/pose/I2.png" alt="" style="position:absolute;left:-60px;top:380px;width:1200px;height:1100px;object-fit:cover;mix-blend-mode:screen;opacity:0;z-index:20;pointer-events:none" /></div>
+        <div class="shot" id="s11"><div class="inner"><img src="assets/pose/B2.png" alt="" style="position:absolute;left:-73px;top:0;width:1227px;height:2182px;object-fit:cover;filter:blur(30px) brightness(.38) saturate(1.2)" /><img class="pose" id="s11-i1" src="assets/pose/B2.png" alt="" /><div class="rowc" id="s11-c2"><span class="chip r" style="font-size:50px">et tu craques</span></div></div></div>
       </div>
       <script>
         (function () {
@@ -47,7 +47,6 @@ svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
             tl.to("#s11-c2",{opacity:0,duration:.15,ease:"none",immediateRender:false},1.1);
             tl.fromTo("#s11-i1",{opacity:0,scale:1.15},{opacity:1,duration:.08,ease:"none"},at(13.6));tl.fromTo("#s11-i1",{scale:1.15},{scale:1.0,duration:1.0,ease:"none",immediateRender:false},at(13.6));tl.to("#s11-i1",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(14.54));
             tl.fromTo("#s11-c2",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(13.7));
-            tl.fromTo("#s11-f3",{opacity:0,scale:1.0},{opacity:0.9,scale:1.35,duration:0.32,ease:"power2.out"},at(13.7));tl.to("#s11-f3",{opacity:0,scale:1.4500000000000002,duration:0.48,ease:"power1.in",immediateRender:false},at(14.02));
             window.__timelines["s11"] = tl;
           };
           document.fonts.ready.then(build);

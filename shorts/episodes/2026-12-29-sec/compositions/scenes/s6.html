@@ -35,7 +35,7 @@ svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
 #s6-t2 { top: 125px; font-size: 80px; color: #fff;  }
       </style>
       <div id="root" data-composition-id="s6" data-width="1080" data-height="1920" data-duration="1.8">
-        <div class="shot" id="s6"><div class="inner"><img src="assets/pose/K4.png" alt="" style="position:absolute;left:-73px;top:0;width:1227px;height:2182px;object-fit:cover;filter:blur(30px) brightness(.38) saturate(1.2)" /><img class="pose" id="s6-i1" src="assets/pose/K4.png" alt="" /><div class="t" id="s6-t2">+ 1 ASTUCE BONUS</div></div><img id="s6-f3" src="assets/pose/I3.png" alt="" style="position:absolute;left:-60px;top:380px;width:1200px;height:1100px;object-fit:cover;mix-blend-mode:screen;opacity:0;z-index:20;pointer-events:none" /></div>
+        <div class="shot" id="s6"><div class="inner"><img src="assets/pose/K4.png" alt="" style="position:absolute;left:-73px;top:0;width:1227px;height:2182px;object-fit:cover;filter:blur(30px) brightness(.38) saturate(1.2)" /><img class="pose" id="s6-i1" src="assets/pose/K4.png" alt="" /><div class="t" id="s6-t2">+ 1 ASTUCE BONUS</div></div></div>
       </div>
       <script>
         (function () {
@@ -47,7 +47,6 @@ svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
             tl.fromTo("#s6-i1",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(5.8));tl.fromTo("#s6-i1",{scale:1.0},{scale:1.12,duration:1.6,ease:"none",immediateRender:false},at(5.8));tl.to("#s6-i1",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(7.34));
             tl.fromTo("#s6-t2",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(5.9));
             tl.to("#s6-t2",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(7.3));
-            tl.fromTo("#s6-f3",{opacity:0,scale:1.0},{opacity:0.9,scale:1.35,duration:0.32,ease:"power2.out"},at(5.9));tl.to("#s6-f3",{opacity:0,scale:1.4500000000000002,duration:0.48,ease:"power1.in",immediateRender:false},at(6.22));
             window.__timelines["s6"] = tl;
           };
           document.fonts.ready.then(build);

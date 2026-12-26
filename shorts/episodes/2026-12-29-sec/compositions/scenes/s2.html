@@ -35,7 +35,7 @@ svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
 #s2-t2 { top: 125px; font-size: 120px; color: #F9AD01;  }
       </style>
       <div id="root" data-composition-id="s2" data-width="1080" data-height="1920" data-duration="1.8">
-        <div class="shot" id="s2"><div class="inner"><img src="assets/pose/A2.png" alt="" style="position:absolute;left:-73px;top:0;width:1227px;height:2182px;object-fit:cover;filter:blur(30px) brightness(.38) saturate(1.2)" /><img class="pose" id="s2-i1" src="assets/pose/A2.png" alt="" /><div class="t" id="s2-t2">…À ÇA</div></div><img id="s2-f3" src="assets/pose/M2.png" alt="" style="position:absolute;left:-60px;top:380px;width:1200px;height:1100px;object-fit:cover;mix-blend-mode:screen;opacity:0;z-index:20;pointer-events:none" /></div>
+        <div class="shot" id="s2"><div class="inner"><img src="assets/pose/A2.png" alt="" style="position:absolute;left:-73px;top:0;width:1227px;height:2182px;object-fit:cover;filter:blur(30px) brightness(.38) saturate(1.2)" /><img class="pose" id="s2-i1" src="assets/pose/A2.png" alt="" /><div class="t" id="s2-t2">…À ÇA</div></div></div>
       </div>
       <script>
         (function () {
@@ -47,7 +47,6 @@ svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
             tl.fromTo("#s2-i1",{opacity:0,scale:1.12},{opacity:1,duration:.08,ease:"none"},at(1.8));tl.fromTo("#s2-i1",{scale:1.12},{scale:1.0,duration:1.6,ease:"none",immediateRender:false},at(1.8));tl.to("#s2-i1",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(3.34));
             tl.fromTo("#s2-t2",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(1.9));
             tl.to("#s2-t2",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(3.3));
-            tl.fromTo("#s2-f3",{opacity:0,scale:1.0},{opacity:0.9,scale:1.35,duration:0.36,ease:"power2.out"},at(1.8));tl.to("#s2-f3",{opacity:0,scale:1.4500000000000002,duration:0.54,ease:"power1.in",immediateRender:false},at(2.16));
             window.__timelines["s2"] = tl;
           };
           document.fonts.ready.then(build);
