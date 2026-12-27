@@ -1,0 +1,1161 @@
+{
+ "duration": 75.886,
+ "words": [
+  {
+   "word": "Tu",
+   "start": 0.096,
+   "end": 0.256
+  },
+  {
+   "word": "ne",
+   "start": 0.256,
+   "end": 0.336
+  },
+  {
+   "word": "te",
+   "start": 0.336,
+   "end": 0.432
+  },
+  {
+   "word": "reconnais",
+   "start": 0.432,
+   "end": 0.817
+  },
+  {
+   "word": "dans",
+   "start": 0.817,
+   "end": 0.897
+  },
+  {
+   "word": "aucun",
+   "start": 1.153,
+   "end": 1.378
+  },
+  {
+   "word": "des",
+   "start": 1.378,
+   "end": 1.49
+  },
+  {
+   "word": "3",
+   "start": 1.49,
+   "end": 1.698
+  },
+  {
+   "word": "types?",
+   "start": 1.698,
+   "end": 1.907
+  },
+  {
+   "word": "Tu",
+   "start": 2.66,
+   "end": 2.82
+  },
+  {
+   "word": "es",
+   "start": 2.836,
+   "end": 2.9
+  },
+  {
+   "word": "peut-être",
+   "start": 2.9,
+   "end": 3.285
+  },
+  {
+   "word": "mixte.",
+   "start": 3.301,
+   "end": 3.654
+  },
+  {
+   "word": "Reste",
+   "start": 3.974,
+   "end": 4.343
+  },
+  {
+   "word": "jusqu'à",
+   "start": 4.343,
+   "end": 4.551
+  },
+  {
+   "word": "la",
+   "start": 4.583,
+   "end": 4.663
+  },
+  {
+   "word": "fin.",
+   "start": 4.743,
+   "end": 4.856
+  },
+  {
+   "word": "3",
+   "start": 5.144,
+   "end": 5.417
+  },
+  {
+   "word": "règles",
+   "start": 5.417,
+   "end": 5.785
+  },
+  {
+   "word": "pour",
+   "start": 5.785,
+   "end": 5.929
+  },
+  {
+   "word": "t'y",
+   "start": 5.946,
+   "end": 6.106
+  },
+  {
+   "word": "retrouver.",
+   "start": 6.106,
+   "end": 6.394
+  },
+  {
+   "word": "Il",
+   "start": 7.083,
+   "end": 7.164
+  },
+  {
+   "word": "existe",
+   "start": 7.164,
+   "end": 7.708
+  },
+  {
+   "word": "4",
+   "start": 7.708,
+   "end": 8.013
+  },
+  {
+   "word": "types",
+   "start": 8.029,
+   "end": 8.189
+  },
+  {
+   "word": "de",
+   "start": 8.189,
+   "end": 8.35
+  },
+  {
+   "word": "morphologie:",
+   "start": 8.382,
+   "end": 9.023
+  },
+  {
+   "word": "l'ectomorphe,",
+   "start": 9.343,
+   "end": 9.92
+  },
+  {
+   "word": "le",
+   "start": 10.353,
+   "end": 10.385
+  },
+  {
+   "word": "mésomorphe,",
+   "start": 10.385,
+   "end": 11.122
+  },
+  {
+   "word": "l'endomorphe.",
+   "start": 11.266,
+   "end": 11.908
+  },
+  {
+   "word": "Aujourd'hui,",
+   "start": 12.372,
+   "end": 12.949
+  },
+  {
+   "word": "le",
+   "start": 13.077,
+   "end": 13.158
+  },
+  {
+   "word": "dernier,",
+   "start": 13.238,
+   "end": 13.526
+  },
+  {
+   "word": "le",
+   "start": 13.959,
+   "end": 14.039
+  },
+  {
+   "word": "mixte.",
+   "start": 14.039,
+   "end": 14.488
+  },
+  {
+   "word": "Le",
+   "start": 14.921,
+   "end": 15.033
+  },
+  {
+   "word": "mixte,",
+   "start": 15.033,
+   "end": 15.449
+  },
+  {
+   "word": "c'est",
+   "start": 15.562,
+   "end": 15.738
+  },
+  {
+   "word": "un",
+   "start": 15.738,
+   "end": 15.802
+  },
+  {
+   "word": "mélange.",
+   "start": 15.834,
+   "end": 16.251
+  },
+  {
+   "word": "Des",
+   "start": 16.603,
+   "end": 16.86
+  },
+  {
+   "word": "épaules",
+   "start": 16.86,
+   "end": 17.036
+  },
+  {
+   "word": "d'athlète",
+   "start": 17.084,
+   "end": 17.661
+  },
+  {
+   "word": "et",
+   "start": 17.661,
+   "end": 17.725
+  },
+  {
+   "word": "des",
+   "start": 17.757,
+   "end": 17.902
+  },
+  {
+   "word": "hanches",
+   "start": 17.902,
+   "end": 18.126
+  },
+  {
+   "word": "plus",
+   "start": 18.126,
+   "end": 18.318
+  },
+  {
+   "word": "rondes.",
+   "start": 18.318,
+   "end": 18.575
+  },
+  {
+   "word": "Ou",
+   "start": 18.943,
+   "end": 19.12
+  },
+  {
+   "word": "un",
+   "start": 19.264,
+   "end": 19.328
+  },
+  {
+   "word": "haut",
+   "start": 19.424,
+   "end": 19.488
+  },
+  {
+   "word": "du",
+   "start": 19.488,
+   "end": 19.649
+  },
+  {
+   "word": "corps",
+   "start": 19.649,
+   "end": 19.793
+  },
+  {
+   "word": "fin",
+   "start": 19.889,
+   "end": 20.049
+  },
+  {
+   "word": "et",
+   "start": 20.306,
+   "end": 20.37
+  },
+  {
+   "word": "des",
+   "start": 20.37,
+   "end": 20.482
+  },
+  {
+   "word": "jambes",
+   "start": 20.482,
+   "end": 20.642
+  },
+  {
+   "word": "costaudes.",
+   "start": 20.69,
+   "end": 21.139
+  },
+  {
+   "word": "En",
+   "start": 21.508,
+   "end": 21.604
+  },
+  {
+   "word": "réalité,",
+   "start": 21.604,
+   "end": 22.101
+  },
+  {
+   "word": "la",
+   "start": 22.293,
+   "end": 22.421
+  },
+  {
+   "word": "plupart",
+   "start": 22.533,
+   "end": 22.934
+  },
+  {
+   "word": "des",
+   "start": 22.934,
+   "end": 23.094
+  },
+  {
+   "word": "gens",
+   "start": 23.094,
+   "end": 23.255
+  },
+  {
+   "word": "sont",
+   "start": 23.255,
+   "end": 23.383
+  },
+  {
+   "word": "un",
+   "start": 23.511,
+   "end": 23.527
+  },
+  {
+   "word": "mélange.",
+   "start": 23.527,
+   "end": 23.992
+  },
+  {
+   "word": "Ton",
+   "start": 24.296,
+   "end": 24.457
+  },
+  {
+   "word": "corps",
+   "start": 24.457,
+   "end": 24.649
+  },
+  {
+   "word": "ne",
+   "start": 24.649,
+   "end": 24.857
+  },
+  {
+   "word": "rentre",
+   "start": 24.857,
+   "end": 25.082
+  },
+  {
+   "word": "pas",
+   "start": 25.178,
+   "end": 25.338
+  },
+  {
+   "word": "dans",
+   "start": 25.338,
+   "end": 25.514
+  },
+  {
+   "word": "une",
+   "start": 25.514,
+   "end": 25.723
+  },
+  {
+   "word": "case.",
+   "start": 25.723,
+   "end": 25.947
+  },
+  {
+   "word": "Et",
+   "start": 26.155,
+   "end": 26.22
+  },
+  {
+   "word": "c'est",
+   "start": 26.22,
+   "end": 26.38
+  },
+  {
+   "word": "une",
+   "start": 26.396,
+   "end": 26.62
+  },
+  {
+   "word": "bonne",
+   "start": 26.62,
+   "end": 26.781
+  },
+  {
+   "word": "nouvelle!",
+   "start": 26.781,
+   "end": 27.149
+  },
+  {
+   "word": "Tu",
+   "start": 27.422,
+   "end": 27.502
+  },
+  {
+   "word": "peux",
+   "start": 27.502,
+   "end": 27.662
+  },
+  {
+   "word": "t'inspirer",
+   "start": 27.662,
+   "end": 28.063
+  },
+  {
+   "word": "des",
+   "start": 28.063,
+   "end": 28.223
+  },
+  {
+   "word": "conseils",
+   "start": 28.223,
+   "end": 28.544
+  },
+  {
+   "word": "des",
+   "start": 28.544,
+   "end": 28.704
+  },
+  {
+   "word": "3",
+   "start": 28.704,
+   "end": 29.04
+  },
+  {
+   "word": "autres",
+   "start": 29.04,
+   "end": 29.265
+  },
+  {
+   "word": "types.",
+   "start": 29.265,
+   "end": 29.473
+  },
+  {
+   "word": "Mais",
+   "start": 29.826,
+   "end": 29.986
+  },
+  {
+   "word": "il",
+   "start": 30.242,
+   "end": 30.322
+  },
+  {
+   "word": "y",
+   "start": 30.322,
+   "end": 30.483
+  },
+  {
+   "word": "a",
+   "start": 30.483,
+   "end": 30.563
+  },
+  {
+   "word": "un",
+   "start": 30.563,
+   "end": 30.627
+  },
+  {
+   "word": "piège:",
+   "start": 30.627,
+   "end": 30.915
+  },
+  {
+   "word": "tu",
+   "start": 31.268,
+   "end": 31.476
+  },
+  {
+   "word": "copies",
+   "start": 31.508,
+   "end": 31.829
+  },
+  {
+   "word": "le",
+   "start": 31.829,
+   "end": 31.909
+  },
+  {
+   "word": "programme",
+   "start": 31.909,
+   "end": 32.39
+  },
+  {
+   "word": "d'un",
+   "start": 32.39,
+   "end": 32.55
+  },
+  {
+   "word": "autre",
+   "start": 32.646,
+   "end": 32.854
+  },
+  {
+   "word": "type.",
+   "start": 32.87,
+   "end": 33.159
+  },
+  {
+   "word": "Un",
+   "start": 33.447,
+   "end": 33.511
+  },
+  {
+   "word": "conseil",
+   "start": 33.591,
+   "end": 33.912
+  },
+  {
+   "word": "pour",
+   "start": 33.912,
+   "end": 34.072
+  },
+  {
+   "word": "les",
+   "start": 34.072,
+   "end": 34.152
+  },
+  {
+   "word": "minces,",
+   "start": 34.152,
+   "end": 34.521
+  },
+  {
+   "word": "un",
+   "start": 34.809,
+   "end": 34.873
+  },
+  {
+   "word": "autre",
+   "start": 34.889,
+   "end": 35.098
+  },
+  {
+   "word": "pour",
+   "start": 35.114,
+   "end": 35.274
+  },
+  {
+   "word": "les",
+   "start": 35.274,
+   "end": 35.354
+  },
+  {
+   "word": "costauds,",
+   "start": 35.354,
+   "end": 35.755
+  },
+  {
+   "word": "tu",
+   "start": 35.995,
+   "end": 36.155
+  },
+  {
+   "word": "changes",
+   "start": 36.155,
+   "end": 36.428
+  },
+  {
+   "word": "tout",
+   "start": 36.476,
+   "end": 36.636
+  },
+  {
+   "word": "le",
+   "start": 36.636,
+   "end": 36.716
+  },
+  {
+   "word": "temps",
+   "start": 36.716,
+   "end": 36.876
+  },
+  {
+   "word": "et",
+   "start": 37.053,
+   "end": 37.117
+  },
+  {
+   "word": "tu",
+   "start": 37.149,
+   "end": 37.277
+  },
+  {
+   "word": "ne",
+   "start": 37.277,
+   "end": 37.357
+  },
+  {
+   "word": "vois",
+   "start": 37.357,
+   "end": 37.517
+  },
+  {
+   "word": "rien",
+   "start": 37.517,
+   "end": 37.838
+  },
+  {
+   "word": "venir.",
+   "start": 37.838,
+   "end": 38.046
+  },
+  {
+   "word": "La",
+   "start": 38.479,
+   "end": 38.639
+  },
+  {
+   "word": "solution?",
+   "start": 38.639,
+   "end": 39.007
+  },
+  {
+   "word": "Un",
+   "start": 39.456,
+   "end": 39.52
+  },
+  {
+   "word": "plan",
+   "start": 39.52,
+   "end": 39.841
+  },
+  {
+   "word": "fait",
+   "start": 39.841,
+   "end": 40.161
+  },
+  {
+   "word": "pour",
+   "start": 40.161,
+   "end": 40.354
+  },
+  {
+   "word": "ton",
+   "start": 40.354,
+   "end": 40.482
+  },
+  {
+   "word": "corps.",
+   "start": 40.482,
+   "end": 40.834
+  },
+  {
+   "word": "3",
+   "start": 41.043,
+   "end": 41.283
+  },
+  {
+   "word": "règles.",
+   "start": 41.283,
+   "end": 41.555
+  },
+  {
+   "word": "1.",
+   "start": 42.02,
+   "end": 42.164
+  },
+  {
+   "word": "Observe-toi.",
+   "start": 42.501,
+   "end": 43.094
+  },
+  {
+   "word": "Où",
+   "start": 43.542,
+   "end": 43.606
+  },
+  {
+   "word": "le",
+   "start": 43.606,
+   "end": 43.687
+  },
+  {
+   "word": "gras",
+   "start": 43.687,
+   "end": 43.863
+  },
+  {
+   "word": "s'installe",
+   "start": 43.863,
+   "end": 44.263
+  },
+  {
+   "word": "en",
+   "start": 44.263,
+   "end": 44.328
+  },
+  {
+   "word": "premier?",
+   "start": 44.328,
+   "end": 44.616
+  },
+  {
+   "word": "Où",
+   "start": 44.968,
+   "end": 45.001
+  },
+  {
+   "word": "ton",
+   "start": 45.049,
+   "end": 45.161
+  },
+  {
+   "word": "muscle",
+   "start": 45.161,
+   "end": 45.561
+  },
+  {
+   "word": "répond",
+   "start": 45.561,
+   "end": 45.85
+  },
+  {
+   "word": "le",
+   "start": 45.85,
+   "end": 45.93
+  },
+  {
+   "word": "plus",
+   "start": 45.93,
+   "end": 46.17
+  },
+  {
+   "word": "vite?",
+   "start": 46.17,
+   "end": 46.379
+  },
+  {
+   "word": "Note-le.",
+   "start": 46.731,
+   "end": 47.02
+  },
+  {
+   "word": "2.",
+   "start": 47.532,
+   "end": 47.612
+  },
+  {
+   "word": "Entraîne",
+   "start": 48.029,
+   "end": 48.494
+  },
+  {
+   "word": "tout",
+   "start": 48.494,
+   "end": 48.67
+  },
+  {
+   "word": "le",
+   "start": 48.67,
+   "end": 48.814
+  },
+  {
+   "word": "corps,",
+   "start": 48.814,
+   "end": 49.103
+  },
+  {
+   "word": "puis",
+   "start": 49.295,
+   "end": 49.487
+  },
+  {
+   "word": "ajoute",
+   "start": 49.712,
+   "end": 50.112
+  },
+  {
+   "word": "un",
+   "start": 50.112,
+   "end": 50.176
+  },
+  {
+   "word": "peu",
+   "start": 50.176,
+   "end": 50.305
+  },
+  {
+   "word": "plus",
+   "start": 50.337,
+   "end": 50.529
+  },
+  {
+   "word": "de",
+   "start": 50.529,
+   "end": 50.657
+  },
+  {
+   "word": "travail",
+   "start": 50.689,
+   "end": 51.09
+  },
+  {
+   "word": "sur",
+   "start": 51.09,
+   "end": 51.282
+  },
+  {
+   "word": "ce",
+   "start": 51.298,
+   "end": 51.378
+  },
+  {
+   "word": "qui",
+   "start": 51.378,
+   "end": 51.538
+  },
+  {
+   "word": "répond",
+   "start": 51.538,
+   "end": 51.779
+  },
+  {
+   "word": "moins",
+   "start": 51.779,
+   "end": 52.099
+  },
+  {
+   "word": "vite.",
+   "start": 52.099,
+   "end": 52.308
+  },
+  {
+   "word": "3.",
+   "start": 52.66,
+   "end": 52.949
+  },
+  {
+   "word": "Mesure",
+   "start": 53.301,
+   "end": 53.846
+  },
+  {
+   "word": "chaque",
+   "start": 53.862,
+   "end": 54.118
+  },
+  {
+   "word": "mois.",
+   "start": 54.182,
+   "end": 54.311
+  },
+  {
+   "word": "Une",
+   "start": 54.599,
+   "end": 54.695
+  },
+  {
+   "word": "photo,",
+   "start": 54.743,
+   "end": 55.112
+  },
+  {
+   "word": "un",
+   "start": 55.4,
+   "end": 55.464
+  },
+  {
+   "word": "tour",
+   "start": 55.464,
+   "end": 55.576
+  },
+  {
+   "word": "de",
+   "start": 55.625,
+   "end": 55.705
+  },
+  {
+   "word": "taille.",
+   "start": 55.705,
+   "end": 55.833
+  },
+  {
+   "word": "Si",
+   "start": 56.266,
+   "end": 56.427
+  },
+  {
+   "word": "rien",
+   "start": 56.427,
+   "end": 56.62
+  },
+  {
+   "word": "ne",
+   "start": 56.62,
+   "end": 56.748
+  },
+  {
+   "word": "bouge,",
+   "start": 56.748,
+   "end": 57.038
+  },
+  {
+   "word": "change",
+   "start": 57.231,
+   "end": 57.537
+  },
+  {
+   "word": "une",
+   "start": 57.73,
+   "end": 57.875
+  },
+  {
+   "word": "seule",
+   "start": 57.875,
+   "end": 58.036
+  },
+  {
+   "word": "chose.",
+   "start": 58.036,
+   "end": 58.326
+  },
+  {
+   "word": "Un",
+   "start": 58.696,
+   "end": 58.76
+  },
+  {
+   "word": "corps",
+   "start": 58.841,
+   "end": 59.066
+  },
+  {
+   "word": "unique",
+   "start": 59.179,
+   "end": 59.662
+  },
+  {
+   "word": "demande",
+   "start": 59.726,
+   "end": 59.984
+  },
+  {
+   "word": "un",
+   "start": 59.984,
+   "end": 60.128
+  },
+  {
+   "word": "plan",
+   "start": 60.128,
+   "end": 60.37
+  },
+  {
+   "word": "sur-mesure.",
+   "start": 60.37,
+   "end": 60.901
+  },
+  {
+   "word": "Ce",
+   "start": 61.335,
+   "end": 61.416
+  },
+  {
+   "word": "sont",
+   "start": 61.448,
+   "end": 61.577
+  },
+  {
+   "word": "des",
+   "start": 61.577,
+   "end": 61.738
+  },
+  {
+   "word": "repères,",
+   "start": 61.738,
+   "end": 62.092
+  },
+  {
+   "word": "pas",
+   "start": 62.382,
+   "end": 62.478
+  },
+  {
+   "word": "une",
+   "start": 62.478,
+   "end": 62.623
+  },
+  {
+   "word": "science",
+   "start": 62.623,
+   "end": 62.881
+  },
+  {
+   "word": "exacte.",
+   "start": 62.881,
+   "end": 63.219
+  },
+  {
+   "word": "Merci",
+   "start": 63.589,
+   "end": 63.911
+  },
+  {
+   "word": "d'avoir",
+   "start": 63.911,
+   "end": 64.136
+  },
+  {
+   "word": "suivi",
+   "start": 64.152,
+   "end": 64.426
+  },
+  {
+   "word": "la",
+   "start": 64.426,
+   "end": 64.554
+  },
+  {
+   "word": "série:",
+   "start": 64.554,
+   "end": 64.844
+  },
+  {
+   "word": "ectomorphe,",
+   "start": 65.134,
+   "end": 65.729
+  },
+  {
+   "word": "mésomorphe,",
+   "start": 65.923,
+   "end": 66.582
+  },
+  {
+   "word": "endomorphe,",
+   "start": 66.824,
+   "end": 67.403
+  },
+  {
+   "word": "mixte.",
+   "start": 67.612,
+   "end": 67.983
+  },
+  {
+   "word": "Abonne-toi!",
+   "start": 68.353,
+   "end": 68.787
+  },
+  {
+   "word": "Une",
+   "start": 68.997,
+   "end": 69.141
+  },
+  {
+   "word": "nouvelle",
+   "start": 69.141,
+   "end": 69.447
+  },
+  {
+   "word": "vidéo",
+   "start": 69.463,
+   "end": 69.785
+  },
+  {
+   "word": "chaque",
+   "start": 69.866,
+   "end": 70.188
+  },
+  {
+   "word": "jour.",
+   "start": 70.188,
+   "end": 70.316
+  },
+  {
+   "word": "Et",
+   "start": 70.767,
+   "end": 70.815
+  },
+  {
+   "word": "toi,",
+   "start": 70.815,
+   "end": 70.96
+  },
+  {
+   "word": "quel",
+   "start": 71.234,
+   "end": 71.33
+  },
+  {
+   "word": "est",
+   "start": 71.33,
+   "end": 71.395
+  },
+  {
+   "word": "ton",
+   "start": 71.395,
+   "end": 71.556
+  },
+  {
+   "word": "type?",
+   "start": 71.556,
+   "end": 71.845
+  },
+  {
+   "word": "Écris-le",
+   "start": 72.135,
+   "end": 72.457
+  },
+  {
+   "word": "en",
+   "start": 72.457,
+   "end": 72.521
+  },
+  {
+   "word": "commentaire.",
+   "start": 72.602,
+   "end": 72.972
+  },
+  {
+   "word": "Retrouve",
+   "start": 73.407,
+   "end": 73.809
+  },
+  {
+   "word": "ton",
+   "start": 73.809,
+   "end": 73.922
+  },
+  {
+   "word": "programme",
+   "start": 73.922,
+   "end": 74.437
+  },
+  {
+   "word": "sur",
+   "start": 74.533,
+   "end": 74.743
+  },
+  {
+   "word": "calibody.com.",
+   "start": 74.743,
+   "end": 75.628
+  }
+ ],
+ "text": "Tu ne te reconnais dans aucun des 3 types? Tu es peut-être mixte. Reste jusqu'à la fin. 3 règles pour t'y retrouver. Il existe 4 types de morphologie: l'ectomorphe, le mésomorphe, l'endomorphe. Aujourd'hui, le dernier, le mixte. Le mixte, c'est un mélange. Des épaules d'athlète et des hanches plus rondes. Ou un haut du corps fin et des jambes costaudes. En réalité, la plupart des gens sont un mélange. Ton corps ne rentre pas dans une case. Et c'est une bonne nouvelle! Tu peux t'inspirer des conseils des 3 autres types. Mais il y a un piège: tu copies le programme d'un autre type. Un conseil pour les minces, un autre pour les costauds, tu changes tout le temps et tu ne vois rien venir. La solution? Un plan fait pour ton corps. 3 règles. 1. Observe-toi. Où le gras s'installe en premier? Où ton muscle répond le plus vite? Note-le. 2. Entraîne tout le corps, puis ajoute un peu plus de travail sur ce qui répond moins vite. 3. Mesure chaque mois. Une photo, un tour de taille. Si rien ne bouge, change une seule chose. Un corps unique demande un plan sur-mesure. Ce sont des repères, pas une science exacte. Merci d'avoir suivi la série: ectomorphe, mésomorphe, endomorphe, mixte. Abonne-toi! Une nouvelle vidéo chaque jour. Et toi, quel est ton type? Écris-le en commentaire. Retrouve ton programme sur calibody.com."
+}
