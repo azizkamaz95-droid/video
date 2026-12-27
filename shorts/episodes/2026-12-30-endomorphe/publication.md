@@ -9,3 +9,6 @@ Tu as de la force mais tu stockes vite le gras ? Tu es endomorphe #shorts
 
 ## Description TikTok (proposée)
 Tu as de la force, mais tu stockes vite le gras ? Tu es peut-être endomorphe. 💪 Le 3e type de morphologie : un corps plus rond, une ossature large, de la force, mais un gras qui s'installe vite. 3 règles : soulève des charges, un petit déficit calorique, bouge chaque jour. Ce sont des repères, pas une science exacte. Dis-moi en commentaire ton type. #endomorphe #morphologie #musculation #perdredugras #calibodi
+
+## Publication (ordre « publie tout de suite » de l'utilisateur, 2026-12-27)
+YouTube : https://youtube.com/watch?v=vY5LXijehSs — Facebook : envoyé — Instagram : 1er envoi refusé par Instagram (« problème de média »), 2e envoi avec un autre encodage (`renders/endo-insta.mp4`) : envoyé. TikTok : par l'utilisateur. À cocher : « contenu généré par IA ».
