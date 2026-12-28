@@ -390,3 +390,8 @@ Outil : dans l'épisode, `mg.py` (scènes HTML/SVG/GSAP : `muscles`, `progress`,
 - Commande : `shorts/lib/add_intro.sh <master.mp4> <sortie.mp4> [--teaser SECONDES] [--continue]` ; ordre : master audio → `add_intro.sh` → `add_cover.sh` (la miniature reste la toute première image).
 - Variante à tester (demandée par l'utilisateur) : `--teaser 3` = un court extrait de la vidéo (l'accroche) avant le générique, puis le générique, puis la vidéo. Comparer les rétentions des deux formules (avec / sans extrait) dans `analytics/log.json`.
 - Ne pas modifier ce générique sans accord. Détails : `shorts/intro/README.md`.
+
+## Prompts Google Flow : complets et stricts (règle du 2026-12-28, impérative)
+- Les générations Flow de l'utilisateur sont limitées : chaque prompt doit donner le bon clip du premier coup, quelle que soit sa longueur (même très long).
+- Contenu obligatoire : (1) même style/cadre/décor que l'image de départ, caméra fixe (ni zoom, ni panoramique, ni coupe) ; (2) le mouvement décrit mot pour mot, avec des repères mesurables (angle, distance, côté de l'image) ; (3) CHRONOLOGIE seconde par seconde (répétitions, côté gauche puis droite si le script le dit) ; la dernière image identique à la première ; (4) ce qui reste immobile ; (5) yeux de Calix jamais visibles ; (6) liste « MUST NOT / INTERDIT » détaillée, qui exclut explicitement les erreurs déjà vues (ex. crunch droit à la place du crunch de côté, deux mains au lieu d'une).
+- Le prompt suit le script/l'audio et l'exemple fourni par l'utilisateur. Image de départ : vérifier la géométrie (distance chaise/jambes, bras, genoux, yeux) avant de l'accepter. Clip reçu : analyse image par image avant de le valider.
