@@ -4,3 +4,5 @@ Description TikTok : Pas besoin de salle pour avoir des abdos : une simple chais
 Mots à écouter : calibody.com lu « calibody » par ElevenLabs (affiché CaliBodi à l'écran), « jusqu'à », « pédalage », « gainage ».
 Générique inséré à 6,38 s (après « à faire chez toi »).
 Clips Flow : ex1 (relevés de jambes), ex2 (crunch), ex3 (côtés : 2 reps gauche + miroir droite), ex4 (pédalage), ex5 (gainage).
+
+Publié le 2026-12-28 : YouTube https://youtube.com/watch?v=Z6cCvO9cxHc + Facebook + Instagram (tous « sent »).
