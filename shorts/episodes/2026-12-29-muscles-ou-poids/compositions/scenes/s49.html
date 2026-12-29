@@ -32,19 +32,22 @@
 .lbl { position: absolute; font-family: "Montserrat", sans-serif; font-weight: 800; color: #fff; text-transform: uppercase; opacity: 0; text-align: center; }
 svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
 #s49-i2 { top: 250px; height: 1100px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
+#s49-c3 { top: 1260px; }
       </style>
-      <div id="root" data-composition-id="s49" data-width="1080" data-height="1920" data-duration="1.133">
-        <div class="shot" id="s49"><div class="inner"><img src="assets/pose/G6.png" alt="" style="position:absolute;left:-73px;top:0;width:1227px;height:2182px;object-fit:cover;filter:blur(30px) brightness(.38) saturate(1.2)" /><img class="pose" id="s49-i2" src="assets/pose/G6.png" alt="" /></div><div class="wipe" id="s49-wp1"></div></div>
+      <div id="root" data-composition-id="s49" data-width="1080" data-height="1920" data-duration="1.7">
+        <div class="shot" id="s49"><div class="inner"><img src="assets/pose/J1.png" alt="" style="position:absolute;left:-73px;top:0;width:1227px;height:2182px;object-fit:cover;filter:blur(30px) brightness(.38) saturate(1.2)" /><img class="pose" id="s49-i2" src="assets/pose/J1.png" alt="" /><div class="rowc" id="s49-c3"><span class="chip y" style="font-size:50px">ton programme</span></div></div><div class="wipe" id="s49-wp1"></div></div>
       </div>
       <script>
         (function () {
           const build = () => {
             const tl = gsap.timeline({ paused: true });
-            const at=(t)=>+Math.max(0,t-68.067).toFixed(3);
+            const at=(t)=>+Math.max(0,t-82.1).toFixed(3);
             tl.fromTo("#s49",{opacity:0},{opacity:1,duration:.18,ease:"none"},0);
-            tl.fromTo("#s49",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},0.993);
-            tl.fromTo("#s49-wp1",{xPercent:-105},{xPercent:0,duration:.26,ease:"power3.in"},at(68.067));tl.to("#s49-wp1",{xPercent:105,duration:.3,ease:"power3.out"},at(68.327));
-            tl.fromTo("#s49-i2",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(68.167));tl.fromTo("#s49-i2",{scale:1.0},{scale:1.14,duration:0.933,ease:"none",immediateRender:false},at(68.167));tl.to("#s49-i2",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(69.04));
+            tl.fromTo("#s49",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},1.56);
+            tl.to("#s49-c3",{opacity:0,duration:.15,ease:"none",immediateRender:false},1.6);
+            tl.fromTo("#s49-wp1",{xPercent:-105},{xPercent:0,duration:.26,ease:"power3.in"},at(82.1));tl.to("#s49-wp1",{xPercent:105,duration:.3,ease:"power3.out"},at(82.36));
+            tl.fromTo("#s49-i2",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(82.2));tl.fromTo("#s49-i2",{scale:1.0},{scale:1.14,duration:1.5,ease:"none",immediateRender:false},at(82.2));tl.to("#s49-i2",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(83.64));
+            tl.fromTo("#s49-c3",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(82.4));
             window.__timelines["s49"] = tl;
           };
           document.fonts.ready.then(build);

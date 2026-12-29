@@ -33,24 +33,29 @@
 svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
 #s35-i2 { top: 250px; height: 1100px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
 #s35-c3 { top: 1260px; }
-#s35-t4 { top: 125px; font-size: 200px; color: #F9AD01;  }
+#s35-c4 { top: 1260px; }
+#s35-t5 { top: 125px; font-size: 120px; color: #F9AD01;  }
+#s35-k6 { top: 1085px; font-size: 170px; color: #F9AD01; text-transform: none; }
       </style>
-      <div id="root" data-composition-id="s35" data-width="1080" data-height="1920" data-duration="2.1">
-        <div class="shot" id="s35"><div class="inner"><img src="assets/pose/E3.png" alt="" style="position:absolute;left:-73px;top:0;width:1227px;height:2182px;object-fit:cover;filter:blur(30px) brightness(.38) saturate(1.2)" /><img class="pose" id="s35-i2" src="assets/pose/E3.png" alt="" /><div class="rowc" id="s35-c3"><span class="chip y" style="font-size:50px">3 fois par semaine</span></div><div class="t" id="s35-t4">2</div></div><div class="wipe" id="s35-wp1"></div></div>
+      <div id="root" data-composition-id="s35" data-width="1080" data-height="1920" data-duration="4.6">
+        <div class="shot" id="s35"><div class="inner"><img src="assets/pose/PL.png" alt="" style="position:absolute;left:-73px;top:0;width:1227px;height:2182px;object-fit:cover;filter:blur(30px) brightness(.38) saturate(1.2)" /><img class="pose" id="s35-i2" src="assets/pose/PL.png" alt="" /><div class="rowc" id="s35-c3"><span class="chip y" style="font-size:50px">coudes au sol</span></div><div class="rowc" id="s35-c4"><span class="chip b" style="font-size:50px">corps bien droit</span></div><div class="t" id="s35-t5">LA PLANCHE</div><div class="t" id="s35-k6">0 s</div></div><div class="wipe" id="s35-wp1"></div></div>
       </div>
       <script>
         (function () {
           const build = () => {
             const tl = gsap.timeline({ paused: true });
-            const at=(t)=>+Math.max(0,t-48.3).toFixed(3);
+            const at=(t)=>+Math.max(0,t-62.1).toFixed(3);
             tl.fromTo("#s35",{opacity:0},{opacity:1,duration:.18,ease:"none"},0);
-            tl.fromTo("#s35",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},1.96);
-            tl.to("#s35-c3",{opacity:0,duration:.15,ease:"none",immediateRender:false},2.0);
-            tl.fromTo("#s35-wp1",{xPercent:-105},{xPercent:0,duration:.26,ease:"power3.in"},at(48.3));tl.to("#s35-wp1",{xPercent:105,duration:.3,ease:"power3.out"},at(48.56));
-            tl.fromTo("#s35-i2",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(48.4));tl.fromTo("#s35-i2",{scale:1.0},{scale:1.14,duration:1.9,ease:"none",immediateRender:false},at(48.4));tl.to("#s35-i2",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(50.24));
-            tl.fromTo("#s35-c3",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(49.0));
-            tl.fromTo("#s35-t4",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(48.5));
-            tl.to("#s35-t4",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(50.0));
+            tl.fromTo("#s35",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},4.46);
+            tl.to("#s35-c3",{opacity:0,duration:.15,ease:"none",immediateRender:false},2.25);
+            tl.to("#s35-c4",{opacity:0,duration:.15,ease:"none",immediateRender:false},4.5);
+            tl.fromTo("#s35-wp1",{xPercent:-105},{xPercent:0,duration:.26,ease:"power3.in"},at(62.1));tl.to("#s35-wp1",{xPercent:105,duration:.3,ease:"power3.out"},at(62.36));
+            tl.fromTo("#s35-i2",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(62.2));tl.fromTo("#s35-i2",{scale:1.0},{scale:1.1,duration:4.4,ease:"none",immediateRender:false},at(62.2));tl.to("#s35-i2",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(66.54));
+            tl.fromTo("#s35-c3",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(63.0));
+            tl.fromTo("#s35-c4",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(64.4));
+            tl.fromTo("#s35-t5",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(62.4));
+            tl.to("#s35-t5",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(66.4));
+            const qs35_k6={v:0};tl.fromTo("#s35-k6",{opacity:0,scale:1.4},{opacity:1,scale:1,duration:.25,ease:"power3.out"},at(62.9));tl.to(qs35_k6,{v:30,duration:3.0,ease:"none",onUpdate:()=>{document.getElementById("s35-k6").textContent=Math.round(qs35_k6.v)+" s";}},at(62.9));
             window.__timelines["s35"] = tl;
           };
           document.fonts.ready.then(build);

@@ -44,6 +44,10 @@ def cut(name, t0, t1, chips=(), texts=(), tint=False, tcol=None, z=(1.0, 1.1), w
 
 
 
+def bg(s, name):
+    s.html.append(f'<img src="assets/pose/{name}.png" alt="" style="position:absolute;left:-73px;top:0;width:1227px;height:2182px;object-fit:cover;filter:blur(30px) brightness(.38) saturate(1.2)" />')
+
+
 def seq(t0, t1, names, texts=(), chips=(), first_wipe=True, z=(1.0, 1.14)):
     """suite de plans rapides : une image par tranche égale, transition de couleur à chaque coupe"""
     n = len(names)
@@ -56,12 +60,17 @@ def seq(t0, t1, names, texts=(), chips=(), first_wipe=True, z=(1.0, 1.14)):
         cut(nm, a, b, chips=ch, texts=tx, z=z, wipe=(first_wipe or i > 0))
 
 
-# ======================= ACCROCHE (avant le générique) 0.1 – 8.1
-seq(0.0, 3.1, ["A1", "A2", "A3"], first_wipe=False,
-    chips=[("muscle ou poids ?", 0.4, "y")])
-seq(3.1, 8.1, ["A4", "A5", "A6"],
-    texts=[("3 CHOSES", 3.3, 125, 130, Y, 4.8)],
-    chips=[("règle sur les calories", 5.0, "b", 44), ("à ne jamais oublier", 6.5, "r")])
+# ======================= ACCROCHE (avant le générique) 0 – 8.1 : clip Flow
+s = newh(0.0, 8.1)
+bg(s, "A1")
+lclip(s, "hook", 0.0, 8.0, mstart=0.0, top=420)
+s.text("MUSCLE", 1.1, 125, 150, Y, out=2.2)
+s.text("POIDS", 2.3, 125, 150, "#fff", out=3.3)
+s.text("3 CHOSES", 3.5, 125, 130, Y, out=5.0)
+s.chip("muscle ou poids ?", 0.4, 1260, "y")
+s.chip("règle sur les calories", 5.0, 1260, "b", size=44)
+s.chip("à ne jamais oublier", 6.5, 1260, "r")
+SFX.append(("thump", 1.1, -13)); SFX.append(("thump", 2.3, -13)); SFX.append(("pop", 3.5, -13))
 
 # ======================= UN : perdre du poids sans muscler 8.1 – 16.5
 seq(8.1, 8.8, ["B3"], texts=[("1", 8.2, 125, 220, Y, 8.8)])
@@ -97,9 +106,26 @@ seq(48.4, 53.8, ["E3", "E6", "H6"], texts=[("2", 48.5, 125, 200, Y, 50.0)],
     chips=[("3 fois par semaine", 49.0, "y"), ("3 exercices simples", 50.6, "b"), ("chez toi", 52.5, "y")])
 
 # ======================= LES 3 EXERCICES 53.8 – 69.0
-seq(53.8, 58.2, ["F1", "F2", "F3"], texts=[("LE SQUAT", 54.0, 125, 120, Y, 58.0)], chips=[("assieds-toi puis relève-toi", 54.6, "y", 40), ("15 fois", 57.0, "b")])
-seq(58.2, 62.2, ["F4", "F5", "F6"], texts=[("LES POMPES", 58.4, 125, 120, Y, 62.0)], chips=[("mains sur la chaise", 59.2, "y"), ("10 à 15 fois", 61.0, "b")])
-seq(62.2, 66.5, ["G1", "G2", "G3"], texts=[("LA PLANCHE", 62.4, 125, 120, Y, 66.3)], chips=[("coudes au sol", 63.2, "y"), ("corps bien droit", 64.6, "b"), ("30 secondes", 65.8, "y")])
+# squat : clip sans coupe de couleur (un clip vidéo ne peut pas partager une scène avec la transition)
+s = newh(53.8, 58.3)
+bg(s, "F1")
+lclip(s, "squat", 53.8, 4.5, mstart=0.0, top=420)
+s.text("LE SQUAT", 54.0, 125, 120, Y, out=58.1)
+s.chip("assieds-toi puis relève-toi", 54.6, 1260, "y", size=40)
+s.chip("15 fois", 57.0, 1260, "b")
+SFX.append(("pop", 54.0, -13))
+
+s = newh(58.2, 62.3)
+bg(s, "F4")
+lclip(s, "pompes", 58.2, 4.1, mstart=0.0, top=420)
+s.text("LES POMPES", 58.4, 125, 120, Y, out=62.1)
+s.chip("mains sur la chaise", 59.2, 1260, "y")
+s.chip("10 à 15 fois", 61.0, 1260, "b")
+SFX.append(("pop", 58.4, -13))
+
+s = cut("PL", 62.2, 66.6, texts=[("LA PLANCHE", 62.4, 125, 120, Y, 66.4)], chips=[("coudes au sol", 63.0, "y"), ("corps bien droit", 64.4, "b")], z=(1.0, 1.1), wipe=True)
+s.counter(62.9, 65.9, 0, 30, 1085, 170, Y, " s", None)
+SFX.append(("pop", 62.4, -13))
 seq(66.5, 69.0, ["G4", "G5", "G6"], texts=[("3 SÉRIES", 66.6, 125, 130, Y, 68.9)], chips=[("de chaque exercice", 67.6, "b")])
 
 # ======================= TRÈS MINCE 69.0 – 73.8

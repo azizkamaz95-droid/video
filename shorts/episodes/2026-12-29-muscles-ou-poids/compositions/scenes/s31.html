@@ -32,19 +32,22 @@
 .lbl { position: absolute; font-family: "Montserrat", sans-serif; font-weight: 800; color: #fff; text-transform: uppercase; opacity: 0; text-align: center; }
 svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
 #s31-i2 { top: 250px; height: 1100px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
+#s31-c3 { top: 1260px; }
       </style>
-      <div id="root" data-composition-id="s31" data-width="1080" data-height="1920" data-duration="1.85">
-        <div class="shot" id="s31"><div class="inner"><img src="assets/pose/E5.png" alt="" style="position:absolute;left:-73px;top:0;width:1227px;height:2182px;object-fit:cover;filter:blur(30px) brightness(.38) saturate(1.2)" /><img class="pose" id="s31-i2" src="assets/pose/E5.png" alt="" /></div><div class="wipe" id="s31-wp1"></div></div>
+      <div id="root" data-composition-id="s31" data-width="1080" data-height="1920" data-duration="2.1">
+        <div class="shot" id="s31"><div class="inner"><img src="assets/pose/E6.png" alt="" style="position:absolute;left:-73px;top:0;width:1227px;height:2182px;object-fit:cover;filter:blur(30px) brightness(.38) saturate(1.2)" /><img class="pose" id="s31-i2" src="assets/pose/E6.png" alt="" /><div class="rowc" id="s31-c3"><span class="chip b" style="font-size:50px">3 exercices simples</span></div></div><div class="wipe" id="s31-wp1"></div></div>
       </div>
       <script>
         (function () {
           const build = () => {
             const tl = gsap.timeline({ paused: true });
-            const at=(t)=>+Math.max(0,t-42.05).toFixed(3);
+            const at=(t)=>+Math.max(0,t-50.1).toFixed(3);
             tl.fromTo("#s31",{opacity:0},{opacity:1,duration:.18,ease:"none"},0);
-            tl.fromTo("#s31",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},1.71);
-            tl.fromTo("#s31-wp1",{xPercent:-105},{xPercent:0,duration:.26,ease:"power3.in"},at(42.05));tl.to("#s31-wp1",{xPercent:105,duration:.3,ease:"power3.out"},at(42.31));
-            tl.fromTo("#s31-i2",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(42.15));tl.fromTo("#s31-i2",{scale:1.0},{scale:1.14,duration:1.65,ease:"none",immediateRender:false},at(42.15));tl.to("#s31-i2",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(43.74));
+            tl.fromTo("#s31",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},1.96);
+            tl.to("#s31-c3",{opacity:0,duration:.15,ease:"none",immediateRender:false},2.0);
+            tl.fromTo("#s31-wp1",{xPercent:-105},{xPercent:0,duration:.26,ease:"power3.in"},at(50.1));tl.to("#s31-wp1",{xPercent:105,duration:.3,ease:"power3.out"},at(50.36));
+            tl.fromTo("#s31-i2",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(50.2));tl.fromTo("#s31-i2",{scale:1.0},{scale:1.14,duration:1.9,ease:"none",immediateRender:false},at(50.2));tl.to("#s31-i2",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(52.04));
+            tl.fromTo("#s31-c3",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(50.6));
             window.__timelines["s31"] = tl;
           };
           document.fonts.ready.then(build);

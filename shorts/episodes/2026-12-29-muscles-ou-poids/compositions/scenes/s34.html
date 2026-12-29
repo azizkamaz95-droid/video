@@ -31,23 +31,27 @@
 .wipe { position: absolute; inset: 0; z-index: 30; background: linear-gradient(100deg, #F9AD01 0%, #ED7417 100%); transform: translateX(-105%); }
 .lbl { position: absolute; font-family: "Montserrat", sans-serif; font-weight: 800; color: #fff; text-transform: uppercase; opacity: 0; text-align: center; }
 svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
-#s34-i2 { top: 250px; height: 1100px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
+#s34-t2 { top: 125px; font-size: 120px; color: #F9AD01;  }
 #s34-c3 { top: 1260px; }
+#s34-c4 { top: 1260px; }
       </style>
-      <div id="root" data-composition-id="s34" data-width="1080" data-height="1920" data-duration="1.867">
-        <div class="shot" id="s34"><div class="inner"><img src="assets/pose/D2.png" alt="" style="position:absolute;left:-73px;top:0;width:1227px;height:2182px;object-fit:cover;filter:blur(30px) brightness(.38) saturate(1.2)" /><img class="pose" id="s34-i2" src="assets/pose/D2.png" alt="" /><div class="rowc" id="s34-c3"><span class="chip b" style="font-size:50px">par jour</span></div></div><div class="wipe" id="s34-wp1"></div></div>
+      <div id="root" data-composition-id="s34" data-width="1080" data-height="1920" data-duration="4.3">
+        <div class="shot" id="s34"><div class="inner"><img src="assets/pose/F4.png" alt="" style="position:absolute;left:-73px;top:0;width:1227px;height:2182px;object-fit:cover;filter:blur(30px) brightness(.38) saturate(1.2)" /><div class="t" id="s34-t2">LES POMPES</div><div class="rowc" id="s34-c3"><span class="chip y" style="font-size:50px">mains sur la chaise</span></div><div class="rowc" id="s34-c4"><span class="chip b" style="font-size:50px">10 à 15 fois</span></div></div><video class="clip" id="s34-m1" src="assets/clips/pompes.mp4" muted playsinline data-start="0.1" data-duration="4.1" data-media-start="0.0" data-track-index="3" style="position:absolute;left:0;top:420px;width:1080px;height:608px;object-fit:cover"></video></div>
       </div>
       <script>
         (function () {
           const build = () => {
             const tl = gsap.timeline({ paused: true });
-            const at=(t)=>+Math.max(0,t-46.733).toFixed(3);
+            const at=(t)=>+Math.max(0,t-58.1).toFixed(3);
             tl.fromTo("#s34",{opacity:0},{opacity:1,duration:.18,ease:"none"},0);
-            tl.fromTo("#s34",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},1.727);
-            tl.to("#s34-c3",{opacity:0,duration:.15,ease:"none",immediateRender:false},1.767);
-            tl.fromTo("#s34-wp1",{xPercent:-105},{xPercent:0,duration:.26,ease:"power3.in"},at(46.733));tl.to("#s34-wp1",{xPercent:105,duration:.3,ease:"power3.out"},at(46.993));
-            tl.fromTo("#s34-i2",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(46.833));tl.fromTo("#s34-i2",{scale:1.0},{scale:1.14,duration:1.667,ease:"none",immediateRender:false},at(46.833));tl.to("#s34-i2",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(48.44));
-            tl.fromTo("#s34-c3",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(47.4));
+            tl.fromTo("#s34",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},4.16);
+            tl.to("#s34-c3",{opacity:0,duration:.15,ease:"none",immediateRender:false},2.85);
+            tl.to("#s34-c4",{opacity:0,duration:.15,ease:"none",immediateRender:false},4.2);
+            tl.fromTo("#s34-m1",{opacity:0},{opacity:1,duration:.1,ease:"none"},at(58.2));tl.to("#s34-m1",{opacity:0,duration:.08,ease:"none",immediateRender:false},at(62.22));
+            tl.fromTo("#s34-t2",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(58.4));
+            tl.to("#s34-t2",{opacity:0,duration:.2,ease:"none",immediateRender:false},at(62.1));
+            tl.fromTo("#s34-c3",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(59.2));
+            tl.fromTo("#s34-c4",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(61.0));
             window.__timelines["s34"] = tl;
           };
           document.fonts.ready.then(build);

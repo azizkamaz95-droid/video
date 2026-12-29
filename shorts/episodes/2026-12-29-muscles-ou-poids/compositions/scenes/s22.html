@@ -32,22 +32,23 @@
 .lbl { position: absolute; font-family: "Montserrat", sans-serif; font-weight: 800; color: #fff; text-transform: uppercase; opacity: 0; text-align: center; }
 svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
 #s22-i2 { top: 250px; height: 1100px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
-#s22-c3 { top: 1260px; }
+#s22-t3 { top: 140px; font-size: 400px; color: #F9AD01;  }
+#s22-t4 { top: 620px; font-size: 90px; color: #fff;  }
       </style>
-      <div id="root" data-composition-id="s22" data-width="1080" data-height="1920" data-duration="1.65">
-        <div class="shot" id="s22"><div class="inner"><img src="assets/pose/D4.png" alt="" style="position:absolute;left:-73px;top:0;width:1227px;height:2182px;object-fit:cover;filter:blur(30px) brightness(.38) saturate(1.2)" /><img class="pose" id="s22-i2" src="assets/pose/D4.png" alt="" /><div class="rowc" id="s22-c3"><span class="chip y" style="font-size:42px">l'info la plus importante</span></div></div><div class="wipe" id="s22-wp1"></div></div>
+      <div id="root" data-composition-id="s22" data-width="1080" data-height="1920" data-duration="2.6">
+        <div class="shot" id="s22"><div class="inner"><img src="assets/pose/D6.png" alt="" style="position:absolute;left:-73px;top:0;width:1227px;height:2182px;object-fit:cover;filter:blur(30px) brightness(.38) saturate(1.2)" /><img class="pose" id="s22-i2" src="assets/pose/D6.png" alt="" /><div class="t" id="s22-t3">500</div><div class="t" id="s22-t4">CALORIES DE MOINS</div></div><div class="wipe" id="s22-wp1"></div></div>
       </div>
       <script>
         (function () {
           const build = () => {
             const tl = gsap.timeline({ paused: true });
-            const at=(t)=>+Math.max(0,t-25.8).toFixed(3);
+            const at=(t)=>+Math.max(0,t-33.3).toFixed(3);
             tl.fromTo("#s22",{opacity:0},{opacity:1,duration:.18,ease:"none"},0);
-            tl.fromTo("#s22",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},1.51);
-            tl.to("#s22-c3",{opacity:0,duration:.15,ease:"none",immediateRender:false},1.55);
-            tl.fromTo("#s22-wp1",{xPercent:-105},{xPercent:0,duration:.26,ease:"power3.in"},at(25.8));tl.to("#s22-wp1",{xPercent:105,duration:.3,ease:"power3.out"},at(26.06));
-            tl.fromTo("#s22-i2",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(25.9));tl.fromTo("#s22-i2",{scale:1.0},{scale:1.14,duration:1.45,ease:"none",immediateRender:false},at(25.9));tl.to("#s22-i2",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(27.29));
-            tl.fromTo("#s22-c3",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(26.0));
+            tl.fromTo("#s22",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},2.46);
+            tl.fromTo("#s22-wp1",{xPercent:-105},{xPercent:0,duration:.26,ease:"power3.in"},at(33.3));tl.to("#s22-wp1",{xPercent:105,duration:.3,ease:"power3.out"},at(33.56));
+            tl.fromTo("#s22-i2",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(33.4));tl.fromTo("#s22-i2",{scale:1.0},{scale:1.12,duration:2.4,ease:"none",immediateRender:false},at(33.4));tl.to("#s22-i2",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(35.74));
+            tl.fromTo("#s22-t3",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(33.5));
+            tl.fromTo("#s22-t4",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(34.2));
             window.__timelines["s22"] = tl;
           };
           document.fonts.ready.then(build);
