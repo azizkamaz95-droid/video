@@ -1,0 +1,2117 @@
+[
+ {
+  "i": 0,
+  "word": "Tu",
+  "t": 0.1,
+  "dur": 0.11,
+  "heard": "Tu hésites encore?",
+  "ratio": 0.75
+ },
+ {
+  "i": 1,
+  "word": "hésites",
+  "t": 0.27,
+  "dur": 0.24,
+  "heard": "hésite entre",
+  "ratio": 0.96
+ },
+ {
+  "i": 2,
+  "word": "entre",
+  "t": 0.51,
+  "dur": 0.21,
+  "heard": "entreprendre.",
+  "ratio": 1.0
+ },
+ {
+  "i": 3,
+  "word": "prendre",
+  "t": 0.82,
+  "dur": 0.27,
+  "heard": "prendre du muscle.",
+  "ratio": 0.75
+ },
+ {
+  "i": 4,
+  "word": "du",
+  "t": 1.14,
+  "dur": 0.16,
+  "heard": "du muscle.",
+  "ratio": 1.0
+ },
+ {
+  "i": 5,
+  "word": "muscle",
+  "t": 1.3,
+  "dur": 0.5,
+  "heard": "muscle épais.",
+  "ratio": 0.74
+ },
+ {
+  "i": 6,
+  "word": "et",
+  "t": 1.8,
+  "dur": 0.06,
+  "heard": "Et perdre",
+  "ratio": 1.0
+ },
+ {
+  "i": 7,
+  "word": "perdre",
+  "t": 1.86,
+  "dur": 0.3,
+  "heard": "perdre du poids.",
+  "ratio": 0.76
+ },
+ {
+  "i": 8,
+  "word": "du",
+  "t": 2.18,
+  "dur": 0.16,
+  "heard": "du poids.",
+  "ratio": 1.0
+ },
+ {
+  "i": 9,
+  "word": "poids?",
+  "t": 2.34,
+  "dur": 0.13,
+  "heard": "Voici",
+  "ratio": 0.67
+ },
+ {
+  "i": 10,
+  "word": "Voici",
+  "t": 3.06,
+  "dur": 0.32,
+  "heard": "Voici 3",
+  "ratio": 0.62
+ },
+ {
+  "i": 11,
+  "word": "trois",
+  "t": 3.38,
+  "dur": 0.23,
+  "heard": "3 choses à faire.",
+  "ratio": 0.5,
+  "flag": "ECART",
+  "heard_wide": "Voici 3 choses à"
+ },
+ {
+  "i": 12,
+  "word": "choses",
+  "t": 3.66,
+  "dur": 0.22,
+  "heard": "chose à faire.",
+  "ratio": 0.67
+ },
+ {
+  "i": 13,
+  "word": "à",
+  "t": 3.88,
+  "dur": 0.06,
+  "heard": "à savoir.",
+  "ratio": 1.0
+ },
+ {
+  "i": 14,
+  "word": "savoir,",
+  "t": 3.94,
+  "dur": 0.59,
+  "heard": "savoir.",
+  "ratio": 0.75
+ },
+ {
+  "i": 15,
+  "word": "dont",
+  "t": 4.67,
+  "dur": 0.08,
+  "heard": "dont une",
+  "ratio": 1.0
+ },
+ {
+  "i": 16,
+  "word": "une",
+  "t": 4.92,
+  "dur": 0.05,
+  "heard": "Une règle sur",
+  "ratio": 0.84
+ },
+ {
+  "i": 17,
+  "word": "règle",
+  "t": 5.07,
+  "dur": 0.32,
+  "heard": "règle sur les",
+  "ratio": 0.84
+ },
+ {
+  "i": 18,
+  "word": "sur",
+  "t": 5.39,
+  "dur": 0.16,
+  "heard": "sur lesquels",
+  "ratio": 0.71
+ },
+ {
+  "i": 19,
+  "word": "les",
+  "t": 5.55,
+  "dur": 0.08,
+  "heard": "les calories.",
+  "ratio": 1.0
+ },
+ {
+  "i": 20,
+  "word": "calories",
+  "t": 5.63,
+  "dur": 0.4,
+  "heard": "calories.",
+  "ratio": 0.94
+ },
+ {
+  "i": 21,
+  "word": "à",
+  "t": 6.13,
+  "dur": 0.02,
+  "heard": "à ne jamais",
+  "ratio": 0.5
+ },
+ {
+  "i": 22,
+  "word": "ne",
+  "t": 6.14,
+  "dur": 0.24,
+  "heard": "à ne jamais oublier.",
+  "ratio": 0.67
+ },
+ {
+  "i": 23,
+  "word": "jamais",
+  "t": 6.38,
+  "dur": 0.47,
+  "heard": "jamais oublier.",
+  "ratio": 1.0
+ },
+ {
+  "i": 24,
+  "word": "oublier.",
+  "t": 6.85,
+  "dur": 0.27,
+  "heard": "oublié.",
+  "ratio": 0.8
+ },
+ {
+  "i": 25,
+  "word": "un.",
+  "t": 8.13,
+  "dur": 0.03,
+  "heard": "Si tu",
+  "ratio": 0.5,
+  "flag": "COURT"
+ },
+ {
+  "i": 26,
+  "word": "Si",
+  "t": 8.84,
+  "dur": 0.16,
+  "heard": "Si tu payes",
+  "ratio": 0.62
+ },
+ {
+  "i": 27,
+  "word": "tu",
+  "t": 9.0,
+  "dur": 0.16,
+  "heard": "tu perds.",
+  "ratio": 1.0
+ },
+ {
+  "i": 28,
+  "word": "perds",
+  "t": 9.16,
+  "dur": 0.13,
+  "heard": "perdu.",
+  "ratio": 0.83
+ },
+ {
+  "i": 29,
+  "word": "du",
+  "t": 9.32,
+  "dur": 0.16,
+  "heard": "du poids.",
+  "ratio": 1.0
+ },
+ {
+  "i": 30,
+  "word": "poids",
+  "t": 9.48,
+  "dur": 0.24,
+  "heard": "sans fil.",
+  "ratio": 0.5,
+  "flag": null,
+  "heard_wide": "du poids sans"
+ },
+ {
+  "i": 31,
+  "word": "sans",
+  "t": 9.72,
+  "dur": 0.24,
+  "heard": "sans faire de",
+  "ratio": 0.9
+ },
+ {
+  "i": 32,
+  "word": "faire",
+  "t": 10.04,
+  "dur": 0.13,
+  "heard": "faire de mieux.",
+  "ratio": 0.74
+ },
+ {
+  "i": 33,
+  "word": "de",
+  "t": 10.2,
+  "dur": 0.08,
+  "heard": "de musculation.",
+  "ratio": 1.0
+ },
+ {
+  "i": 34,
+  "word": "musculation,",
+  "t": 10.28,
+  "dur": 0.72,
+  "heard": "musculation.",
+  "ratio": 0.88
+ },
+ {
+  "i": 35,
+  "word": "ton",
+  "t": 11.24,
+  "dur": 0.13,
+  "heard": "ton corps.",
+  "ratio": 1.0
+ },
+ {
+  "i": 36,
+  "word": "corps",
+  "t": 11.4,
+  "dur": 0.32,
+  "heard": "corps.",
+  "ratio": 0.71
+ },
+ {
+  "i": 37,
+  "word": "perd",
+  "t": 11.72,
+  "dur": 0.22,
+  "heard": "perd aussi du",
+  "ratio": 0.9
+ },
+ {
+  "i": 38,
+  "word": "aussi",
+  "t": 11.98,
+  "dur": 0.31,
+  "heard": "aussi du mal.",
+  "ratio": 0.82
+ },
+ {
+  "i": 39,
+  "word": "du",
+  "t": 12.28,
+  "dur": 0.11,
+  "heard": "du muscle.",
+  "ratio": 1.0
+ },
+ {
+  "i": 40,
+  "word": "muscle.",
+  "t": 12.4,
+  "dur": 0.4,
+  "heard": "Tu devrais",
+  "ratio": 0.24,
+  "flag": "ECART",
+  "heard_wide": "Tu devrais"
+ },
+ {
+  "i": 41,
+  "word": "Tu",
+  "t": 13.25,
+  "dur": 0.16,
+  "heard": "Tu deviens plus",
+  "ratio": 0.82
+ },
+ {
+  "i": 42,
+  "word": "deviens",
+  "t": 13.41,
+  "dur": 0.24,
+  "heard": "devient plus mal.",
+  "ratio": 0.8
+ },
+ {
+  "i": 43,
+  "word": "plus",
+  "t": 13.65,
+  "dur": 0.19,
+  "heard": "plus mince.",
+  "ratio": 1.0
+ },
+ {
+  "i": 44,
+  "word": "mince,",
+  "t": 13.84,
+  "dur": 0.46,
+  "heard": "Mais...",
+  "ratio": 0.62,
+  "flag": null,
+  "heard_wide": "plus mince."
+ },
+ {
+  "i": 45,
+  "word": "mais",
+  "t": 14.45,
+  "dur": 0.08,
+  "heard": "mettons que",
+  "ratio": 0.47,
+  "flag": "COURT"
+ },
+ {
+  "i": 46,
+  "word": "ton",
+  "t": 14.53,
+  "dur": 0.16,
+  "heard": "ton corps.",
+  "ratio": 1.0
+ },
+ {
+  "i": 47,
+  "word": "corps",
+  "t": 14.77,
+  "dur": 0.19,
+  "heard": "reste mort.",
+  "ratio": 0.53,
+  "flag": null,
+  "heard_wide": "ton corps reste mou."
+ },
+ {
+  "i": 48,
+  "word": "reste",
+  "t": 15.17,
+  "dur": 0.35,
+  "heard": "reste mou.",
+  "ratio": 1.0
+ },
+ {
+  "i": 49,
+  "word": "mou.",
+  "t": 15.52,
+  "dur": 0.1,
+  "heard": "2.",
+  "ratio": 0.0,
+  "flag": "COURT"
+ },
+ {
+  "i": 50,
+  "word": "deux.",
+  "t": 16.45,
+  "dur": 0.13,
+  "heard": "Le mieux",
+  "ratio": 0.46,
+  "flag": "ECART",
+  "heard_wide": "2."
+ },
+ {
+  "i": 51,
+  "word": "Le",
+  "t": 17.26,
+  "dur": 0.08,
+  "heard": "Le muscle",
+  "ratio": 1.0
+ },
+ {
+  "i": 52,
+  "word": "muscle",
+  "t": 17.34,
+  "dur": 0.37,
+  "heard": "muscle est utilisé.",
+  "ratio": 0.72
+ },
+ {
+  "i": 53,
+  "word": "est",
+  "t": 17.83,
+  "dur": 0.14,
+  "heard": "est utile.",
+  "ratio": 1.0
+ },
+ {
+  "i": 54,
+  "word": "utile.",
+  "t": 17.99,
+  "dur": 0.34,
+  "heard": "Même",
+  "ratio": 0.62,
+  "flag": "ECART",
+  "heard_wide": "Même"
+ },
+ {
+  "i": 55,
+  "word": "Même",
+  "t": 18.86,
+  "dur": 0.14,
+  "heard": "Même au re-",
+  "ratio": 0.86
+ },
+ {
+  "i": 56,
+  "word": "au",
+  "t": 19.12,
+  "dur": 0.06,
+  "heard": "repos.",
+  "ratio": 0.83
+ },
+ {
+  "i": 57,
+  "word": "repos,",
+  "t": 19.18,
+  "dur": 0.29,
+  "heard": "Il",
+  "ratio": 0.44,
+  "flag": null,
+  "heard_wide": "repos."
+ },
+ {
+  "i": 58,
+  "word": "il",
+  "t": 19.68,
+  "dur": 0.1,
+  "heard": "Il dépense plus",
+  "ratio": 0.82
+ },
+ {
+  "i": 59,
+  "word": "dépense",
+  "t": 19.82,
+  "dur": 0.4,
+  "heard": "dépense plus.",
+  "ratio": 1.0
+ },
+ {
+  "i": 60,
+  "word": "plus",
+  "t": 20.22,
+  "dur": 0.21,
+  "heard": "plus d'énergie que",
+  "ratio": 0.89
+ },
+ {
+  "i": 61,
+  "word": "d'énergie",
+  "t": 20.5,
+  "dur": 0.45,
+  "heard": "d'énergie que le",
+  "ratio": 0.92
+ },
+ {
+  "i": 62,
+  "word": "que",
+  "t": 20.94,
+  "dur": 0.11,
+  "heard": "que le gras.",
+  "ratio": 0.71
+ },
+ {
+  "i": 63,
+  "word": "le",
+  "t": 21.06,
+  "dur": 0.13,
+  "heard": "le gras.",
+  "ratio": 1.0
+ },
+ {
+  "i": 64,
+  "word": "gras.",
+  "t": 21.18,
+  "dur": 0.13,
+  "heard": "Avec plus",
+  "ratio": 0.5,
+  "flag": "ECART",
+  "heard_wide": "Avec plus"
+ },
+ {
+  "i": 65,
+  "word": "Avec",
+  "t": 21.92,
+  "dur": 0.22,
+  "heard": "Avec plus de",
+  "ratio": 0.89
+ },
+ {
+  "i": 66,
+  "word": "plus",
+  "t": 22.15,
+  "dur": 0.23,
+  "heard": "plus de 1000.",
+  "ratio": 0.75
+ },
+ {
+  "i": 67,
+  "word": "de",
+  "t": 22.39,
+  "dur": 0.08,
+  "heard": "muscles.",
+  "ratio": 0.8
+ },
+ {
+  "i": 68,
+  "word": "muscle,",
+  "t": 22.47,
+  "dur": 0.37,
+  "heard": "muscles, ton corps.",
+  "ratio": 0.75
+ },
+ {
+  "i": 69,
+  "word": "ton",
+  "t": 23.03,
+  "dur": 0.16,
+  "heard": "ton corps.",
+  "ratio": 1.0
+ },
+ {
+  "i": 70,
+  "word": "corps",
+  "t": 23.27,
+  "dur": 0.14,
+  "heard": "dépense plus.",
+  "ratio": 0.61,
+  "flag": null,
+  "heard_wide": "ton corps dépense plus."
+ },
+ {
+  "i": 71,
+  "word": "dépense",
+  "t": 23.51,
+  "dur": 0.4,
+  "heard": "dépense plus de",
+  "ratio": 0.92
+ },
+ {
+  "i": 72,
+  "word": "plus",
+  "t": 23.91,
+  "dur": 0.24,
+  "heard": "Plus de 4",
+  "ratio": 0.92
+ },
+ {
+  "i": 73,
+  "word": "de",
+  "t": 24.15,
+  "dur": 0.16,
+  "heard": "de calories.",
+  "ratio": 1.0
+ },
+ {
+  "i": 74,
+  "word": "calories.",
+  "t": 24.31,
+  "dur": 0.29,
+  "heard": "3.",
+  "ratio": 0.0,
+  "flag": null,
+  "heard_wide": "de calories. Trois."
+ },
+ {
+  "i": 75,
+  "word": "trois.",
+  "t": 25.19,
+  "dur": 0.21,
+  "heard": "Et vous?",
+  "ratio": 0.31,
+  "flag": "ECART",
+  "heard_wide": "3."
+ },
+ {
+  "i": 76,
+  "word": "Et",
+  "t": 25.93,
+  "dur": 0.06,
+  "heard": "Et voici",
+  "ratio": 1.0
+ },
+ {
+  "i": 77,
+  "word": "voici",
+  "t": 26.06,
+  "dur": 0.32,
+  "heard": "Et voici l'information la",
+  "ratio": 0.89
+ },
+ {
+  "i": 78,
+  "word": "l'information",
+  "t": 26.38,
+  "dur": 0.66,
+  "heard": "l'information.",
+  "ratio": 0.92
+ },
+ {
+  "i": 79,
+  "word": "la",
+  "t": 27.04,
+  "dur": 0.16,
+  "heard": "la plus importante.",
+  "ratio": 0.55
+ },
+ {
+  "i": 80,
+  "word": "plus",
+  "t": 27.2,
+  "dur": 0.32,
+  "heard": "plus importante.",
+  "ratio": 1.0
+ },
+ {
+  "i": 81,
+  "word": "importante:",
+  "t": 27.54,
+  "dur": 0.58,
+  "heard": "Pourquoi?",
+  "ratio": 0.36,
+  "flag": null,
+  "heard_wide": "plus importante."
+ },
+ {
+  "i": 82,
+  "word": "pour",
+  "t": 28.56,
+  "dur": 0.14,
+  "heard": "Pour perdre du",
+  "ratio": 0.91
+ },
+ {
+  "i": 83,
+  "word": "perdre",
+  "t": 28.8,
+  "dur": 0.27,
+  "heard": "Perdre du poids.",
+  "ratio": 0.76
+ },
+ {
+  "i": 84,
+  "word": "du",
+  "t": 29.08,
+  "dur": 0.13,
+  "heard": "du poids.",
+  "ratio": 1.0
+ },
+ {
+  "i": 85,
+  "word": "poids",
+  "t": 29.2,
+  "dur": 0.32,
+  "heard": "poids sans",
+  "ratio": 1.0
+ },
+ {
+  "i": 86,
+  "word": "sans",
+  "t": 29.52,
+  "dur": 0.24,
+  "heard": "sans perdre de",
+  "ratio": 0.91
+ },
+ {
+  "i": 87,
+  "word": "perdre",
+  "t": 29.77,
+  "dur": 0.3,
+  "heard": "perdre de vue.",
+  "ratio": 0.84
+ },
+ {
+  "i": 88,
+  "word": "de",
+  "t": 30.09,
+  "dur": 0.08,
+  "heard": "de muscles.",
+  "ratio": 0.94
+ },
+ {
+  "i": 89,
+  "word": "muscle,",
+  "t": 30.17,
+  "dur": 0.37,
+  "heard": "muscles.",
+  "ratio": 0.8
+ },
+ {
+  "i": 90,
+  "word": "ne",
+  "t": 30.89,
+  "dur": 0.08,
+  "heard": "Ne mange jamais",
+  "ratio": 0.7
+ },
+ {
+  "i": 91,
+  "word": "mange",
+  "t": 30.97,
+  "dur": 0.4,
+  "heard": "Ne mange jamais",
+  "ratio": 0.92
+ },
+ {
+  "i": 92,
+  "word": "jamais",
+  "t": 31.37,
+  "dur": 0.4,
+  "heard": "Jamais plus de",
+  "ratio": 0.91
+ },
+ {
+  "i": 93,
+  "word": "plus",
+  "t": 31.85,
+  "dur": 0.16,
+  "heard": "plus de ça.",
+  "ratio": 0.86
+ },
+ {
+  "i": 94,
+  "word": "de",
+  "t": 32.01,
+  "dur": 0.08,
+  "heard": "de 500",
+  "ratio": 0.25
+ },
+ {
+  "i": 95,
+  "word": "cinq cents",
+  "t": 32.09,
+  "dur": 0.48,
+  "heard": "500 calories de",
+  "ratio": 0.53,
+  "flag": "ECART",
+  "heard_wide": "de 500 calories de"
+ },
+ {
+  "i": 96,
+  "word": "calories",
+  "t": 32.57,
+  "dur": 0.4,
+  "heard": "caloridomètre.",
+  "ratio": 0.7
+ },
+ {
+  "i": 97,
+  "word": "de",
+  "t": 32.97,
+  "dur": 0.08,
+  "heard": "de moins.",
+  "ratio": 1.0
+ },
+ {
+  "i": 98,
+  "word": "moins",
+  "t": 33.09,
+  "dur": 0.29,
+  "heard": "moins que ce",
+  "ratio": 0.89
+ },
+ {
+  "i": 99,
+  "word": "que",
+  "t": 33.38,
+  "dur": 0.16,
+  "heard": "que ce droit.",
+  "ratio": 0.67
+ },
+ {
+  "i": 100,
+  "word": "ce",
+  "t": 33.53,
+  "dur": 0.11,
+  "heard": "ce dont on",
+  "ratio": 0.86
+ },
+ {
+  "i": 101,
+  "word": "dont",
+  "t": 33.65,
+  "dur": 0.13,
+  "heard": "dont on",
+  "ratio": 0.92
+ },
+ {
+  "i": 102,
+  "word": "ton",
+  "t": 33.78,
+  "dur": 0.16,
+  "heard": "ton corps.",
+  "ratio": 1.0
+ },
+ {
+  "i": 103,
+  "word": "corps",
+  "t": 34.02,
+  "dur": 0.18,
+  "heard": "corps.",
+  "ratio": 0.91
+ },
+ {
+  "i": 104,
+  "word": "a",
+  "t": 34.19,
+  "dur": 0.05,
+  "heard": "a besoin.",
+  "ratio": 1.0
+ },
+ {
+  "i": 105,
+  "word": "besoin",
+  "t": 34.34,
+  "dur": 0.32,
+  "heard": "besoin chaque jour.",
+  "ratio": 0.86
+ },
+ {
+  "i": 106,
+  "word": "chaque",
+  "t": 34.66,
+  "dur": 0.32,
+  "heard": "chaque jour.",
+  "ratio": 1.0
+ },
+ {
+  "i": 107,
+  "word": "jour.",
+  "t": 34.98,
+  "dur": 0.21,
+  "heard": "500",
+  "ratio": 0.0,
+  "flag": null,
+  "heard_wide": "chaque jour. Cinq cent quatre"
+ },
+ {
+  "i": 108,
+  "word": "cinq cents",
+  "t": 35.7,
+  "dur": 0.48,
+  "heard": "500 calories de",
+  "ratio": 0.53,
+  "flag": "ECART",
+  "heard_wide": "500 calories de"
+ },
+ {
+  "i": 109,
+  "word": "calories",
+  "t": 36.18,
+  "dur": 0.32,
+  "heard": "calories de moins.",
+  "ratio": 0.8
+ },
+ {
+  "i": 110,
+  "word": "de",
+  "t": 36.5,
+  "dur": 0.11,
+  "heard": "de moi.",
+  "ratio": 0.83
+ },
+ {
+  "i": 111,
+  "word": "moins,",
+  "t": 36.62,
+  "dur": 0.18,
+  "heard": "Pas plus.",
+  "ratio": 0.4,
+  "flag": "ECART",
+  "heard_wide": "Pas plus."
+ },
+ {
+  "i": 112,
+  "word": "pas",
+  "t": 36.98,
+  "dur": 0.16,
+  "heard": "pas plus.",
+  "ratio": 1.0
+ },
+ {
+  "i": 113,
+  "word": "plus.",
+  "t": 37.14,
+  "dur": 0.19,
+  "heard": "Au-delà,",
+  "ratio": 0.75
+ },
+ {
+  "i": 114,
+  "word": "Au-delà,",
+  "t": 37.96,
+  "dur": 0.35,
+  "heard": "Au-delà, tu risques",
+  "ratio": 0.7
+ },
+ {
+  "i": 115,
+  "word": "tu",
+  "t": 38.51,
+  "dur": 0.19,
+  "heard": "Tu risques de",
+  "ratio": 0.9
+ },
+ {
+  "i": 116,
+  "word": "risques",
+  "t": 38.7,
+  "dur": 0.32,
+  "heard": "risque de perte.",
+  "ratio": 0.73
+ },
+ {
+  "i": 117,
+  "word": "de",
+  "t": 39.02,
+  "dur": 0.21,
+  "heard": "de perdre de vue.",
+  "ratio": 0.76
+ },
+ {
+  "i": 118,
+  "word": "perdre",
+  "t": 39.23,
+  "dur": 0.24,
+  "heard": "du muscle.",
+  "ratio": 0.25,
+  "flag": null,
+  "heard_wide": "de perdre du muscle."
+ },
+ {
+  "i": 119,
+  "word": "du",
+  "t": 39.47,
+  "dur": 0.13,
+  "heard": "du muscle.",
+  "ratio": 1.0
+ },
+ {
+  "i": 120,
+  "word": "muscle.",
+  "t": 39.63,
+  "dur": 0.29,
+  "heard": "Alors,",
+  "ratio": 0.62
+ },
+ {
+  "i": 121,
+  "word": "Alors,",
+  "t": 40.61,
+  "dur": 0.21,
+  "heard": "Alors voici la",
+  "ratio": 0.91
+ },
+ {
+  "i": 122,
+  "word": "voici",
+  "t": 41.14,
+  "dur": 0.29,
+  "heard": "Voici la méthode",
+  "ratio": 0.67
+ },
+ {
+  "i": 123,
+  "word": "la",
+  "t": 41.43,
+  "dur": 0.08,
+  "heard": "la méthode qu'on",
+  "ratio": 0.82
+ },
+ {
+  "i": 124,
+  "word": "méthode",
+  "t": 41.51,
+  "dur": 0.37,
+  "heard": "méthode complète.",
+  "ratio": 1.0
+ },
+ {
+  "i": 125,
+  "word": "complète",
+  "t": 41.88,
+  "dur": 0.5,
+  "heard": "en 2.",
+  "ratio": 0.31,
+  "flag": null,
+  "heard_wide": "méthode complète en 2"
+ },
+ {
+  "i": 126,
+  "word": "en",
+  "t": 42.53,
+  "dur": 0.14,
+  "heard": "2.",
+  "ratio": 0.0,
+  "flag": "COURT"
+ },
+ {
+  "i": 127,
+  "word": "deux",
+  "t": 42.68,
+  "dur": 0.13,
+  "heard": "2 étapes.",
+  "ratio": 0.71
+ },
+ {
+  "i": 128,
+  "word": "étapes.",
+  "t": 42.85,
+  "dur": 0.35,
+  "heard": "D'abord,",
+  "ratio": 0.67
+ },
+ {
+  "i": 129,
+  "word": "D'abord,",
+  "t": 43.72,
+  "dur": 0.37,
+  "heard": "D'abord, mange un peu",
+  "ratio": 0.81
+ },
+ {
+  "i": 130,
+  "word": "mange",
+  "t": 44.36,
+  "dur": 0.34,
+  "heard": "Mange un peu.",
+  "ratio": 0.82
+ },
+ {
+  "i": 131,
+  "word": "un",
+  "t": 44.7,
+  "dur": 0.06,
+  "heard": "un peu moins.",
+  "ratio": 0.67
+ },
+ {
+  "i": 132,
+  "word": "peu",
+  "t": 44.76,
+  "dur": 0.11,
+  "heard": "un peu moins.",
+  "ratio": 0.89
+ },
+ {
+  "i": 133,
+  "word": "moins:",
+  "t": 44.88,
+  "dur": 0.16,
+  "heard": "514.",
+  "ratio": 0.0,
+  "flag": "ECART",
+  "heard_wide": "514."
+ },
+ {
+  "i": 134,
+  "word": "cinq cents",
+  "t": 45.41,
+  "dur": 0.4,
+  "heard": "500 calories de",
+  "ratio": 0.53,
+  "flag": "ECART",
+  "heard_wide": "500 calories de"
+ },
+ {
+  "i": 135,
+  "word": "calories",
+  "t": 45.81,
+  "dur": 0.32,
+  "heard": "calories de moins.",
+  "ratio": 0.8
+ },
+ {
+  "i": 136,
+  "word": "de",
+  "t": 46.13,
+  "dur": 0.16,
+  "heard": "de moins par",
+  "ratio": 0.82
+ },
+ {
+  "i": 137,
+  "word": "moins",
+  "t": 46.29,
+  "dur": 0.16,
+  "heard": "moins par jour.",
+  "ratio": 0.8
+ },
+ {
+  "i": 138,
+  "word": "par",
+  "t": 46.45,
+  "dur": 0.24,
+  "heard": "par jour.",
+  "ratio": 1.0
+ },
+ {
+  "i": 139,
+  "word": "jour",
+  "t": 46.69,
+  "dur": 0.29,
+  "heard": "au même.",
+  "ratio": 0.33,
+  "flag": null,
+  "heard_wide": "par jour au"
+ },
+ {
+  "i": 140,
+  "word": "au",
+  "t": 47.1,
+  "dur": 0.07,
+  "heard": "maximum.",
+  "ratio": 0.88
+ },
+ {
+  "i": 141,
+  "word": "maximum.",
+  "t": 47.17,
+  "dur": 0.61,
+  "heard": "Ensuite,",
+  "ratio": 0.67
+ },
+ {
+  "i": 142,
+  "word": "Ensuite,",
+  "t": 48.39,
+  "dur": 0.5,
+  "heard": "Ensuite, fais de",
+  "ratio": 0.92
+ },
+ {
+  "i": 143,
+  "word": "fais",
+  "t": 49.01,
+  "dur": 0.19,
+  "heard": "Fait de la",
+  "ratio": 0.71
+ },
+ {
+  "i": 144,
+  "word": "de",
+  "t": 49.21,
+  "dur": 0.08,
+  "heard": "de la musique.",
+  "ratio": 0.53
+ },
+ {
+  "i": 145,
+  "word": "la",
+  "t": 49.29,
+  "dur": 0.08,
+  "heard": "la musculation.",
+  "ratio": 1.0
+ },
+ {
+  "i": 146,
+  "word": "musculation",
+  "t": 49.37,
+  "dur": 0.69,
+  "heard": "musculation 3 fois.",
+  "ratio": 0.88
+ },
+ {
+  "i": 147,
+  "word": "trois",
+  "t": 50.14,
+  "dur": 0.24,
+  "heard": "3 fois par",
+  "ratio": 0.47,
+  "flag": "ECART",
+  "heard_wide": "musculation 3 fois par"
+ },
+ {
+  "i": 148,
+  "word": "fois",
+  "t": 50.38,
+  "dur": 0.16,
+  "heard": "fois par semaine.",
+  "ratio": 0.67
+ },
+ {
+  "i": 149,
+  "word": "par",
+  "t": 50.54,
+  "dur": 0.23,
+  "heard": "par semaine.",
+  "ratio": 1.0
+ },
+ {
+  "i": 150,
+  "word": "semaine",
+  "t": 50.78,
+  "dur": 0.45,
+  "heard": "avec 3",
+  "ratio": 0.5,
+  "flag": null,
+  "heard_wide": "par semaine avec 3"
+ },
+ {
+  "i": 151,
+  "word": "avec",
+  "t": 51.28,
+  "dur": 0.3,
+  "heard": "avec 3 exemples.",
+  "ratio": 0.45
+ },
+ {
+  "i": 152,
+  "word": "trois",
+  "t": 51.58,
+  "dur": 0.26,
+  "heard": "3 exercices.",
+  "ratio": 0.75
+ },
+ {
+  "i": 153,
+  "word": "exercices",
+  "t": 51.84,
+  "dur": 0.47,
+  "heard": "exercices simples.",
+  "ratio": 1.0
+ },
+ {
+  "i": 154,
+  "word": "simples,",
+  "t": 52.3,
+  "dur": 0.43,
+  "heard": "simple chez toi.",
+  "ratio": 0.83
+ },
+ {
+  "i": 155,
+  "word": "chez",
+  "t": 52.94,
+  "dur": 0.16,
+  "heard": "chez toi.",
+  "ratio": 1.0
+ },
+ {
+  "i": 156,
+  "word": "toi.",
+  "t": 53.1,
+  "dur": 0.13,
+  "heard": "Le",
+  "ratio": 0.57,
+  "flag": "COURT"
+ },
+ {
+  "i": 157,
+  "word": "Le",
+  "t": 53.83,
+  "dur": 0.08,
+  "heard": "Le squat,",
+  "ratio": 1.0
+ },
+ {
+  "i": 158,
+  "word": "squat:",
+  "t": 53.91,
+  "dur": 0.43,
+  "heard": "Le squat, assieds-toi",
+  "ratio": 0.94
+ },
+ {
+  "i": 159,
+  "word": "assieds-toi",
+  "t": 54.42,
+  "dur": 0.82,
+  "heard": "Assieds-toi sur une",
+  "ratio": 0.9
+ },
+ {
+  "i": 160,
+  "word": "sur",
+  "t": 55.27,
+  "dur": 0.18,
+  "heard": "sur une chaîne.",
+  "ratio": 0.67
+ },
+ {
+  "i": 161,
+  "word": "une",
+  "t": 55.45,
+  "dur": 0.14,
+  "heard": "une chaise.",
+  "ratio": 1.0
+ },
+ {
+  "i": 162,
+  "word": "chaise,",
+  "t": 55.59,
+  "dur": 0.37,
+  "heard": "Puis",
+  "ratio": 0.57,
+  "flag": null,
+  "heard_wide": "une chaise, puis"
+ },
+ {
+  "i": 163,
+  "word": "puis",
+  "t": 56.15,
+  "dur": 0.16,
+  "heard": "puis relève-toi.",
+  "ratio": 1.0
+ },
+ {
+  "i": 164,
+  "word": "relève-toi,",
+  "t": 56.31,
+  "dur": 0.53,
+  "heard": "Relève-toi. Quinze fois.",
+  "ratio": 0.88
+ },
+ {
+  "i": 165,
+  "word": "quinze",
+  "t": 57.2,
+  "dur": 0.24,
+  "heard": "15 fois.",
+  "ratio": 0.5,
+  "flag": "ECART",
+  "heard_wide": "relève-toi 15 fois."
+ },
+ {
+  "i": 166,
+  "word": "fois.",
+  "t": 57.44,
+  "dur": 0.13,
+  "heard": "Les",
+  "ratio": 0.6,
+  "flag": null,
+  "heard_wide": "15 fois."
+ },
+ {
+  "i": 167,
+  "word": "Les",
+  "t": 58.24,
+  "dur": 0.16,
+  "heard": "Les pompes,",
+  "ratio": 1.0
+ },
+ {
+  "i": 168,
+  "word": "pompes:",
+  "t": 58.4,
+  "dur": 0.27,
+  "heard": "Mince.",
+  "ratio": 0.38,
+  "flag": null,
+  "heard_wide": "Les pompes, mince"
+ },
+ {
+  "i": 169,
+  "word": "mains",
+  "t": 59.15,
+  "dur": 0.21,
+  "heard": "Mains sur le",
+  "ratio": 0.89
+ },
+ {
+  "i": 170,
+  "word": "sur",
+  "t": 59.36,
+  "dur": 0.16,
+  "heard": "sur le",
+  "ratio": 1.0
+ },
+ {
+  "i": 171,
+  "word": "le",
+  "t": 59.52,
+  "dur": 0.05,
+  "heard": "le bord du",
+  "ratio": 0.86
+ },
+ {
+  "i": 172,
+  "word": "bord",
+  "t": 59.63,
+  "dur": 0.16,
+  "heard": "bord d'une",
+  "ratio": 1.0
+ },
+ {
+  "i": 173,
+  "word": "d'une",
+  "t": 59.79,
+  "dur": 0.11,
+  "heard": "d'une chaise.",
+  "ratio": 1.0
+ },
+ {
+  "i": 174,
+  "word": "chaise,",
+  "t": 60.0,
+  "dur": 0.34,
+  "heard": "10 à",
+  "ratio": 0.17,
+  "flag": "ECART",
+  "heard_wide": "10 à 15"
+ },
+ {
+  "i": 175,
+  "word": "dix",
+  "t": 60.72,
+  "dur": 0.34,
+  "heard": "10 à 15",
+  "ratio": 0.22,
+  "flag": "COURT"
+ },
+ {
+  "i": 176,
+  "word": "à",
+  "t": 61.06,
+  "dur": 0.14,
+  "heard": "à 15 fois.",
+  "ratio": 0.29
+ },
+ {
+  "i": 177,
+  "word": "quinze",
+  "t": 61.2,
+  "dur": 0.32,
+  "heard": "15 fois.",
+  "ratio": 0.5,
+  "flag": "ECART",
+  "heard_wide": "à 15 fois."
+ },
+ {
+  "i": 178,
+  "word": "fois.",
+  "t": 61.53,
+  "dur": 0.13,
+  "heard": "La",
+  "ratio": 0.5,
+  "flag": null,
+  "heard_wide": "15 fois."
+ },
+ {
+  "i": 179,
+  "word": "La",
+  "t": 62.25,
+  "dur": 0.05,
+  "heard": "La planche.",
+  "ratio": 1.0
+ },
+ {
+  "i": 180,
+  "word": "planche:",
+  "t": 62.33,
+  "dur": 0.5,
+  "heard": "planche, coudou.",
+  "ratio": 0.85
+ },
+ {
+  "i": 181,
+  "word": "coudes",
+  "t": 63.21,
+  "dur": 0.14,
+  "heard": "Coup de",
+  "ratio": 0.71
+ },
+ {
+  "i": 182,
+  "word": "au",
+  "t": 63.39,
+  "dur": 0.06,
+  "heard": "au sol.",
+  "ratio": 1.0
+ },
+ {
+  "i": 183,
+  "word": "sol,",
+  "t": 63.45,
+  "dur": 0.35,
+  "heard": "corbière.",
+  "ratio": 0.38,
+  "flag": "COURT"
+ },
+ {
+  "i": 184,
+  "word": "corps",
+  "t": 64.09,
+  "dur": 0.24,
+  "heard": "corps bien droit.",
+  "ratio": 0.78
+ },
+ {
+  "i": 185,
+  "word": "bien",
+  "t": 64.33,
+  "dur": 0.24,
+  "heard": "bien droit.",
+  "ratio": 1.0
+ },
+ {
+  "i": 186,
+  "word": "droit,",
+  "t": 64.57,
+  "dur": 0.29,
+  "heard": "pendant 30 ans.",
+  "ratio": 0.58,
+  "flag": null,
+  "heard_wide": "bien droit pendant"
+ },
+ {
+  "i": 187,
+  "word": "pendant",
+  "t": 65.06,
+  "dur": 0.32,
+  "heard": "pendant 30 secondes.",
+  "ratio": 0.67
+ },
+ {
+  "i": 188,
+  "word": "trente",
+  "t": 65.38,
+  "dur": 0.32,
+  "heard": "30 secondes.",
+  "ratio": 0.67
+ },
+ {
+  "i": 189,
+  "word": "secondes.",
+  "t": 65.7,
+  "dur": 0.37,
+  "heard": "Faites",
+  "ratio": 0.44,
+  "flag": null,
+  "heard_wide": "30 secondes."
+ },
+ {
+  "i": 190,
+  "word": "Fais",
+  "t": 66.5,
+  "dur": 0.16,
+  "heard": "Fais 3 séries",
+  "ratio": 0.7
+ },
+ {
+  "i": 191,
+  "word": "trois",
+  "t": 66.66,
+  "dur": 0.32,
+  "heard": "3 séries de",
+  "ratio": 0.6,
+  "flag": "ECART",
+  "heard_wide": "Fais 3 séries de"
+ },
+ {
+  "i": 192,
+  "word": "séries",
+  "t": 66.98,
+  "dur": 0.32,
+  "heard": "série de",
+  "ratio": 0.93
+ },
+ {
+  "i": 193,
+  "word": "de",
+  "t": 67.3,
+  "dur": 0.08,
+  "heard": "de chaque équipe.",
+  "ratio": 0.73
+ },
+ {
+  "i": 194,
+  "word": "chaque",
+  "t": 67.41,
+  "dur": 0.22,
+  "heard": "chaque exercice.",
+  "ratio": 1.0
+ },
+ {
+  "i": 195,
+  "word": "exercice.",
+  "t": 67.64,
+  "dur": 0.51,
+  "heard": "exercice.",
+  "ratio": 0.89
+ },
+ {
+  "i": 196,
+  "word": "Si",
+  "t": 68.99,
+  "dur": 0.08,
+  "heard": "situé.",
+  "ratio": 0.89
+ },
+ {
+  "i": 197,
+  "word": "tu",
+  "t": 69.07,
+  "dur": 0.13,
+  "heard": "Si tu es très",
+  "ratio": 0.57
+ },
+ {
+  "i": 198,
+  "word": "es",
+  "t": 69.24,
+  "dur": 0.06,
+  "heard": "très mal.",
+  "ratio": 0.62
+ },
+ {
+  "i": 199,
+  "word": "très",
+  "t": 69.31,
+  "dur": 0.19,
+  "heard": "très mince.",
+  "ratio": 1.0
+ },
+ {
+  "i": 200,
+  "word": "mince,",
+  "t": 69.5,
+  "dur": 0.42,
+  "heard": "Comment se",
+  "ratio": 0.64
+ },
+ {
+  "i": 201,
+  "word": "commence",
+  "t": 70.11,
+  "dur": 0.29,
+  "heard": "Commence plutôt par",
+  "ratio": 0.9
+ },
+ {
+  "i": 202,
+  "word": "plutôt",
+  "t": 70.51,
+  "dur": 0.21,
+  "heard": "plutôt par",
+  "ratio": 1.0
+ },
+ {
+  "i": 203,
+  "word": "par",
+  "t": 70.83,
+  "dur": 0.1,
+  "heard": "prendre du poids.",
+  "ratio": 0.58,
+  "flag": "COURT"
+ },
+ {
+  "i": 204,
+  "word": "prendre",
+  "t": 70.99,
+  "dur": 0.35,
+  "heard": "prendre du muscle.",
+  "ratio": 0.75
+ },
+ {
+  "i": 205,
+  "word": "du",
+  "t": 71.39,
+  "dur": 0.11,
+  "heard": "du muscle.",
+  "ratio": 1.0
+ },
+ {
+  "i": 206,
+  "word": "muscle,",
+  "t": 71.5,
+  "dur": 0.4,
+  "heard": "Sans",
+  "ratio": 0.57,
+  "flag": null,
+  "heard_wide": "du muscle."
+ },
+ {
+  "i": 207,
+  "word": "sans",
+  "t": 72.03,
+  "dur": 0.24,
+  "heard": "sans réduire sa",
+  "ratio": 0.92
+ },
+ {
+  "i": 208,
+  "word": "réduire",
+  "t": 72.27,
+  "dur": 0.29,
+  "heard": "réduire ce que",
+  "ratio": 0.86
+ },
+ {
+  "i": 209,
+  "word": "ce",
+  "t": 72.59,
+  "dur": 0.11,
+  "heard": "ce que tu veux.",
+  "ratio": 0.62
+ },
+ {
+  "i": 210,
+  "word": "que",
+  "t": 72.71,
+  "dur": 0.13,
+  "heard": "que tu manges.",
+  "ratio": 0.62
+ },
+ {
+  "i": 211,
+  "word": "tu",
+  "t": 72.84,
+  "dur": 0.11,
+  "heard": "tu manges.",
+  "ratio": 1.0
+ },
+ {
+  "i": 212,
+  "word": "manges.",
+  "t": 72.95,
+  "dur": 0.26,
+  "heard": "Et non",
+  "ratio": 0.31,
+  "flag": "ECART",
+  "heard_wide": "Et ne"
+ },
+ {
+  "i": 213,
+  "word": "Et",
+  "t": 73.81,
+  "dur": 0.02,
+  "heard": "Et ne regardez",
+  "ratio": 0.5
+ },
+ {
+  "i": 214,
+  "word": "ne",
+  "t": 73.83,
+  "dur": 0.13,
+  "heard": "ne regarde pas.",
+  "ratio": 0.86
+ },
+ {
+  "i": 215,
+  "word": "regarde",
+  "t": 73.96,
+  "dur": 0.3,
+  "heard": "regarde pas ça.",
+  "ratio": 0.91
+ },
+ {
+  "i": 216,
+  "word": "pas",
+  "t": 74.36,
+  "dur": 0.16,
+  "heard": "pas seulement la",
+  "ratio": 0.92
+ },
+ {
+  "i": 217,
+  "word": "seulement",
+  "t": 74.52,
+  "dur": 0.35,
+  "heard": "seulement la base.",
+  "ratio": 0.85
+ },
+ {
+  "i": 218,
+  "word": "la",
+  "t": 74.87,
+  "dur": 0.13,
+  "heard": "la balance.",
+  "ratio": 1.0
+ },
+ {
+  "i": 219,
+  "word": "balance.",
+  "t": 75.0,
+  "dur": 0.45,
+  "heard": "Ton poids",
+  "ratio": 0.33,
+  "flag": "ECART",
+  "heard_wide": "Ton poids"
+ },
+ {
+  "i": 220,
+  "word": "Ton",
+  "t": 75.88,
+  "dur": 0.16,
+  "heard": "Ton poids peut",
+  "ratio": 0.8
+ },
+ {
+  "i": 221,
+  "word": "poids",
+  "t": 76.04,
+  "dur": 0.24,
+  "heard": "peut rester.",
+  "ratio": 0.42,
+  "flag": null,
+  "heard_wide": "Ton poids peut rester"
+ },
+ {
+  "i": 222,
+  "word": "peut",
+  "t": 76.28,
+  "dur": 0.11,
+  "heard": "rester le même.",
+  "ratio": 0.55,
+  "flag": "COURT"
+ },
+ {
+  "i": 223,
+  "word": "rester",
+  "t": 76.4,
+  "dur": 0.29,
+  "heard": "rester le même.",
+  "ratio": 0.8
+ },
+ {
+  "i": 224,
+  "word": "le",
+  "t": 76.69,
+  "dur": 0.08,
+  "heard": "le même.",
+  "ratio": 1.0
+ },
+ {
+  "i": 225,
+  "word": "même",
+  "t": 76.8,
+  "dur": 0.3,
+  "heard": "alors que...",
+  "ratio": 0.59,
+  "flag": null,
+  "heard_wide": "même alors que"
+ },
+ {
+  "i": 226,
+  "word": "alors",
+  "t": 77.1,
+  "dur": 0.29,
+  "heard": "Alors que tu",
+  "ratio": 0.89
+ },
+ {
+  "i": 227,
+  "word": "que",
+  "t": 77.41,
+  "dur": 0.08,
+  "heard": "que tu perds.",
+  "ratio": 0.67
+ },
+ {
+  "i": 228,
+  "word": "tu",
+  "t": 77.49,
+  "dur": 0.21,
+  "heard": "tu perds du temps.",
+  "ratio": 0.67
+ },
+ {
+  "i": 229,
+  "word": "perds",
+  "t": 77.73,
+  "dur": 0.13,
+  "heard": "du gras.",
+  "ratio": 0.31,
+  "flag": null,
+  "heard_wide": "tu perds du gras."
+ },
+ {
+  "i": 230,
+  "word": "du",
+  "t": 77.89,
+  "dur": 0.16,
+  "heard": "du gras.",
+  "ratio": 1.0
+ },
+ {
+  "i": 231,
+  "word": "gras",
+  "t": 78.05,
+  "dur": 0.27,
+  "heard": "et que...",
+  "ratio": 0.36,
+  "flag": null,
+  "heard_wide": "du gras et que"
+ },
+ {
+  "i": 232,
+  "word": "et",
+  "t": 78.39,
+  "dur": 0.05,
+  "heard": "que tu",
+  "ratio": 0.6
+ },
+ {
+  "i": 233,
+  "word": "que",
+  "t": 78.43,
+  "dur": 0.1,
+  "heard": "que tu prends.",
+  "ratio": 0.62
+ },
+ {
+  "i": 234,
+  "word": "tu",
+  "t": 78.53,
+  "dur": 0.16,
+  "heard": "Tu prends du",
+  "ratio": 0.89
+ },
+ {
+  "i": 235,
+  "word": "prends",
+  "t": 78.69,
+  "dur": 0.24,
+  "heard": "prend du muscle.",
+  "ratio": 0.67
+ },
+ {
+  "i": 236,
+  "word": "du",
+  "t": 78.93,
+  "dur": 0.1,
+  "heard": "du muscle.",
+  "ratio": 1.0
+ },
+ {
+  "i": 237,
+  "word": "muscle.",
+  "t": 79.03,
+  "dur": 0.35,
+  "heard": "Regarde aussi",
+  "ratio": 0.56,
+  "flag": "ECART",
+  "heard_wide": "Regarde aussi"
+ },
+ {
+  "i": 238,
+  "word": "Regarde",
+  "t": 79.89,
+  "dur": 0.26,
+  "heard": "Regarde aussi ton",
+  "ratio": 0.89
+ },
+ {
+  "i": 239,
+  "word": "aussi",
+  "t": 80.15,
+  "dur": 0.22,
+  "heard": "aussi ton bien.",
+  "ratio": 0.8
+ },
+ {
+  "i": 240,
+  "word": "ton",
+  "t": 80.38,
+  "dur": 0.16,
+  "heard": "ton miroir.",
+  "ratio": 1.0
+ },
+ {
+  "i": 241,
+  "word": "miroir",
+  "t": 80.54,
+  "dur": 0.47,
+  "heard": "miroir était",
+  "ratio": 0.84
+ },
+ {
+  "i": 242,
+  "word": "et",
+  "t": 81.19,
+  "dur": 0.06,
+  "heard": "était vaine.",
+  "ratio": 0.53
+ },
+ {
+  "i": 243,
+  "word": "tes",
+  "t": 81.26,
+  "dur": 0.11,
+  "heard": "vêtements.",
+  "ratio": 0.86
+ },
+ {
+  "i": 244,
+  "word": "vêtements.",
+  "t": 81.37,
+  "dur": 0.32,
+  "heard": "Retrouve ton",
+  "ratio": 0.57,
+  "flag": "ECART",
+  "heard_wide": "Retrouve ton"
+ },
+ {
+  "i": 245,
+  "word": "Retrouve",
+  "t": 82.22,
+  "dur": 0.32,
+  "heard": "Retrouve ton prochain",
+  "ratio": 0.73
+ },
+ {
+  "i": 246,
+  "word": "ton",
+  "t": 82.54,
+  "dur": 0.16,
+  "heard": "ton programme.",
+  "ratio": 1.0
+ },
+ {
+  "i": 247,
+  "word": "programme",
+  "t": 82.7,
+  "dur": 0.4,
+  "heard": "sur 15 jours.",
+  "ratio": 0.27,
+  "flag": null,
+  "heard_wide": "ton programme sur 15"
+ },
+ {
+  "i": 248,
+  "word": "sur",
+  "t": 83.1,
+  "dur": 0.29,
+  "heard": "sur Caliboney.",
+  "ratio": 0.78
+ },
+ {
+  "i": 249,
+  "word": "CaliBodi",
+  "t": 83.39,
+  "dur": 0.32,
+  "heard": "calibody.com.",
+  "ratio": 0.67
+ },
+ {
+  "i": 250,
+  "word": "point",
+  "t": 83.71,
+  "dur": 0.32,
+  "heard": "Bodys.com.",
+  "ratio": 0.5,
+  "flag": "ECART",
+  "heard_wide": "calibody.com."
+ },
+ {
+  "i": 251,
+  "word": "com.",
+  "t": 84.02,
+  "dur": 0.32,
+  "heard": "com.",
+  "ratio": 1.0
+ }
+]
