@@ -4,3 +4,5 @@ Description TikTok : Muscles ou perte de poids ? La règle à ne jamais oublier 
 Source : Murphy C, Koehler K. Energy deficiency impairs resistance training gains in lean mass but not strength: a meta-analysis and meta-regression. Scand J Med Sci Sports 2022;32(1):125-137 (PubMed 34623696).
 Mots à écouter : assieds-toi, au-delà, d'abord, d'une, l'information, relève-toi. « calibody.com » lu « calibody » (affiché CaliBodi).
 Générique inséré à 7,6 s (après « à ne jamais oublier »).
+
+Publié le 2026-12-29 : YouTube https://youtube.com/watch?v=KxnDXxC-84w + Facebook + Instagram (tous « sent »).
