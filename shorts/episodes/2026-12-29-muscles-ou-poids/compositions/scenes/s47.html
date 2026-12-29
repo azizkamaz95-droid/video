@@ -31,12 +31,12 @@
 .wipe { position: absolute; inset: 0; z-index: 30; background: linear-gradient(100deg, #F9AD01 0%, #ED7417 100%); transform: translateX(-105%); }
 .lbl { position: absolute; font-family: "Montserrat", sans-serif; font-weight: 800; color: #fff; text-transform: uppercase; opacity: 0; text-align: center; }
 svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
-#s47-i2 { top: 250px; height: 1100px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
-#s47-c3 { top: 1260px; }
-#s47-t4 { top: 125px; font-size: 150px; color: #F9AD01;  }
+#s47-i1 { top: 250px; height: 1100px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
+#s47-c2 { top: 1260px; }
+#s47-t3 { top: 125px; font-size: 150px; color: #F9AD01;  }
       </style>
       <div id="root" data-composition-id="s47" data-width="1080" data-height="1920" data-duration="1.81">
-        <div class="shot" id="s47"><div class="inner"><img src="assets/pose/J3.png" alt="" style="position:absolute;left:-73px;top:0;width:1227px;height:2182px;object-fit:cover;filter:blur(30px) brightness(.38) saturate(1.2)" /><img class="pose" id="s47-i2" src="assets/pose/J3.png" alt="" /><div class="rowc" id="s47-c3"><span class="chip b" style="font-size:50px">calibodi.com</span></div><div class="t" id="s47-t4">CALIBODI</div></div><div class="wipe" id="s47-wp1"></div></div>
+        <div class="shot" id="s47"><div class="inner"><img src="assets/pose/J3.png" alt="" style="position:absolute;left:-73px;top:0;width:1227px;height:2182px;object-fit:cover;filter:blur(30px) brightness(.38) saturate(1.2)" /><img class="pose" id="s47-i1" src="assets/pose/J3.png" alt="" /><div class="rowc" id="s47-c2"><span class="chip b" style="font-size:50px">calibodi.com</span></div><div class="t" id="s47-t3">CALIBODI</div></div></div>
       </div>
       <script>
         (function () {
@@ -44,11 +44,10 @@ svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
             const tl = gsap.timeline({ paused: true });
             const at=(t)=>+Math.max(0,t-83.4).toFixed(3);
             tl.fromTo("#s47",{opacity:0},{opacity:1,duration:.18,ease:"none"},0);
-            tl.to("#s47-c3",{opacity:0,duration:.15,ease:"none",immediateRender:false},1.81);
-            tl.fromTo("#s47-wp1",{xPercent:-105},{xPercent:0,duration:.26,ease:"power3.in"},at(83.4));tl.to("#s47-wp1",{xPercent:105,duration:.3,ease:"power3.out"},at(83.66));
-            tl.fromTo("#s47-i2",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(83.5));tl.fromTo("#s47-i2",{scale:1.0},{scale:1.12,duration:1.71,ease:"none",immediateRender:false},at(83.5));tl.to("#s47-i2",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(85.15));
-            tl.fromTo("#s47-c3",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(84.4));
-            tl.fromTo("#s47-t4",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(84.0));
+            tl.to("#s47-c2",{opacity:0,duration:.15,ease:"none",immediateRender:false},1.81);
+            tl.fromTo("#s47-i1",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(83.5));tl.fromTo("#s47-i1",{scale:1.0},{scale:1.12,duration:1.71,ease:"none",immediateRender:false},at(83.5));tl.to("#s47-i1",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(85.15));
+            tl.fromTo("#s47-c2",{opacity:0,y:40,scale:.85},{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"},at(84.4));
+            tl.fromTo("#s47-t3",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.28,ease:"power3.out"},at(84.0));
             window.__timelines["s47"] = tl;
           };
           document.fonts.ready.then(build);

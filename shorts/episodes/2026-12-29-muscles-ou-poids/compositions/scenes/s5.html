@@ -31,10 +31,10 @@
 .wipe { position: absolute; inset: 0; z-index: 30; background: linear-gradient(100deg, #F9AD01 0%, #ED7417 100%); transform: translateX(-105%); }
 .lbl { position: absolute; font-family: "Montserrat", sans-serif; font-weight: 800; color: #fff; text-transform: uppercase; opacity: 0; text-align: center; }
 svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
-#s5-i2 { top: 250px; height: 1100px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
+#s5-i1 { top: 250px; height: 1100px; left: 40px; width: 1000px; transform-origin: 50% 50%; }
       </style>
       <div id="root" data-composition-id="s5" data-width="1080" data-height="1920" data-duration="1.767">
-        <div class="shot" id="s5"><div class="inner"><img src="assets/pose/B1.png" alt="" style="position:absolute;left:-73px;top:0;width:1227px;height:2182px;object-fit:cover;filter:blur(30px) brightness(.38) saturate(1.2)" /><img class="pose" id="s5-i2" src="assets/pose/B1.png" alt="" /></div><div class="wipe" id="s5-wp1"></div></div>
+        <div class="shot" id="s5"><div class="inner"><img src="assets/pose/B1.png" alt="" style="position:absolute;left:-73px;top:0;width:1227px;height:2182px;object-fit:cover;filter:blur(30px) brightness(.38) saturate(1.2)" /><img class="pose" id="s5-i1" src="assets/pose/B1.png" alt="" /></div></div>
       </div>
       <script>
         (function () {
@@ -43,8 +43,7 @@ svg.ic { z-index: 6; position: absolute; opacity: 0; overflow: visible; }
             const at=(t)=>+Math.max(0,t-11.633).toFixed(3);
             tl.fromTo("#s5",{opacity:0},{opacity:1,duration:.18,ease:"none"},0);
             tl.fromTo("#s5",{opacity:1},{opacity:0,duration:.14,ease:"none",immediateRender:false},1.627);
-            tl.fromTo("#s5-wp1",{xPercent:-105},{xPercent:0,duration:.26,ease:"power3.in"},at(11.633));tl.to("#s5-wp1",{xPercent:105,duration:.3,ease:"power3.out"},at(11.893));
-            tl.fromTo("#s5-i2",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(11.733));tl.fromTo("#s5-i2",{scale:1.0},{scale:1.14,duration:1.567,ease:"none",immediateRender:false},at(11.733));tl.to("#s5-i2",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(13.24));
+            tl.fromTo("#s5-i1",{opacity:0,scale:1.0},{opacity:1,duration:.08,ease:"none"},at(11.733));tl.fromTo("#s5-i1",{scale:1.0},{scale:1.18,duration:1.567,ease:"none",immediateRender:false},at(11.733));tl.to("#s5-i1",{opacity:0,duration:.06,ease:"none",immediateRender:false},at(13.24));
             window.__timelines["s5"] = tl;
           };
           document.fonts.ready.then(build);
