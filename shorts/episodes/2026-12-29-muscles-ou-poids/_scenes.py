@@ -133,8 +133,16 @@ seq(69.0, 73.8, ["H1", "H4", "H3", "H2"], texts=[("TRÈS MINCE ?", 69.2, 125, 12
 
 # ======================= LA BALANCE PEUT MENTIR 73.8 – 82.2
 seq(73.8, 75.9, ["I1"], texts=[("LA BALANCE ?", 73.9, 125, 120, "#ED7417", 75.7)], chips=[("pas seulement la balance", 74.4, "y", 42)])
-seq(75.9, 79.9, ["I2", "H5"], chips=[("même poids", 76.2, "b"), ("moins de gras, plus de muscle", 78.0, "y", 40)])
-seq(79.9, 82.2, ["I3", "I4", "I6"], chips=[("ton miroir", 80.0, "y"), ("tes vêtements", 81.0, "b")])
+seq(75.9, 77.8, ["I2"], chips=[("même poids", 76.2, "b"), ("moins de gras", 77.0, "y")])
+# clip balance -> miroir (sans coupe de couleur)
+s = newh(77.7, 82.3)
+bg(s, "I3")
+lclip(s, "miroir", 77.7, 4.6, mstart=0.0, top=420)
+s.text("TON MIROIR", 79.9, 125, 120, Y, out=82.1)
+s.chip("plus de muscle", 78.3, 1260, "y")
+s.chip("ton miroir", 80.0, 1260, "y")
+s.chip("tes vêtements", 81.1, 1260, "b")
+SFX.append(("pop", 79.9, -13))
 
 # ======================= LA FIN 82.2 – fin
 seq(82.2, 83.6, ["J1"], chips=[("ton programme", 82.4, "y")])
