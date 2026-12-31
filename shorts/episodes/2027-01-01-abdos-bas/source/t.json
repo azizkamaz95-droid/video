@@ -1,0 +1,841 @@
+{
+ "duration": 58.514,
+ "words": [
+  {
+   "word": "Tu",
+   "start": 0.096,
+   "end": 0.176
+  },
+  {
+   "word": "veux",
+   "start": 0.176,
+   "end": 0.337
+  },
+  {
+   "word": "travailler",
+   "start": 0.337,
+   "end": 0.69
+  },
+  {
+   "word": "le",
+   "start": 0.69,
+   "end": 0.899
+  },
+  {
+   "word": "bas",
+   "start": 0.899,
+   "end": 1.011
+  },
+  {
+   "word": "des",
+   "start": 1.011,
+   "end": 1.236
+  },
+  {
+   "word": "abdos",
+   "start": 1.236,
+   "end": 1.461
+  },
+  {
+   "word": "chez",
+   "start": 1.702,
+   "end": 1.862
+  },
+  {
+   "word": "toi,",
+   "start": 1.862,
+   "end": 2.071
+  },
+  {
+   "word": "sans",
+   "start": 2.183,
+   "end": 2.456
+  },
+  {
+   "word": "matériel?",
+   "start": 2.456,
+   "end": 2.954
+  },
+  {
+   "word": "Voici",
+   "start": 3.387,
+   "end": 3.709
+  },
+  {
+   "word": "5",
+   "start": 3.709,
+   "end": 4.046
+  },
+  {
+   "word": "exercices",
+   "start": 4.046,
+   "end": 4.447
+  },
+  {
+   "word": "au",
+   "start": 4.447,
+   "end": 4.511
+  },
+  {
+   "word": "sol",
+   "start": 4.511,
+   "end": 4.977
+  },
+  {
+   "word": "et",
+   "start": 5.089,
+   "end": 5.106
+  },
+  {
+   "word": "le",
+   "start": 5.106,
+   "end": 5.234
+  },
+  {
+   "word": "dernier",
+   "start": 5.234,
+   "end": 5.716
+  },
+  {
+   "word": "est",
+   "start": 5.812,
+   "end": 5.828
+  },
+  {
+   "word": "le",
+   "start": 5.828,
+   "end": 5.957
+  },
+  {
+   "word": "plus",
+   "start": 5.957,
+   "end": 6.149
+  },
+  {
+   "word": "dur!",
+   "start": 6.149,
+   "end": 6.246
+  },
+  {
+   "word": "Pour",
+   "start": 7.402,
+   "end": 7.626
+  },
+  {
+   "word": "chaque",
+   "start": 7.642,
+   "end": 7.819
+  },
+  {
+   "word": "exercice,",
+   "start": 7.819,
+   "end": 8.461
+  },
+  {
+   "word": "12",
+   "start": 8.766,
+   "end": 9.007
+  },
+  {
+   "word": "répétitions,",
+   "start": 9.007,
+   "end": 9.698
+  },
+  {
+   "word": "3",
+   "start": 9.89,
+   "end": 10.131
+  },
+  {
+   "word": "séries",
+   "start": 10.131,
+   "end": 10.613
+  },
+  {
+   "word": "et",
+   "start": 10.709,
+   "end": 10.854
+  },
+  {
+   "word": "30",
+   "start": 10.854,
+   "end": 11.175
+  },
+  {
+   "word": "secondes",
+   "start": 11.175,
+   "end": 11.496
+  },
+  {
+   "word": "de",
+   "start": 11.496,
+   "end": 11.576
+  },
+  {
+   "word": "repos.",
+   "start": 11.576,
+   "end": 11.865
+  },
+  {
+   "word": "1.",
+   "start": 12.636,
+   "end": 12.668
+  },
+  {
+   "word": "Le",
+   "start": 13.182,
+   "end": 13.23
+  },
+  {
+   "word": "crunch",
+   "start": 13.23,
+   "end": 13.728
+  },
+  {
+   "word": "inversé:",
+   "start": 13.84,
+   "end": 14.194
+  },
+  {
+   "word": "allongé,",
+   "start": 14.884,
+   "end": 15.269
+  },
+  {
+   "word": "tu",
+   "start": 15.43,
+   "end": 15.59
+  },
+  {
+   "word": "montes",
+   "start": 15.59,
+   "end": 15.912
+  },
+  {
+   "word": "les",
+   "start": 15.912,
+   "end": 15.96
+  },
+  {
+   "word": "genoux",
+   "start": 15.992,
+   "end": 16.265
+  },
+  {
+   "word": "vers",
+   "start": 16.265,
+   "end": 16.425
+  },
+  {
+   "word": "la",
+   "start": 16.425,
+   "end": 16.506
+  },
+  {
+   "word": "poitrine",
+   "start": 16.554,
+   "end": 17.084
+  },
+  {
+   "word": "et",
+   "start": 17.212,
+   "end": 17.276
+  },
+  {
+   "word": "tu",
+   "start": 17.276,
+   "end": 17.517
+  },
+  {
+   "word": "décolles",
+   "start": 17.517,
+   "end": 17.919
+  },
+  {
+   "word": "le",
+   "start": 17.919,
+   "end": 18.079
+  },
+  {
+   "word": "bassin",
+   "start": 18.079,
+   "end": 18.4
+  },
+  {
+   "word": "du",
+   "start": 18.4,
+   "end": 18.481
+  },
+  {
+   "word": "sol.",
+   "start": 18.481,
+   "end": 18.689
+  },
+  {
+   "word": "2.",
+   "start": 19.605,
+   "end": 19.813
+  },
+  {
+   "word": "Le",
+   "start": 20.167,
+   "end": 20.215
+  },
+  {
+   "word": "dead",
+   "start": 20.215,
+   "end": 20.552
+  },
+  {
+   "word": "bug:",
+   "start": 20.648,
+   "end": 20.905
+  },
+  {
+   "word": "bras",
+   "start": 21.371,
+   "end": 21.724
+  },
+  {
+   "word": "et",
+   "start": 21.788,
+   "end": 21.853
+  },
+  {
+   "word": "jambes",
+   "start": 21.853,
+   "end": 22.109
+  },
+  {
+   "word": "opposés",
+   "start": 22.109,
+   "end": 22.495
+  },
+  {
+   "word": "s'étirent",
+   "start": 22.511,
+   "end": 23.025
+  },
+  {
+   "word": "en",
+   "start": 23.073,
+   "end": 23.153
+  },
+  {
+   "word": "alternance",
+   "start": 23.153,
+   "end": 23.876
+  },
+  {
+   "word": "sans",
+   "start": 23.94,
+   "end": 24.261
+  },
+  {
+   "word": "décoller",
+   "start": 24.261,
+   "end": 24.582
+  },
+  {
+   "word": "le",
+   "start": 24.582,
+   "end": 24.743
+  },
+  {
+   "word": "bas",
+   "start": 24.743,
+   "end": 24.823
+  },
+  {
+   "word": "du",
+   "start": 24.823,
+   "end": 24.935
+  },
+  {
+   "word": "dos.",
+   "start": 24.951,
+   "end": 25.064
+  },
+  {
+   "word": "3.",
+   "start": 25.706,
+   "end": 25.914
+  },
+  {
+   "word": "Le",
+   "start": 26.347,
+   "end": 26.428
+  },
+  {
+   "word": "grimpeur:",
+   "start": 26.508,
+   "end": 26.973
+  },
+  {
+   "word": "en",
+   "start": 27.566,
+   "end": 27.647
+  },
+  {
+   "word": "appui",
+   "start": 27.647,
+   "end": 27.871
+  },
+  {
+   "word": "sur",
+   "start": 27.871,
+   "end": 28.048
+  },
+  {
+   "word": "les",
+   "start": 28.048,
+   "end": 28.144
+  },
+  {
+   "word": "mains,",
+   "start": 28.144,
+   "end": 28.32
+  },
+  {
+   "word": "tu",
+   "start": 28.513,
+   "end": 28.705
+  },
+  {
+   "word": "ramènes",
+   "start": 28.705,
+   "end": 29.026
+  },
+  {
+   "word": "les",
+   "start": 29.074,
+   "end": 29.186
+  },
+  {
+   "word": "genoux",
+   "start": 29.186,
+   "end": 29.475
+  },
+  {
+   "word": "vers",
+   "start": 29.475,
+   "end": 29.619
+  },
+  {
+   "word": "la",
+   "start": 29.635,
+   "end": 29.683
+  },
+  {
+   "word": "poitrine,",
+   "start": 29.716,
+   "end": 30.165
+  },
+  {
+   "word": "un",
+   "start": 30.534,
+   "end": 30.662
+  },
+  {
+   "word": "après",
+   "start": 30.662,
+   "end": 30.854
+  },
+  {
+   "word": "l'autre.",
+   "start": 30.854,
+   "end": 31.191
+  },
+  {
+   "word": "4.",
+   "start": 31.72,
+   "end": 32.057
+  },
+  {
+   "word": "Le",
+   "start": 32.362,
+   "end": 32.522
+  },
+  {
+   "word": "V-up:",
+   "start": 32.602,
+   "end": 32.987
+  },
+  {
+   "word": "jambes",
+   "start": 33.485,
+   "end": 33.661
+  },
+  {
+   "word": "et",
+   "start": 33.661,
+   "end": 33.805
+  },
+  {
+   "word": "buste",
+   "start": 33.805,
+   "end": 34.158
+  },
+  {
+   "word": "montent",
+   "start": 34.158,
+   "end": 34.463
+  },
+  {
+   "word": "ensemble",
+   "start": 34.463,
+   "end": 35.072
+  },
+  {
+   "word": "et",
+   "start": 35.104,
+   "end": 35.169
+  },
+  {
+   "word": "tes",
+   "start": 35.249,
+   "end": 35.329
+  },
+  {
+   "word": "mains",
+   "start": 35.329,
+   "end": 35.489
+  },
+  {
+   "word": "vont",
+   "start": 35.65,
+   "end": 35.81
+  },
+  {
+   "word": "vers",
+   "start": 35.81,
+   "end": 35.955
+  },
+  {
+   "word": "tes",
+   "start": 35.971,
+   "end": 36.131
+  },
+  {
+   "word": "pieds.",
+   "start": 36.131,
+   "end": 36.259
+  },
+  {
+   "word": "5.",
+   "start": 36.933,
+   "end": 37.286
+  },
+  {
+   "word": "Les",
+   "start": 37.655,
+   "end": 37.735
+  },
+  {
+   "word": "genoux",
+   "start": 37.815,
+   "end": 38.072
+  },
+  {
+   "word": "à",
+   "start": 38.072,
+   "end": 38.136
+  },
+  {
+   "word": "la",
+   "start": 38.136,
+   "end": 38.216
+  },
+  {
+   "word": "poitrine,",
+   "start": 38.216,
+   "end": 38.681
+  },
+  {
+   "word": "assis:",
+   "start": 38.954,
+   "end": 39.371
+  },
+  {
+   "word": "tu",
+   "start": 39.74,
+   "end": 39.852
+  },
+  {
+   "word": "te",
+   "start": 39.852,
+   "end": 39.98
+  },
+  {
+   "word": "penches",
+   "start": 39.98,
+   "end": 40.317
+  },
+  {
+   "word": "en",
+   "start": 40.317,
+   "end": 40.397
+  },
+  {
+   "word": "arrière,",
+   "start": 40.397,
+   "end": 40.75
+  },
+  {
+   "word": "tu",
+   "start": 41.023,
+   "end": 41.215
+  },
+  {
+   "word": "ramènes",
+   "start": 41.215,
+   "end": 41.488
+  },
+  {
+   "word": "les",
+   "start": 41.584,
+   "end": 41.664
+  },
+  {
+   "word": "genoux,",
+   "start": 41.664,
+   "end": 41.953
+  },
+  {
+   "word": "puis",
+   "start": 42.226,
+   "end": 42.418
+  },
+  {
+   "word": "tu",
+   "start": 42.418,
+   "end": 42.627
+  },
+  {
+   "word": "tends",
+   "start": 42.627,
+   "end": 42.787
+  },
+  {
+   "word": "les",
+   "start": 42.787,
+   "end": 42.947
+  },
+  {
+   "word": "jambes.",
+   "start": 42.947,
+   "end": 43.156
+  },
+  {
+   "word": "Le",
+   "start": 43.91,
+   "end": 43.99
+  },
+  {
+   "word": "secret?",
+   "start": 43.99,
+   "end": 44.359
+  },
+  {
+   "word": "Expire",
+   "start": 44.888,
+   "end": 45.369
+  },
+  {
+   "word": "à",
+   "start": 45.369,
+   "end": 45.433
+  },
+  {
+   "word": "fond",
+   "start": 45.433,
+   "end": 45.786
+  },
+  {
+   "word": "à",
+   "start": 45.85,
+   "end": 45.914
+  },
+  {
+   "word": "chaque",
+   "start": 45.914,
+   "end": 46.171
+  },
+  {
+   "word": "effort",
+   "start": 46.251,
+   "end": 46.62
+  },
+  {
+   "word": "et",
+   "start": 46.813,
+   "end": 46.877
+  },
+  {
+   "word": "serre",
+   "start": 46.877,
+   "end": 47.23
+  },
+  {
+   "word": "le",
+   "start": 47.23,
+   "end": 47.358
+  },
+  {
+   "word": "ventre.",
+   "start": 47.358,
+   "end": 47.631
+  },
+  {
+   "word": "Attention,",
+   "start": 48.096,
+   "end": 48.529
+  },
+  {
+   "word": "aucun",
+   "start": 48.978,
+   "end": 49.299
+  },
+  {
+   "word": "exercice",
+   "start": 49.299,
+   "end": 49.844
+  },
+  {
+   "word": "ne",
+   "start": 49.844,
+   "end": 49.924
+  },
+  {
+   "word": "fait",
+   "start": 49.924,
+   "end": 50.165
+  },
+  {
+   "word": "fondre",
+   "start": 50.165,
+   "end": 50.485
+  },
+  {
+   "word": "le",
+   "start": 50.485,
+   "end": 50.566
+  },
+  {
+   "word": "ventre",
+   "start": 50.566,
+   "end": 50.822
+  },
+  {
+   "word": "à",
+   "start": 50.822,
+   "end": 50.886
+  },
+  {
+   "word": "lui",
+   "start": 50.886,
+   "end": 51.047
+  },
+  {
+   "word": "seul.",
+   "start": 51.047,
+   "end": 51.239
+  },
+  {
+   "word": "Pour",
+   "start": 51.768,
+   "end": 51.913
+  },
+  {
+   "word": "voir",
+   "start": 51.913,
+   "end": 52.073
+  },
+  {
+   "word": "tes",
+   "start": 52.089,
+   "end": 52.137
+  },
+  {
+   "word": "abdos,",
+   "start": 52.266,
+   "end": 52.458
+  },
+  {
+   "word": "il",
+   "start": 52.667,
+   "end": 52.763
+  },
+  {
+   "word": "faut",
+   "start": 52.811,
+   "end": 52.939
+  },
+  {
+   "word": "aussi",
+   "start": 53.068,
+   "end": 53.372
+  },
+  {
+   "word": "une",
+   "start": 53.549,
+   "end": 53.597
+  },
+  {
+   "word": "bonne",
+   "start": 53.773,
+   "end": 53.95
+  },
+  {
+   "word": "alimentation.",
+   "start": 53.95,
+   "end": 54.463
+  },
+  {
+   "word": "Sauvegarde",
+   "start": 54.983,
+   "end": 55.396
+  },
+  {
+   "word": "cette",
+   "start": 55.396,
+   "end": 55.561
+  },
+  {
+   "word": "vidéo",
+   "start": 55.561,
+   "end": 55.973
+  },
+  {
+   "word": "et",
+   "start": 56.155,
+   "end": 56.171
+  },
+  {
+   "word": "retrouve",
+   "start": 56.171,
+   "end": 56.567
+  },
+  {
+   "word": "ton",
+   "start": 56.633,
+   "end": 56.732
+  },
+  {
+   "word": "programme",
+   "start": 56.732,
+   "end": 57.211
+  },
+  {
+   "word": "sur",
+   "start": 57.211,
+   "end": 57.359
+  },
+  {
+   "word": "kalibody.com.",
+   "start": 57.425,
+   "end": 58.25
+  }
+ ],
+ "text": "Tu veux travailler le bas des abdos chez toi, sans matériel? Voici 5 exercices au sol et le dernier est le plus dur! Pour chaque exercice, 12 répétitions, 3 séries et 30 secondes de repos. 1. Le crunch inversé: allongé, tu montes les genoux vers la poitrine et tu décolles le bassin du sol. 2. Le dead bug: bras et jambes opposés s'étirent en alternance sans décoller le bas du dos. 3. Le grimpeur: en appui sur les mains, tu ramènes les genoux vers la poitrine, un après l'autre. 4. Le V-up: jambes et buste montent ensemble et tes mains vont vers tes pieds. 5. Les genoux à la poitrine, assis: tu te penches en arrière, tu ramènes les genoux, puis tu tends les jambes. Le secret? Expire à fond à chaque effort et serre le ventre. Attention, aucun exercice ne fait fondre le ventre à lui seul. Pour voir tes abdos, il faut aussi une bonne alimentation. Sauvegarde cette vidéo et retrouve ton programme sur kalibody.com."
+}
