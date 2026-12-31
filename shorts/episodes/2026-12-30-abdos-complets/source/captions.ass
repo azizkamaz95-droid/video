@@ -1,0 +1,62 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,DejaVu Sans,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,6,0,2,60,60,400,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:19.41,0:00:20.04,Default,,0,0,0,,D'abord,
+Dialogue: 0,0:00:20.05,0:00:21.00,Default,,0,0,0,,le haut des abdos.
+Dialogue: 0,0:00:21.41,0:00:22.28,Default,,0,0,0,,3 exercices.
+Dialogue: 0,0:00:22.87,0:00:23.04,Default,,0,0,0,,1.
+Dialogue: 0,0:00:23.42,0:00:24.06,Default,,0,0,0,,Le crunch.
+Dialogue: 0,0:00:24.46,0:00:25.55,Default,,0,0,0,,Mains derrière la tête,
+Dialogue: 0,0:00:25.58,0:00:26.80,Default,,0,0,0,,tu enroules le buste
+Dialogue: 0,0:00:26.70,0:00:27.09,Default,,0,0,0,,vers le haut.
+Dialogue: 0,0:00:27.67,0:00:27.90,Default,,0,0,0,,2.
+Dialogue: 0,0:00:28.31,0:00:29.52,Default,,0,0,0,,Le crunch jambes à
+Dialogue: 0,0:00:29.42,0:00:30.27,Default,,0,0,0,,90°:
+Dialogue: 0,0:00:30.64,0:00:31.41,Default,,0,0,0,,même geste,
+Dialogue: 0,0:00:31.44,0:00:32.28,Default,,0,0,0,,mais avec les jambes
+Dialogue: 0,0:00:32.18,0:00:32.47,Default,,0,0,0,,en l'air.
+Dialogue: 0,0:00:33.05,0:00:33.44,Default,,0,0,0,,3.
+Dialogue: 0,0:00:33.77,0:00:34.64,Default,,0,0,0,,Le toucher de pieds:
+Dialogue: 0,0:00:34.97,0:00:36.02,Default,,0,0,0,,jambes à la verticale,
+Dialogue: 0,0:00:36.18,0:00:37.08,Default,,0,0,0,,tu montes les mains
+Dialogue: 0,0:00:36.98,0:00:37.53,Default,,0,0,0,,vers tes pieds.
+Dialogue: 0,0:00:38.20,0:00:38.80,Default,,0,0,0,,Ensuite,
+Dialogue: 0,0:00:38.91,0:00:39.78,Default,,0,0,0,,le bas des abdos:
+Dialogue: 0,0:00:40.11,0:00:40.90,Default,,0,0,0,,2 exercices.
+Dialogue: 0,0:00:41.56,0:00:42.01,Default,,0,0,0,,4.
+Dialogue: 0,0:00:42.26,0:00:43.28,Default,,0,0,0,,Les relevés de jambes:
+Dialogue: 0,0:00:43.48,0:00:44.29,Default,,0,0,0,,tu montes les jambes
+Dialogue: 0,0:00:44.28,0:00:45.83,Default,,0,0,0,,tendues et tu redescends
+Dialogue: 0,0:00:45.73,0:00:46.66,Default,,0,0,0,,sans toucher le sol.
+Dialogue: 0,0:00:47.17,0:00:47.61,Default,,0,0,0,,5.
+Dialogue: 0,0:00:47.98,0:00:48.56,Default,,0,0,0,,Les ciseaux:
+Dialogue: 0,0:00:48.78,0:00:49.86,Default,,0,0,0,,tes jambes se croisent
+Dialogue: 0,0:00:49.76,0:00:50.84,Default,,0,0,0,,l'une après l'autre.
+Dialogue: 0,0:00:51.45,0:00:51.82,Default,,0,0,0,,Enfin,
+Dialogue: 0,0:00:51.99,0:00:52.77,Default,,0,0,0,,les obliques:
+Dialogue: 0,0:00:52.88,0:00:53.66,Default,,0,0,0,,3 exercices.
+Dialogue: 0,0:00:54.24,0:00:54.71,Default,,0,0,0,,6.
+Dialogue: 0,0:00:54.96,0:00:55.51,Default,,0,0,0,,Le vélo:
+Dialogue: 0,0:00:55.68,0:00:56.66,Default,,0,0,0,,tu amènes le coude
+Dialogue: 0,0:00:56.56,0:00:57.59,Default,,0,0,0,,vers le genou opposé.
+Dialogue: 0,0:00:58.09,0:00:58.56,Default,,0,0,0,,7.
+Dialogue: 0,0:00:58.81,0:01:00.22,Default,,0,0,0,,Le genou-coude debout:
+Dialogue: 0,0:01:00.41,0:01:01.32,Default,,0,0,0,,tu montes le genou
+Dialogue: 0,0:01:01.22,0:01:02.36,Default,,0,0,0,,sur le côté et
+Dialogue: 0,0:01:02.26,0:01:03.08,Default,,0,0,0,,le coude vient à
+Dialogue: 0,0:01:02.98,0:01:03.75,Default,,0,0,0,,sa rencontre.
+Dialogue: 0,0:01:04.12,0:01:04.49,Default,,0,0,0,,8.
+Dialogue: 0,0:01:04.82,0:01:05.77,Default,,0,0,0,,La rotation russe:
+Dialogue: 0,0:01:06.20,0:01:06.61,Default,,0,0,0,,assis,
+Dialogue: 0,0:01:06.75,0:01:07.75,Default,,0,0,0,,tu tournes le buste
+Dialogue: 0,0:01:07.65,0:01:08.31,Default,,0,0,0,,à droite,
+Dialogue: 0,0:01:08.35,0:01:08.98,Default,,0,0,0,,puis à gauche.
+Dialogue: 0,0:01:09.47,0:01:10.10,Default,,0,0,0,,Le secret?
