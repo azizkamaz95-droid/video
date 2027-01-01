@@ -1,0 +1,64 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,DejaVu Sans,60,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,6,0,2,60,60,300,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.02,0:00:01.00,Default,,0,0,0,,Tu veux travailler le
+Dialogue: 0,0:00:00.90,0:00:01.96,Default,,0,0,0,,bas des abdos chez
+Dialogue: 0,0:00:01.94,0:00:02.25,Default,,0,0,0,,toi,
+Dialogue: 0,0:00:02.26,0:00:03.13,Default,,0,0,0,,sans matériel?
+Dialogue: 0,0:00:03.46,0:00:04.68,Default,,0,0,0,,Voici quatre exercices au
+Dialogue: 0,0:00:04.58,0:00:05.88,Default,,0,0,0,,sol et le dernier
+Dialogue: 0,0:00:05.88,0:00:06.64,Default,,0,0,0,,est le plus dur.
+Dialogue: 0,0:00:07.31,0:00:08.46,Default,,0,0,0,,Pour chaque exercice,
+Dialogue: 0,0:00:08.67,0:00:09.62,Default,,0,0,0,,douze répétitions,
+Dialogue: 0,0:00:09.71,0:00:11.01,Default,,0,0,0,,trois séries et trente
+Dialogue: 0,0:00:10.91,0:00:11.70,Default,,0,0,0,,secondes de repos.
+Dialogue: 0,0:00:12.37,0:00:12.50,Default,,0,0,0,,un.
+Dialogue: 0,0:00:12.91,0:00:13.85,Default,,0,0,0,,Le crunch inversé.
+Dialogue: 0,0:00:14.37,0:00:14.83,Default,,0,0,0,,Allongé,
+Dialogue: 0,0:00:15.00,0:00:15.90,Default,,0,0,0,,tu montes les genoux
+Dialogue: 0,0:00:15.80,0:00:16.94,Default,,0,0,0,,vers la poitrine et
+Dialogue: 0,0:00:16.84,0:00:17.97,Default,,0,0,0,,tu décolles le bassin
+Dialogue: 0,0:00:17.87,0:00:18.26,Default,,0,0,0,,du sol.
+Dialogue: 0,0:00:18.84,0:00:19.07,Default,,0,0,0,,deux.
+Dialogue: 0,0:00:19.48,0:00:20.19,Default,,0,0,0,,Le grimpeur.
+Dialogue: 0,0:00:20.62,0:00:21.38,Default,,0,0,0,,En appui sur les
+Dialogue: 0,0:00:21.28,0:00:21.54,Default,,0,0,0,,mains,
+Dialogue: 0,0:00:21.65,0:00:22.71,Default,,0,0,0,,tu ramènes les genoux
+Dialogue: 0,0:00:22.64,0:00:23.90,Default,,0,0,0,,vers la poitrine un
+Dialogue: 0,0:00:23.80,0:00:24.43,Default,,0,0,0,,après l'autre.
+Dialogue: 0,0:00:24.77,0:00:25.08,Default,,0,0,0,,trois.
+Dialogue: 0,0:00:25.49,0:00:26.14,Default,,0,0,0,,Le V-up.
+Dialogue: 0,0:00:26.46,0:00:27.62,Default,,0,0,0,,Jambes et buste montent
+Dialogue: 0,0:00:27.52,0:00:28.72,Default,,0,0,0,,ensemble et tes mains
+Dialogue: 0,0:00:28.62,0:00:29.41,Default,,0,0,0,,vont vers tes pieds.
+Dialogue: 0,0:00:29.75,0:00:30.23,Default,,0,0,0,,quatre.
+Dialogue: 0,0:00:30.47,0:00:31.21,Default,,0,0,0,,Les genoux à la
+Dialogue: 0,0:00:31.11,0:00:31.59,Default,,0,0,0,,poitrine,
+Dialogue: 0,0:00:31.85,0:00:32.30,Default,,0,0,0,,assis.
+Dialogue: 0,0:00:32.55,0:00:33.31,Default,,0,0,0,,Tu te penches en
+Dialogue: 0,0:00:33.21,0:00:33.66,Default,,0,0,0,,arrière,
+Dialogue: 0,0:00:33.84,0:00:34.87,Default,,0,0,0,,tu ramènes les genoux,
+Dialogue: 0,0:00:34.96,0:00:35.78,Default,,0,0,0,,puis tu tends les
+Dialogue: 0,0:00:35.68,0:00:35.91,Default,,0,0,0,,jambes.
+Dialogue: 0,0:00:36.65,0:00:37.11,Default,,0,0,0,,Le secret?
+Dialogue: 0,0:00:37.54,0:00:38.67,Default,,0,0,0,,Expire à fond à
+Dialogue: 0,0:00:38.57,0:00:39.99,Default,,0,0,0,,chaque effort et serre
+Dialogue: 0,0:00:39.94,0:00:40.47,Default,,0,0,0,,le ventre.
+Dialogue: 0,0:00:40.83,0:00:41.43,Default,,0,0,0,,Attention,
+Dialogue: 0,0:00:41.64,0:00:42.84,Default,,0,0,0,,aucun exercice ne fait
+Dialogue: 0,0:00:42.77,0:00:43.65,Default,,0,0,0,,fondre le ventre à
+Dialogue: 0,0:00:43.55,0:00:44.01,Default,,0,0,0,,lui seul.
+Dialogue: 0,0:00:44.27,0:00:45.17,Default,,0,0,0,,Pour voir tes abdos,
+Dialogue: 0,0:00:45.33,0:00:46.29,Default,,0,0,0,,il faut aussi une
+Dialogue: 0,0:00:46.19,0:00:47.06,Default,,0,0,0,,bonne alimentation.
+Dialogue: 0,0:00:47.48,0:00:48.78,Default,,0,0,0,,Sauvegarde cette vidéo et
+Dialogue: 0,0:00:48.68,0:00:49.89,Default,,0,0,0,,retrouve ton programme sur
+Dialogue: 0,0:00:49.85,0:00:50.83,Default,,0,0,0,,CaliBodi point com.

@@ -1,0 +1,6 @@
+file '/home/user/video/shorts/episodes/2027-01-01-abdos-bas/assets/scenes/p0.mp4'
+file '/home/user/video/shorts/episodes/2027-01-01-abdos-bas/assets/scenes/p1.mp4'
+file '/home/user/video/shorts/episodes/2027-01-01-abdos-bas/assets/scenes/p2.mp4'
+file '/home/user/video/shorts/episodes/2027-01-01-abdos-bas/assets/scenes/p3.mp4'
+file '/home/user/video/shorts/episodes/2027-01-01-abdos-bas/assets/scenes/p4.mp4'
+file '/home/user/video/shorts/episodes/2027-01-01-abdos-bas/assets/scenes/p5.mp4'
