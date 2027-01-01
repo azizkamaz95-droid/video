@@ -395,3 +395,9 @@ Outil : dans l'épisode, `mg.py` (scènes HTML/SVG/GSAP : `muscles`, `progress`,
 - Les générations Flow de l'utilisateur sont limitées : chaque prompt doit donner le bon clip du premier coup, quelle que soit sa longueur (même très long).
 - Contenu obligatoire : (1) même style/cadre/décor que l'image de départ, caméra fixe (ni zoom, ni panoramique, ni coupe) ; (2) le mouvement décrit mot pour mot, avec des repères mesurables (angle, distance, côté de l'image) ; (3) CHRONOLOGIE seconde par seconde (répétitions, côté gauche puis droite si le script le dit) ; la dernière image identique à la première ; (4) ce qui reste immobile ; (5) yeux de Calix jamais visibles ; (6) liste « MUST NOT / INTERDIT » détaillée, qui exclut explicitement les erreurs déjà vues (ex. crunch droit à la place du crunch de côté, deux mains au lieu d'une).
 - Le prompt suit le script/l'audio et l'exemple fourni par l'utilisateur. Image de départ : vérifier la géométrie (distance chaise/jambes, bras, genoux, yeux) avant de l'accepter. Clip reçu : analyse image par image avant de le valider.
+
+
+## Relire et compléter chaque script (règle du 2026-12-31, impérative)
+- Avant de montrer un script, le relire en se mettant à la place du spectateur : qu'aurait-il aimé savoir ? Ajouter ce qui manque, retirer ce qui ne va pas, SANS attendre qu'on le demande.
+- Vidéo d'exercices : pour CHAQUE exercice, annoncer au début les répétitions, les séries, le temps de repos (et la durée si c'est un exercice tenu). Donner aussi la fréquence par semaine, le matériel, une version plus facile si besoin, et une précaution en cas de douleur.
+- Vérifier aussi : phrases complètes, accroche qui explique le sujet, aucune promesse fausse, aucun chiffre inventé.
