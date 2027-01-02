@@ -15,7 +15,7 @@ arr=np.array(fin).astype(float); hh=arr.shape[0]; g=np.ones(hh); g[int(hh*0.62):
 def gym(name):
     im=Image.open(P+name).convert('RGB'); c=im.crop((0,430,941,1380)); return c.resize((int(941*430/950),430),Image.LANCZOS)
 GYM={k:gym(v) for k,v in dict(decline='gym-decline.png',couche='gym-couche.png',incline='gym-incline.png').items()}
-LOOP={k:np.load(f'build/{k}.npy') for k in ['inclinee','classique','declinee']}
+LOOP={k:np.load(f'build/{k}.npy') for k in ['inclinee','classique','declinee','sac']}
 MED={k:Image.open(f'build/medal_{k}.png').resize((170,170),Image.LANCZOS) for k in ['bas','milieu','haut']}
 conv={'3':'trois','10':'dix','45':'quarante-cinq','30':'trente','2':'deux','1:':'un:','2:':'deux:','3:':'trois:','kalibody.com.':'CaliBodi point com.'}
 def back(x):
@@ -102,12 +102,25 @@ def draw(t):
         c=Image.new('RGB',(W,H),BG); d=ImageDraw.Draw(c)
         ex=next(e for e in EX if e['t0']<=t<e['t1']); panel(c,d,ex,t)
     elif t<68.8:
-        cl=LOOP['classique']; fr=Image.fromarray(cl[int(t*FPS)%len(cl)]).resize((W,int(W*495/880)),Image.LANCZOS)
-        c=Image.new('RGB',(W,H),(5,8,6)); c.paste(fr,(0,400)); c=darken(c,0.6); d=ImageDraw.Draw(c)
-        pill(d,CX,330,'TROP FACILE ?',F(60),YE,padx=44,pady=24)
-        pill(d,CX,470,'SAC À DOS + 2 BOUTEILLES D\'EAU',F(38),WH,padx=32,pady=18) if t>=63.2 else None
-        if t>=66.5: pill(d,CX,900,'TROP DUR ?',F(60),OR,padx=44,pady=24)
-        if t>=67.4: pill(d,CX,1040,'GENOUX AU SOL',F(44),WH,padx=36,pady=20)
+        c=Image.new('RGB',(W,H),BG); d=ImageDraw.Draw(c)
+        def card(key,y0=420):
+            im=Image.open(P+key).convert('RGB').crop((0,330,941,1400)); im=im.resize((int(941*650/1070),650),Image.LANCZOS)
+            d.rounded_rectangle((CX-im.width//2-8,y0-8,CX+im.width//2+8,y0+650+8),radius=26,fill=(10,12,15),outline=(70,76,90),width=3); c.paste(im,(CX-im.width//2,y0))
+        if t<66.4:
+            pill(d,CX,330,'TROP FACILE ?',F(60),YE,padx=44,pady=24)
+            if t<64.0:
+                card('bouteilles.png'); pill(d,CX,1135,"2 BOUTEILLES D'EAU",F(44),WH,padx=36,pady=18)
+            elif t<65.0:
+                card('sac-seul.png'); pill(d,CX,1135,'DANS UN SAC À DOS',F(44),WH,padx=36,pady=18)
+            else:
+                k=t-65.0; L=LOOP['sac']; fr=Image.fromarray(L[int(k*FPS)%len(L)]).resize((880,495),Image.LANCZOS)
+                d.rounded_rectangle((52,520,948,1030),radius=26,fill=(10,12,15),outline=YE,width=6); c.paste(fr,(60,528))
+                pill(d,CX,1105,'PORTE-LE SUR TON DOS',F(44),YE,padx=36,pady=18)
+        else:
+            k=t-66.5; L=LOOP['classique']; fr=Image.fromarray(L[int(max(k,0)*FPS)%len(L)]).resize((880,495),Image.LANCZOS)
+            pill(d,CX,330,'TROP DUR ?',F(60),OR,padx=44,pady=24)
+            d.rounded_rectangle((52,520,948,1030),radius=26,fill=(10,12,15),outline=OR,width=6); c.paste(fr,(60,528))
+            if t>=67.4: pill(d,CX,1105,'GENOUX AU SOL',F(48),OR,padx=40,pady=20)
     elif t<78.2:
         c=bgimg('sch',t,68.8,78.2,1.0,1.08,dark=0.55); d=ImageDraw.Draw(c)
         pill(d,CX,330,'LE SECRET ?',F(72),YE,padx=50,pady=28)
