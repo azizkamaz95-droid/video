@@ -15,7 +15,7 @@ arr=np.array(fin).astype(float); hh=arr.shape[0]; g=np.ones(hh); g[int(hh*0.62):
 def gym(name):
     im=Image.open(P+name).convert('RGB'); c=im.crop((0,430,941,1380)); return c.resize((int(941*430/950),430),Image.LANCZOS)
 GYM={k:gym(v) for k,v in dict(decline='gym-decline.png',couche='gym-couche.png',incline='gym-incline.png').items()}
-LOOP={k:np.load(f'build/{k}.npy') for k in ['inclinee','classique','declinee','sac']}
+LOOP={k:np.load(f'build/{k}.npy') for k in ['inclinee','classique','declinee','sac','genoux']}
 MED={k:Image.open(f'build/medal_{k}.png').resize((170,170),Image.LANCZOS) for k in ['bas','milieu','haut']}
 conv={'3':'trois','10':'dix','45':'quarante-cinq','30':'trente','2':'deux','1:':'un:','2:':'deux:','3:':'trois:','kalibody.com.':'CaliBodi point com.'}
 def back(x):
@@ -117,7 +117,7 @@ def draw(t):
                 d.rounded_rectangle((52,520,948,1030),radius=26,fill=(10,12,15),outline=YE,width=6); c.paste(fr,(60,528))
                 pill(d,CX,1105,'PORTE-LE SUR TON DOS',F(44),YE,padx=36,pady=18)
         else:
-            k=t-66.5; L=LOOP['classique']; fr=Image.fromarray(L[int(max(k,0)*FPS)%len(L)]).resize((880,495),Image.LANCZOS)
+            k=t-66.5; L=LOOP['genoux']; fr=Image.fromarray(L[int(max(k,0)*FPS)%len(L)]).resize((880,495),Image.LANCZOS)
             pill(d,CX,330,'TROP DUR ?',F(60),OR,padx=44,pady=24)
             d.rounded_rectangle((52,520,948,1030),radius=26,fill=(10,12,15),outline=OR,width=6); c.paste(fr,(60,528))
             if t>=67.4: pill(d,CX,1105,'GENOUX AU SOL',F(48),OR,padx=40,pady=20)
