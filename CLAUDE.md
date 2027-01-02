@@ -23,3 +23,5 @@ Points à ne jamais oublier (détail dans le PLAYBOOK) :
 
 - **Jamais d'année dans les vidéos (règle du 2027-01-02)** : pas de « 2027 » (ni aucune date) dans le script, l'écran ou la description ; les vidéos restent des années en ligne.
 - **Concept « Pas besoin de salle » (2027-01-02)** : exercice = machine de salle (Calix dessus) + équivalent maison (chaise, sac à dos, bouteilles). Variantes : + dur = sac à dos avec 2 bouteilles d'eau ; + facile = genoux. Garder le paragraphe de fin « programme / facile / difficile ». Recherche et règles de script : `shorts/research/2027-01-02-scripts-impactants.md`.
+
+- **Scripts : utiliser le skill `ecrire-script` (`.claude/skills/ecrire-script/SKILL.md`) avant toute proposition (règle du 2027-01-02).** Hook « Tu veux [résultat] sans [contrainte] ? », mots pesés (concret, verbe d'action, mot fort en fin de phrase), anaphore/contraste/règle de trois, boucle de curiosité refermée, chute qui rappelle le hook.
