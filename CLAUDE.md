@@ -20,3 +20,6 @@ Points à ne jamais oublier (détail dans le PLAYBOOK) :
 
 - **Description = bloc de code isolé (règle du 2027-01-02).** Quand l'utilisateur demande « la description », la donner SEULE dans un bloc de code (copiable en un clic), sans texte mélangé dedans.
 - **Zone sûre des textes (règle du 2027-01-02)** : en 1080×1920, aucun texte avant y=270, après y=1420, ni après x=960 (interfaces TikTok / Shorts / Reels). Sous-titres en bas de la zone, pastilles au-dessus.
+
+- **Jamais d'année dans les vidéos (règle du 2027-01-02)** : pas de « 2027 » (ni aucune date) dans le script, l'écran ou la description ; les vidéos restent des années en ligne.
+- **Concept « Pas besoin de salle » (2027-01-02)** : exercice = machine de salle (Calix dessus) + équivalent maison (chaise, sac à dos, bouteilles). Variantes : + dur = sac à dos avec 2 bouteilles d'eau ; + facile = genoux. Garder le paragraphe de fin « programme / facile / difficile ». Recherche et règles de script : `shorts/research/2027-01-02-scripts-impactants.md`.
